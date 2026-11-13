@@ -1,0 +1,303 @@
+{
+  "seasons": [
+    {
+      "id": "autumn-aurora",
+      "monthsZh": "9月 – 10月",
+      "monthsEn": "September – October",
+      "titleZh": "秋季極光初現期（氣候相對溫和與秋色地貌）",
+      "titleEn": "Autumn Dawn: Mild Climates & Golden Tundra",
+      "probabilityZh": "極光觀測機率約 70% ~ 80%",
+      "probabilityEn": "Aurora Observation Chance: ~70% - 80%",
+      "climateZh": "均溫約 2°C 至 8°C，道路多無積雪與黑冰，自駕難度低，白天可飽覽苔原秋色與瀑布，夜間黑夜長度約 9 至 13 小時。",
+      "climateEn": "Average temperature 2°C to 8°C with clear, snow-free roads. Ideal for self-driving with 9 to 13 hours of darkness per night.",
+      "recommendationZh": "適合不耐嚴寒、希望輕鬆自駕追光並拍攝秋季倒影的旅人。",
+      "recommendationEn": "Ideal for explorers seeking milder temperatures, comfortable road trips, and autumnal water reflections.",
+      "tagZh": "秋季舒適首選",
+      "tagEn": "Autumn Prime"
+    },
+    {
+      "id": "deep-winter-aurora",
+      "monthsZh": "11月 – 2月",
+      "monthsEn": "November – February",
+      "titleZh": "深冬極光高峰期（極長黑夜與極致雪景對比）",
+      "titleEn": "Deep Winter Peak: Polar Nights & Snowy Vistas",
+      "probabilityZh": "極光觀測機率約 85% ~ 95%",
+      "probabilityEn": "Aurora Observation Chance: ~85% - 95%",
+      "climateZh": "均溫約 -5°C 至 2°C，每日黑夜長達 18 至 20 小時，全天有極高時段能遇見極光大爆發，但需面臨暴風雪與黑冰考驗。",
+      "climateEn": "Sub-zero polar climate (-5°C to 2°C) with 18 to 20 hours of darkness daily, offering maximum observation windows amid snowstorms.",
+      "recommendationZh": "追光狂熱者、攝影師首選；需嚴密注意 SafeTravel.is 路況並駕駛 4WD 越野車。",
+      "recommendationEn": "Best for dedicated aurora hunters and photographers; monitor SafeTravel.is closely and drive a 4WD vehicle.",
+      "tagZh": "年度峰值最長夜",
+      "tagEn": "Peak Season"
+    },
+    {
+      "id": "spring-aurora",
+      "monthsZh": "3月 – 4月",
+      "monthsEn": "March – April",
+      "titleZh": "春季晝夜平衡期（春分地磁活躍與日光回升）",
+      "titleEn": "Spring Equinox: Geomagnetic Activity & Balanced Days",
+      "probabilityZh": "極光觀測機率約 75% ~ 85%",
+      "probabilityEn": "Aurora Observation Chance: ~75% - 85%",
+      "climateZh": "均溫約 -2°C 至 5°C，春分前後地磁軸方向容易引發強烈地磁暴（羅素-麥克費倫效應），白晝逐步拉長至 12 至 15 小時。",
+      "climateEn": "Temperatures around -2°C to 5°C. Equinox alignment triggers frequent geomagnetic storms via the Russell-McPherron effect.",
+      "recommendationZh": "兼顧白天冰川健行、藍冰洞與夜間觀光，氣候較深冬穩定晴朗。",
+      "recommendationEn": "Great combination of daytime glacier adventures, ice caves, and high-activity nighttime aurora hunting.",
+      "tagZh": "春分地磁活躍",
+      "tagEn": "Equinox Surge"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "jokulsarlon",
+      "nameZh": "傑古沙龍冰河湖",
+      "nameEn": "Jökulsárlón Glacier Lagoon",
+      "regionZh": "冰島東南部（瓦特納冰川國家公園）",
+      "regionEn": "Southeast Iceland (Vatnajökull National Park)",
+      "lightPollutionZh": "等級 1（極低光害 / Bortle Class 1）",
+      "lightPollutionEn": "Class 1 (Virtually Pristine Sky / Bortle Class 1)",
+      "bortleClass": 1,
+      "coordinates": {
+        "lat": 64.0704,
+        "lng": -16.2117,
+        "formatted": "64.0704° N, 16.2117° W"
+      },
+      "photoTipsZh": "利用冰河湖面上漂浮的千百塊藍白浮冰作為前景，等待無風時刻捕捉極光與浮冰倒影交融的魔幻畫面。穿戴高保暖防風手套並加固三腳架避免湖風晃動。",
+      "photoTipsEn": "Compose with luminous floating icebergs in the foreground. On calm nights, long exposures reveal stunning dual-reflection auroras on still waters.",
+      "recommendedForegroundZh": "千姿百態的浮冰群、鑽石沙灘黑沙與海浪冰塊",
+      "recommendedForegroundEn": "Calved icebergs, still tidal channels, and Diamond Beach shoreline blocks",
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "kirkjufell",
+      "nameZh": "草帽山 / 教堂山與瀑布",
+      "nameEn": "Kirkjufell Mountain & Waterfalls",
+      "regionZh": "斯奈山半島北部（格倫達菲厄澤 Grundarfjörður）",
+      "regionEn": "North Snæfellsnes Peninsula (Grundarfjörður)",
+      "lightPollutionZh": "等級 2（微弱光害 / Bortle Class 2）",
+      "lightPollutionEn": "Class 2 (Very Low Light Pollution / Bortle Class 2)",
+      "bortleClass": 2,
+      "coordinates": {
+        "lat": 64.9275,
+        "lng": -23.3117,
+        "formatted": "64.9275° N, 23.3117° W"
+      },
+      "photoTipsZh": "經典構圖為站在 Kirkjufellsfoss 瀑布上層平台，將瀑布流水、草帽山山稜與天際極光弧線納入同一廣角視野。地面碎石步道冬季易結黑冰，需攜帶微型簡易冰爪。",
+      "photoTipsEn": "Frame from the upper tier of Kirkjufellsfoss waterfall to combine the cascading stream, iconic conical peak, and dancing green ribbons overhead.",
+      "recommendedForegroundZh": "雙層瀑布水流、草帽山尖錐山形",
+      "recommendedForegroundEn": "Kirkjufellsfoss cascades and the iconic mountain cone silhouette",
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "thingvellir",
+      "nameZh": "辛格韋德利國家公園",
+      "nameEn": "Thingvellir National Park",
+      "regionZh": "金圈核心區（距離雷克雅維克約 45 分鐘車程）",
+      "regionEn": "Golden Circle Region (45 min from Reykjavík)",
+      "lightPollutionZh": "等級 2（低度光害 / Bortle Class 2）",
+      "lightPollutionEn": "Class 2 (Low Light Pollution / Bortle Class 2)",
+      "bortleClass": 2,
+      "coordinates": {
+        "lat": 64.2559,
+        "lng": -21.1295,
+        "formatted": "64.2559° N, 21.1295° W"
+      },
+      "photoTipsZh": "距離首都最近且視野遼闊的開闊盆地，辛格瓦德拉湖（Þingvallavatn）湖畔視線無死角。可利用古老地質斷層裂谷崖壁、小木屋教堂（Þingvallakirkja）作為視覺引導線。",
+      "photoTipsEn": "Conveniently close to Reykjavík with vast open horizons over Lake Þingvallavatn. Frame tectonic fault lines and historic church wooden structures.",
+      "recommendedForegroundZh": "板塊大裂谷峭壁、湖水鏡面、傳統古教堂",
+      "recommendedForegroundEn": "Tectonic rift cliffs, serene lake shoreline, and historical church silhouettes",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "reynisfjara",
+      "nameZh": "維克黑沙灘與玄武岩石柱群",
+      "nameEn": "Reynisfjara Black Sand Beach & Sea Stacks",
+      "regionZh": "冰島南部海岸（維克小鎮 Vík í Mýrdal 旁）",
+      "regionEn": "South Coast (Near Vík í Mýrdal)",
+      "lightPollutionZh": "等級 2（微弱光害 / Bortle Class 2）",
+      "lightPollutionEn": "Class 2 (Very Low Light Pollution / Bortle Class 2)",
+      "bortleClass": 2,
+      "coordinates": {
+        "lat": 63.4044,
+        "lng": -19.0494,
+        "formatted": "63.4044° N, 19.0494° W"
+      },
+      "photoTipsZh": "將大西洋海浪上的雷尼斯德蘭格（Reynisdrangar）黑玄武岩石柱群作為剪影，配合浩瀚夜空極光簾幕極為震撼。嚴禁靠近潮水線（瘋狗浪極度致命），務必站在高處安全沙堤拍攝。",
+      "photoTipsEn": "Align the dramatic Reynisdrangar basalt sea needles against the northern auroral arc. Strictly maintain safe distance from sneaker waves.",
+      "recommendedForegroundZh": "海中玄武岩海蝕柱群、六角柱玄武岩石壁、黑色砂礫紋理",
+      "recommendedForegroundEn": "Reynisdrangar sea stacks, hexagonal basalt columns, and reflective wet black volcanic sand",
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "budir-snaefellsnes",
+      "nameZh": "斯奈山半島黑教堂（布迪爾 Búðir）",
+      "nameEn": "Búðakirkja Black Church (Snæfellsnes)",
+      "regionZh": "斯奈山半島南部熔岩原",
+      "regionEn": "South Snæfellsnes Peninsula",
+      "lightPollutionZh": "等級 1（無光害極境 / Bortle Class 1）",
+      "lightPollutionEn": "Class 1 (Pristine Dark Sky / Bortle Class 1)",
+      "bortleClass": 1,
+      "coordinates": {
+        "lat": 64.8218,
+        "lng": -23.3845,
+        "formatted": "64.8218° N, 23.3845° W"
+      },
+      "photoTipsZh": "座落在無盡古老黑熔岩原與荒野草叢中央的純黑木造教堂，四周毫無人工光源干擾。當極光弧橫越教堂十字架屋頂時，單獨曝光即可呈現頂級北歐孤寂奢華構圖。",
+      "photoTipsEn": "An isolated jet-black timber church set in an ancient volcanic lava field. The stark contrast between the illuminated aurora crest and black structure creates an iconic Nordic aesthetic.",
+      "recommendedForegroundZh": "黑色木造教堂主體、木質柵欄、熔岩地熱苔原",
+      "recommendedForegroundEn": "Iconic black timber chapel, rustic cemetery fence, and sprawling moss-covered lava fields",
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80"
+    }
+  ],
+  "cameraSettings": [
+    {
+      "id": "faint-aurora",
+      "scenarioZh": "微弱靜態弧光（KP 1 ~ 2 或薄雲層干擾）",
+      "scenarioEn": "Faint or Static Arc (KP 1 - 2 / High Thin Clouds)",
+      "focalLength": "14mm – 24mm 超廣角大光圈鏡頭 (Ultra-Wide)",
+      "aperture": "f/1.4 – f/2.8（開至鏡頭最大光圈）",
+      "shutterSpeed": "8s – 15s",
+      "iso": "1600 – 3200",
+      "focusModeZh": "手動對焦（切至 MF，放大檢視畫面邊緣最亮恆星或遠方地平線燈火至最小銳利光點）",
+      "focusModeEn": "Manual Focus (MF: Magnify bright stars or distant horizon points on Live View to pinpoint sharpness)",
+      "gearTipsZh": "靜態極光移動慢，稍長快門能吸納更多光子顯現綠色光帶；需使用穩固三腳架與 2 秒定時快門釋放防震。",
+      "gearTipsEn": "Longer exposures collect more light for faint arcs. Utilize a heavy tripod and 2s exposure timer delay to prevent camera shake."
+    },
+    {
+      "id": "dancing-aurora",
+      "scenarioZh": "高速舞動極光簾與強爆發（KP 3 ~ 5 冠狀射線爆發）",
+      "scenarioEn": "Fast Dancing Ribbons & Coronet Bursts (KP 3 - 5)",
+      "focalLength": "14mm – 20mm 超廣角鏡頭 (Ultra-Wide)",
+      "aperture": "f/1.4 – f/2.0",
+      "shutterSpeed": "1s – 4s（短快門凝結細節紋理）",
+      "iso": "3200 – 6400",
+      "focusModeZh": "手動無限遠對焦（微調至略微回退一點點，避免轉到底過焦脫焦）",
+      "focusModeEn": "Manual Focus at True Infinity (Turn to infinity and dial back fractionally to retain critical focus)",
+      "gearTipsZh": "極光舞動速度極快時，若快門超過 5 秒光柱簾幕將糊成一片綠泥；必須縮短快門並提高 ISO 來鎖定紫色邊緣與垂直條紋。",
+      "gearTipsEn": "Exposures over 5s will blur dynamic curtains into mush. Keep shutter under 4s with high ISO to capture vertical curtain ripples and pink fringe."
+    },
+    {
+      "id": "landscape-foreground",
+      "scenarioZh": "地景人像與雪地倒影構圖（雙重曝光或夜間微補光）",
+      "scenarioEn": "Landscape Foreground & Reflections (Dual Exposure / Low-Level Lighting)",
+      "focalLength": "16mm – 35mm 廣角至人文焦段",
+      "aperture": "f/2.8 – f/4.0（確保前景與遠景皆有良好景深）",
+      "shutterSpeed": "10s – 25s",
+      "iso": "800 – 1600（純淨低躁點）",
+      "focusModeZh": "超焦距對焦或針對前景物體以弱紅光微弱打光進行單次對焦後鎖定 MF",
+      "focusModeEn": "Hyperfocal or illuminate foreground with dim red light to lock MF before the shot",
+      "gearTipsZh": "拍攝前景地貌可單獨拍一張長時間低 ISO 地景曝光，再拍一張短快門極光天空進行後製堆疊合成；人物入鏡請於長曝期間保持絕對靜止。",
+      "gearTipsEn": "Bracket a clean low-ISO exposure for the ground and a rapid shot for the sky to blend. Subjects must stand motionless throughout the exposure."
+    },
+    {
+      "id": "smartphone-handheld",
+      "scenarioZh": "智慧型旗艦手機夜景模式速拍（iPhone / Android）",
+      "scenarioEn": "Smartphone Night Mode (iPhone / Android Flagships)",
+      "focalLength": "主鏡頭 (1x) 或超廣角鏡頭 (0.5x)",
+      "aperture": "f/1.5 – f/1.8（原生光圈）",
+      "shutterSpeed": "夜間模式自動 3s – 10s（夾上手機腳架可觸發 30s 長曝）",
+      "iso": "自動夜景測光計算 (Auto Night Mode)",
+      "focusModeZh": "點擊夜空明亮星點或地景對焦，手動向下滑動測光條略微降曝 0.7EV 壓制噪點",
+      "focusModeEn": "Tap screen on stars/horizon, drag exposure slider down -0.7EV to eliminate sensor grain",
+      "gearTipsZh": "切勿以手持晃動拍攝；強烈建議使用手機夾固定於三腳架，手機偵測完全靜止時會自動解鎖 30 秒星空超長曝光模式。",
+      "gearTipsEn": "Never shoot purely handheld. Mount on a phone tripod to unlock the full 30-second astrophotography exposure profile."
+    }
+  ],
+  "radarGrid": [
+    {
+      "id": "reykjavik",
+      "nameZh": "雷克雅維克 (Reykjavík)",
+      "nameEn": "Reykjavík",
+      "regionZh": "西南區",
+      "regionEn": "Capital Region",
+      "coordinates": { "lat": 64.1466, "lng": -21.9426 }
+    },
+    {
+      "id": "thingvellir",
+      "nameZh": "辛格韋德利 (Thingvellir)",
+      "nameEn": "Thingvellir",
+      "regionZh": "金圈區",
+      "regionEn": "Golden Circle",
+      "coordinates": { "lat": 64.2559, "lng": -21.1295 }
+    },
+    {
+      "id": "golden-circle-geysir",
+      "nameZh": "黃金圈 (Geysir / Gullfoss)",
+      "nameEn": "Golden Circle (Geysir)",
+      "regionZh": "金圈區",
+      "regionEn": "Golden Circle",
+      "coordinates": { "lat": 64.3104, "lng": -20.3024 }
+    },
+    {
+      "id": "vik-beach",
+      "nameZh": "維克黑沙灘 (Vík Reynisfjara)",
+      "nameEn": "Vík (Black Sand Beach)",
+      "regionZh": "南部海岸",
+      "regionEn": "South Coast",
+      "coordinates": { "lat": 63.4186, "lng": -19.0060 }
+    },
+    {
+      "id": "jokulsarlon-lagoon",
+      "nameZh": "傑古沙龍冰河湖 (Jökulsárlón)",
+      "nameEn": "Jökulsárlón Glacier Lagoon",
+      "regionZh": "東南部",
+      "regionEn": "Southeast Iceland",
+      "coordinates": { "lat": 64.0704, "lng": -16.2117 }
+    },
+    {
+      "id": "hofn-harbor",
+      "nameZh": "赫本 (Höfn)",
+      "nameEn": "Höfn",
+      "regionZh": "東南部",
+      "regionEn": "Southeast Iceland",
+      "coordinates": { "lat": 64.2539, "lng": -15.2082 }
+    },
+    {
+      "id": "egilsstadir",
+      "nameZh": "埃伊爾斯塔濟 (Egilsstaðir)",
+      "nameEn": "Egilsstaðir",
+      "regionZh": "東部峽灣",
+      "regionEn": "East Iceland",
+      "coordinates": { "lat": 65.2669, "lng": -14.4082 }
+    },
+    {
+      "id": "myvatn",
+      "nameZh": "米湖 (Mývatn)",
+      "nameEn": "Mývatn",
+      "regionZh": "東北區",
+      "regionEn": "Northeast Iceland",
+      "coordinates": { "lat": 65.6039, "lng": -16.9961 }
+    },
+    {
+      "id": "akureyri",
+      "nameZh": "阿克雷里 (Akureyri)",
+      "nameEn": "Akureyri",
+      "regionZh": "北部區",
+      "regionEn": "North Iceland",
+      "coordinates": { "lat": 65.6835, "lng": -18.0878 }
+    },
+    {
+      "id": "siglufjordur",
+      "nameZh": "錫格呂菲厄澤 (Siglufjörður)",
+      "nameEn": "Siglufjörður",
+      "regionZh": "北部峽灣",
+      "regionEn": "North Fjords",
+      "coordinates": { "lat": 66.1506, "lng": -18.9082 }
+    },
+    {
+      "id": "hvammstangi",
+      "nameZh": "華姆斯唐吉 (Hvammstangi)",
+      "nameEn": "Hvammstangi",
+      "regionZh": "西北區",
+      "regionEn": "Northwest Iceland",
+      "coordinates": { "lat": 65.3965, "lng": -20.9419 }
+    },
+    {
+      "id": "kirkjufell",
+      "nameZh": "教堂山 (Kirkjufell)",
+      "nameEn": "Kirkjufell",
+      "regionZh": "斯奈山半島",
+      "regionEn": "Snæfellsnes",
+      "coordinates": { "lat": 64.9275, "lng": -23.3117 }
+    }
+  ]
+}

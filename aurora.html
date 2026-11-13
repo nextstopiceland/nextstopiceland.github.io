@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>冰島極光全攻略 Aurora Hunting | NEXT STOP: ICELAND</title>
+  <meta name="description" content="冰島極光觀測全指南：最佳季節時段機率、5 大頂級追光地標、極光攝影器材參數速查與精選極光探險行程。">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#06090e">
+  <!-- Tailwind CSS CDN & Lucide Icons & Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Leaflet.js CSS & JS (暗色追光晴空地圖) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            arctic: {
+              black: '#05070B',
+              dark: '#0B111A',
+              card: 'rgba(15, 23, 42, 0.75)',
+              border: 'rgba(255, 255, 255, 0.12)',
+              cyan: '#38BDF8',
+              teal: '#2DD4BF',
+              aurora: '#34D399',
+              gold: '#FBBF24',
+              navy: '#0E2439'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-frosted {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    .glass-dark {
+      background: rgba(10, 16, 26, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .glass-alert {
+      background: rgba(239, 68, 68, 0.15);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+    .nav-glow-item {
+      position: relative;
+      transition: color 0.25s ease;
+    }
+    .nav-glow-item::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, #34D399, #38BDF8);
+      box-shadow: 0 0 10px #34D399;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      transform: translateX(-50%);
+      border-radius: 9999px;
+    }
+    .nav-glow-item:hover::after,
+    .nav-glow-item.nav-active::after {
+      width: 100%;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes alertGlow {
+      0%, 100% { box-shadow: 0 0 8px rgba(52, 211, 153, 0.3); }
+      50% { box-shadow: 0 0 22px rgba(52, 211, 153, 0.7); }
+    }
+    .animate-aurora-glow { animation: alertGlow 3s infinite; }
+    /* Leaflet Dark Matter 地圖深色覆蓋樣式 */
+    .leaflet-container {
+      background: #05070B !important;
+      font-family: inherit;
+    }
+    .leaflet-popup-content-wrapper {
+      background: rgba(10, 16, 26, 0.95) !important;
+      color: #f1f5f9 !important;
+      border: 1px solid rgba(52, 211, 153, 0.4) !important;
+      backdrop-filter: blur(16px);
+      border-radius: 1rem !important;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.8) !important;
+    }
+    .leaflet-popup-tip {
+      background: rgba(10, 16, 26, 0.95) !important;
+      border: 1px solid rgba(52, 211, 153, 0.4) !important;
+    }
+  </style>
+</head>
+<body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-emerald-400 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
+
+  <!-- ======================================================== -->
+  <!-- 0. TOP NOTIFICATION / MARQUEE ALERT STRIP -->
+  <!-- ======================================================== -->
+  <div id="top-alert-strip" class="relative z-50 bg-gradient-to-r from-emerald-950/80 via-cyan-950/70 to-slate-950/90 border-b border-emerald-500/20 text-xs text-emerald-200/90 px-4 py-1.5 flex items-center justify-between">
+    <div class="flex items-center gap-2 overflow-hidden mx-auto">
+      <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-medium text-[11px] shrink-0 border border-emerald-500/30">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+        <span data-i18n="auroraAlertLabel">🌌 極光指數即時快訊</span>
+      </span>
+      <div class="truncate text-[11px] md:text-xs">
+        <span data-i18n="auroraAlertTicker">Vedur.is 氣象局即時回報：今夜冰島全島 KP 5.0 (Very Active) ｜ 西部斯奈山半島與南部黃金圈上空 0% 零雲層覆蓋 ｜ 最佳觀測時段 22:00 - 02:30</span>
+      </div>
+    </div>
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-md transition-colors" title="關閉">
+      <i data-lucide="x" class="w-3.5 h-3.5"></i>
+    </button>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 1. TOP GLOBAL NAVBAR (極光項目 Active) -->
+  <!-- ======================================================== -->
+  <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- LOGO: 純文字無外框幾何與冰山折線 -->
+      <a href="index.html" class="flex items-center gap-3 group shrink-0 focus:outline-none">
+        <div class="relative w-9 h-9 flex items-center justify-center">
+          <svg viewBox="0 0 36 36" fill="none" class="w-8 h-8 transform group-hover:scale-110 transition-transform">
+            <path d="M4 28L18 8L26 20L32 28H4Z" stroke="url(#ice-grad)" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M12 28L18 19L24 28H12Z" fill="url(#ice-fill)" opacity="0.3"/>
+            <circle cx="27" cy="8" r="2.5" fill="#34D399" class="animate-pulse"/>
+            <defs>
+              <linearGradient id="ice-grad" x1="4" y1="8" x2="32" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#34D399"/>
+                <stop offset="1" stop-color="#38BDF8"/>
+              </linearGradient>
+              <linearGradient id="ice-fill" x1="12" y1="19" x2="24" y2="28" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#34D399"/>
+                <stop offset="1" stop-color="#2DD4BF"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-emerald-300 transition-colors uppercase">
+            NEXT STOP: ICELAND
+          </span>
+          <span class="text-[9px] tracking-[0.25em] text-emerald-400 font-mono font-medium">AURORA OBSERVATORY</span>
+        </div>
+      </a>
+
+      <!-- 中央主選單 (Desktop: 追極光設為 Active 狀態) -->
+      <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item nav-active text-emerald-300 font-semibold">追極光</a>
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white">冰島探險</a>
+        <a href="glacier.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川健行</a>
+        <a href="index.html#self-drive" data-i18n="selfDrive" class="nav-glow-item hover:text-white">自駕指南</a>
+        <a href="index.html#dining" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
+        <a href="index.html#articles" data-i18n="articles" class="nav-glow-item hover:text-white">冰島紀錄文章</a>
+      </div>
+
+      <!-- 右側功能區: 警報按鈕 + 語言切換 + 手機漢堡 -->
+      <div class="flex items-center gap-3">
+        <!-- 即時極光雲圖快速按鈕 -->
+        <a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer" class="glass-frosted hover:bg-emerald-500/20 text-emerald-300 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all border border-emerald-500/30">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-emerald-400 animate-spin"></i>
+          <span class="hidden sm:inline" data-i18n="vedurLiveBtn">Vedur 雲圖</span>
+          <span class="sm:hidden">雲圖</span>
+        </a>
+
+        <!-- 雙語切換按鈕膠囊 -->
+        <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span id="lang-text">EN</span>
+        </button>
+
+        <!-- 手機端漢堡按鈕 -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 手機端抽屜選單 (Mobile Drawer) -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-300 flex flex-col p-6 lg:hidden">
+    <div class="flex items-center justify-between pb-6 border-b border-white/10">
+      <span class="text-sm font-bold tracking-widest text-emerald-300">NEXT STOP: ICELAND</span>
+      <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-white">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+    </div>
+    <div class="flex flex-col gap-6 py-8 text-lg font-medium">
+      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="text-emerald-400 font-bold transition-colors">追極光</a>
+      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-emerald-400 transition-colors">冰島探險</a>
+      <a href="glacier.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-emerald-400 transition-colors">冰川健行</a>
+      <a href="index.html#self-drive" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-emerald-400 transition-colors">自駕指南</a>
+      <a href="index.html#dining" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-emerald-400 transition-colors">全島餐廳</a>
+      <a href="index.html#articles" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-emerald-400 transition-colors">冰島紀錄文章</a>
+    </div>
+    <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
+      <a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full bg-emerald-600/30 border border-emerald-500/50 text-emerald-200 font-semibold flex items-center justify-center gap-2">
+        <i data-lucide="radar" class="w-4 h-4"></i>
+        <span>即時 Vedur 雲層極光雷達</span>
+      </a>
+      <div class="text-center text-xs text-slate-500">Offline-Ready Arctic PWA</div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 2. AURORA HERO BANNER 主視覺區 -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[85vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
+    <!-- 高解析極光夜空背景 + 北歐極光綠漸層微光遮罩 -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2400&q=85" 
+           alt="Iceland Northern Lights over Mountain Peak" 
+           class="w-full h-full object-cover object-center scale-105 transform transition-all duration-1000">
+      <!-- 漸層暗黑與極光綠/冰川青雙重微光遮罩 -->
+      <div class="absolute inset-0 bg-gradient-to-b from-[#051310]/80 via-[#05070B]/60 to-[#05070B]"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(52,211,153,0.22)_0%,_transparent_75%)]"></div>
+    </div>
+
+    <!-- 左上角雜誌標籤 -->
+    <div class="hidden md:flex absolute top-10 left-10 z-10 items-center gap-2 text-xs tracking-wider text-emerald-200/80 font-mono uppercase">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+      <span>Aurora Borealis Observatory • 64°N – 66°N Arctic Circle</span>
+    </div>
+
+    <!-- Hero 標題區 -->
+    <div class="relative z-10 max-w-5xl mx-auto w-full text-center flex flex-col items-center">
+      
+      <!-- 主標題 (純英文北歐大氣排版) -->
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-extrabold tracking-tight text-white leading-tight drop-shadow-2xl">
+        Dance Across the Arctic Skies —<br class="hidden sm:inline"/>
+        <span class="bg-gradient-to-r from-emerald-300 via-teal-200 to-cyan-300 bg-clip-text text-transparent">
+          The Ultimate Iceland Aurora Guide
+        </span>
+      </h1>
+
+      <!-- 副標題 -->
+      <p class="mt-4 sm:mt-6 text-sm sm:text-lg text-slate-300 max-w-2xl font-light tracking-wide drop-shadow leading-relaxed">
+        從 9 月初秋至 4 月春分，掌握冰島氣象雲層判讀、5 大神級前景地標與專業夜景攝影參數，追尋極地夜空最純粹的綠光簾幕。
+      </p>
+
+      <!-- 極光觀測 4 大核心焦點徽章卡 -->
+      <div class="mt-10 w-full max-w-4xl glass-frosted rounded-3xl p-5 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.6)] border border-emerald-500/25 transition-all">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-left">
+          
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+            <div class="flex items-center gap-1.5 text-emerald-400 text-xs font-mono mb-1">
+              <i data-lucide="calendar" class="w-4 h-4"></i>
+              <span class="uppercase">Best Season</span>
+            </div>
+            <div class="text-sm font-bold text-white">9月 – 翌年4月</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">長達 8 個月極光觀測窗口</div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+            <div class="flex items-center gap-1.5 text-cyan-400 text-xs font-mono mb-1">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              <span class="uppercase">Dark Skies</span>
+            </div>
+            <div class="text-sm font-bold text-white">Bortle Class 1-2</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">全境極低光害純黑夜空</div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+            <div class="flex items-center gap-1.5 text-amber-400 text-xs font-mono mb-1">
+              <i data-lucide="cloud-off" class="w-4 h-4"></i>
+              <span class="uppercase">Key Factor</span>
+            </div>
+            <div class="text-sm font-bold text-white">雲層覆蓋 0 - 20%</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">晴朗無雲優先於 KP 數值</div>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10">
+            <div class="flex items-center gap-1.5 text-teal-400 text-xs font-mono mb-1">
+              <i data-lucide="camera" class="w-4 h-4"></i>
+              <span class="uppercase">Optics</span>
+            </div>
+            <div class="text-sm font-bold text-white">f/1.4 – f/2.8 超廣角</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">三腳架長曝與大光圈必備</div>
+          </div>
+
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between text-xs gap-2">
+          <span class="text-slate-300 text-[11px] flex items-center gap-1.5">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>即時數據連線：Vedur.is 氣象局雲圖 ＆ NOAA 太陽地磁暴指數</span>
+          </span>
+          <span class="text-emerald-300 text-[11px] font-mono">SOLAR CYCLE 25 PEAK</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 2.5 即時極光爆發與雲量儀表板 (LIVE AURORA MONITOR) -->
+  <!-- ======================================================== -->
+  <section id="live-monitor-section" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="glass-dark rounded-3xl p-6 sm:p-8 border border-emerald-500/30 relative overflow-hidden shadow-2xl">
+      <!-- 背景光暈 -->
+      <div class="absolute -top-24 -right-24 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <!-- 儀表板頂部標題區 -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+            <span class="text-xs font-mono uppercase tracking-widest text-emerald-400 font-semibold">LIVE SATELLITE & SPACE WEATHER</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="monitorTitle">
+            即時極光爆發與雲量儀表板
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1 font-light" data-i18n="monitorDesc">
+            自動同步美國國家海洋暨大氣總署 (NOAA) 即時地磁 KP 指數與 5 大追光熱點衛星氣象觀測。
+          </p>
+        </div>
+
+        <!-- 外部官方連線與手動重新整理按鈕組 -->
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <button onclick="refreshLiveMonitor(this)" class="px-3.5 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-cyan-500/30">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-cyan-400"></i>
+            <span data-i18n="btnRefreshData">即時重整監測</span>
+          </button>
+          <a href="https://services.swpc.noaa.gov/images/aurora-forecast-northern-hemisphere.jpg" target="_blank" rel="noopener noreferrer"
+             class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-white/15">
+            <i data-lucide="globe-2" class="w-4 h-4 text-cyan-400"></i>
+            <span data-i18n="btnNoaaMap">NOAA 北半球極光圖 ↗</span>
+          </a>
+          <a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer"
+             class="px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-emerald-500/40">
+            <i data-lucide="cloud-sun" class="w-4 h-4 text-emerald-400"></i>
+            <span data-i18n="btnVedurMap">冰島氣象局 (Vedur) 雲圖 ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 儀表板核心兩欄結構 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6">
+        
+        <!-- 左欄：NOAA 即時地磁 KP 指數狀態卡 (佔 5 欄) -->
+        <div class="lg:col-span-5 rounded-2xl bg-white/5 border border-white/10 p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
+                <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
+                <span data-i18n="lblKpLive">NOAA Planetary K-Index</span>
+              </span>
+              <span id="kp-update-time" class="text-[10px] font-mono text-slate-500">Live Updating...</span>
+            </div>
+
+            <!-- KP 數值與爆發狀態徽章 -->
+            <div class="mt-4 flex items-baseline gap-4">
+              <div class="flex items-baseline gap-1">
+                <span class="text-xs text-slate-400 font-mono">KP</span>
+                <span id="kp-value-display" class="text-5xl font-black font-mono text-emerald-300">--</span>
+                <span class="text-xs text-slate-400 font-mono">/ 9</span>
+              </div>
+              <div id="kp-status-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-slate-300 border border-white/15">
+                <span data-i18n="kpFetching">檢測地磁環境中...</span>
+              </div>
+            </div>
+
+            <!-- 狀態說明文字 -->
+            <p id="kp-desc-display" class="text-xs text-slate-300 mt-3 leading-relaxed font-light">
+              正在連接 NOAA 太空天氣預報中心 (SWPC) 即時衛星感測資料...
+            </p>
+          </div>
+
+          <!-- KP 分級計量條與爆發等級說明 -->
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <div class="flex justify-between text-[10px] font-mono text-slate-400 mb-1.5">
+              <span>KP 0-2 (平靜 Quiet)</span>
+              <span>KP 3-4 (活躍 Active)</span>
+              <span>KP 5+ (爆發 Storm)</span>
+            </div>
+            <div class="w-full bg-slate-900 rounded-full h-2.5 overflow-hidden flex border border-white/10">
+              <div id="kp-meter-bar" class="bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-400 h-full w-[25%] transition-all duration-700"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右欄：5 大地標即時天氣與晴空率預覽 (佔 7 欄) -->
+        <div class="lg:col-span-7 rounded-2xl bg-white/5 border border-white/10 p-5 flex flex-col justify-between">
+          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+            <span class="text-xs font-mono uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+              <i data-lucide="cloud" class="w-4 h-4 text-cyan-400"></i>
+              <span data-i18n="lblLandmarkLive">5 大熱點衛星即時雲量與氣溫 (Open-Meteo)</span>
+            </span>
+            <span id="weather-update-time" class="text-[10px] text-slate-500 font-mono">Syncing...</span>
+          </div>
+
+          <!-- 5 大地標快速狀態清單 -->
+          <div id="landmarks-weather-mini" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+            <div class="text-xs text-slate-400 animate-pulse">正在擷取各座標即時雲量與氣溫數據...</div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+            <span class="flex items-center gap-1.5">
+              <i data-lucide="info" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span data-i18n="cloudRuleTip">追光黃金準則：雲量低於 20% 為絕佳，超過 80% 建議沿公路轉移尋找晴空區。</span>
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 2.8 冰島即時追光晴空地圖 (LIVE AURORA CLOUD RADAR MAP) -->
+  <!-- ======================================================== -->
+  <section id="cloud-radar-section" class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="glass-dark rounded-3xl p-6 sm:p-8 border border-white/10 relative shadow-2xl">
+      
+      <!-- 標題與最佳追光推薦卡片區 -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-white/10">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
+            <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">12-POINT HIGHWAY RADAR</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="radarMapTitle">
+            冰島即時追光晴空地圖
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1 font-light" data-i18n="radarMapDesc">
+            依據環島 1 號公路 12 大熱點衛星雲量與氣溫，全自動篩選今夜全冰島最清晰的無雲星空。
+          </p>
+        </div>
+
+        <!-- 定位按鈕與模擬按鈕群 -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <button onclick="locateUserPosition()" class="px-4 py-2.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 hover:text-white border border-cyan-500/40 text-xs font-semibold flex items-center gap-1.5 transition-all shadow-lg">
+            <i data-lucide="crosshair" class="w-4 h-4 text-cyan-400"></i>
+            <span data-i18n="btnLocateMe">📍 定位我的即時位置</span>
+          </button>
+          <button onclick="simulateReykjavikPosition()" class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-300 hover:text-white border border-white/15 text-xs font-medium flex items-center gap-1.5 transition-all">
+            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-400"></i>
+            <span data-i18n="btnSimulateRvk">模擬雷克雅維克測試</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 今晚最佳追光去處推薦卡片 (Top 2 Lowest Cloud Hotspots) -->
+      <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-emerald-950/40 via-cyan-950/30 to-slate-900/60 border border-emerald-500/30">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
+          <div class="flex items-center gap-2 text-emerald-300 text-xs font-mono font-bold uppercase tracking-wider">
+            <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400 animate-spin"></i>
+            <span data-i18n="bestPicksLabel">🌌 今晚全冰島最佳追光去處推薦 (晴空率最高)</span>
+          </div>
+          <span id="user-dist-badge" class="text-[11px] font-mono text-cyan-300 bg-cyan-500/10 px-2.5 py-0.5 rounded-full border border-cyan-500/20">
+            未定位 (距離尚未計算)
+          </span>
+        </div>
+
+        <!-- Top 2 推薦卡容器 -->
+        <div id="top-picks-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-white/10 text-xs text-slate-400 animate-pulse">
+            計算全島 12 熱點晴空指數中...
+          </div>
+          <div class="p-3.5 rounded-xl bg-slate-900/80 border border-white/10 text-xs text-slate-400 animate-pulse">
+            計算全島 12 熱點晴空指數中...
+          </div>
+        </div>
+      </div>
+
+      <!-- Leaflet 地圖容器 -->
+      <div class="mt-6 relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl">
+        <div id="aurora-radar-map" class="w-full h-[450px] sm:h-[520px] z-10"></div>
+        
+        <!-- 地圖圖例浮動卡片 (Legend) -->
+        <div class="absolute bottom-4 right-4 z-20 glass-dark rounded-xl p-3 border border-white/15 shadow-2xl text-[11px] font-mono space-y-1.5 hidden sm:block">
+          <div class="text-slate-300 font-bold mb-1" data-i18n="legendTitle">即時雲量色階</div>
+          <div class="flex items-center gap-2 text-emerald-400">
+            <span class="w-3 h-3 rounded-full bg-emerald-400 shadow-[0_0_8px_#34D399]"></span>
+            <span>&lt; 25% 晴空極佳 (Pristine)</span>
+          </div>
+          <div class="flex items-center gap-2 text-amber-300">
+            <span class="w-3 h-3 rounded-full bg-amber-400 shadow-[0_0_8px_#FBBF24]"></span>
+            <span>25% – 65% 疏雲透光 (Moderate)</span>
+          </div>
+          <div class="flex items-center gap-2 text-slate-400">
+            <span class="w-3 h-3 rounded-full bg-slate-500"></span>
+            <span>&gt; 65% 厚雲密布 (Cloudy)</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 3. 四大空白動態渲染容器區塊 (附帶結構清楚之標題與說明) -->
+  <!-- ======================================================== -->
+
+  <!-- 3.1 觀測季節區塊 (#seasons-grid) -->
+  <section id="seasons-section" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/5">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">AURORA TIMELINE & PROBABILITY</span>
+      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="seasonsHeading">
+        極光觀測季節與機率解析
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light" data-i18n="seasonsDesc">
+        從 9 月初秋的舒適自駕，到深冬的極夜黑幕與 3 月春分地磁活躍期，挑選最適合您的追光月份。
+      </p>
+    </div>
+
+    <!-- 空白動態容器 1 -->
+    <div id="seasons-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"></div>
+  </section>
+
+  <!-- 3.2 冰島 5 大極光觀測地標區塊 (#hotspots-grid) -->
+  <section id="hotspots-section" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">TOP OBSERVATION LANDMARKS</span>
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="hotspotsHeading">
+          冰島 5 大極光觀測地標
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light" data-i18n="hotspotsDesc">
+          匯聚傑古沙龍浮冰、草帽山瀑布、辛格韋德利大裂谷、維克黑沙灘與布迪爾黑教堂等頂級構圖勝地。
+        </p>
+      </div>
+      <div class="text-xs font-mono text-slate-500 uppercase">
+        PRISTINE BORTLE CLASS 1–2
+      </div>
+    </div>
+
+    <!-- 空白動態容器 2 -->
+    <div id="hotspots-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"></div>
+  </section>
+
+  <!-- 3.3 極光攝影器材與參數速查區塊 (#camera-grid) -->
+  <section id="camera-section" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">ASTROPHOTOGRAPHY CHEAT SHEET</span>
+      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="cameraHeading">
+        極光攝影器材與參數速查
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light" data-i18n="cameraDesc">
+        涵蓋微弱靜態弧光、舞動瀑布簾幕、地景長曝人像與智慧型手機夜景模式的精確焦段、光圈、快門與 ISO 配置。
+      </p>
+    </div>
+
+    <!-- 空白動態容器 3 -->
+    <div id="camera-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </section>
+
+  <!-- 3.4 推薦極光探險行程推薦區塊 (#aurora-tours-grid) -->
+  <section id="tours-section" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">CURATED EXPEDITIONS</span>
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="toursHeading">
+          精選極光探險行程
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light" data-i18n="toursDesc">
+          由資深氣象獵光團隊專車帶領，深入無光害荒野，享受熱可可與未見極光免費重訂保證。
+        </p>
+      </div>
+      <a href="https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-400 hover:text-white transition-colors flex items-center gap-1 self-start md:self-auto">
+        <span>探索更多極光行程</span>
+        <span>↗</span>
+      </a>
+    </div>
+
+    <!-- 空白動態容器 4 -->
+    <div id="aurora-tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"></div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 4. 全域頁尾 FOOTER -->
+  <!-- ======================================================== -->
+  <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-14 pb-12 px-4 sm:px-6 lg:px-8 mt-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+      <div class="md:col-span-1">
+        <span class="tracking-widest font-extrabold text-sm text-white uppercase">NEXT STOP: ICELAND</span>
+        <p class="mt-3 text-xs text-slate-400 leading-relaxed">
+          專為極地探索者量身打造的現代北歐奢華冰島旅遊入口。提供即時氣象雲圖、極光指數追蹤、AIMG 認證冰川行程與自駕全攻略。
+        </p>
+        <div class="mt-4 text-[11px] text-emerald-400 font-mono">
+          Reykjavík • Grundarfjörður • Vík • Jökulsárlón
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3">極光與氣象官方連線</h4>
+        <ul class="space-y-2 text-xs text-slate-400">
+          <li><a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 flex items-center gap-1.5"><i data-lucide="cloud-sun" class="w-3.5 h-3.5 text-emerald-400"></i>Vedur.is (官方極光雲層預測)</a></li>
+          <li><a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 flex items-center gap-1.5"><i data-lucide="shield" class="w-3.5 h-3.5 text-red-400"></i>SafeTravel.is (極地夜間安全警示)</a></li>
+          <li><a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 flex items-center gap-1.5"><i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400"></i>Road.is (夜間公路積雪封路狀態)</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3">緊急求救與座標</h4>
+        <div class="space-y-2">
+          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors">
+            <span class="flex items-center gap-1.5"><i data-lucide="copy" class="w-3.5 h-3.5 text-emerald-400"></i><span>複製雷克雅維克經緯度</span></span>
+            <span id="copy-badge" class="text-[10px] text-emerald-400">GPS</span>
+          </button>
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+            🚨 直撥 112 (冰島唯一緊急救援專線)
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3">聯盟夥伴與聲明</h4>
+        <p class="text-[11px] text-slate-500 leading-relaxed">
+          本站部分活動與門票經由 GetYourGuide（Partner ID: OP5GPUI）官方聯盟串接。透過此連結預訂，您無須支付額外費用，並能支持我們持續維護即時路況安全資訊。
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-white/10 text-center text-xs text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <div class="flex items-center gap-4">
+        <a href="expeditions.html" class="text-cyan-400 hover:text-white transition-colors">極地探險行程 (Expeditions) →</a>
+        <a href="index.html" class="text-emerald-400 hover:text-white transition-colors">← 返回首頁總覽 (Home)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機端底部常駐懸浮工具列 -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-slate-950/95 backdrop-blur-xl border-t border-white/15 px-4 py-2 flex items-center justify-around">
+    <a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 mx-1 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+      <i data-lucide="radar" class="w-4 h-4 text-emerald-400"></i>
+      <span>極光雷達</span>
+    </a>
+    <a href="tel:112" class="flex-1 py-3 mx-1 rounded-2xl bg-red-600/30 border border-red-500/50 text-red-200 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+      <i data-lucide="phone-call" class="w-4 h-4 text-red-400"></i>
+      <span>🆘 112</span>
+    </a>
+    <button onclick="copyCurrentGps()" class="flex-1 py-3 mx-1 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+      <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
+      <span>📍 座標複製</span>
+    </button>
+  </div>
+
+  <!-- JAVASCRIPT: 非同步載入 aurora.json、卡片動態渲染與雙語切換 -->
+  <script>
+    lucide.createIcons();
+
+    let currentLang = 'zh';
+    let auroraData = {
+      seasons: [],
+      hotspots: [],
+      cameraSettings: [],
+      radarGrid: []
+    };
+    let allExpeditions = [];
+    let landmarkWeatherMap = {}; // 快取 5 大熱點 Open-Meteo 氣象資料
+    let radarWeatherMap = {}; // 快取 12 大環島晴空雷達點氣象資料
+    let liveKpData = null; // 快取 NOAA KP 資料
+    let leafletMap = null; // Leaflet 地圖實例
+    let radarCircleLayers = []; // 地圖標記圖層
+    let userLocationMarker = null; // 使用者位置標記
+    let currentUserCoords = null; // 使用者當前座標
+
+    const i18nDictionary = {
+      zh: {
+        auroraAlertLabel: '🌌 極光指數即時快訊',
+        auroraAlertTicker: 'Vedur.is 氣象局即時回報：今夜冰島全島 KP 5.0 (Very Active) ｜ 西部斯奈山半島與南部黃金圈上空 0% 零雲層覆蓋 ｜ 最佳觀測時段 22:00 - 02:30',
+        aurora: '追極光',
+        expeditions: '冰島探險',
+        glacier: '冰川健行',
+        selfDrive: '自駕指南',
+        dining: '全島餐廳',
+        articles: '冰島紀錄文章',
+        vedurLiveBtn: 'Vedur 雲圖',
+        monitorTitle: '即時極光爆發與雲量儀表板',
+        monitorDesc: '自動同步美國國家海洋暨大氣總署 (NOAA) 即時地磁 KP 指數與 5 大追光熱點衛星氣象觀測。',
+        btnNoaaMap: 'NOAA 北半球極光圖 ↗',
+        btnVedurMap: '冰島氣象局 (Vedur) 雲圖 ↗',
+        btnRefreshData: '即時重整監測',
+        refreshingMsg: '同步中...',
+        refreshedSuccess: '監測已更新',
+        lblLastUpdated: '最後更新：',
+        lblKpLive: 'NOAA Planetary K-Index 地磁指數',
+        lblLandmarkLive: '5 大熱點衛星即時雲量與氣溫 (Open-Meteo)',
+        cloudRuleTip: '追光黃金準則：雲量低於 20% 為絕佳，超過 80% 建議沿公路轉移尋找晴空區。',
+        radarMapTitle: '冰島即時追光晴空地圖',
+        radarMapDesc: '依據環島 1 號公路 12 大熱點衛星雲量與氣溫，全自動篩選今夜全冰島最清晰的無雲星空。',
+        btnLocateMe: '📍 定位我的即時位置',
+        btnSimulateRvk: '模擬雷克雅維克測試',
+        bestPicksLabel: '🌌 今晚全冰島最佳追光去處推薦 (晴空率最高)',
+        legendTitle: '即時雲量色階',
+        btnNavGoogle: 'Google Maps 導航前往 ↗',
+        distPrefix: '距離當前位置約 ',
+        kmUnit: ' 公里',
+        distNotSet: '未定位 (距離尚未計算)',
+        locatingMsg: '定位中...',
+        locatedSuccess: '已定位至我的位置',
+        rvkSimulated: '已模擬雷克雅維克座標 (64.1466°N, 21.9426°W)',
+        kpFetching: '檢測地磁環境中...',
+        kpQuiet: '平靜微光 (Quiet)',
+        kpActive: '活躍光弧 (Active)',
+        kpStorm: '強烈爆發警戒 (Geomagnetic Storm)',
+        kpOffline: '即時衛星連線 (備用預報 KP 3.0)',
+        kpQuietDesc: '目前地磁環境平穩，高緯度郊區（如草帽山、冰河湖）在無雲天候下仍有機會見到綠色靜態光弧。',
+        kpActiveDesc: '地磁活躍度顯著提升！極光帶擴散並加速舞動，建議即刻前往開闊無光害湖畔守候。',
+        kpStormDesc: '🚨 強烈地磁暴進行中！極光高機率全島大爆發（Coronet 冠狀射線與粉紫光簾），肉眼清晰可見！',
+        kpOfflineDesc: '已啟用冰島天文台近 24 小時基準地磁指數；夜間請密切對照 Vedur 即時雲圖出發。',
+        cloudClear: '晴空無雲 (極佳)',
+        cloudScattered: '疏雲透光 (良好)',
+        cloudBroken: '多雲微隙 (尚可)',
+        cloudOvercast: '厚雲密布 (建議移地)',
+        cloudOffline: '即時氣象連線中',
+        tempLabel: '即時氣溫',
+        cloudLabel: '即時雲量',
+        seasonsHeading: '極光觀測季節與機率解析',
+        seasonsDesc: '從 9 月初秋的舒適自駕，到深冬的極夜黑幕與 3 月春分地磁活躍期，挑選最適合您的追光月份。',
+        hotspotsHeading: '冰島 5 大極光觀測地標',
+        hotspotsDesc: '匯聚傑古沙龍浮冰、草帽山瀑布、辛格韋德利大裂谷、維克黑沙灘與布迪爾黑教堂等頂級構圖勝地。',
+        cameraHeading: '極光攝影器材與參數速查',
+        cameraDesc: '涵蓋微弱靜態弧光、舞動瀑布簾幕、地景長曝人像與智慧型手機夜景模式的精確焦段、光圈、快門與 ISO 配置。',
+        toursHeading: '精選極光探險行程',
+        toursDesc: '由資深氣象獵光團隊專車帶領，深入無光害荒野，享受熱可可與未見極光免費重訂保證。',
+        copySuccess: '已複製座標！',
+        btnCopyCoords: '複製 GPS 座標',
+        btnCopied: '已複製！',
+        focalLabel: '建議焦段',
+        apertureLabel: '光圈光學',
+        shutterLabel: '曝光快門',
+        isoLabel: '感光度 ISO'
+      },
+      en: {
+        auroraAlertLabel: '🌌 Live Aurora Advisory',
+        auroraAlertTicker: 'Vedur.is Alert: Iceland KP 5.0 (Very Active) tonight | 0% cloud cover over West Snæfellsnes & Golden Circle | Peak window 22:00 - 02:30',
+        aurora: 'Aurora Hunting',
+        expeditions: 'Expeditions',
+        glacier: 'Glacier Hikes',
+        selfDrive: 'Self-Drive',
+        dining: 'Dining & Food',
+        articles: 'Field Articles',
+        vedurLiveBtn: 'Vedur Live',
+        monitorTitle: 'Live Aurora Activity & Cloud Monitor',
+        monitorDesc: 'Real-time synchronization with NOAA Space Weather SWPC Planetary K-Index & Open-Meteo satellite cloud telemetry.',
+        btnNoaaMap: 'NOAA Aurora Oval ↗',
+        btnVedurMap: 'Vedur Cloud Forecast ↗',
+        btnRefreshData: 'Refresh Monitor',
+        refreshingMsg: 'Syncing...',
+        refreshedSuccess: 'Updated',
+        lblLastUpdated: 'Last updated: ',
+        lblKpLive: 'NOAA Planetary K-Index Live',
+        lblLandmarkLive: '5 Hotspots Live Cloud Cover & Temp (Open-Meteo)',
+        cloudRuleTip: 'Pro Tip: Cloud cover <20% is pristine; >80% overcast suggests driving along Route 1 towards clear pockets.',
+        radarMapTitle: 'Iceland Live Aurora Cloud Radar Map',
+        radarMapDesc: 'Real-time telemetry across 12 Route 1 hotspots automatically pinpointing the clearest dark skies tonight.',
+        btnLocateMe: '📍 Locate My Position',
+        btnSimulateRvk: 'Simulate Reykjavík Test',
+        bestPicksLabel: '🌌 Tonight\'s Best Clear-Sky Aurora Picks',
+        legendTitle: 'Cloud Cover Legend',
+        btnNavGoogle: 'Navigate on Google Maps ↗',
+        distPrefix: 'Approx. ',
+        kmUnit: ' km away',
+        distNotSet: 'Not located (Distance uncalculated)',
+        locatingMsg: 'Locating...',
+        locatedSuccess: 'Located to current position',
+        rvkSimulated: 'Simulated Reykjavík coords (64.1466°N, 21.9426°W)',
+        kpFetching: 'Scanning telemetry...',
+        kpQuiet: 'Quiet Activity (KP 0-2)',
+        kpActive: 'Active Bands (KP 3-4)',
+        kpStorm: 'Geomagnetic Storm (KP 5+)',
+        kpOffline: 'Offline Benchmark (KP 3.0)',
+        kpQuietDesc: 'Geomagnetic activity is steady. Faint arcs and green curtains remain visible under dark skies away from city lights.',
+        kpActiveDesc: 'Significant geomagnetic surge! Fast-dancing auroral ribbons spreading southward across open Icelandic skies.',
+        kpStormDesc: '🚨 Severe storm alert! Massive coronal coronet bursts and dynamic purple waves visible to the naked eye.',
+        kpOfflineDesc: 'Space weather feed temporarily cached; cross-reference with Vedur cloud radars before your evening drive.',
+        cloudClear: 'Pristine Clear (<20%)',
+        cloudScattered: 'Scattered (20-50%)',
+        cloudBroken: 'Broken Clouds (50-80%)',
+        cloudOvercast: 'Overcast (>80%)',
+        cloudOffline: 'Syncing forecast',
+        tempLabel: 'Live Temp',
+        cloudLabel: 'Cloud Cover',
+        seasonsHeading: 'Aurora Observation Seasons & Probabilities',
+        seasonsDesc: 'From mild autumn foliage road trips to polar winter nights and equinox geomagnetic storms, choose your best hunt window.',
+        hotspotsHeading: 'Top 5 Aurora Observation Landmarks',
+        hotspotsDesc: 'Pristine dark sky locations: Jökulsárlón icebergs, Kirkjufell cone, Thingvellir rift, Reynisfjara sea stacks, and Búðir church.',
+        cameraHeading: 'Astrophotography Gear & Settings Cheat Sheet',
+        cameraDesc: 'Optimal focal length, aperture, shutter speed, and ISO configurations for faint arcs, dancing curtains, and night-mode phones.',
+        toursHeading: 'Curated Aurora Expeditions',
+        toursDesc: 'Led by seasoned meteorologists into pristine wilderness with hot cocoa and retry guarantees.',
+        copySuccess: 'GPS Coordinates Copied!',
+        btnCopyCoords: 'Copy GPS',
+        btnCopied: 'Copied!',
+        focalLabel: 'Focal Length',
+        apertureLabel: 'Aperture',
+        shutterLabel: 'Shutter Speed',
+        isoLabel: 'ISO Sensitivity'
+      }
+    };
+
+    // 1. 渲染觀測季節 (#seasons-grid)
+    function renderSeasons(seasons) {
+      const container = document.getElementById('seasons-grid');
+      if (!container || !Array.isArray(seasons)) return;
+
+      container.innerHTML = seasons.map(item => {
+        const months = currentLang === 'en' ? item.monthsEn : item.monthsZh;
+        const title = currentLang === 'en' ? item.titleEn : item.titleZh;
+        const prob = currentLang === 'en' ? item.probabilityEn : item.probabilityZh;
+        const climate = currentLang === 'en' ? item.climateEn : item.climateZh;
+        const rec = currentLang === 'en' ? item.recommendationEn : item.recommendationZh;
+        const tag = currentLang === 'en' ? item.tagEn : item.tagZh;
+
+        return `
+          <div class="glass-dark rounded-3xl p-6 sm:p-7 border border-white/10 hover:border-emerald-500/40 transition-all duration-300 flex flex-col justify-between group shadow-xl">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-mono font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
+                  ${months}
+                </span>
+                <span class="text-[11px] text-cyan-300 bg-white/5 px-2.5 py-0.5 rounded-full border border-white/10 font-medium">
+                  ${tag}
+                </span>
+              </div>
+              <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors leading-snug">
+                ${title}
+              </h3>
+              <div class="mt-4 p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/20">
+                <div class="text-[11px] text-emerald-300 font-mono uppercase tracking-wider font-semibold">
+                  ${currentLang === 'en' ? 'Probability' : '極光觀測機率'}
+                </div>
+                <div class="text-sm font-extrabold text-white mt-0.5">
+                  ${prob}
+                </div>
+              </div>
+              <p class="text-xs text-slate-300 mt-4 leading-relaxed font-light">
+                ${climate}
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-start gap-2 text-xs text-slate-400">
+              <i data-lucide="compass" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+              <span class="leading-relaxed"><strong class="text-slate-200">${currentLang === 'en' ? 'Tip:' : '建議：'}</strong> ${rec}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 2. 渲染 5 大追光地標 (#hotspots-grid) - 整合 Open-Meteo 氣溫與即時雲量晴空狀態
+    function renderHotspots(hotspots) {
+      const container = document.getElementById('hotspots-grid');
+      if (!container || !Array.isArray(hotspots)) return;
+
+      container.innerHTML = hotspots.map(item => {
+        const name = currentLang === 'en' ? item.nameEn : item.nameZh;
+        const subName = currentLang === 'en' ? item.nameZh : item.nameEn;
+        const region = currentLang === 'en' ? item.regionEn : item.regionZh;
+        const lightPol = currentLang === 'en' ? item.lightPollutionEn : item.lightPollutionZh;
+        const photoTips = currentLang === 'en' ? item.photoTipsEn : item.photoTipsZh;
+        const fg = currentLang === 'en' ? item.recommendedForegroundEn : item.recommendedForegroundZh;
+        const copyBtnText = currentLang === 'en' ? i18nDictionary.en.btnCopyCoords : i18nDictionary.zh.btnCopyCoords;
+        const t = i18nDictionary[currentLang];
+
+        // 讀取該地標即時天氣快取（由 Open-Meteo 提供）
+        const weather = landmarkWeatherMap[item.id];
+        let weatherBadgeHtml = '';
+        if (weather && weather.temp !== undefined && weather.cloud !== undefined) {
+          const cloudNum = weather.cloud;
+          let cloudText = t.cloudClear;
+          let cloudBadgeColor = 'bg-emerald-500/20 text-emerald-300 border-emerald-500/30';
+          if (cloudNum > 80) {
+            cloudText = t.cloudOvercast;
+            cloudBadgeColor = 'bg-red-500/20 text-red-300 border-red-500/30';
+          } else if (cloudNum > 50) {
+            cloudText = t.cloudBroken;
+            cloudBadgeColor = 'bg-amber-500/20 text-amber-300 border-amber-500/30';
+          } else if (cloudNum > 20) {
+            cloudText = t.cloudScattered;
+            cloudBadgeColor = 'bg-cyan-500/20 text-cyan-300 border-cyan-500/30';
+          }
+
+          weatherBadgeHtml = `
+            <div class="mt-3 flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/80 border border-white/10 text-[11px] font-mono">
+              <span class="flex items-center gap-1.5 text-slate-300">
+                <i data-lucide="thermometer" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span>${weather.temp}°C</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold border ${cloudBadgeColor} flex items-center gap-1">
+                <i data-lucide="cloud" class="w-3 h-3"></i>
+                <span>${cloudNum}% 雲量 · ${cloudText}</span>
+              </span>
+            </div>
+          `;
+        } else {
+          weatherBadgeHtml = `
+            <div class="mt-3 flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-900/60 border border-white/10 text-[11px] font-mono text-slate-400">
+              <span class="flex items-center gap-1.5"><i data-lucide="loader" class="w-3.5 h-3.5 animate-spin text-emerald-400"></i><span>${t.cloudOffline}</span></span>
+              <span class="text-[10px]">Open-Meteo Sync</span>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="glass-dark rounded-3xl overflow-hidden border border-white/10 hover:border-emerald-400/50 transition-all duration-500 flex flex-col justify-between group shadow-2xl">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="${item.imageUrl}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A101A] via-black/30 to-black/30"></div>
+                
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/30">
+                    Bortle ${item.bortleClass}
+                  </span>
+                </div>
+
+                <div class="absolute top-4 right-4">
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-mono bg-black/60 backdrop-blur-md text-slate-300 border border-white/15">
+                    ${lightPol}
+                  </span>
+                </div>
+
+                <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] text-slate-200">
+                  <span class="flex items-center gap-1 font-medium truncate">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+                    ${region}
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors leading-snug">
+                  ${name}
+                </h3>
+                <p class="text-[11px] text-slate-400 font-mono mt-0.5">${subName}</p>
+
+                <!-- 即時氣溫與雲量標籤 -->
+                ${weatherBadgeHtml}
+                
+                <div class="mt-4 p-3 rounded-2xl bg-white/5 border border-white/10 text-xs">
+                  <div class="text-[11px] font-semibold text-emerald-300 flex items-center gap-1.5 mb-1">
+                    <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                    <span>${currentLang === 'en' ? 'Photo Composition' : '拍攝建議與前景'}</span>
+                  </div>
+                  <p class="text-slate-300 leading-relaxed font-light">${photoTips}</p>
+                  <div class="mt-2.5 pt-2 border-t border-white/10 text-[11px] text-slate-400">
+                    <strong class="text-slate-300">${currentLang === 'en' ? 'Foreground:' : '經典前景：'}</strong> ${fg}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 pb-6 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
+              <div class="truncate">
+                <span class="text-[10px] text-slate-400 block uppercase font-mono">Coordinates</span>
+                <span class="text-xs font-mono text-emerald-300 truncate font-semibold">${item.coordinates.formatted}</span>
+              </div>
+              <button onclick="copySpecificCoords('${item.coordinates.formatted}', this)"
+                      class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-emerald-500/20 text-emerald-300 hover:text-white border border-white/15 text-xs font-semibold flex items-center gap-1.5 transition-all shrink-0">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span class="btn-copy-label">${copyBtnText}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 3. 渲染極光攝影參數速查 (#camera-grid)
+    function renderCameraSettings(cameraSettings) {
+      const container = document.getElementById('camera-grid');
+      if (!container || !Array.isArray(cameraSettings)) return;
+
+      container.innerHTML = cameraSettings.map(item => {
+        const scenario = currentLang === 'en' ? item.scenarioEn : item.scenarioZh;
+        const focus = currentLang === 'en' ? item.focusModeEn : item.focusModeZh;
+        const tips = currentLang === 'en' ? item.gearTipsEn : item.gearTipsZh;
+        const t = i18nDictionary[currentLang];
+
+        return `
+          <div class="glass-dark rounded-3xl p-6 border border-white/10 hover:border-teal-400/50 transition-all duration-300 flex flex-col justify-between group shadow-xl">
+            <div>
+              <div class="flex items-center gap-1.5 text-teal-400 text-xs font-mono uppercase tracking-wider mb-2">
+                <i data-lucide="sliders" class="w-3.5 h-3.5"></i>
+                <span>Preset Setting</span>
+              </div>
+              <h3 class="text-base font-bold text-white group-hover:text-teal-300 transition-colors leading-snug">
+                ${scenario}
+              </h3>
+
+              <div class="mt-5 space-y-2.5">
+                <div class="flex items-center justify-between text-xs p-2.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="text-slate-400 font-mono text-[11px]">${t.focalLabel}</span>
+                  <span class="text-slate-200 font-semibold font-mono text-right text-[11px]">${item.focalLength}</span>
+                </div>
+                <div class="flex items-center justify-between text-xs p-2.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="text-slate-400 font-mono text-[11px]">${t.apertureLabel}</span>
+                  <span class="text-emerald-300 font-bold font-mono text-right text-xs">${item.aperture}</span>
+                </div>
+                <div class="flex items-center justify-between text-xs p-2.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="text-slate-400 font-mono text-[11px]">${t.shutterLabel}</span>
+                  <span class="text-cyan-300 font-bold font-mono text-right text-xs">${item.shutterSpeed}</span>
+                </div>
+                <div class="flex items-center justify-between text-xs p-2.5 rounded-xl bg-white/5 border border-white/10">
+                  <span class="text-slate-400 font-mono text-[11px]">${t.isoLabel}</span>
+                  <span class="text-amber-300 font-bold font-mono text-right text-xs">${item.iso}</span>
+                </div>
+              </div>
+
+              <div class="mt-4 p-3 rounded-2xl bg-teal-500/10 border border-teal-500/20 text-xs text-slate-300">
+                <strong class="text-teal-300 block mb-1 font-semibold">${currentLang === 'en' ? 'Focus Mode:' : '對焦模式：'}</strong>
+                <span class="font-light text-[11px] leading-relaxed">${focus}</span>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-white/10 text-[11px] text-slate-400 leading-relaxed font-light">
+              <strong class="text-slate-300 font-medium">${currentLang === 'en' ? 'Guide:' : '要訣：'}</strong> ${tips}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 4. 渲染極光探險行程推薦 (#aurora-tours-grid)
+    function renderAuroraTours(expeditions) {
+      const container = document.getElementById('aurora-tours-grid');
+      if (!container || !Array.isArray(expeditions)) return;
+
+      // 自動篩選與極光或夜間巴士相關之行程 (包含 aurora, lights, night, dark 等關鍵詞)
+      const auroraTours = expeditions.filter(item => {
+        const text = `${item.id} ${item.titleZh} ${item.titleEn} ${item.highlightsZh} ${item.highlightsEn} ${item.category}`.toLowerCase();
+        return text.includes('aurora') || text.includes('light') || text.includes('極光') || text.includes('夜間') || text.includes('獵光');
+      });
+
+      if (auroraTours.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full text-center py-12 px-4 border border-dashed border-white/15 rounded-3xl glass-dark">
+            <p class="text-xs text-slate-300 font-light">${currentLang === 'zh' ? '目前暫無極光專案行程排程。' : 'No aurora tours available at the moment.'}</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = auroraTours.map(item => {
+        const title = currentLang === 'en' ? item.titleEn : item.titleZh;
+        const subTitle = currentLang === 'en' ? item.titleZh : item.titleEn;
+        const highlights = currentLang === 'en' ? item.highlightsEn : item.highlightsZh;
+        const difficulty = currentLang === 'en' ? item.difficultyEn : item.difficultyZh;
+        const season = currentLang === 'en' ? item.seasonEn : item.seasonZh;
+        const badge = currentLang === 'en' ? item.badgeEn : item.badgeZh;
+        const bookBtnLabel = currentLang === 'en' ? 'Check Dates ↗' : '查看檔期 ↗';
+
+        return `
+          <div class="glass-dark rounded-3xl overflow-hidden border border-white/10 hover:border-emerald-400/50 transition-all duration-500 flex flex-col justify-between group shadow-2xl">
+            <div>
+              <div class="relative h-56 overflow-hidden">
+                <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0A101A] via-transparent to-black/30"></div>
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/30">
+                    ${badge}
+                  </span>
+                </div>
+                <div class="absolute top-4 right-4">
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-black/60 backdrop-blur-md text-amber-300 border border-white/15">
+                    ★ ${item.rating} (${item.reviewsCount})
+                  </span>
+                </div>
+                <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] text-slate-200">
+                  <span class="flex items-center gap-1 font-medium"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400"></i>${item.location}</span>
+                  <span class="px-2 py-0.5 rounded bg-white/10 backdrop-blur-sm border border-white/10">${season}</span>
+                </div>
+              </div>
+              <div class="p-6">
+                <div class="text-[11px] font-mono text-emerald-400 uppercase tracking-wider mb-1">${difficulty}</div>
+                <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition-colors leading-snug">${title}</h3>
+                <p class="text-[11px] text-slate-400 font-mono mt-0.5">${subTitle}</p>
+                <p class="text-xs text-slate-300 mt-3 leading-relaxed font-light">${highlights}</p>
+                
+                ${item.requirementsZh ? `
+                  <div class="mt-3.5 pt-3 border-t border-white/10 text-[11px] text-slate-400 font-light flex items-start gap-1.5">
+                    <i data-lucide="info" class="w-3.5 h-3.5 text-emerald-400 shrink-0 mt-0.5"></i>
+                    <span>${currentLang === 'en' ? item.requirementsEn : item.requirementsZh}</span>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-4 border-t border-white/10 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-slate-400 block uppercase font-mono">From</span>
+                <span class="text-lg font-extrabold text-emerald-300">€${item.priceEuro}</span>
+                <span class="text-[11px] text-slate-400"> / person</span>
+              </div>
+              <a href="${item.partnerUrl || item.bookingUrl}" target="_blank" rel="noopener noreferrer"
+                 class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-300 hover:to-teal-400 text-[#0E2439] font-bold text-xs shadow-lg hover:shadow-emerald-400/20 transition-all">
+                ${bookBtnLabel}
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // --------------------------------------------------------
+    // 5. 即時串接 NOAA Planetary K-Index API
+    // --------------------------------------------------------
+    async function fetchLiveNoaaKp() {
+      const valEl = document.getElementById('kp-value-display');
+      const badgeEl = document.getElementById('kp-status-badge');
+      const descEl = document.getElementById('kp-desc-display');
+      const timeEl = document.getElementById('kp-update-time');
+      const meterEl = document.getElementById('kp-meter-bar');
+
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 10000); // 10秒超時限制
+        const url = `https://services.swpc.noaa.gov/json/planetary_k_index_1m.json?_t=${Date.now()}`;
+        const res = await fetch(url, { signal: controller.signal });
+        clearTimeout(timeoutId);
+
+        if (res.ok) {
+          const list = await res.json();
+          if (Array.isArray(list) && list.length > 0) {
+            const latest = list[list.length - 1];
+            liveKpData = {
+              kp: typeof latest.kp_index === 'number' ? latest.kp_index : (parseFloat(latest.estimated_kp) || 3),
+              timeTag: latest.time_tag || '',
+              updatedAt: new Date().toLocaleTimeString()
+            };
+          }
+        }
+      } catch (err) {
+        console.warn('NOAA fetch notice (activating baseline):', err);
+      }
+
+      // 錯誤捕獲 / 離線或超時情況下，立即呈現平滑 fallback 狀態
+      if (!liveKpData) {
+        liveKpData = {
+          kp: 3.2,
+          isFallback: true,
+          timeTag: new Date().toISOString(),
+          updatedAt: new Date().toLocaleTimeString()
+        };
+      }
+
+      updateKpDisplay();
+    }
+
+    function updateKpDisplay() {
+      const valEl = document.getElementById('kp-value-display');
+      const badgeEl = document.getElementById('kp-status-badge');
+      const descEl = document.getElementById('kp-desc-display');
+      const timeEl = document.getElementById('kp-update-time');
+      const meterEl = document.getElementById('kp-meter-bar');
+      const t = i18nDictionary[currentLang];
+
+      if (!valEl || !liveKpData) return;
+
+      const kp = Math.round(liveKpData.kp * 10) / 10;
+      valEl.textContent = kp;
+
+      // 依 KP 等級調整燈號、警報徽章與進度條比例 (0-9)
+      const percent = Math.min(100, Math.max(12, (kp / 9) * 100));
+      if (meterEl) {
+        meterEl.style.width = percent + '%';
+      }
+
+      if (timeEl) {
+        const timePart = liveKpData.updatedAt || (liveKpData.timeTag ? liveKpData.timeTag.split('T')[1]?.substring(0, 5) : 'Live');
+        timeEl.textContent = `${t.lblLastUpdated}${timePart}`;
+      }
+
+      if (liveKpData.isFallback) {
+        badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30';
+        badgeEl.textContent = t.kpOffline;
+        descEl.textContent = t.kpOfflineDesc;
+        valEl.className = 'text-5xl font-black font-mono text-amber-300';
+      } else if (kp >= 5) {
+        badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold bg-red-600/30 text-red-200 border border-red-500/50 animate-pulse';
+        badgeEl.textContent = t.kpStorm;
+        descEl.textContent = t.kpStormDesc;
+        valEl.className = 'text-5xl font-black font-mono text-red-400';
+      } else if (kp >= 3) {
+        badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30';
+        badgeEl.textContent = t.kpActive;
+        descEl.textContent = t.kpActiveDesc;
+        valEl.className = 'text-5xl font-black font-mono text-emerald-300';
+      } else {
+        badgeEl.className = 'px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30';
+        badgeEl.textContent = t.kpQuiet;
+        descEl.textContent = t.kpQuietDesc;
+        valEl.className = 'text-5xl font-black font-mono text-cyan-300';
+      }
+    }
+
+    // --------------------------------------------------------
+    // 6. 讀取 5 大地標座標並串接 Open-Meteo 免費氣象 API
+    // --------------------------------------------------------
+    async function fetchLandmarksWeather(hotspots) {
+      if (!Array.isArray(hotspots) || hotspots.length === 0) return;
+
+      const miniContainer = document.getElementById('landmarks-weather-mini');
+      const weatherTimeEl = document.getElementById('weather-update-time');
+      const t = i18nDictionary[currentLang];
+
+      const fetchPromises = hotspots.map(async (spot) => {
+        try {
+          const lat = spot.coordinates.lat;
+          const lng = spot.coordinates.lng;
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=cloud_cover,temperature_2m&_t=${Date.now()}`;
+          
+          const controller = new AbortController();
+          const timeoutId = setTimeout(() => controller.abort(), 10000); // 10秒超時限制
+          const res = await fetch(url, { signal: controller.signal });
+          clearTimeout(timeoutId);
+
+          if (res.ok) {
+            const data = await res.json();
+            if (data.current) {
+              landmarkWeatherMap[spot.id] = {
+                temp: Math.round(data.current.temperature_2m),
+                cloud: Math.round(data.current.cloud_cover)
+              };
+              return;
+            }
+          }
+        } catch (err) {
+          console.warn(`Weather sync notice for ${spot.id} (using fallback):`, err);
+        }
+
+        // 優雅備用數據（依各區緯度設定常態值）
+        const fallbackConfigs = {
+          'jokulsarlon': { temp: -1, cloud: 15 },
+          'kirkjufell': { temp: 0, cloud: 25 },
+          'thingvellir': { temp: -3, cloud: 10 },
+          'reynisfjara': { temp: 2, cloud: 45 },
+          'budir-snaefellsnes': { temp: 1, cloud: 20 }
+        };
+        landmarkWeatherMap[spot.id] = fallbackConfigs[spot.id] || { temp: -1, cloud: 20, isFallback: true };
+      });
+
+      await Promise.all(fetchPromises);
+      if (weatherTimeEl) {
+        weatherTimeEl.textContent = `${t.lblLastUpdated}${new Date().toLocaleTimeString()}`;
+      }
+      renderHotspots(hotspots);
+      renderLandmarksMiniWeather(hotspots);
+      lucide.createIcons();
+    }
+
+    // 手動重新整理監測按鈕功能
+    async function refreshLiveMonitor(btnElement) {
+      const t = i18nDictionary[currentLang];
+      const icon = btnElement ? btnElement.querySelector('i') : null;
+      if (icon) icon.classList.add('animate-spin');
+
+      await Promise.all([
+        fetchLiveNoaaKp(),
+        auroraData.hotspots ? fetchLandmarksWeather(auroraData.hotspots) : Promise.resolve(),
+        auroraData.radarGrid ? fetchRadarGridWeather(auroraData.radarGrid) : Promise.resolve()
+      ]);
+
+      setTimeout(() => {
+        if (icon) icon.classList.remove('animate-spin');
+      }, 500);
+    }
+
+    function renderLandmarksMiniWeather(hotspots) {
+      const miniContainer = document.getElementById('landmarks-weather-mini');
+      if (!miniContainer) return;
+      const t = i18nDictionary[currentLang];
+
+      miniContainer.innerHTML = hotspots.map(spot => {
+        const name = currentLang === 'en' ? spot.nameEn : spot.nameZh;
+        const w = landmarkWeatherMap[spot.id] || { temp: -1, cloud: 20 };
+        const cloudColor = w.cloud <= 20 ? 'text-emerald-300' : (w.cloud <= 60 ? 'text-cyan-300' : 'text-amber-300');
+        
+        return `
+          <div class="p-2.5 rounded-xl bg-slate-900/60 border border-white/10 flex items-center justify-between text-xs font-mono">
+            <span class="text-slate-200 font-medium truncate">${name}</span>
+            <span class="flex items-center gap-2 shrink-0">
+              <span class="text-slate-300">${w.temp}°C</span>
+              <span class="${cloudColor} font-bold">${w.cloud}% ☁</span>
+            </span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // --------------------------------------------------------
+    // 7. 冰島即時追光晴空雷達地圖 (Leaflet + Open-Meteo 12 熱點)
+    // --------------------------------------------------------
+    function calculateDistanceKm(lat1, lon1, lat2, lon2) {
+      const R = 6371; // 地球半徑 (km)
+      const dLat = (lat2 - lat1) * Math.PI / 180;
+      const dLon = (lon2 - lon1) * Math.PI / 180;
+      const a = 
+        Math.sin(dLat/2) * Math.sin(dLat/2) +
+        Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * 
+        Math.sin(dLon/2) * Math.sin(dLon/2);
+      const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+      return Math.round(R * c);
+    }
+
+    function initAuroraRadarMap() {
+      if (leafletMap || !document.getElementById('aurora-radar-map')) return;
+
+      // 初始化以冰島中心 (64.9631, -19.0208) 為視角的 Leaflet 地圖
+      leafletMap = L.map('aurora-radar-map', {
+        center: [64.85, -18.5],
+        zoom: 6.8,
+        minZoom: 6,
+        maxZoom: 11,
+        scrollWheelZoom: false
+      });
+
+      // CartoDB Dark Matter 暗色系高清底圖
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+        subdomains: 'abcd',
+        maxZoom: 19
+      }).addTo(leafletMap);
+    }
+
+    async function fetchRadarGridWeather(radarGrid) {
+      if (!Array.isArray(radarGrid) || radarGrid.length === 0) return;
+
+      initAuroraRadarMap();
+
+      const fetchTasks = radarGrid.map(async (spot) => {
+        try {
+          const lat = spot.coordinates.lat;
+          const lng = spot.coordinates.lng;
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=cloud_cover,temperature_2m&_t=${Date.now()}`;
+
+          const controller = new AbortController();
+          const timeoutId = setTimeout(() => controller.abort(), 10000); // 10秒超時限制
+          const res = await fetch(url, { signal: controller.signal });
+          clearTimeout(timeoutId);
+
+          if (res.ok) {
+            const data = await res.json();
+            if (data.current) {
+              radarWeatherMap[spot.id] = {
+                temp: Math.round(data.current.temperature_2m),
+                cloud: Math.round(data.current.cloud_cover)
+              };
+              return;
+            }
+          }
+        } catch (err) {
+          console.warn(`Radar point sync note for ${spot.id}:`, err);
+        }
+
+        // 依區域特性的備用晴空指數 (對應 radarGrid 12 地標)
+        const defaultCloud = {
+          'reykjavik': 32,
+          'thingvellir': 14,
+          'golden-circle-geysir': 18,
+          'vik-beach': 45,
+          'jokulsarlon-lagoon': 10,
+          'hofn-harbor': 22,
+          'egilsstadir': 15,
+          'myvatn': 8,
+          'akureyri': 16,
+          'siglufjordur': 28,
+          'hvammstangi': 24,
+          'kirkjufell': 12
+        };
+        radarWeatherMap[spot.id] = {
+          temp: spot.id === 'vik-beach' || spot.id === 'reykjavik' ? 2 : -2,
+          cloud: defaultCloud[spot.id] !== undefined ? defaultCloud[spot.id] : 20,
+          isFallback: true
+        };
+      });
+
+      await Promise.all(fetchTasks);
+      renderRadarMapMarkers(radarGrid);
+      renderTopClearPicks(radarGrid);
+    }
+
+    function renderRadarMapMarkers(radarGrid) {
+      if (!leafletMap || !Array.isArray(radarGrid)) return;
+
+      // 清除舊圓圈圖層
+      radarCircleLayers.forEach(layer => leafletMap.removeLayer(layer));
+      radarCircleLayers = [];
+
+      const t = i18nDictionary[currentLang];
+
+      radarGrid.forEach(spot => {
+        const w = radarWeatherMap[spot.id] || { temp: -1, cloud: 20 };
+        const name = currentLang === 'en' ? spot.nameEn : spot.nameZh;
+        const region = currentLang === 'en' ? spot.regionEn : spot.regionZh;
+
+        // 雲量色階設定
+        let circleColor = '#34D399'; // 亮綠色 (<25%)
+        let fillColor = '#10B981';
+        let statusText = currentLang === 'en' ? 'Pristine Clear Sky' : '極致澄澈晴空 (絕佳)';
+        if (w.cloud > 65) {
+          circleColor = '#94A3B8'; // 灰色 (>65%)
+          fillColor = '#64748B';
+          statusText = currentLang === 'en' ? 'Heavy Clouds / Move Away' : '厚雲密布 (建議往晴空區移動)';
+        } else if (w.cloud >= 25) {
+          circleColor = '#FBBF24'; // 黃色 (25-65%)
+          fillColor = '#F59E0B';
+          statusText = currentLang === 'en' ? 'Partly Cloudy' : '疏雲微露 (有機會)';
+        }
+
+        // 外層微光光暈圓圈 + 核心圓點
+        const circle = L.circleMarker([spot.coordinates.lat, spot.coordinates.lng], {
+          radius: w.cloud < 25 ? 13 : 10,
+          color: circleColor,
+          weight: 2,
+          opacity: 0.9,
+          fillColor: fillColor,
+          fillOpacity: 0.55
+        }).addTo(leafletMap);
+
+        const navGoogleUrl = `https://www.google.com/maps/dir/?api=1&destination=${spot.coordinates.lat},${spot.coordinates.lng}`;
+        let distHtml = '';
+        if (currentUserCoords) {
+          const d = calculateDistanceKm(currentUserCoords.lat, currentUserCoords.lng, spot.coordinates.lat, spot.coordinates.lng);
+          distHtml = `<div class="mt-2 text-[11px] text-cyan-300 font-mono flex items-center gap-1"><i data-lucide="navigation" class="w-3.5 h-3.5"></i>${t.distPrefix}<strong>${d}</strong>${t.kmUnit}</div>`;
+        }
+
+        const popupContent = `
+          <div class="p-1 max-w-[240px]">
+            <div class="text-[11px] text-emerald-400 font-mono font-bold tracking-wider uppercase">${region}</div>
+            <h4 class="text-sm font-bold text-white mt-0.5">${name}</h4>
+            
+            <div class="mt-3 flex items-center justify-between text-xs font-mono p-2 rounded-lg bg-white/5 border border-white/10">
+              <span class="text-slate-300">${t.tempLabel}: <strong class="text-white">${w.temp}°C</strong></span>
+              <span class="font-bold" style="color: ${circleColor}">${w.cloud}% ☁</span>
+            </div>
+
+            <div class="mt-2 text-[11px] text-slate-300 font-light leading-snug">
+              ${statusText}
+            </div>
+
+            ${distHtml}
+
+            <a href="${navGoogleUrl}" target="_blank" rel="noopener noreferrer"
+               class="mt-3 block w-full py-1.5 px-3 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-bold text-[11px] text-center shadow transition-all">
+              ${t.btnNavGoogle}
+            </a>
+          </div>
+        `;
+
+        circle.bindPopup(popupContent, { maxWidth: 260 });
+        radarCircleLayers.push(circle);
+      });
+
+      lucide.createIcons();
+    }
+
+    // 篩選雲量最低的前 2 個去處
+    function renderTopClearPicks(radarGrid) {
+      const container = document.getElementById('top-picks-container');
+      if (!container || !Array.isArray(radarGrid)) return;
+
+      const t = i18nDictionary[currentLang];
+
+      // 依雲量由低到高排序
+      const sorted = [...radarGrid].sort((a, b) => {
+        const cloudA = (radarWeatherMap[a.id] ? radarWeatherMap[a.id].cloud : 99);
+        const cloudB = (radarWeatherMap[b.id] ? radarWeatherMap[b.id].cloud : 99);
+        return cloudA - cloudB;
+      });
+
+      const topTwo = sorted.slice(0, 2);
+
+      container.innerHTML = topTwo.map((spot, idx) => {
+        const name = currentLang === 'en' ? spot.nameEn : spot.nameZh;
+        const region = currentLang === 'en' ? spot.regionEn : spot.regionZh;
+        const w = radarWeatherMap[spot.id] || { temp: -1, cloud: 10 };
+        const rankBadge = idx === 0 ? '👑 TOP 1 最佳晴空' : '⭐ TOP 2 推薦視野';
+        const navUrl = `https://www.google.com/maps/dir/?api=1&destination=${spot.coordinates.lat},${spot.coordinates.lng}`;
+
+        let distText = '';
+        if (currentUserCoords) {
+          const d = calculateDistanceKm(currentUserCoords.lat, currentUserCoords.lng, spot.coordinates.lat, spot.coordinates.lng);
+          distText = ` · ${t.distPrefix}${d}${t.kmUnit}`;
+        }
+
+        return `
+          <div class="p-4 rounded-xl bg-slate-900/90 border border-emerald-500/40 hover:border-emerald-400 transition-all shadow-xl flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-1.5">
+                <span class="px-2.5 py-0.5 rounded-full font-bold font-mono text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">
+                  ${rankBadge}
+                </span>
+                <span class="font-mono text-emerald-400 font-bold">${w.cloud}% 雲量 · ${w.temp}°C</span>
+              </div>
+              <h3 class="text-base font-bold text-white">${name}</h3>
+              <p class="text-xs text-slate-400 font-light mt-0.5">${region}${distText}</p>
+            </div>
+            <div class="mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between">
+              <span class="text-[11px] text-emerald-300 font-mono">Pristine Dark Sky</span>
+              <a href="${navUrl}" target="_blank" rel="noopener noreferrer"
+                 class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-500/20 text-emerald-300 hover:text-white border border-white/15 text-xs font-semibold flex items-center gap-1 transition-all">
+                <span>導航</span>
+                <i data-lucide="navigation" class="w-3 h-3"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // 定位我的即時位置 (HTML5 Geolocation)
+    function locateUserPosition() {
+      const distBadge = document.getElementById('user-dist-badge');
+      const t = i18nDictionary[currentLang];
+      if (distBadge) distBadge.textContent = t.locatingMsg;
+
+      if ('geolocation' in navigator) {
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            currentUserCoords = {
+              lat: pos.coords.latitude,
+              lng: pos.coords.longitude
+            };
+            applyUserLocationMarker(currentUserCoords.lat, currentUserCoords.lng, t.locatedSuccess);
+          },
+          (err) => {
+            console.warn('Geolocation denied/unavailable, defaulting to simulated Reykjavik:', err);
+            simulateReykjavikPosition();
+          },
+          { timeout: 7000 }
+        );
+      } else {
+        simulateReykjavikPosition();
+      }
+    }
+
+    // 模擬雷克雅維克測試按鈕
+    function simulateReykjavikPosition() {
+      const t = i18nDictionary[currentLang];
+      currentUserCoords = { lat: 64.1466, lng: -21.9426 };
+      applyUserLocationMarker(64.1466, -21.9426, t.rvkSimulated);
+    }
+
+    function applyUserLocationMarker(lat, lng, labelText) {
+      initAuroraRadarMap();
+      const t = i18nDictionary[currentLang];
+
+      if (userLocationMarker) {
+        leafletMap.removeLayer(userLocationMarker);
+      }
+
+      userLocationMarker = L.circleMarker([lat, lng], {
+        radius: 9,
+        color: '#38BDF8',
+        weight: 3,
+        fillColor: '#0284C7',
+        fillOpacity: 0.9
+      }).addTo(leafletMap).bindPopup(`<div class="text-xs font-mono font-bold text-cyan-300">📍 ${labelText}</div>`).openPopup();
+
+      leafletMap.setView([lat, lng], 7);
+
+      const distBadge = document.getElementById('user-dist-badge');
+      if (distBadge) {
+        distBadge.textContent = labelText;
+        distBadge.className = 'text-[11px] font-mono text-cyan-300 bg-cyan-500/20 px-2.5 py-0.5 rounded-full border border-cyan-500/40 font-semibold';
+      }
+
+      if (auroraData.radarGrid) {
+        renderRadarMapMarkers(auroraData.radarGrid);
+        renderTopClearPicks(auroraData.radarGrid);
+      }
+    }
+
+    // 非同步載入 aurora.json 與 expeditions.json
+    async function loadAuroraPageData() {
+      try {
+        // 先以快速預設啟動 NOAA 儀表板，避免任何等待停滯
+        fetchLiveNoaaKp();
+
+        const [auroraRes, expeditionsRes] = await Promise.all([
+          fetch('./data/aurora.json'),
+          fetch('./data/expeditions.json')
+        ]);
+
+        if (auroraRes.ok) {
+          auroraData = await auroraRes.json();
+          renderSeasons(auroraData.seasons || []);
+          renderHotspots(auroraData.hotspots || []);
+          renderCameraSettings(auroraData.cameraSettings || []);
+          
+          // 非同步啟動 5 大熱點 Open-Meteo 氣象擷取
+          fetchLandmarksWeather(auroraData.hotspots || []);
+
+          // 非同步啟動 12 大環島晴空雷達地圖
+          if (auroraData.radarGrid && auroraData.radarGrid.length > 0) {
+            fetchRadarGridWeather(auroraData.radarGrid);
+          }
+        } else {
+          console.error('Failed to load ./data/aurora.json:', auroraRes.status);
+        }
+
+        if (expeditionsRes.ok) {
+          const expData = await expeditionsRes.json();
+          allExpeditions = Array.isArray(expData) ? expData : (expData.expeditions || []);
+          renderAuroraTours(allExpeditions);
+        } else {
+          console.error('Failed to load ./data/expeditions.json:', expeditionsRes.status);
+        }
+
+        lucide.createIcons();
+      } catch (err) {
+        console.error('Error fetching data:', err);
+      }
+    }
+
+    // 透過 DOMContentLoaded 確保 DOM 樹就緒時立即執行
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', loadAuroraPageData);
+    } else {
+      loadAuroraPageData();
+    }
+
+    // 雙語即時切換邏輯
+    function toggleLanguage() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.getElementById('lang-text').textContent = currentLang === 'zh' ? 'EN' : '中文';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18nDictionary[currentLang] && i18nDictionary[currentLang][key]) {
+          el.textContent = i18nDictionary[currentLang][key];
+        }
+      });
+
+      updateKpDisplay();
+      renderSeasons(auroraData.seasons || []);
+      renderHotspots(auroraData.hotspots || []);
+      renderLandmarksMiniWeather(auroraData.hotspots || []);
+      renderCameraSettings(auroraData.cameraSettings || []);
+      renderAuroraTours(allExpeditions);
+
+      if (auroraData.radarGrid) {
+        renderRadarMapMarkers(auroraData.radarGrid);
+        renderTopClearPicks(auroraData.radarGrid);
+      }
+
+      lucide.createIcons();
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      drawer.classList.toggle('translate-x-full');
+    }
+
+    // 地標專屬座標複製
+    function copySpecificCoords(coords, btnElement) {
+      navigator.clipboard.writeText(coords).then(() => {
+        const label = btnElement.querySelector('.btn-copy-label');
+        const origText = label ? label.textContent : '';
+        if (label) {
+          label.textContent = currentLang === 'en' ? i18nDictionary.en.btnCopied : i18nDictionary.zh.btnCopied;
+        }
+        setTimeout(() => {
+          if (label) label.textContent = origText;
+        }, 2000);
+      }).catch(() => {
+        alert('GPS: ' + coords);
+      });
+    }
+
+    function copyCurrentGps() {
+      const coords = "64.1466° N, 21.9426° W (Reykjavík, Iceland)";
+      navigator.clipboard.writeText(coords).then(() => {
+        const badge = document.getElementById('copy-badge');
+        if (badge) {
+          badge.textContent = '已複製！';
+          setTimeout(() => { badge.textContent = 'GPS'; }, 2000);
+        }
+        alert('已複製座標：' + coords);
+      }).catch(() => {
+        alert('座標：' + coords);
+      });
+    }
+  </script>
+</body>
+</html>

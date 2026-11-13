@@ -1,0 +1,54 @@
+[
+  {
+    "id": "arctic-layering-guide",
+    "volume": "VOL. 01",
+    "title": "在零下 10 度怎麼穿？極地洋蔥式穿搭三層法則",
+    "titleEn": "How to Dress at -10°C? The 3-Layer Arctic Onion System",
+    "summary": "排汗底層、抓絨羽絨保暖中層、防風防水衝鋒外層。別帶雨傘，冰島的暴風會直接吹碎它。",
+    "summaryEn": "Moisture-wicking base, fleece/down mid-layer, windproof Gore-Tex outer shell. Leave umbrellas behind—Icelandic gales will shred them.",
+    "category": "裝備打包指南",
+    "categoryEn": "Packing Guide",
+    "readMoreText": "Read ↗",
+    "accentColor": "cyan",
+    "anchorId": null
+  },
+  {
+    "id": "bonus-supermarket-cooking",
+    "volume": "VOL. 02",
+    "title": "小豬超市自炊神書：冰島羊排、優格 Skyr 與省錢備料",
+    "titleEn": "Bónus Supermarket Self-Catering: Icelandic Lamb, Skyr & Budget Prep",
+    "summary": "全島粉紅小豬超市（Bónus）必買醃漬羊排煎烤方式、高蛋白優格口味推薦，外食省錢首選。",
+    "summaryEn": "Must-buy marinated lamb chops at Bónus, top high-protein Skyr flavors, and smart self-catering tips to save big.",
+    "category": "自炊省錢食譜",
+    "categoryEn": "Budget Recipes",
+    "readMoreText": "Read ↗",
+    "accentColor": "amber",
+    "anchorId": "dining"
+  },
+  {
+    "id": "reykjavik-24h-walk",
+    "volume": "VOL. 03",
+    "title": "雷克雅維克 24 小時漫步：熱狗堡、大教堂與玻璃音樂廳",
+    "titleEn": "24 Hours in Reykjavík: Hot Dogs, Hallgrímskirkja & Harpa Concert Hall",
+    "summary": "世界盡頭首都的慢節奏巡禮：Bæjarins Beztu Pylsur 羊肉熱狗堡與 Harpa 的幾何玻璃光影。",
+    "summaryEn": "A slow-paced stroll through the northernmost capital: Bæjarins Beztu Pylsur lamb hot dogs and Harpa's geometric glass facade.",
+    "category": "首都城市步道",
+    "categoryEn": "City Walk",
+    "readMoreText": "Read ↗",
+    "accentColor": "emerald",
+    "anchorId": null
+  },
+  {
+    "id": "blizzard-cabin-aurora",
+    "volume": "VOL. 04",
+    "title": "暴風雪受困記：在木屋裡等待極光破繭而出的夜晚",
+    "titleEn": "Snowed In: Waiting for the Aurora to Break Through from a Cozy Cabin",
+    "summary": "當風速突破 30m/s、黃色公路警報拉起時的靜止時光。如何在私人地熱露天熱水池（Hot Tub）迎接綠光。",
+    "summaryEn": "Still moments when winds exceed 30m/s under a Yellow Road Alert—and welcoming the green ribbons from a private geothermal hot tub.",
+    "category": "極光隨筆",
+    "categoryEn": "Aurora Journal",
+    "readMoreText": "Read ↗",
+    "accentColor": "purple",
+    "anchorId": null
+  }
+]
