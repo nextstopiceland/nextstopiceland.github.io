@@ -146,6 +146,26 @@
       "recommendedForegroundZh": "黑色木造教堂主體、木質柵欄、熔岩地熱苔原",
       "recommendedForegroundEn": "Iconic black timber chapel, rustic cemetery fence, and sprawling moss-covered lava fields",
       "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      "id": "godafoss",
+      "nameZh": "眾神瀑布 (Goðafoss)",
+      "nameEn": "Goðafoss Waterfall",
+      "regionZh": "冰島北部（阿克雷里與米湖之間）",
+      "regionEn": "North Iceland (Between Akureyri & Mývatn)",
+      "lightPollutionZh": "等級 1（無光害極境 / Bortle Class 1）",
+      "lightPollutionEn": "Class 1 (Pristine Dark Sky / Bortle Class 1)",
+      "bortleClass": 1,
+      "coordinates": {
+        "lat": 65.6828,
+        "lng": -17.5502,
+        "formatted": "65.6828° N, 17.5502° W"
+      },
+      "photoTipsZh": "沿著瀑布西側展望平台架設腳架，以寬達 30 公尺的半圓弧馬蹄形瀑布奔流與兩側晶瑩冰柱為前景，廣角仰拍橫跨峽谷天際的綠紫色極光簾幕。",
+      "photoTipsEn": "Set up along the western rim overlooking the 30-meter curved horseshoe cascade. Frame the icy canyon plunge with dancing northern lights arching across the northern horizon.",
+      "recommendedForegroundZh": "半弧形瀑布奔流、冬季晶瑩冰柱、玄武岩峽谷雪景",
+      "recommendedForegroundEn": "Curving horseshoe waterfall, winter ice formations, and snowy canyon rock faces",
+      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
     }
   ],
   "cameraSettings": [
@@ -209,7 +229,10 @@
       "nameEn": "Reykjavík",
       "regionZh": "西南區",
       "regionEn": "Capital Region",
-      "coordinates": { "lat": 64.1466, "lng": -21.9426 }
+      "coordinates": {
+        "lat": 64.1466,
+        "lng": -21.9426
+      }
     },
     {
       "id": "thingvellir",
@@ -217,7 +240,10 @@
       "nameEn": "Thingvellir",
       "regionZh": "金圈區",
       "regionEn": "Golden Circle",
-      "coordinates": { "lat": 64.2559, "lng": -21.1295 }
+      "coordinates": {
+        "lat": 64.2559,
+        "lng": -21.1295
+      }
     },
     {
       "id": "golden-circle-geysir",
@@ -225,7 +251,10 @@
       "nameEn": "Golden Circle (Geysir)",
       "regionZh": "金圈區",
       "regionEn": "Golden Circle",
-      "coordinates": { "lat": 64.3104, "lng": -20.3024 }
+      "coordinates": {
+        "lat": 64.3104,
+        "lng": -20.3024
+      }
     },
     {
       "id": "vik-beach",
@@ -233,7 +262,10 @@
       "nameEn": "Vík (Black Sand Beach)",
       "regionZh": "南部海岸",
       "regionEn": "South Coast",
-      "coordinates": { "lat": 63.4186, "lng": -19.0060 }
+      "coordinates": {
+        "lat": 63.4186,
+        "lng": -19.006
+      }
     },
     {
       "id": "jokulsarlon-lagoon",
@@ -241,7 +273,10 @@
       "nameEn": "Jökulsárlón Glacier Lagoon",
       "regionZh": "東南部",
       "regionEn": "Southeast Iceland",
-      "coordinates": { "lat": 64.0704, "lng": -16.2117 }
+      "coordinates": {
+        "lat": 64.0704,
+        "lng": -16.2117
+      }
     },
     {
       "id": "hofn-harbor",
@@ -249,7 +284,10 @@
       "nameEn": "Höfn",
       "regionZh": "東南部",
       "regionEn": "Southeast Iceland",
-      "coordinates": { "lat": 64.2539, "lng": -15.2082 }
+      "coordinates": {
+        "lat": 64.2539,
+        "lng": -15.2082
+      }
     },
     {
       "id": "egilsstadir",
@@ -257,7 +295,10 @@
       "nameEn": "Egilsstaðir",
       "regionZh": "東部峽灣",
       "regionEn": "East Iceland",
-      "coordinates": { "lat": 65.2669, "lng": -14.4082 }
+      "coordinates": {
+        "lat": 65.2669,
+        "lng": -14.4082
+      }
     },
     {
       "id": "myvatn",
@@ -265,7 +306,10 @@
       "nameEn": "Mývatn",
       "regionZh": "東北區",
       "regionEn": "Northeast Iceland",
-      "coordinates": { "lat": 65.6039, "lng": -16.9961 }
+      "coordinates": {
+        "lat": 65.6039,
+        "lng": -16.9961
+      }
     },
     {
       "id": "akureyri",
@@ -273,7 +317,10 @@
       "nameEn": "Akureyri",
       "regionZh": "北部區",
       "regionEn": "North Iceland",
-      "coordinates": { "lat": 65.6835, "lng": -18.0878 }
+      "coordinates": {
+        "lat": 65.6835,
+        "lng": -18.0878
+      }
     },
     {
       "id": "siglufjordur",
@@ -281,7 +328,10 @@
       "nameEn": "Siglufjörður",
       "regionZh": "北部峽灣",
       "regionEn": "North Fjords",
-      "coordinates": { "lat": 66.1506, "lng": -18.9082 }
+      "coordinates": {
+        "lat": 66.1506,
+        "lng": -18.9082
+      }
     },
     {
       "id": "hvammstangi",
@@ -289,7 +339,10 @@
       "nameEn": "Hvammstangi",
       "regionZh": "西北區",
       "regionEn": "Northwest Iceland",
-      "coordinates": { "lat": 65.3965, "lng": -20.9419 }
+      "coordinates": {
+        "lat": 65.3965,
+        "lng": -20.9419
+      }
     },
     {
       "id": "kirkjufell",
@@ -297,7 +350,99 @@
       "nameEn": "Kirkjufell",
       "regionZh": "斯奈山半島",
       "regionEn": "Snæfellsnes",
-      "coordinates": { "lat": 64.9275, "lng": -23.3117 }
+      "coordinates": {
+        "lat": 64.9275,
+        "lng": -23.3117
+      }
+    }
+  ],
+  "auroraTours": [
+    {
+      "id": "tour-aurora-minibus-cocoa",
+      "titleZh": "雷克雅維克夜間極光巴士（附暖心熱可可）",
+      "titleEn": "Reykjavík Northern Lights Bus & Hot Cocoa",
+      "subTitleZh": "經典夜間極光小巴（極地熱可可 ＆ 未見極光免費重訂）",
+      "subTitleEn": "Classic Minibus Hunt with Hot Chocolate & Free Retrial",
+      "badgeZh": "人氣首選・入門必排",
+      "badgeEn": "Most Popular",
+      "rating": "4.9",
+      "reviewsCount": "2,400+",
+      "priceEuro": 45,
+      "location": "Reykjavík Hub",
+      "seasonZh": "9月 – 4月限定",
+      "seasonEn": "Sep – Apr Only",
+      "highlightsZh": "資深獵光嚮導根據即時雲圖機動調整路線，深入無光害荒原；提供熱巧克力與肉桂餅乾，若當晚未見極光提供免費再出發保證。",
+      "highlightsEn": "Chasing the aurora borealis across dark wilderness guided by real-time satellite cloud maps. Includes steaming hot chocolate and free retry voucher.",
+      "featuresZh": [
+        "即時衛星雲圖動態獵光 ＆ 未見極光免費重訂",
+        "熱巧克力與傳統肉桂餅乾 ＆ 飯店往返接送"
+      ],
+      "featuresEn": [
+        "Live satellite radar tracking & Free re-booking if no lights",
+        "Steaming cocoa, cinnamon biscuits & hotel pickup"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Bus+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂雷克雅維克極光巴士",
+      "bookLabelEn": "Book Northern Lights Minibus",
+      "imageUrl": "https://images.unsplash.com/photo-1579033461380-adb47c3eb938?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tour-aurora-superjeep-photo",
+      "titleZh": "4x4 超級吉普荒野獵光與天文攝影指導團",
+      "titleEn": "4x4 Superjeep Wilderness Hunt & Photo Guide",
+      "subTitleZh": "超級吉普極光越野狩獵（專業單眼相機追光攝影指導）",
+      "subTitleEn": "Off-Road Arctic Expedition with Professional Astrophotography",
+      "badgeZh": "極地越野・攝影專團",
+      "badgeEn": "Pro Adventure",
+      "rating": "4.9",
+      "reviewsCount": "1,150+",
+      "priceEuro": 129,
+      "location": "Thingvellir / Vík",
+      "seasonZh": "9月 – 4月限定",
+      "seasonEn": "Sep – Apr Only",
+      "highlightsZh": "搭乘改裝 44 吋大腳越野超級吉普橫渡雪原河川，遠離普通巴士人潮；持證天文攝影師現場協助相機參數設定與免費拍攝高畫質極光合照。",
+      "highlightsEn": "Venture beyond paved roads in custom 44-inch monster superjeeps into untamed snowfields. Includes DSLR setup coaching and free high-res photos.",
+      "featuresZh": [
+        "44吋改裝巨輪渡河深入秘境 ＆ 避開常規人潮",
+        "天文攝影師現場參數指導 ＆ 贈送專業合照電子檔"
+      ],
+      "featuresEn": [
+        "44-inch tire superjeep river crossing away from tour buses",
+        "Professional camera calibration & Free high-res portraits"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Superjeep+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂超級吉普極光攝影團",
+      "bookLabelEn": "Book 4x4 Superjeep Aurora Tour",
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tour-aurora-ocean-cruise",
+      "titleZh": "雷克雅維克北大西洋極光奢華遊船巡禮",
+      "titleEn": "Reykjavík Luxury Northern Lights Ocean Cruise",
+      "subTitleZh": "雷克雅維克舊港出海巡航（遠離城市光害・海上追光視角）",
+      "subTitleEn": "Coastal Cruise into Faxaflói Bay Away from City Lights",
+      "badgeZh": "浪漫海景・暖氣甲板",
+      "badgeEn": "Ocean Voyage",
+      "rating": "4.8",
+      "reviewsCount": "980+",
+      "priceEuro": 78,
+      "location": "Reykjavík Old Harbor",
+      "seasonZh": "9月 – 4月限定",
+      "seasonEn": "Sep – Apr Only",
+      "highlightsZh": "自雷克雅維克舊港啟航駛入法赫薩灣，360 度海空零死角仰望極光；配備全景落地窗暖氣景觀沙龍、室外觀景甲板與免費借用保暖防風連身衣。",
+      "highlightsEn": "Set sail from Old Harbor into Faxaflói Bay with unobstructed 360-degree night sky vistas. Features heated panoramic lounges and thermal overalls.",
+      "featuresZh": [
+        "法赫薩灣 360 度海上無遮蔽夜空 ＆ 絕美海面倒影",
+        "全景落地窗暖氣沙龍 ＆ 免費借用極地連身防寒衣"
+      ],
+      "featuresEn": [
+        "360° unobstructed ocean sky & mirrored sea reflections",
+        "Heated panoramic indoor saloon & Complimentary thermal suits"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Boat+Cruise&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂海上極光巡遊船票",
+      "bookLabelEn": "Book Aurora Ocean Cruise",
+      "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1200&q=80"
     }
   ]
 }

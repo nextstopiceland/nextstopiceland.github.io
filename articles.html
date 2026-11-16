@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>冰島紀錄文章 Field Articles | NEXT STOP: ICELAND</title>
+  <meta name="description" content="北歐極地雜誌特刊：極地洋蔥式穿搭三層法則、小豬超市自炊神書、雷克雅維克 24 小時徒步地圖、暴風雪受困退改生存實錄，以及 112 SOS 極地救援協議。">
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#05070B">
+  
+  <!-- Tailwind CSS CDN & Lucide Icons & Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/live-weather-aurora.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            arctic: {
+              black: '#05070B',
+              dark: '#0B111A',
+              card: 'rgba(15, 23, 42, 0.75)',
+              border: 'rgba(255, 255, 255, 0.12)',
+              cyan: '#38BDF8',
+              teal: '#2DD4BF',
+              aurora: '#34D399',
+              gold: '#FBBF24',
+              navy: '#0E2439'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    }
+    .glass-frosted {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .glass-dark {
+      background: rgba(8, 14, 24, 0.85);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .glass-alert {
+      background: rgba(239, 68, 68, 0.15);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+    }
+    .nav-glow-item {
+      position: relative;
+      transition: color 0.25s ease;
+    }
+    .nav-glow-item::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #38BDF8;
+      transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-glow-item:hover::after,
+    .nav-glow-item.nav-active::after {
+      width: 100%;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes alertGlow {
+      0%, 100% { box-shadow: 0 0 8px rgba(245, 158, 11, 0.4); }
+      50% { box-shadow: 0 0 20px rgba(239, 68, 68, 0.8); }
+    }
+    .animate-pulse-glow { animation: alertGlow 2.5s infinite; }
+  </style>
+</head>
+<body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
+
+  <!-- ======================================================== -->
+  <!-- 0. TOP NOTIFICATION / MARQUEE ALERT STRIP -->
+  <!-- ======================================================== -->
+  <div id="top-alert-strip" class="relative z-50 bg-gradient-to-r from-red-950/80 via-amber-950/70 to-slate-950/90 border-b border-amber-500/20 text-xs text-amber-200/90 px-4 py-1.5 flex items-center justify-between">
+    <div class="flex items-center gap-2 overflow-hidden mx-auto">
+      <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none bg-amber-500/20 text-amber-300 font-medium text-[11px] shrink-0 border border-amber-500/30">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
+        <span data-i18n="alertLabel">⚠️ 雜誌特刊</span>
+      </span>
+      <div class="truncate text-[11px] md:text-xs font-mono">
+        <span data-i18n="alertTicker">北歐極地特刊：Vol. 01 三層洋蔥穿搭 ｜ Vol. 02 小豬超市自炊神書 ｜ Vol. 03 雷克雅維克 24H 漫步 ｜ Vol. 04 暴風雪受困退改記</span>
+      </div>
+    </div>
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉">
+      <i data-lucide="x" class="w-3.5 h-3.5"></i>
+    </button>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 1. TOP GLOBAL NAVBAR (全站 6 大純文字選單 + 直角無多餘 ICON) -->
+  <!-- ======================================================== -->
+  <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- 品牌 LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
+        <div class="flex flex-col">
+          <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
+            NEXT STOP: ICELAND
+          </span>
+          <span class="text-[9px] tracking-[0.25em] text-cyan-400 font-mono font-medium">FIELD ARTICLES</span>
+        </div>
+      </a>
+
+      <!-- 中央主選單 (Desktop) - 6 大純文字選單，當前頁面高亮 -->
+      <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white">冰島探險</a>
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white">追極光</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川與溫泉</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white">路線與自駕</a>
+        <a href="dining.html" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item nav-active text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+
+            <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
+      <div class="flex items-center gap-3">
+        <!-- 路況警報膠囊 -->
+        <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+        </button>
+
+        <!-- 雙語切換按鈕膠囊 -->
+        <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3 py-1.5 rounded-none text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5 cursor-pointer">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span id="lang-text">EN</span>
+        </button>
+
+        <!-- 手機端漢堡按鈕 -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 手機抽屜式導航面板 (412px Mobile Drawer) -->
+  <div id="mobile-drawer" class="fixed inset-y-0 right-0 w-[412px] max-w-[85vw] bg-slate-950/95 backdrop-blur-2xl border-l border-white/15 z-50 transform translate-x-full transition-transform duration-300 flex flex-col p-6 shadow-2xl">
+    <div class="flex items-center justify-between pb-6 border-b border-white/10">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-bold">NAVIGATION</span>
+      <button onclick="toggleMobileMenu()" class="text-slate-400 hover:text-white p-1 rounded-none">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 py-6 text-sm font-medium text-slate-200">
+      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors">冰島探險</a>
+      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors">追極光</a>
+      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors">冰川與溫泉</a>
+      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors">路線與自駕</a>
+      <a href="dining.html" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-cyan-400 transition-colors">全島餐廳</a>
+      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="text-cyan-300 font-bold">冰島紀錄文章</a>
+    </div>
+    <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
+      <button onclick="openSosModal(); toggleMobileMenu();" class="w-full py-3 rounded-none bg-red-600/30 border border-red-500/50 text-red-200 font-semibold flex items-center justify-center gap-2">
+        <i data-lucide="phone-call" class="w-4 h-4"></i>
+        <span>直撥 112 緊急救援 / SOS</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 2. HERO BANNER (北歐雜誌特刊主視覺) -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[460px] md:min-h-[520px] flex items-center justify-center px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-white/10">
+    <!-- 背景大景圖 (冰島暴雪木屋與極光夜空) -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=2000&q=85"
+           alt="Iceland Arctic Cabin and Winter Aurora"
+           class="w-full h-full object-cover object-center filter brightness-50 contrast-110 scale-105 transition-transform duration-1000">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-[#05070B]/70 to-transparent"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[#05070B]/85 via-transparent to-[#05070B]/85"></div>
+    </div>
+
+    <!-- 標題與簡介內容 -->
+    <div class="relative z-10 max-w-5xl mx-auto text-center py-16 sm:py-24 space-y-6">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-none bg-cyan-950/60 border border-cyan-400/40 text-cyan-300 font-mono text-xs tracking-widest uppercase">
+        <span class="w-2 h-2 rounded-none bg-cyan-400 animate-pulse"></span>
+        <span>NORDIC JOURNAL • FIELD ARTICLES</span>
+      </div>
+
+      <h1 class="font-editorial text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-[0.04em] leading-[1.2] text-white drop-shadow-2xl">
+        Field Notes & Survival Wisdom<br class="hidden sm:inline"/>
+        <span class="italic font-normal text-cyan-200">Dispatches from the Frozen Frontier</span>
+      </h1>
+
+      <p class="mt-3 font-sans font-light text-xs sm:text-sm tracking-[0.2em] text-white/75 leading-relaxed max-w-2xl mx-auto drop-shadow" data-i18n="heroSubtitle">
+        極地生存守則、自駕血淚經驗與深入當地的生活紀錄。
+      </p>
+
+      <!-- 快速跳轉膠囊選單 -->
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+        <a href="#articles-section" class="px-4 py-2 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-mono text-slate-200 transition-all flex items-center gap-1.5">
+          <span>雜誌特刊 Field Articles (4)</span>
+          <i data-lucide="arrow-down" class="w-3.5 h-3.5 text-cyan-400"></i>
+        </a>
+        <a href="#storm-safety-section" class="px-4 py-2 rounded-none bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-xs font-mono text-amber-300 transition-all flex items-center gap-1.5">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span>四級暴風雪燈號指南</span>
+        </a>
+        <button onclick="openSosModal()" class="px-4 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs font-mono text-red-300 transition-all flex items-center gap-1.5">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-red-400"></i>
+          <span>112 極地緊急救援</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 3. MAIN CONTENT: 雜誌雙欄特刊排版 (#articles-section) -->
+  <!-- ======================================================== -->
+  <main class="max-w-6xl mx-auto px-6 py-16 space-y-24">
+
+    <!-- 特刊總覽標題列 -->
+    <section id="articles-section" class="scroll-mt-24 space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between pb-6 border-b border-white/10 gap-4">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">CURATED EDITORIALS</span>
+          <h2 class="text-2xl sm:text-3xl leading-snug font-editorial font-normal text-white tracking-[0.03em]" data-i18n="articlesHeading">
+            Field Notes <span class="italic font-normal">&amp;</span> Arctic Chronicles
+          </h2>
+          <p class="mt-2 text-xs sm:text-sm text-white/70 max-w-2xl font-sans" data-i18n="articlesSubHeading">
+            50 篇極地探險深度實戰專刊：深度走訪、真實踩線與極端天候應對經驗。支援系列篩選、關鍵字即時搜尋與全螢幕閱讀。
+          </p>
+        </div>
+        <div class="text-xs font-mono text-cyan-400 shrink-0 flex items-center gap-2">
+          <i data-lucide="book-open" class="w-4 h-4 text-cyan-400"></i>
+          <span id="articles-count-badge">Showing 50 Field Articles</span>
+        </div>
+      </div>
+
+      <!-- 搜尋與系列篩選列 -->
+      <div class="space-y-4">
+        <!-- 搜尋列 -->
+        <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+          <div class="relative w-full sm:max-w-md">
+            <input type="text" id="article-search-input" oninput="handleArticleSearch(this.value)"
+                   placeholder="搜尋文章關鍵字、主題或地名 (Search field articles...)"
+                   class="w-full bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none px-4 py-2.5 pl-10 pr-9 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-400 transition-colors">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <button id="search-clear-btn" onclick="clearArticleSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs font-mono">✕</button>
+          </div>
+          <div class="text-xs font-mono text-slate-400 self-end sm:self-center">
+            <span id="filter-status-text">Series: All Issues</span>
+          </div>
+        </div>
+
+        <!-- 8 大系列篩選按鈕列 (水平橫捲) -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar" id="series-filter-bar">
+          <!-- 動態由 JavaScript 生成系列篩選按鈕 -->
+        </div>
+      </div>
+
+      <!-- 50 篇特刊雙欄大卡容器 (動態由 data/articles.json 渲染) -->
+      <div id="field-articles-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- 動態注入 50 篇特刊卡片 -->
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 4. 全站暴風雪警報與 112 SOS 安全中心 (#storm-safety-section) -->
+    <!-- ======================================================== -->
+    <section id="storm-safety-section" class="scroll-mt-24 space-y-12 pt-8 border-t border-white/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between pb-6 border-b border-white/10 gap-4">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block mb-1">SAFETY & DISASTER PROTOCOL</span>
+          <h2 class="text-xl md:text-2xl font-medium text-white" data-i18n="stormSectionHeading">
+            四級風暴燈號警報 ＆ 112 SOS 生存指南
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1 max-w-2xl" data-i18n="stormSectionSubHeading">
+            掌握公路局 Road.is 與氣象局 Vedur.is 燈號語言。當橘紅燈亮起時，切勿心存僥倖，嚴格執行極地避難標準程序。
+          </p>
+        </div>
+        <button onclick="copyCurrentGps()" class="px-4 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-cyan-300 hover:text-white flex items-center gap-2 transition-all shrink-0">
+          <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span id="gps-btn-text">複製即時 GPS 經緯度</span>
+        </button>
+      </div>
+
+      <!-- 四級風暴燈號卡片網格 (動態注入 stormLevels) -->
+      <div class="space-y-4">
+        <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300 flex items-center gap-2">
+          <i data-lucide="gauge" class="w-4 h-4 text-cyan-400"></i>
+          <span data-i18n="stormLevelsTitle">四級風暴燈號判定與駕駛應變</span>
+        </h3>
+        <div id="storm-levels-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- 動態載入 綠、黃、橙、紅 燈號卡片 -->
+        </div>
+      </div>
+
+      <!-- 三大官方監測站快速通道 (動態注入 officialPortals) -->
+      <div class="space-y-4">
+        <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300 flex items-center gap-2">
+          <i data-lucide="external-link" class="w-4 h-4 text-teal-400"></i>
+          <span data-i18n="officialPortalsTitle">三大冰島官方權威即時監測站</span>
+        </h3>
+        <div id="official-portals-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 動態載入 Vedur, Road.is, SafeTravel -->
+        </div>
+      </div>
+
+      <!-- 112 緊急救援與報位 SOP -->
+      <div class="glass-dark rounded-none p-6 sm:p-8 border border-red-500/30 space-y-6 shadow-2xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-white/10">
+          <div>
+            <span class="text-xs font-mono text-red-400 uppercase tracking-widest font-bold">EMERGENCY RESCUE</span>
+            <h3 class="text-xl font-bold text-white mt-1 flex items-center gap-2">
+              <i data-lucide="alert-triangle" class="w-5 h-5 text-red-400"></i>
+              <span data-i18n="sosProtocolHeading">112 極地求救與 GPS 精確報位 5 大步驟</span>
+            </h3>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="tel:112" class="px-5 py-2.5 rounded-none bg-red-600 hover:bg-red-500 text-white text-xs font-mono font-bold tracking-wider transition-all flex items-center gap-2 shadow-lg">
+              <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+              <span>直撥 112</span>
+            </a>
+            <a href="sms:112" class="px-4 py-2.5 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-slate-200 text-xs font-mono font-bold tracking-wider transition-all flex items-center gap-2">
+              <i data-lucide="message-square" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>112 SMS 簡訊</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 5 大 SOP 步驟清單 -->
+        <ol id="sos-steps-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-300 leading-relaxed font-light">
+          <!-- 動態載入 5 大步驟 -->
+        </ol>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- 5. 雜誌閱讀器彈窗 MODAL (ARTICLE READER MODAL) -->
+  <!-- ======================================================== -->
+  <div id="article-reader-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-xl hidden flex items-center justify-center p-2 sm:p-4 md:p-6 overflow-y-auto" onclick="handleModalBackdropClick(event)">
+    <div id="reader-modal-box" class="relative w-full max-w-4xl bg-[#090D14] border border-white/20 shadow-2xl rounded-none my-auto overflow-hidden animate-fadeIn">
+      
+      <!-- 閱讀器固定頂欄 -->
+      <div class="sticky top-0 z-20 bg-slate-950/90 backdrop-blur-md border-b border-white/10 px-6 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 overflow-hidden">
+          <span id="reader-vol-badge" class="px-2.5 py-0.5 rounded-none text-[11px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shrink-0">
+            VOL. 01
+          </span>
+          <span id="reader-top-title" class="text-xs sm:text-sm font-serif font-bold text-slate-200 truncate">
+            文章標題載入中...
+          </span>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <button onclick="toggleLanguage()" class="px-2.5 py-1 rounded-none border border-white/20 text-[11px] font-mono text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+            <span id="reader-lang-text">EN</span>
+          </button>
+          <button onclick="closeArticleReader()" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉文章 (ESC)">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- 閱讀器滾動內文容器 -->
+      <div id="reader-content-body" class="p-6 sm:p-10 max-h-[82vh] overflow-y-auto space-y-8 no-scrollbar text-slate-200">
+        <!-- 動態注入文章大圖、標題、摘要、分段內文與清單 -->
+      </div>
+
+      <!-- 閱讀器底欄 -->
+      <div class="border-t border-white/10 px-6 py-4 bg-slate-950/80 flex items-center justify-between text-xs text-slate-400 font-mono">
+        <span>NEXT STOP: ICELAND FIELD JOURNAL</span>
+        <button onclick="closeArticleReader()" class="px-4 py-1.5 rounded-none bg-white/10 hover:bg-white/20 text-white font-sans transition-colors">
+          關閉閱讀器
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 6. 暴風雪/路況警報彈窗 (STORM ALERT & 112 SOS MODAL) -->
+  <!-- ======================================================== -->
+    <!-- ======================================================== -->
+  <!-- 冰島官方路況警報 & 緊急救援彈窗 (Storm Alert & SOS Modal) -->
+  <!-- ======================================================== -->
+  <div id="sos-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="handleSosBackdropClick(event)">
+    <div id="sos-modal-box" class="relative w-full max-w-2xl bg-[#090D14] border border-amber-500/40 shadow-2xl p-5 sm:p-7 rounded-none max-h-[92vh] overflow-y-auto space-y-5 my-auto" onclick="event.stopPropagation()">
+      
+      <!-- 彈窗頂部標題列（英文在上、中文小字在下） -->
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2.5">
+          <span class="p-2 rounded-none bg-amber-500/20 text-amber-400 border border-amber-500/40">
+            <i data-lucide="shield-alert" class="w-5 h-5"></i>
+          </span>
+          <div>
+            <h3 class="text-sm sm:text-base font-semibold text-white tracking-wide">ARCTIC SAFETY & BLIZZARD PROTOCOL</h3>
+            <p class="text-xs text-amber-300/90 mt-0.5 tracking-wider font-light">冰島官方路況警報 ＆ 緊急救援應急手冊</p>
+          </div>
+        </div>
+        <button onclick="closeSosModal()" class="text-slate-400 hover:text-white p-1.5 transition-colors cursor-pointer" title="關閉">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- 4 大可切換 SOP 應急分頁籤 (Tabs) -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono">
+        <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer">
+          <span class="block font-bold">1. 風暴燈號</span>
+          <span class="text-[10px] text-cyan-200 block truncate font-sans">路況與燈號</span>
+        </button>
+        <button id="sos-tab-btn-2" type="button" onclick="switchSosTab(2)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">2. 車輛設定</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">暴風雪設定</span>
+        </button>
+        <button id="sos-tab-btn-3" type="button" onclick="switchSosTab(3)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">3. 保暖 SOP</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">受困車內防護</span>
+        </button>
+        <button id="sos-tab-btn-4" type="button" onclick="switchSosTab(4)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">4. 脫困救援</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">陷車自救及求救</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: 路況與風暴燈號 -->
+      <div id="sos-tab-panel-1" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">STORM ALERT LEVELS</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">四級風暴燈號判定標準</h4>
+          </div>
+          <span class="text-[10px] font-mono text-slate-400">Road.is & Vedur.is</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+          <!-- 綠燈 -->
+          <div class="p-3 bg-emerald-950/30 border border-emerald-500/30 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-emerald-400 font-mono">🟢 綠燈 (&lt;14 m/s)</span>
+              <span class="text-[10px] text-emerald-300/80 font-mono">NORMAL</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">全島柏油主線暢行。請留意背風轉角處瞬間微風切，維持正常行車速限。</p>
+          </div>
+
+          <!-- 黃燈 -->
+          <div class="p-3 bg-amber-950/30 border border-amber-500/30 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-amber-400 font-mono">🟡 黃燈 (15–20 m/s)</span>
+              <span class="text-[10px] text-amber-300/80 font-mono">ALERT</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">強烈側風特警！下車推開車門務必兩手緊握防吹折；高頂車與露營車請主動減速。</p>
+          </div>
+
+          <!-- 橙燈 -->
+          <div class="p-3 bg-orange-950/30 border border-orange-500/40 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-orange-400 font-mono">🟠 橙燈 (21–28 m/s)</span>
+              <span class="text-[10px] text-orange-300/80 font-mono">WARNING</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">嚴重風暴威脅！露營車、拖車全面禁行。能見度受限，非必要請立即就近尋找小鎮避風。</p>
+          </div>
+
+          <!-- 紅燈 -->
+          <div class="p-3 bg-red-950/40 border border-red-500/50 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-red-400 font-mono">🔴 紅燈 (&gt;29 m/s)</span>
+              <span class="text-[10px] text-red-300/80 font-mono">DANGER</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">極端暴風雪！Road.is 標記紅色全線封閉，全島人員強制留置室內，絕對嚴禁上路。</p>
+          </div>
+        </div>
+
+        <!-- 3 條文內底線超連結 -->
+        <div class="pt-2 border-t border-white/10 flex flex-wrap items-center gap-4 text-xs">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">OFFICIAL CHANNELS:</span>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>Road.is 即時路況</span>
+            
+          </a>
+          <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>Vedur.is 氣象風速</span>
+            
+          </a>
+          <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>SafeTravel.is 報備</span>
+            
+          </a>
+        </div>
+      </div>
+
+      <!-- TAB 2: 暴風雪車輛設定 -->
+      <div id="sos-tab-panel-2" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">VEHICLE COCKPIT PROTOCOL</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">暴風雪極端駕駛：4 項關鍵車內操作</h4>
+          </div>
+          <span class="text-[10px] font-mono text-cyan-400">COCKPIT SOP</span>
+        </div>
+
+        <div class="space-y-2.5 text-xs">
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">01</span>
+            <div>
+              <strong class="text-white block font-medium">照明設定：開啟近光燈與前後霧燈，嚴禁開啟遠光燈</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">遠光燈會照射漫天雪花產生漫反射白色盲區（Whiteout），使前方完全失真。僅可使用近光燈與穿透力強的前後霧燈。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">02</span>
+            <div>
+              <strong class="text-white block font-medium">前擋除霧：風量最大 ＋ A/C 除濕 ＋ 車外循環</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿切入內循環，否則車內乘客呼吸水氣會瞬間在冰冷前擋凝結成白霜。務必開啟 A/C 壓縮機強制乾燥。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">03</span>
+            <div>
+              <strong class="text-white block font-medium">傳動系統：切入 4WD Lock，善用低速檔（L / 1–2 檔）引擎煞車</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">在黑冰或積雪長下坡切勿重踩煞車防車輪鎖死打滑，切換手排/低速檔位以變速箱阻力平緩減速。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">04</span>
+            <div>
+              <strong class="text-white block font-medium">能見度歸零應急：順風側緩慢靠邊臨停，保持雙黃燈警示</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿在車道正中央急煞驟停防追撞；車頭順風停靠避免強風逆灌引擎室，開啟雙黃燈並保持警覺。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: 受困車內保暖 SOP -->
+      <div id="sos-tab-panel-3" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">CABIN WARMTH & SURVIVAL</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">受困車內保暖與一氧化碳防範 SOP</h4>
+          </div>
+          <span class="text-[10px] font-mono text-red-400 font-bold">LIFE SAFETY</span>
+        </div>
+
+        <div class="space-y-2.5 text-xs">
+          <!-- 守則 1 -->
+          <div class="p-3.5 bg-red-950/40 border border-red-500/40 rounded-none space-y-1">
+            <strong class="text-red-300 font-bold flex items-center gap-1.5 text-xs">
+              <i data-lucide="alert-octagon" class="w-4 h-4 text-red-400 shrink-0"></i>
+              <span>第一鐵則：絕對留在車內，切勿擅自徒步離開車廂！</span>
+            </strong>
+            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
+              在極地暴風雪中，離車 5 公尺即可失去方向感。零下低溫與 30m/s 強風可在 15 分鐘內引發致命失溫休克。車體是您唯一的生命屏障。
+            </p>
+          </div>
+
+          <!-- 守則 2 -->
+          <div class="p-3.5 bg-amber-950/30 border border-amber-500/40 rounded-none space-y-1">
+            <strong class="text-amber-300 font-bold flex items-center gap-1.5 text-xs">
+              <i data-lucide="wind" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              <span>防範一氧化碳中毒：每 20 分鐘清理排氣管積雪，側窗留細縫！</span>
+            </strong>
+            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
+              積雪若封堵排氣尾管，致命無味的一氧化碳氣體將迅速滲入座艙。發動暖氣時，必須定時下車挖通排氣管周邊積雪，並將背風面車窗搖下約 0.5 公分保持空氣流通。
+            </p>
+          </div>
+
+          <!-- 守則 3 -->
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none space-y-1">
+            <strong class="text-white font-medium block">燃油控管循環：暖車運轉 15 分鐘 ➔ 熄火保溫 30 分鐘</strong>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+              切勿持續不間斷運轉引擎以節省燃油。採循環供暖，並立即穿妥美麗諾羊毛底層、羽絨衣帽與急救鋁箔保溫毯，避免體溫散失。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 陷車自救與 112 求救 -->
+      <div id="sos-tab-panel-4" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">UNSTUCK & EMERGENCY SOS</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">雪地陷車自救 SOP ＆ 112 報案通道</h4>
+          </div>
+          <span class="text-[10px] font-mono text-cyan-400">RESCUE 112</span>
+        </div>
+
+        <!-- 脫困步驟 -->
+        <div class="p-3.5 bg-cyan-950/30 border border-cyan-500/30 rounded-none space-y-2">
+          <span class="text-xs font-bold text-cyan-300 font-mono block">雪地打滑陷車自救 3 步驟</span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">1. 關閉 ESP</span>
+              <span class="text-[11px] text-slate-300">按下防滑循跡按鈕關閉 ESP，防止系統因感應空轉自動切斷動力。</span>
+            </div>
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">2. D/R 前後擺盪</span>
+              <span class="text-[11px] text-slate-300">排入 D 檔與 R 檔輕踩油門前後微動壓實雪面，切勿原地深踩狂轉。</span>
+            </div>
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">3. 腳踏墊墊輪下</span>
+              <span class="text-[11px] text-slate-300">將車內橡膠腳踏墊塞在驅動輪胎下方前方，增加輪胎抓地咬合力。</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 112 求救與 GPS 座標一鍵複製 -->
+        <div class="space-y-2.5 pt-1">
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="text-left w-full sm:w-auto">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider block">CURRENT GPS FIX:</span>
+                <span id="modal-gps-status-badge" class="text-[10px] font-mono px-1.5 py-0.5 rounded-none bg-amber-500/20 text-amber-300 border border-amber-500/30">點擊授權即時 GPS</span>
+              </div>
+              <span id="modal-gps-coords" class="font-mono text-xs text-white block mt-0.5">64.1466° N, 21.9426° W (Reykjavík Hub)</span>
+              <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="inline-block text-[10px] text-cyan-400 hover:underline mt-0.5 font-mono">重新定位 ↺ (Refresh GPS)</a>
+            </div>
+            <button onclick="copyCurrentGps()" class="w-full sm:w-auto px-4 py-2 rounded-none bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/40 text-xs font-mono font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer">
+              <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span id="modal-gps-text">一鍵複製當前 GPS 座標</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="tel:112" class="p-3 rounded-none bg-red-600 hover:bg-red-500 text-white text-xs font-mono font-bold tracking-wider flex items-center justify-center gap-2 shadow-lg transition-all">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>直撥 112 緊急救援（免費）</span>
+            </a>
+            <a href="sms:112" class="p-3 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-slate-200 text-xs font-mono font-bold flex items-center justify-center gap-2 transition-all">
+              <i data-lucide="message-square" class="w-4 h-4 text-cyan-400"></i>
+              <span>112 SMS 簡訊通報（微弱訊號適用）</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 底部關閉按鈕 -->
+      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+        <span class="font-mono text-[11px]">SAFE TRAVEL ICELAND PROTOCOL</span>
+        <button onclick="closeSosModal()" class="px-4 py-1.5 rounded-none bg-white/10 hover:bg-white/20 text-white font-medium transition-colors cursor-pointer">
+          關閉視窗 (Close)
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 7. 全域頁尾 FOOTER -->
+  <!-- ======================================================== -->
+    <footer class="border-t border-white/10 bg-[#05080f]/90 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8 mt-16">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 items-start">
+      
+      <!-- 1. 品牌專區 (大尺寸 Logo + 上英下中精簡介紹) -->
+      <div class="space-y-3.5">
+        <div class="flex items-center gap-4">
+          <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-14 h-14 sm:w-16 sm:h-16 object-contain rounded-none shrink-0">
+          <div>
+            <span class="tracking-[0.18em] font-extrabold text-sm sm:text-base text-white uppercase block leading-tight">NEXT STOP: ICELAND</span>
+            <span class="text-[10px] font-mono text-cyan-400 tracking-[0.2em] block uppercase mt-1">ARCTIC EXPEDITION</span>
+          </div>
+        </div>
+        <div class="space-y-1 pt-0.5">
+          <p class="text-white/90 font-editorial text-sm sm:text-base leading-snug tracking-wide">
+            The Definitive Arctic Expedition &amp; Self-Drive Guide.
+          </p>
+          <p class="text-white/65 text-xs leading-relaxed font-light">
+            冰島極地自駕路書、冰川探險與即時路況權威指南。
+          </p>
+        </div>
+        <div class="pt-0.5 text-cyan-300 tracking-wider text-[11px] font-mono">
+          Reykjavík • Akureyri • Vík • Höfn
+        </div>
+      </div>
+
+      <!-- 2. 官方權威安全連線 -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">OFFICIAL CHANNELS</span>
+          <h4 class="text-sm font-semibold tracking-wider text-white" data-i18n="officialLinks">冰島官方權威連線</h4>
+        </div>
+        <ul class="space-y-2.5 text-xs text-slate-400 pt-0.5">
+          <li><a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="shield" class="w-3.5 h-3.5 text-red-400 shrink-0"></i><span>SafeTravel.is (官方安全警示)</span></a></li>
+          <li><a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i><span>Road.is (即時道路封閉狀態)</span></a></li>
+          <li><a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="cloud-snow" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i><span>Vedur.is (氣象局極光雲層預測)</span></a></li>
+          <li><a href="https://straeto.is/en" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="bus" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i><span>Strætó.is (全島公車時刻表)</span></a></li>
+        </ul>
+      </div>
+
+      <!-- 3. 應急求救工具 -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">EMERGENCY &amp; SOS</span>
+          <h4 class="text-sm font-semibold tracking-wider text-white" data-i18n="emergencyTools">緊急求救與座標</h4>
+        </div>
+        <div class="space-y-2 pt-0.5">
+          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors cursor-pointer group">
+            <span class="flex items-center gap-1.5 truncate"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i><span id="footer-gps-coords" class="truncate font-mono">64.1466° N, 21.9426° W</span></span>
+            <span id="copy-badge" class="text-[10px] text-cyan-400 font-mono shrink-0" data-i18n="copyCoordsBtn">點擊複製</span>
+          </button>
+          <div class="flex items-center justify-between text-[10px] font-mono px-0.5">
+            <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
+            <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-4">重新定位</a>
+          </div>
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+            🚨 直撥 112 (冰島唯一緊急救援專線)
+          </a>
+        </div>
+      </div>
+
+      <!-- 4. Brand Partnerships & Inquiries (Locked to Pure English) -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">PARTNERSHIPS</span>
+          <h4 class="font-editorial text-xl sm:text-2xl font-normal text-white leading-tight">
+            Brand Partnerships &amp; Inquiries
+          </h4>
+        </div>
+        <p class="text-xs text-white/70 leading-relaxed font-sans font-light pt-0.5">
+          Welcoming collaborations with Icelandic tour operators, car rental agencies, and boutique hotels.
+        </p>
+        <div class="pt-1">
+          <a href="mailto:himydream.studio0220@gmail.com?subject=Brand%20Partnership%20-%20Next%20Stop%20Iceland" 
+             class="inline-flex items-center text-xs font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
+            <span>Inquire for Partnerships</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto mt-12 pt-6 border-t border-white/10 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-[11px] font-mono tracking-wider text-slate-600">NORDIC ARCTIC LUXURY EDITION</span>
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- 8. JAVASCRIPT: 資料載入、閱讀器 MODAL 與雙語邏輯 -->
+  <!-- ======================================================== -->
+  <script>
+    let currentLang = 'zh';
+    let articlesData = null;
+    let activeArticleId = null;
+    let currentSeriesFilter = 'all';
+    let searchQuery = '';
+
+    const SERIES_METADATA = [
+      { id: 'all', nameZh: '全部特刊 All (50)', nameEn: 'All Issues (50)' },
+      { id: 'series-1', nameZh: 'Series 1 行前籌備', nameEn: 'Series 1 Pre-Trip' },
+      { id: 'series-2', nameZh: 'Series 2 歐洲轉機', nameEn: 'Series 2 Layover' },
+      { id: 'series-3', nameZh: 'Series 3 租車新手', nameEn: 'Series 3 Car Rental' },
+      { id: 'series-4', nameZh: 'Series 4 暴風救援', nameEn: 'Series 4 Winter SAR' },
+      { id: 'series-5', nameZh: 'Series 5 極地如廁', nameEn: 'Series 5 Restroom & Gear' },
+      { id: 'series-6', nameZh: 'Series 6 民宿廚房', nameEn: 'Series 6 Culture & Stays' },
+      { id: 'series-7', nameZh: 'Series 7 野溪溫泉', nameEn: 'Series 7 Hot Springs' },
+      { id: 'series-8', nameZh: 'Series 8 小豬超市', nameEn: 'Series 8 Supermarket & Loop' }
+    ];
+
+    const i18nDictionary = {
+      zh: {
+        alertLabel: '⚠️ 雜誌特刊',
+        alertTicker: '北歐極地特刊：Vol. 01 三層洋蔥穿搭 ｜ Vol. 05 冰島航空中停 ｜ Vol. 16 高地涉水 ｜ Vol. 29 冰川硬底鞋 ｜ Vol. 50 雙季對決',
+        expeditions: '冰島探險',
+        aurora: '追極光',
+        glacier: '冰川與溫泉',
+        selfDrive: '路線與自駕',
+        dining: '全島餐廳',
+        articles: '冰島紀錄文章',
+        blizzardBtn: '⚠️ 路況警報',
+        heroSubtitle: '從零下 10 度洋蔥式穿搭法則、小豬與黃笑臉超市自炊神書，到雷克雅維克 24 小時漫步地圖與暴風雪受困退改紀行。一本寫給極地旅人的實戰生存指南。',
+        articlesHeading: 'Field Notes <span class="italic font-normal">&amp;</span> Arctic Chronicles',
+        articlesSubHeading: '50 篇極地探險深度實戰專刊：深度走訪、真實踩線與極端天候應對經驗。支援系列篩選、關鍵字即時搜尋與全螢幕閱讀。',
+        stormSectionHeading: '四級風暴燈號警報 ＆ 112 SOS 生存指南',
+        stormSectionSubHeading: '掌握公路局 Road.is 與氣象局 Vedur.is 燈號語言。當橘紅燈亮起時，切勿心存僥倖，嚴格執行極地避難標準程序。',
+        stormLevelsTitle: '四級風暴燈號判定與駕駛應變',
+        officialPortalsTitle: '三大冰島官方權威即時監測站',
+        sosProtocolHeading: '112 極地求救與 GPS 精確報位 5 大步驟',
+        copyCoordsBtn: '複製當前 GPS 經緯度',
+        readArticleBtn: '閱讀全文 Read Article',
+        proTipLabel: '💡 專家實戰建議 (PRO TIP)',
+        gearChecklistLabel: '🎒 極地裝備檢驗清單 (CHECKLIST)'
+      },
+      en: {
+        alertLabel: '⚠️ Field Journal',
+        alertTicker: 'Nordic Special Issues: Vol. 01 Layering 3-Layer | Vol. 05 Icelandair Stopover | Vol. 16 F-Road Fording | Vol. 29 Glacier Boots | Vol. 50 Seasonal Duel',
+        expeditions: 'Expeditions',
+        aurora: 'Aurora Hunting',
+        glacier: 'Glaciers & Spas',
+        selfDrive: 'Routes & Drive',
+        dining: 'Dining Guide',
+        articles: 'Field Articles',
+        blizzardBtn: '⚠️ Road Alert',
+        heroSubtitle: 'From sub-zero 3-layer tactics and budget supermarket gourmet to 24-hour urban walks and blizzard survival field notes. An indispensable journal for Arctic explorers.',
+        articlesHeading: 'Field Notes <span class="italic font-normal">&amp;</span> Arctic Chronicles',
+        articlesSubHeading: '50 In-Depth Arctic Field Expeditions: firsthand trials, routing strategies, and extreme weather response protocols. Features series filtering, keyword search, and reader mode.',
+        stormSectionHeading: '4-Tier Storm Warnings & 112 SOS Protocol',
+        stormSectionSubHeading: 'Decode the color alerts of Road.is and Vedur.is. When orange or red glows, halt driving and follow shelter protocols immediately.',
+        stormLevelsTitle: '4-Tier Storm Alert Levels & Road Protocol',
+        officialPortalsTitle: '3 Official Icelandic Monitoring Portals',
+        sosProtocolHeading: '112 Emergency SOS & GPS Positioning Protocol',
+        copyCoordsBtn: 'Copy Current GPS Coordinates',
+        readArticleBtn: 'Read Article',
+        proTipLabel: '💡 Field Pro Tip',
+        gearChecklistLabel: '🎒 Arctic Gear Inspection Checklist'
+      }
+    };
+
+    // 初始化加載
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      loadArticlesData();
+
+      // 監聽鍵盤 ESC 關閉所有彈窗
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeArticleReader();
+          closeSosModal();
+        }
+      });
+    });
+
+    async function loadArticlesData() {
+      try {
+        const res = await fetch('./data/articles.json');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        articlesData = await res.json();
+        renderSeriesFilterButtons();
+        renderFieldArticles();
+        renderStormSection();
+      } catch (err) {
+        console.error('Failed to load ./data/articles.json:', err);
+      }
+    }
+
+    // 渲染系列篩選按鈕列
+    function renderSeriesFilterButtons() {
+      const container = document.getElementById('series-filter-bar');
+      if (!container) return;
+      const isEn = currentLang === 'en';
+
+      container.innerHTML = SERIES_METADATA.map(s => {
+        const isActive = currentSeriesFilter === s.id;
+        const label = isEn ? s.nameEn : s.nameZh;
+        const activeClass = isActive 
+          ? 'bg-cyan-500/20 text-cyan-300 border-cyan-400/60 shadow-sm font-semibold'
+          : 'bg-white/[0.03] text-slate-400 border-white/10 hover:border-white/20 hover:text-white';
+        return `
+          <button onclick="setSeriesFilter('${s.id}')"
+                  class="px-3.5 py-1.5 rounded-none text-xs font-mono tracking-wider transition-all border whitespace-nowrap shrink-0 ${activeClass}">
+            ${label}
+          </button>
+        `;
+      }).join('');
+
+      const statusEl = document.getElementById('filter-status-text');
+      if (statusEl) {
+        const currentMeta = SERIES_METADATA.find(m => m.id === currentSeriesFilter) || SERIES_METADATA[0];
+        statusEl.textContent = isEn ? `Filter: ${currentMeta.nameEn}` : `當前篩選：${currentMeta.nameZh}`;
+      }
+    }
+
+    function setSeriesFilter(seriesId) {
+      currentSeriesFilter = seriesId;
+      renderSeriesFilterButtons();
+      renderFieldArticles();
+    }
+
+    function handleArticleSearch(val) {
+      searchQuery = (val || '').trim().toLowerCase();
+      const clearBtn = document.getElementById('search-clear-btn');
+      if (clearBtn) {
+        if (searchQuery) clearBtn.classList.remove('hidden');
+        else clearBtn.classList.add('hidden');
+      }
+      renderFieldArticles();
+    }
+
+    function clearArticleSearch() {
+      const input = document.getElementById('article-search-input');
+      if (input) input.value = '';
+      searchQuery = '';
+      const clearBtn = document.getElementById('search-clear-btn');
+      if (clearBtn) clearBtn.classList.add('hidden');
+      renderFieldArticles();
+    }
+
+    // 渲染 50 篇雜誌特刊卡片 (嚴格遵守最新極夜深色磨砂、雙語分段排印與文內分潤超連結規範)
+    function renderFieldArticles() {
+      const container = document.getElementById('field-articles-grid');
+      const countBadge = document.getElementById('articles-count-badge');
+      if (!container || !articlesData || !articlesData.fieldArticles) return;
+
+      const isEn = currentLang === 'en';
+      let articles = articlesData.fieldArticles;
+
+      // 1. 系列過濾
+      if (currentSeriesFilter !== 'all') {
+        articles = articles.filter(a => a.seriesId === currentSeriesFilter);
+      }
+
+      // 2. 關鍵字搜尋過濾
+      if (searchQuery) {
+        articles = articles.filter(a => {
+          const haystack = `${a.volNumber || ''} ${a.titleEn || ''} ${a.titleZh || ''} ${a.summaryEn || ''} ${a.summaryZh || ''} ${a.categoryEn || ''} ${a.categoryZh || ''}`.toLowerCase();
+          return haystack.includes(searchQuery);
+        });
+      }
+
+      // 更新計數
+      if (countBadge) {
+        countBadge.textContent = isEn 
+          ? `Showing ${articles.length} of ${articlesData.fieldArticles.length} Articles`
+          : `顯示 ${articles.length} / ${articlesData.fieldArticles.length} 篇專刊`;
+      }
+
+      // 空白搜尋狀態
+      if (articles.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-16 text-center space-y-4 bg-white/[0.02] border border-white/10 rounded-none p-8">
+            <i data-lucide="search-x" class="w-10 h-10 text-slate-500 mx-auto"></i>
+            <h3 class="text-lg font-serif text-white">${isEn ? 'No Articles Found' : '查無符合條件的專刊'}</h3>
+            <p class="text-xs text-slate-400 font-sans">${isEn ? 'Try adjusting your search query or selecting a different series.' : '請嘗試更換搜尋關鍵字或切換系列標籤。'}</p>
+            <button onclick="clearArticleSearch(); setSeriesFilter('all');" class="mt-2 px-4 py-2 rounded-none bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 text-xs font-mono">
+              ${isEn ? 'Reset All Filters' : '重設所有篩選條件'}
+            </button>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      container.innerHTML = articles.map(art => {
+        const rawTitleEn = (art.titleEn || '').replace(/^Vol\.\s*\d+\s*\|\s*/i, '');
+        const rawTitleZh = (art.titleZh || '').replace(/^Vol\.\s*\d+\s*\|\s*/i, '');
+        const summary = isEn ? (art.summaryEn || art.summary) : (art.summaryZh || art.summary);
+        const category = isEn ? (art.categoryEn || art.seriesNameEn) : (art.categoryZh || art.seriesNameZh);
+        const readTime = isEn ? (art.readTimeEn || art.readTime) : (art.readTimeZh || art.readTime);
+        const vol = art.volNumber || art.volume || 'VOL. 01';
+        const sectionCount = art.paragraphs ? art.paragraphs.length : 3;
+
+        // 文內分潤超連結 (帶 符號，綁定 js/affiliate-router.js)
+        let affiliateHtml = '';
+        if (art.inlineAffiliate) {
+          const aff = art.inlineAffiliate;
+          const affType = aff.type || 'activity';
+          const affKwEn = aff.keywordEn || aff.en || '';
+          const affKwZh = aff.keywordZh || aff.zh || affKwEn;
+          const affLabel = isEn ? (aff.labelEn || 'Explore Booking') : (aff.labelZh || '查看推薦行程');
+          const affUrl = (typeof getAffiliateUrl === 'function')
+            ? getAffiliateUrl(affType, affKwEn, affKwZh, { lang: isEn ? 'en' : 'zh' })
+            : '#';
+
+          affiliateHtml = `
+            <div class="pt-3 border-t border-white/10">
+              <a href="${affUrl}" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
+                <span>${affLabel}</span>
+              </a>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="bg-white/[0.04] backdrop-blur-md rounded-none border border-white/10 hover:border-cyan-400/50 transition-all duration-300 group h-full flex flex-col justify-between overflow-hidden shadow-xl">
+            <!-- 封面大圖 (含微縮放特效) -->
+            <div class="relative w-full aspect-[16/10] overflow-hidden bg-slate-900 cursor-pointer" onclick="openArticleReader('${art.id}')">
+              <img src="${art.coverImage}" alt="${rawTitleEn}"
+                   class="w-full h-full object-cover object-center filter brightness-90 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#090D14] via-[#090D14]/30 to-transparent"></div>
+              
+              <!-- 頂部浮動標籤 -->
+              <div class="absolute top-4 left-4 flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-none text-xs font-mono font-bold bg-[#0E2439] text-cyan-300 border border-cyan-400/40 shadow-md">
+                  ${vol}
+                </span>
+                <span class="px-2.5 py-1 rounded-none text-[11px] font-mono bg-black/60 backdrop-blur-md text-slate-300 border border-white/10">
+                  ${category}
+                </span>
+              </div>
+
+              <div class="absolute top-4 right-4">
+                <span class="px-2 py-0.5 rounded-none text-[11px] font-mono bg-black/70 text-slate-400 border border-white/10 flex items-center gap-1">
+                  <i data-lucide="clock" class="w-3 h-3 text-cyan-400"></i>
+                  <span>${readTime}</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- 卡片內文區塊 (上層英文精品襯線字體，下層獨立換行精巧中文小字副標，絕不中英混排) -->
+            <div class="p-6 sm:p-7 space-y-4 flex-1 flex flex-col justify-between">
+              <div class="space-y-3">
+                <div class="cursor-pointer" onclick="openArticleReader('${art.id}')">
+                  <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">
+                    ${rawTitleEn}
+                  </h3>
+                  <p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">
+                    ${rawTitleZh}
+                  </p>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300/80 leading-relaxed font-light mt-3 line-clamp-3">
+                  ${summary}
+                </p>
+              </div>
+
+              <!-- 文內分潤超連結 (帶 符號，無外框背景) -->
+              ${affiliateHtml}
+
+              <!-- 底部操作按鈕 -->
+              <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+                <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">
+                  ${sectionCount} SECTIONS
+                </span>
+                <button onclick="openArticleReader('${art.id}')"
+                        class="text-xs font-mono text-cyan-400 hover:text-white inline-flex items-center gap-1 transition-colors underline underline-offset-4 decoration-transparent hover:decoration-cyan-400">
+                  <span>${isEn ? 'Read Article' : '閱讀全文 Read Article'}</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // 渲染雜誌閱讀器彈窗
+    function openArticleReader(articleId) {
+      if (!articlesData || !articlesData.fieldArticles) return;
+      const art = articlesData.fieldArticles.find(a => a.id === articleId) || articlesData.fieldArticles[0];
+      if (!art) return;
+
+      activeArticleId = art.id;
+      const isEn = currentLang === 'en';
+      const rawTitleEn = (art.titleEn || '').replace(/^Vol\.\s*\d+\s*\|\s*/i, '');
+      const rawTitleZh = (art.titleZh || '').replace(/^Vol\.\s*\d+\s*\|\s*/i, '');
+      const summary = isEn ? (art.summaryEn || art.summary) : (art.summaryZh || art.summary);
+      const category = isEn ? (art.categoryEn || art.seriesNameEn) : (art.categoryZh || art.seriesNameZh);
+      const readTime = isEn ? (art.readTimeEn || art.readTime) : (art.readTimeZh || art.readTime);
+      const vol = art.volNumber || art.volume || 'VOL. 01';
+
+      document.getElementById('reader-vol-badge').textContent = vol;
+      document.getElementById('reader-top-title').textContent = isEn ? rawTitleEn : rawTitleZh;
+      document.getElementById('reader-lang-text').textContent = isEn ? '中文' : 'EN';
+
+      // 組裝段落內文 (相容 heading/body 與 subtitle/content 欄位)
+      const paragraphsHtml = (art.paragraphs || []).map((p, pIdx) => {
+        const heading = isEn ? (p.headingEn || p.subtitleEn || '') : (p.headingZh || p.subtitleZh || '');
+        const body = isEn ? (p.bodyEn || p.contentEn || '') : (p.bodyZh || p.contentZh || '');
+        const proTip = isEn ? (p.proTipEn || p.proTip) : (p.proTipZh || p.proTip);
+        const checklist = p.checklist;
+
+        return `
+          <div class="space-y-3 pt-6 border-t border-white/10">
+            <h4 class="text-lg sm:text-xl font-editorial font-normal text-white flex items-start gap-2.5 leading-snug">
+              <span class="text-cyan-400 font-mono text-sm shrink-0 mt-0.5">#0${pIdx + 1}</span>
+              <span>${heading}</span>
+            </h4>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light whitespace-pre-line">
+              ${body}
+            </p>
+
+            ${proTip ? `
+              <div class="p-4 rounded-none bg-amber-500/10 border-l-2 border-amber-400 text-xs text-amber-200 leading-relaxed font-mono space-y-1">
+                <span class="font-bold uppercase tracking-wider block text-amber-300">${isEn ? '💡 Field Pro Tip' : '💡 專家實戰建議'}</span>
+                <p class="font-sans text-slate-200">${proTip}</p>
+              </div>
+            ` : ''}
+
+            ${(checklist && checklist.length > 0) ? `
+              <div class="p-4 rounded-none bg-teal-500/10 border border-teal-500/30 text-xs text-teal-200 space-y-2.5">
+                <span class="font-mono font-bold uppercase tracking-wider block text-teal-300">${isEn ? '🎒 Inspection Checklist' : '🎒 裝備檢驗清單'}</span>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-200 font-sans">
+                  ${checklist.map(item => `
+                    <div class="flex items-center gap-2 p-2 rounded-none bg-black/40 border border-white/5">
+                      <span class="text-teal-400 font-bold">✓</span>
+                      <span>${item}</span>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      // 核心要點清單
+      const takeaways = isEn ? (art.keyTakeawaysEn || []) : (art.keyTakeawaysZh || []);
+      let takeawaysHtml = '';
+      if (takeaways && takeaways.length > 0) {
+        takeawaysHtml = `
+          <div class="p-5 rounded-none bg-white/[0.03] border border-white/10 space-y-3">
+            <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">${isEn ? 'KEY ACTIONABLE TAKEAWAYS' : '核心實戰要點'}</span>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-200 font-sans">
+              ${takeaways.map(t => `<li class="flex items-start gap-2"><span class="text-cyan-400 font-bold shrink-0">✦</span><span>${t}</span></li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+
+      // 閱讀器內部推薦分潤橫幅
+      let affiliateBannerHtml = '';
+      if (art.inlineAffiliate) {
+        const aff = art.inlineAffiliate;
+        const affType = aff.type || 'activity';
+        const affKwEn = aff.keywordEn || aff.en || '';
+        const affKwZh = aff.keywordZh || aff.zh || affKwEn;
+        const affLabel = isEn ? (aff.labelEn || 'Explore Verified Expeditions') : (aff.labelZh || '查看官方認證推薦');
+        const affUrl = (typeof getAffiliateUrl === 'function') 
+          ? getAffiliateUrl(affType, affKwEn, affKwZh, { lang: isEn ? 'en' : 'zh' })
+          : '#';
+
+        affiliateBannerHtml = `
+          <div class="p-5 rounded-none bg-cyan-950/20 border border-cyan-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-4 mt-8">
+            <div class="space-y-1">
+              <span class="text-xs font-mono uppercase tracking-wider text-cyan-400 block">${isEn ? 'OFFICIAL VERIFIED PARTNERSHIP' : '官方合作夥伴與預約推薦'}</span>
+              <p class="text-xs text-slate-300 font-sans">${isEn ? 'Direct booking with local certified providers.' : '官方持證嚮導、即時轉機航段與極地住宿推薦'}</p>
+            </div>
+            <a href="${affUrl}" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 text-xs sm:text-sm font-mono text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/60 hover:decoration-white transition-colors shrink-0">
+              <span>${affLabel}</span>
+            </a>
+          </div>
+        `;
+      }
+
+      const body = document.getElementById('reader-content-body');
+      body.innerHTML = `
+        <!-- 文章標頭大圖 -->
+        <div class="relative h-64 sm:h-80 w-full overflow-hidden rounded-none border border-white/10 shadow-lg">
+          <img src="${art.coverImage}" alt="${rawTitleEn}" class="w-full h-full object-cover object-center filter brightness-90">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#090D14] via-[#090D14]/30 to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-slate-300">
+            <span class="px-2.5 py-1 bg-black/70 border border-white/10 text-cyan-300">${category}</span>
+            <span class="px-2.5 py-1 bg-black/70 border border-white/10 flex items-center gap-1">
+              <i data-lucide="clock" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>${readTime}</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 標題與摘要引言 (雙語分段排印：上層英文精品襯線，下層中文小字副標) -->
+        <div class="space-y-3">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-editorial font-normal text-white leading-tight">
+            ${rawTitleEn}
+          </h2>
+          <p class="text-sm sm:text-base text-white/75 font-sans leading-normal">
+            ${rawTitleZh}
+          </p>
+          <div class="p-4 rounded-none bg-white/[0.04] border-l-4 border-cyan-400 text-xs sm:text-sm text-cyan-100 font-light leading-relaxed italic mt-3">
+            ${summary}
+          </div>
+        </div>
+
+        <!-- 核心實戰要點 -->
+        ${takeawaysHtml}
+
+        <!-- 分段詳細內文 -->
+        <div class="space-y-8">
+          ${paragraphsHtml}
+        </div>
+
+        <!-- 官方合作推薦橫幅 -->
+        ${affiliateBannerHtml}
+      `;
+
+      document.getElementById('article-reader-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.getElementById('lang-text').textContent = currentLang === 'zh' ? 'EN' : '中文';
+      
+      const rLang = document.getElementById('reader-lang-text');
+      if (rLang) rLang.textContent = currentLang === 'zh' ? 'EN' : '中文';
+
+      // 替換 DOM 靜態標籤
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18nDictionary[currentLang] && i18nDictionary[currentLang][key]) {
+          el.textContent = i18nDictionary[currentLang][key];
+        }
+      });
+
+      // 重新渲染動態卡片
+      renderFieldArticles();
+      renderStormSection();
+
+      // 若閱讀器處於開啟狀態，同步更新內文
+      const modal = document.getElementById('article-reader-modal');
+      if (modal && !modal.classList.contains('hidden') && activeArticleId) {
+        openArticleReader(activeArticleId);
+      }
+
+      if (typeof bindAffiliateTextLinks === "function") bindAffiliateTextLinks();
+      lucide.createIcons();
+    }
+  
+    // ========================================================
+    // 冰島官方路況警報 & SOS 彈窗核心互動函式 (全站統一升級)
+    // ========================================================
+    let currentSosTab = 1;
+    function switchSosTab(idx) {
+      currentSosTab = idx;
+      for (let i = 1; i <= 4; i++) {
+        const btn = document.getElementById('sos-tab-btn-' + i);
+        const panel = document.getElementById('sos-tab-panel-' + i);
+        if (btn) {
+          if (i === idx) {
+            btn.className = "p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer";
+            const sub = btn.querySelector('span:last-child');
+            if (sub) sub.className = "text-[10px] text-cyan-200 block truncate font-sans";
+          } else {
+            btn.className = "p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer";
+            const sub = btn.querySelector('span:last-child');
+            if (sub) sub.className = "text-[10px] text-slate-400 block truncate font-sans";
+          }
+        }
+        if (panel) {
+          if (i === idx) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        }
+      }
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openSosModal() {
+      const modal = document.getElementById('sos-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      switchSosTab(currentSosTab || 1);
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closeSosModal() {
+      const modal = document.getElementById('sos-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function handleSosBackdropClick(e) {
+      if (e.target.id === 'sos-modal') {
+        closeSosModal();
+      }
+    }
+
+        function copyCurrentGps() {
+      if (typeof window.copyCurrentGps === 'function' && window.copyCurrentGps !== copyCurrentGps) {
+        window.copyCurrentGps();
+        return;
+      }
+      const coords = (window.arcticLiveState && window.arcticLiveState.gpsCoords) || "64.1466° N, 21.9426° W";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(coords).then(() => {
+          const btn = document.getElementById('modal-gps-text');
+          if (btn) btn.textContent = '✓ 已複製座標，可直接通報 112';
+          const badge = document.getElementById('copy-badge');
+          if (badge) badge.textContent = '✓ 已複製！';
+          setTimeout(() => {
+            if (btn) btn.textContent = '一鍵複製當前 GPS 座標';
+            if (badge) badge.textContent = '點擊複製';
+          }, 2500);
+        });
+      }
+    }
+
+    function showGpsFeedback(msg) {
+      const el = document.getElementById('modal-gps-text');
+      const badge = document.getElementById('copy-badge');
+      if (el) {
+        const orig = el.textContent;
+        el.textContent = '✓ ' + msg;
+        setTimeout(() => { el.textContent = orig; }, 2500);
+      }
+      if (badge) {
+        const orig = badge.textContent;
+        badge.textContent = 'COPIED';
+        setTimeout(() => { badge.textContent = orig; }, 2500);
+      }
+    }
+
+  </script>
+</body>
+</html>

@@ -1,15 +1,20 @@
-const CACHE_NAME = 'iceland-travel-offline-v4';
+const CACHE_NAME = 'iceland-travel-offline-v7';
 const OFFLINE_URLS = [
   './',
   './index.html',
   './expeditions.html',
   './aurora.html',
   './glacier.html',
+  './glaciers-spas.html',
+  './self-drive.html',
+  './dining.html',
   './manifest.json',
   './data/articles.json',
   './data/expeditions.json',
   './data/aurora.json',
-  './data/glacier.json'
+  './data/glacier.json',
+  './data/self-drive.json',
+  './data/dining.json'
 ];
 
 self.addEventListener('install', (event) => {

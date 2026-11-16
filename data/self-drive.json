@@ -1,0 +1,219 @@
+{
+  "liveTools": [
+    {
+      "id": "umferdin-road",
+      "nameZh": "Umferdin.is（冰島公路局官方即時路況）",
+      "nameEn": "Umferdin.is (Vegagerðin Live Road Conditions)",
+      "taglineZh": "全島各路段積雪、結冰、強風與即時封路查詢",
+      "taglineEn": "Real-time road surfaces, ice alerts, closures & webcam feeds",
+      "whenToUseZh": "每日出發前 30 分鐘必查；每次停車休息再出發時即時重整確認前方道路燈號。",
+      "whenToUseEn": "Check 30 minutes before departure and at every rest stop along Route 1.",
+      "windStandardZh": "陣風達 15–20 m/s 露營車與高車身休旅車強烈建議減速靠邊；超過 20 m/s 容易觸發局部路段預警關閉；達 25 m/s 嚴禁上路。",
+      "windStandardEn": "15–20 m/s: campers & high-profile SUVs must slow down; >20 m/s: closures triggered; >25 m/s: strict driving ban.",
+      "statusBadgeZh": "出發必查 #1",
+      "statusBadgeEn": "Must-Check #1",
+      "officialUrl": "https://umferdin.is/en",
+      "icon": "navigation"
+    },
+    {
+      "id": "vedur-weather",
+      "nameZh": "Vedur.is（冰島中央氣象局風速與警報）",
+      "nameEn": "Vedur.is (Icelandic Met Office Weather & Gale Warnings)",
+      "taglineZh": "極端陣風、暴風雪、降雨雷達與極光指數即時雲圖",
+      "taglineEn": "Wind gusts, blizzard warnings, precipitation radar & aurora forecast",
+      "whenToUseZh": "規劃隔日長途自駕路線前一晚詳查；遇天氣驟變或黃/橘/紅暴風預警時立即尋求避風點。",
+      "whenToUseEn": "Review the evening before cross-region driving; monitor closely during yellow/orange gale alerts.",
+      "windStandardZh": "風速超過 15 m/s 開車門務必兩手反握門把以免被強風折斷鉸鏈；陣風 > 20 m/s 停駛於避風處，嚴禁強行行駛山隘。",
+      "windStandardEn": "Gale >15 m/s: grip door with both hands to prevent hinge blow-out; gusts >20 m/s: park safely, avoid mountain passes.",
+      "statusBadgeZh": "風速警戒必查",
+      "statusBadgeEn": "Gale Alert Radar",
+      "officialUrl": "https://en.vedur.is",
+      "icon": "cloud-snow"
+    },
+    {
+      "id": "safetravel-rescue",
+      "nameZh": "SafeTravel.is（冰島官方搜救隊與行程報備）",
+      "nameEn": "SafeTravel.is (ICE-SAR Emergency & Trip Registry)",
+      "taglineZh": "登錄每日行車路線與即時緊急救援簡訊廣播",
+      "taglineEn": "Submit travel plans, receive emergency SMS alerts & rental return safety",
+      "whenToUseZh": "行前登錄完整每日行程與車牌，若超時未回報由冰島搜救隊（ICE-SAR）啟動協尋；遇暴風受困直接求救。",
+      "whenToUseEn": "Register detailed route & plate info beforehand; ICE-SAR monitors overdue check-ins in remote zones.",
+      "windStandardZh": "當官方發布極端暴風或冰川融水警告時，嚴格遵守紅燈封鎖線，未經許可擅闖違法且保險全數失效。",
+      "windStandardEn": "Respect all SafeTravel road blocks; unauthorized entry during red alerts voids all rental insurance.",
+      "statusBadgeZh": "緊急救援後盾",
+      "statusBadgeEn": "Life Safety",
+      "officialUrl": "https://safetravel.is",
+      "icon": "shield-alert"
+    }
+  ],
+  "carGuides": [
+    {
+      "id": "summer-2wd",
+      "typeZh": "夏季環島 2WD 房車 / 掀背車",
+      "typeEn": "Summer 2WD Sedan / Compact",
+      "subtitleZh": "省油經濟、好操控，適合無雪季純環島柏油路",
+      "subtitleEn": "Fuel-efficient, easy handling for paved Route 1 in summer",
+      "bestSeasonZh": "5月中旬 – 9月（全島無積雪季節）",
+      "bestSeasonEn": "Mid-May – September (Snow-free months)",
+      "allowedRoutesZh": "1 號環島公路、金圈、斯奈山半島主幹道等鋪裝柏油道路。",
+      "allowedRoutesEn": "Paved Route 1 Ring Road, Golden Circle, Snæfellsnes main roads.",
+      "restrictedRoutesZh": "嚴禁進入所有 F 級山路（F-Roads）、未鋪裝砂石陡坡與任何涉水路段！違者保險全數作廢且面臨巨額拖車罰款。",
+      "restrictedRoutesEn": "Strictly illegal on all F-Roads, unpaved highland tracks & river crossings! Voids all insurance with massive tow fines.",
+      "insurancePackageZh": "CDW + SCDW + GP（碎石險防前車噴石）+ TP（竊盜險）",
+      "insurancePackageEn": "CDW + SCDW + GP (Gravel Protection) + TP (Theft Protection)",
+      "insuranceTipZh": "冰島 1 號公路局部支線常有碎石，務必加購 GP 碎石險以覆蓋擋風玻璃與底盤烤漆損傷。",
+      "insuranceTipEn": "Gravel fly-offs happen on paved roads; GP is mandatory to protect against cracked windshields.",
+      "badgeZh": "夏季自駕首選",
+      "badgeEn": "Summer Value",
+      "accentColor": "cyan"
+    },
+    {
+      "id": "winter-4wd",
+      "typeZh": "冬季雪地 4WD 四輪驅動休旅車 (SUV)",
+      "typeEn": "Winter 4WD SUV (Studded Tires)",
+      "subtitleZh": "高抓地力、配備金屬釘胎，從容應對黑冰與積雪打滑",
+      "subtitleEn": "High traction with studded winter tires for black ice & blizzard conditions",
+      "bestSeasonZh": "10月 – 5月上旬（冬季極光雪季必備）",
+      "bestSeasonEn": "October – Early May (Mandatory in winter)",
+      "allowedRoutesZh": "1 號環島公路、南岸冰川區、北部鑽石圈及大部分鋪裝除雪幹道。",
+      "allowedRoutesEn": "Route 1 Ring Road, South Glacier Coast, North Diamond Circle & cleared roads.",
+      "restrictedRoutesZh": "冬季所有內陸高地（Highlands）及 F-Roads 全面封閉不可通行；涉水河流絕對禁止。",
+      "restrictedRoutesEn": "Highlands & F-Roads are impassable and closed in winter; river fording strictly forbidden.",
+      "insurancePackageZh": "SCDW（零自負額全險）+ GP（防碎石）+ SAAP（防風沙灰險）+ 車門強風險",
+      "insurancePackageEn": "Zero-Excess SCDW + GP + SAAP (Sand & Ash Protection) + Wind Damage",
+      "insuranceTipZh": "冬季南岸沙原極易遭遇強陣風捲起火山灰刮傷烤漆，強烈建議加保 SAAP 與零自負全險。",
+      "insuranceTipEn": "South Coast sandplains carry high ash storm risk; SAAP & Zero-Excess are vital.",
+      "badgeZh": "冬季自駕必選",
+      "badgeEn": "Winter Mandatory",
+      "accentColor": "teal"
+    },
+    {
+      "id": "highland-4x4-froad",
+      "typeZh": "夏季高地 F-Road 專用高底盤 4x4 越野車",
+      "typeEn": "Highland F-Road High-Clearance 4x4",
+      "subtitleZh": "具備深水涉水喉、加高底盤與全地形越野懸吊",
+      "subtitleEn": "Equipped with high clearance & all-terrain suspension for rocky tracks",
+      "bestSeasonZh": "6月下旬 – 9月上旬（高地路網開放期間）",
+      "bestSeasonEn": "Late June – Early September (When F-Roads officially open)",
+      "allowedRoutesZh": "合法開放之 F-Road（如蘭曼納勞卡 Landmannalaugar F208、索斯莫克 Þórsmörk 等）。",
+      "allowedRoutesEn": "Legally opened F-Roads (Landmannalaugar F208, Askja, etc.).",
+      "restrictedRoutesZh": "任何涉水淹沒底盤之深河、未開放封閉路段及任何駛離現有道路（Off-road）之行為！",
+      "restrictedRoutesEn": "Impassable deep riverbeds, officially closed F-tracks, and any off-road driving beyond defined paths!",
+      "insurancePackageZh": "頂級特規 4x4 全險 + GP + SAAP（注意：多數租車公司涉水淹水損壞均列為不保事項）",
+      "insurancePackageEn": "Premium 4x4 Full Cover + GP + SAAP (Note: Water engine damages are excluded by most rentals)",
+      "insuranceTipZh": "過河涉水請先觀察前車水深並切換低速四驅，所有租車公司保險通常均「不包含涉水引擎進水毀損」。",
+      "insuranceTipEn": "Assess depth before river crossing in low-range 4WD; engine water damage is not insured.",
+      "badgeZh": "高地越野專武",
+      "badgeEn": "Highland Beast",
+      "accentColor": "amber"
+    }
+  ],
+  "drivingRules": [
+    {
+      "id": "rule-single-lane-bridge",
+      "titleZh": "單線橋通行權（誰先接近誰先行）",
+      "titleEn": "Single-Lane Bridges (First to Arrive Goes First)",
+      "summaryZh": "環島公路常有僅容單車通過之單線橋樑。標示「Einbreið brú」時務必降速至 30km/h，先抵達橋頭者享有絕對優先通行權，對向後到車輛必須在橋外寬闊讓車處打燈停等禮讓。",
+      "summaryEn": "Narrow 1-lane bridges marked 'Einbreið brú'. Slow down to 30km/h; vehicle closest to the bridge has absolute right-of-way. Opposing car must wait safely outside.",
+      "penaltyZh": "會車搶行極易於橋中央正面撞擊或被對向大卡車困住，修車拖吊費動輒十萬台幣起跳。",
+      "penaltyEn": "Collision on narrow wooden bridges causes severe damage with expensive rescue fees.",
+      "icon": "git-commit"
+    },
+    {
+      "id": "rule-gravel-slowdown",
+      "titleZh": "瀝青切換碎石路減速與會車禮儀",
+      "titleEn": "Pavement-to-Gravel Transition & Slowing Down",
+      "summaryZh": "當看到「Malbik endar」（柏油路結束）標誌時，必須立刻由 90km/h 驟降至 50km/h 以下！高速衝進碎石路會直接導致輪胎空轉甩尾打滑翻車；遇對向會車更應靠右降速，避免噴飛碎石砸碎雙方擋風玻璃。",
+      "summaryEn": "'Malbik endar' warns asphalt ends. Drop speed from 90 to 50 km/h immediately. High speed causes catastrophic gravel spin-outs and windshield shattering stone chips.",
+      "penaltyZh": "碎石打滑出軌翻車為冰島外國旅客自駕肇事率前三名。",
+      "penaltyEn": "Top cause of tourist rollover accidents in rural Iceland.",
+      "icon": "shield-alert"
+    },
+    {
+      "id": "rule-roundabout-inner",
+      "titleZh": "雙線圓環「內圈車輛」享絕對優先權",
+      "titleEn": "Two-Lane Roundabouts (Inner Lane Has Right-of-Way)",
+      "summaryZh": "與全世界多數國家相反：冰島首都雙線圓環中，行駛於「內圈（靠近中央島）」的車輛擁有第一優先路權！外圈車輛若要直行或切出，必須主動減速停讓內圈欲出圓環的車輛，嚴禁從外圈硬切阻擋內圈。",
+      "summaryEn": "Unique Icelandic rule: vehicle in the inner lane always has right-of-way over outer lane when exiting. Outer lane cars must yield to exiting inner vehicles.",
+      "penaltyZh": "圓環切車擦撞外圈車輛需負 100% 全責賠償。",
+      "penaltyEn": "Outer lane vehicle is judged 100% liable in exiting collisions.",
+      "icon": "refresh-cw"
+    },
+    {
+      "id": "rule-headlights-always",
+      "titleZh": "全天候 24 小時強制開啟近光頭燈",
+      "titleEn": "Headlights On 24/7 (Day & Night Mandatory)",
+      "summaryZh": "冰島法律明文規定：無論晴天、暴風雪、白晝或極晝永晝，所有車輛引擎發動行駛於公路上時，必須全時開啟車頭近光燈（非僅僅開小燈日行燈），讓對向遠處車輛在霧雨地熱蒸氣中能及早辨識。",
+      "summaryEn": "Icelandic law mandates dipped headlights on at all times, day and night, year-round. DRLs are insufficient under geothermal steam, rain and sudden fog.",
+      "penaltyZh": "警方攔檢開罰未開大燈罰款約 20,000 至 40,000 ISK。",
+      "penaltyEn": "Police on-the-spot fine approx. 20,000 to 40,000 ISK.",
+      "icon": "sun"
+    },
+    {
+      "id": "rule-no-offroad",
+      "titleZh": "嚴格禁止越野（Off-road Driving）駛離道路",
+      "titleEn": "Strictly Prohibited Off-Road Driving (Moss Protection)",
+      "summaryZh": "冰島火山苔原（Moss）極度脆弱，生長耗時數百年。只要車輪壓出車道駛入苔原黑沙荒野，一道胎痕便可能永久破壞地貌數十年無法復原。冰島法令嚴禁駛離已劃定之公用道路或露營區道路。",
+      "summaryEn": "Driving off marked tracks is strictly illegal everywhere in Iceland. Delicate volcanic moss takes centuries to recover; tire ruts cause irreversible ecological erosion.",
+      "penaltyZh": "違法駛離道路罰款高達 100,000 至 500,000 ISK（約新台幣 2.5 萬至 12 萬元），甚至面臨刑責判刑。",
+      "penaltyEn": "Massive fines up to 500,000 ISK plus potential criminal charges and restoration liabilities.",
+      "icon": "alert-octagon"
+    }
+  ],
+  "safetyChecklist": [
+    {
+      "id": "chk-door-wind",
+      "categoryZh": "強風防護",
+      "categoryEn": "Wind Protection",
+      "titleZh": "雙手開關車門防強風吹折 (Wind Door Hinge Check)",
+      "descZh": "冰島側風常達 25m/s 以上，開車門時必須單手握內把、另一手緊抓外框；停車時車頭逆風停放。租車公司保險幾乎全數「不理賠車門被風折斷（Wind-blown doors）」，單片修復高達數千歐元！",
+      "descEn": "Always hold car doors with two hands. Park facing into the wind. Wind-blown door hinge damage is excluded from standard insurance policies.",
+      "icon": "wind"
+    },
+    {
+      "id": "chk-tire-depth",
+      "categoryZh": "輪胎胎紋",
+      "categoryEn": "Tires & Tread",
+      "titleZh": "檢查雪胎胎紋深度與鋼釘狀況 (Winter Studded Tires)",
+      "descZh": "冬季取車務必親自檢查輪胎是否配備金屬鋼釘（Studded tires）且胎紋深度 > 4mm；夏季確認胎壓正常無龜裂，並向車行確認後車廂備胎、千斤頂與反光三腳架齊全。",
+      "descEn": "Verify winter studded tires have >4mm tread depth. Check spare tire, jack, and reflective triangle in the trunk before driving off.",
+      "icon": "disc"
+    },
+    {
+      "id": "chk-gas-pin",
+      "categoryZh": "加油必備",
+      "categoryEn": "Fuel & Payment",
+      "titleZh": "確認信用卡預借現金 4 位數 PIN 碼 (Gas Station PIN)",
+      "descZh": "冰島郊區 90% 為無人自助加油站（N1, Olís, Orkan），插卡必須輸入 4 位數晶片 PIN 碼（非台灣 6 位交易密碼）。若無 PIN 碼可於白天營業站點向店員購買儲值加油卡備用。",
+      "descEn": "Unattended gas stations require a 4-digit chip PIN code. Verify with your bank before traveling or purchase prepaid fuel cards.",
+      "icon": "fuel"
+    },
+    {
+      "id": "chk-photo-video",
+      "categoryZh": "驗車存證",
+      "categoryEn": "Damage Proof",
+      "titleZh": "繞車一圈 4K 錄影拍照存證 (360° Photo Inspection)",
+      "descZh": "取車現場使用手機沿車體 360° 仔細錄影與近拍特寫：前後擋風玻璃石痕、四輪輪拱刮痕、車門底邊、車頂與保險桿。交車單上要求店員劃記所有既有傷痕再簽名交車。",
+      "descEn": "Record a continuous 4K video of the exterior, wheels, glass, roof, and undercarriage before driving away. Ensure all scratches are on the inspection sheet.",
+      "icon": "camera"
+    },
+    {
+      "id": "chk-daily-apps",
+      "categoryZh": "每日出發",
+      "categoryEn": "Daily Routine",
+      "titleZh": "每日發車前刷新 Umferdin 與 Vedur (Daily Routine Check)",
+      "descZh": "冰島天氣瞬息萬變，前一小時晴空萬里下一小時可能暴風雪封路。每日早晨出發前必開 Umferdin 查看前方路線顏色（綠/黃/紅），並於 SafeTravel 登記當日預計抵達城鎮。",
+      "descEn": "Refresh Umferdin road conditions and Vedur wind warnings every morning. Update your route on SafeTravel.is before hitting the road.",
+      "icon": "refresh-cw"
+    },
+    {
+      "id": "chk-emergency-pack",
+      "categoryZh": "車載應急",
+      "categoryEn": "Emergency Kit",
+      "titleZh": "車內常備保暖毯、熱水瓶、乾糧與行動電源 (Survival Kit)",
+      "descZh": "若於山區因暴風雪受困等待救援，車內務必備有充足行動糧食、保溫瓶熱水、防寒大衣與充電線。千萬不可貿然棄車步行，車廂為風雪中最安全之避風避寒所。",
+      "descEn": "Keep emergency blankets, a thermos of hot water, food, and power banks inside the car. Never abandon your vehicle in a blizzard.",
+      "icon": "package"
+    }
+  ]
+}

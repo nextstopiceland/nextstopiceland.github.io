@@ -1,54 +1,3200 @@
-[
-  {
-    "id": "arctic-layering-guide",
-    "volume": "VOL. 01",
-    "title": "在零下 10 度怎麼穿？極地洋蔥式穿搭三層法則",
-    "titleEn": "How to Dress at -10°C? The 3-Layer Arctic Onion System",
-    "summary": "排汗底層、抓絨羽絨保暖中層、防風防水衝鋒外層。別帶雨傘，冰島的暴風會直接吹碎它。",
-    "summaryEn": "Moisture-wicking base, fleece/down mid-layer, windproof Gore-Tex outer shell. Leave umbrellas behind—Icelandic gales will shred them.",
-    "category": "裝備打包指南",
-    "categoryEn": "Packing Guide",
-    "readMoreText": "Read ↗",
-    "accentColor": "cyan",
-    "anchorId": null
-  },
-  {
-    "id": "bonus-supermarket-cooking",
-    "volume": "VOL. 02",
-    "title": "小豬超市自炊神書：冰島羊排、優格 Skyr 與省錢備料",
-    "titleEn": "Bónus Supermarket Self-Catering: Icelandic Lamb, Skyr & Budget Prep",
-    "summary": "全島粉紅小豬超市（Bónus）必買醃漬羊排煎烤方式、高蛋白優格口味推薦，外食省錢首選。",
-    "summaryEn": "Must-buy marinated lamb chops at Bónus, top high-protein Skyr flavors, and smart self-catering tips to save big.",
-    "category": "自炊省錢食譜",
-    "categoryEn": "Budget Recipes",
-    "readMoreText": "Read ↗",
-    "accentColor": "amber",
-    "anchorId": "dining"
-  },
-  {
-    "id": "reykjavik-24h-walk",
-    "volume": "VOL. 03",
-    "title": "雷克雅維克 24 小時漫步：熱狗堡、大教堂與玻璃音樂廳",
-    "titleEn": "24 Hours in Reykjavík: Hot Dogs, Hallgrímskirkja & Harpa Concert Hall",
-    "summary": "世界盡頭首都的慢節奏巡禮：Bæjarins Beztu Pylsur 羊肉熱狗堡與 Harpa 的幾何玻璃光影。",
-    "summaryEn": "A slow-paced stroll through the northernmost capital: Bæjarins Beztu Pylsur lamb hot dogs and Harpa's geometric glass facade.",
-    "category": "首都城市步道",
-    "categoryEn": "City Walk",
-    "readMoreText": "Read ↗",
-    "accentColor": "emerald",
-    "anchorId": null
-  },
-  {
-    "id": "blizzard-cabin-aurora",
-    "volume": "VOL. 04",
-    "title": "暴風雪受困記：在木屋裡等待極光破繭而出的夜晚",
-    "titleEn": "Snowed In: Waiting for the Aurora to Break Through from a Cozy Cabin",
-    "summary": "當風速突破 30m/s、黃色公路警報拉起時的靜止時光。如何在私人地熱露天熱水池（Hot Tub）迎接綠光。",
-    "summaryEn": "Still moments when winds exceed 30m/s under a Yellow Road Alert—and welcoming the green ribbons from a private geothermal hot tub.",
-    "category": "極光隨筆",
-    "categoryEn": "Aurora Journal",
-    "readMoreText": "Read ↗",
-    "accentColor": "purple",
-    "anchorId": null
+{
+  "series": [
+    {
+      "id": "series-1",
+      "nameZh": "行前籌備、多國順遊與機票簽證",
+      "nameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "range": "Vol. 01-06",
+      "descriptionZh": "掌握申根天數計算、行李秤重防超重、多國順遊與海外急難保險實戰指南。",
+      "descriptionEn": "Master Schengen visa calculations, luggage allowances, and multi-country routing."
+    },
+    {
+      "id": "series-2",
+      "nameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "nameEn": "European Layover Airports & Transit Survival",
+      "range": "Vol. 07-12",
+      "descriptionZh": "倫敦、史基浦、法蘭克福、哥本哈根、巴黎與赫爾辛基六大樞紐過夜沖涼與行李直掛實測。",
+      "descriptionEn": "Shower lounges, transit hotels, and layover logistics across Europe's top 6 hubs."
+    },
+    {
+      "id": "series-3",
+      "nameZh": "冰島租車、取還車與新手練車指南",
+      "nameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "range": "Vol. 13-18",
+      "descriptionZh": "KEF 機場取車錄影驗證、4WD 車型挑選、鋼釘雪胎、無人加油站刷卡與新手熱身圈。",
+      "descriptionEn": "Vehicle inspection, 4WD selection, studded tires, automated gas stations, and novice routes."
+    },
+    {
+      "id": "series-4",
+      "nameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "nameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "range": "Vol. 19-26",
+      "descriptionZh": "強風雙手推門、白矇天避難、排氣管防一氧化碳中毒與 112 救難通報實戰手冊。",
+      "descriptionEn": "Wind-blown door defense, whiteout navigation, carbon monoxide safety, and 112 ICE-SAR alerts."
+    },
+    {
+      "id": "series-5",
+      "nameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "nameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "range": "Vol. 27-31",
+      "descriptionZh": "荒野公廁地圖、成人紙尿褲實測、洋蔥式三層穿搭、B2 登山鞋與極地防風禦寒配件。",
+      "descriptionEn": "Restroom survival maps, outdoor diaper field tests, 3-layer onion layering, and B2 boots."
+    },
+    {
+      "id": "series-6",
+      "nameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "nameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "range": "Vol. 32-37",
+      "descriptionZh": "鄉村木屋油煙警報應對守則、冰島人國民哲學『Þetta Reddast』與亞洲特色暖心伴手禮。",
+      "descriptionEn": "Kitchen fire alarm prevention, Icelandic cultural codes, and thoughtful gifts for hosts."
+    },
+    {
+      "id": "series-7",
+      "nameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "nameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "range": "Vol. 38-42",
+      "descriptionZh": "雷克雅達魯野溪山谷、藍湖與天空之湖對決、全裸沐浴禮節與極光野奢溫泉飯店。",
+      "descriptionEn": "Wild thermal rivers, Blue vs Sky Lagoon, public pool shower etiquette, and aurora spa resorts."
+    },
+    {
+      "id": "series-8",
+      "nameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "nameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "range": "Vol. 43-50",
+      "descriptionZh": "粉紅小豬自炊羊肉爐、Lýsi 魚油採買、金圈一日精華、南岸黑沙灘與鑽石圈壯遊路書。",
+      "descriptionEn": "Bónus grocery feasts, cod liver oil shopping, Golden Circle, South Coast, and Diamond Circle."
+    }
+  ],
+  "fieldArticles": [
+    {
+      "id": "vol-01-schengen-visa-and-multi-countr",
+      "volNumber": "Vol. 01",
+      "volume": "VOL. 01",
+      "titleEn": "Vol. 01 | Schengen Visa & Multi-Country Routing Masterclass",
+      "titleZh": "申根簽證申請實戰：申根天數計算、主辦國判定與多國順遊入境策略",
+      "title": "申根簽證申請實戰：申根天數計算、主辦國判定與多國順遊入境策略",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Master Schengen border regulations, rolling 90/180-day stay calculations, passport validity rules, and primary destination determination when pairing Iceland with the UK or continental European hubs.",
+      "summaryZh": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
+      "summary": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "申根區免簽 90 天採『滾動式 180 天』計算，任何連續 180 天內不得停留超過 90 天。",
+        "若需申辦申根簽證，必須向『停留天數最長國』申請；若天數完全相同，則向『首個入境國』遞件。",
+        "入境時務必主動出示冰島回程機票與全程住宿確認單，避免申根海關因無法證明離境意圖拒絕入境。"
+      ],
+      "keyTakeawaysEn": [
+        "Schengen 90-day visa-free allowance is calculated on a rolling 180-day window.",
+        "Apply at the consulate of the country where you spend the most nights, or the first entry country if nights are equal.",
+        "Always present round-trip flight confirmations and lodging vouchers at the border checkpoint."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "LON",
+        "keywordZh": "倫敦",
+        "labelEn": "London Flight Gateway",
+        "labelZh": "倫敦轉機機票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
+          "bodyEn": "Master Schengen border regulations, rolling 90/180-day stay calculations, passport validity rules, and primary destination determination when pairing Iceland with the UK or continental European hubs."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 申根區免簽 90 天採『滾動式 180 天』計算，任何連續 180 天內不得停留超過 90 天。\n • 若需申辦申根簽證，必須向『停留天數最長國』申請；若天數完全相同，則向『首個入境國』遞件。\n • 入境時務必主動出示冰島回程機票與全程住宿確認單，避免申根海關因無法證明離境意圖拒絕入境。",
+          "bodyEn": " • Schengen 90-day visa-free allowance is calculated on a rolling 180-day window.\n • Apply at the consulate of the country where you spend the most nights, or the first entry country if nights are equal.\n • Always present round-trip flight confirmations and lodging vouchers at the border checkpoint."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：倫敦轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: London Flight Gateway. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-02-seasonal-packing-checklist-and",
+      "volNumber": "Vol. 02",
+      "volume": "VOL. 02",
+      "titleEn": "Vol. 02 | Seasonal Packing Checklist & Baggage Weight Protocols",
+      "titleZh": "四季行李清單與航空行李限重守則：廉航與傳統航空手提托運防超重",
+      "title": "四季行李清單與航空行李限重守則：廉航與傳統航空手提托運防超重",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation.",
+      "summaryZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+      "summary": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。",
+        "最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。",
+        "隨身行李嚴禁攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。"
+      ],
+      "keyTakeawaysEn": [
+        "European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.",
+        "Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.",
+        "Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "AMS",
+        "keywordZh": "阿姆斯特丹",
+        "labelEn": "Amsterdam Transit Hub",
+        "labelZh": "阿姆斯特丹轉機航線"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+          "bodyEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。\n • 最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。\n • 隨身行李嚴禁攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。",
+          "bodyEn": " • European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.\n • Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.\n • Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹轉機航線，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Amsterdam Transit Hub. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-03-currency,-card-pin-and-cashles",
+      "volNumber": "Vol. 03",
+      "volume": "VOL. 03",
+      "titleEn": "Vol. 03 | Currency, Card PIN & Cashless Arctic Survival",
+      "titleZh": "全島無現金支付與信用卡 4 位數 PIN 碼：海外手續費減免與加油站扣款陷阱",
+      "title": "全島無現金支付與信用卡 4 位數 PIN 碼：海外手續費減免與加油站扣款陷阱",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Iceland is virtually 100% cashless. Learn how to set up card 4-digit PINs with your bank before departure and avoid high pre-authorization holds at self-service fuel pumps.",
+      "summaryZh": "冰島是全球無現金社會的先驅，從路邊公廁到偏遠無人加油機 100% 刷卡。然而亞洲發行信用卡在無人加油站必須輸入 4 位數預借現金 PIN 碼，選錯『Fill Up』更可能導致數萬台幣保證金凍結數週。",
+      "summary": "冰島是全球無現金社會的先驅，從路邊公廁到偏遠無人加油機 100% 刷卡。然而亞洲發行信用卡在無人加油站必須輸入 4 位數預借現金 PIN 碼，選錯『Fill Up』更可能導致數萬台幣保證金凍結數週。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "行前務必致電發卡銀行開通『4 位數預借現金密碼（PIN Code）』，無人加油機認證必備。",
+        "無人加油站按鈕請選具體金額（如 5,000 ISK 或 10,000 ISK），切勿選『Fill Up / 滿油』以防凍結 25,000 ISK 額度長達一個月。",
+        "冰島克朗（ISK）現金完全無需兌換，一毛錢現金不帶也能暢行環島。"
+      ],
+      "keyTakeawaysEn": [
+        "Call your bank before departure to set up a 4-digit Cash Advance PIN for automated pumps.",
+        "Select a fixed fuel amount (e.g. 5,000 or 10,000 ISK) instead of 'Fill Up' to prevent temporary credit holds of 25,000 ISK.",
+        "Physical cash is completely unnecessary anywhere in Iceland."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik City Card",
+        "keywordZh": "雷克雅維克城市卡",
+        "labelEn": "Reykjavik City Pass",
+        "labelZh": "雷克雅維克城市通行證"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島是全球無現金社會的先驅，從路邊公廁到偏遠無人加油機 100% 刷卡。然而亞洲發行信用卡在無人加油站必須輸入 4 位數預借現金 PIN 碼，選錯『Fill Up』更可能導致數萬台幣保證金凍結數週。",
+          "bodyEn": "Iceland is virtually 100% cashless. Learn how to set up card 4-digit PINs with your bank before departure and avoid high pre-authorization holds at self-service fuel pumps."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 行前務必致電發卡銀行開通『4 位數預借現金密碼（PIN Code）』，無人加油機認證必備。\n • 無人加油站按鈕請選具體金額（如 5,000 ISK 或 10,000 ISK），切勿選『Fill Up / 滿油』以防凍結 25,000 ISK 額度長達一個月。\n • 冰島克朗（ISK）現金完全無需兌換，一毛錢現金不帶也能暢行環島。",
+          "bodyEn": " • Call your bank before departure to set up a 4-digit Cash Advance PIN for automated pumps.\n • Select a fixed fuel amount (e.g. 5,000 or 10,000 ISK) instead of 'Fill Up' to prevent temporary credit holds of 25,000 ISK.\n • Physical cash is completely unnecessary anywhere in Iceland."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克城市通行證，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjavik City Pass. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-04-sim-card,-esim-and-remote-high",
+      "volNumber": "Vol. 04",
+      "volume": "VOL. 04",
+      "titleEn": "Vol. 04 | SIM Card, eSIM & Remote Highlands Signal Coverage",
+      "titleZh": "冰島電信 SIM 卡與 eSIM 實測：Síminn 與 Vodafone 荒野訊號覆蓋對決",
+      "title": "冰島電信 SIM 卡與 eSIM 實測：Síminn 與 Vodafone 荒野訊號覆蓋對決",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Reliable mobile signal is a lifeline on Arctic highways. We field-test Síminn vs. Vodafone across remote Eastfjords and Highlands, recommending fail-safe dual-eSIM setups.",
+      "summaryZh": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
+      "summary": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "Síminn 在偏遠環島路段、峽灣與高地擁有全冰島最廣的基站覆蓋率，是自駕旅人首選。",
+        "出發前安裝免換實體卡之 eSIM，並確保手機能手動選擇合作漫遊電信商（手動指定 Síminn）。",
+        "在出發前務必使用 Google Maps 下載『冰島全島離線地圖』，即便在無訊號深谷也能正常導航。"
+      ],
+      "keyTakeawaysEn": [
+        "Síminn offers the widest Arctic signal coverage across remote fjords and highland valleys.",
+        "Install a digital eSIM before departure and configure manual network selection to lock onto Síminn.",
+        "Pre-download full offline maps on Google Maps or Maps.me prior to leaving WiFi coverage."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland eSIM",
+        "keywordZh": "冰島上網網卡",
+        "labelEn": "Iceland Digital eSIM",
+        "labelZh": "冰島極速上網 eSIM"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
+          "bodyEn": "Reliable mobile signal is a lifeline on Arctic highways. We field-test Síminn vs. Vodafone across remote Eastfjords and Highlands, recommending fail-safe dual-eSIM setups."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Síminn 在偏遠環島路段、峽灣與高地擁有全冰島最廣的基站覆蓋率，是自駕旅人首選。\n • 出發前安裝免換實體卡之 eSIM，並確保手機能手動選擇合作漫遊電信商（手動指定 Síminn）。\n • 在出發前務必使用 Google Maps 下載『冰島全島離線地圖』，即便在無訊號深谷也能正常導航。",
+          "bodyEn": " • Síminn offers the widest Arctic signal coverage across remote fjords and highland valleys.\n • Install a digital eSIM before departure and configure manual network selection to lock onto Síminn.\n • Pre-download full offline maps on Google Maps or Maps.me prior to leaving WiFi coverage."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島極速上網 eSIM，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Iceland Digital eSIM. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-05-stopover-in-london-and-amsterd",
+      "volNumber": "Vol. 05",
+      "volume": "VOL. 05",
+      "titleEn": "The Icelandair Stopover Strategy",
+      "titleZh": "冰島航空中停計畫：跨大西洋航班免費多玩七天攻略",
+      "title": "冰島航空中停計畫：跨大西洋航班免費多玩七天攻略",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "7 MIN READ",
+      "readTimeZh": "7 分鐘閱讀",
+      "readTimeEn": "7 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Unlock up to 7 days in Iceland at no extra airfare when flying transatlantic between Europe and North America via Icelandair Stopover.",
+      "summaryZh": "拆解從亞洲經歐洲飛北美時，如何利用中停規則免費多玩冰島 1 至 7 天而不增加機票成本。",
+      "summary": "拆解從亞洲經歐洲飛北美時，如何利用中停規則免費多玩冰島 1 至 7 天而不增加機票成本。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "在冰島航空官網或訂票平台選擇『多目的地 / Multi-City』，即可設定在雷克雅維克（KEF）停留 1 至 7 天，票價通常與直飛相等或僅有些微機場稅差額。",
+        "從亞洲出發可先飛歐洲主要樞紐（倫敦、阿姆斯特丹、巴黎、法蘭克福），再接冰島航空跨大西洋飛往紐約、波士頓、西雅圖等北美大城。",
+        "停留期間行李通常直掛或於冰島領取重新托運；轉機時間建議保留至少 3 小時以因應申根區入出境查驗。"
+      ],
+      "keyTakeawaysEn": [
+        "Use the 'Stopover / Multi-City' option on Icelandair to stay 1-7 days in Reykjavik without paying additional airfare beyond minor local airport fees.",
+        "Ideal for travelers routing from Asia through European hubs (London, Amsterdam, Paris) onwards to North American gateways like New York or Boston.",
+        "Plan a minimum 3-hour buffer for Schengen border control and baggage handling if breaking your journey."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "en": "Iceland Flights",
+        "zh": "冰島機票",
+        "keywordEn": "Iceland Flights",
+        "keywordZh": "冰島機票",
+        "labelEn": "Explore Iceland Flight Routes",
+        "labelZh": "查詢冰島轉機航班"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "跨大西洋航線的中停原理與優勢",
+          "headingEn": "The Transatlantic Stopover Concept & Benefits",
+          "bodyZh": "冰島航空（Icelandair）長年推廣跨大西洋中停政策（Stopover Program），允許旅客在歐洲與北美各大城市往返時，於冰島雷克雅維克（KEF）免費停留 1 至 7 天，機票基礎票價維持不變，僅需支付微幅機場稅費。這為長途旅人創造了一張機票暢遊兩國的絕佳契機。",
+          "bodyEn": "Icelandair's transatlantic stopover allows travelers to pause their journey in Reykjavik (KEF) for up to 7 consecutive days between European and North American destinations at zero additional airfare base cost."
+        },
+        {
+          "headingZh": "票務搜尋與多航段開票關鍵指引",
+          "headingEn": "Multi-City Booking Workflow & Practical Tips",
+          "bodyZh": "開票時切勿以兩張單程機票分開購買，應於訂票介面點選『多目的地 / Multi-City』或官方 Stopover 選項，確認行李限額全程一致。若由亞洲出發，通常先搭乘長程航班抵達倫敦（LHR）或阿姆斯特丹（AMS），再銜接冰島航空。建議將中停天數設定為 3 至 5 天，剛好能完成南岸冰川或金圈精華巡禮。",
+          "bodyEn": "Always book as a unified multi-city itinerary rather than separate one-way tickets to retain through-ticketing baggage protections. A 3-to-5-day stopover perfectly accommodates the Golden Circle and South Coast glaciers before crossing the Atlantic."
+        },
+        {
+          "headingZh": "轉機動線與即時票價探索",
+          "headingEn": "Terminal Logistics & Flight Discovery",
+          "bodyZh": "凱夫拉維克國際機場（KEF）為申根區樞紐，往返非申根國（如英國、美國）需通過護照查驗。建議提前查閱最佳轉機組合與即時促銷航線：查詢冰島轉機航班，並預先規劃機場接駁與行李寄放動線。",
+          "bodyEn": "KEF functions as a compact, efficient hub between Schengen Europe and North America. Discover the latest seasonal flight schedules and connection alternatives: Explore Iceland Flight Routes."
+        }
+      ]
+    },
+    {
+      "id": "vol-06-travel-insurance-with-search-a",
+      "volNumber": "Vol. 06",
+      "volume": "VOL. 06",
+      "titleEn": "Vol. 06 | Travel Insurance with Search & Rescue Coverage (SAR)",
+      "titleZh": "海外旅平險與極地搜救險（SAR）實戰指南：惡劣天氣延誤與荒野拖吊理賠條款",
+      "title": "海外旅平險與極地搜救險（SAR）實戰指南：惡劣天氣延誤與荒野拖吊理賠條款",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Off-road towing in Iceland costs thousands of Euros and is never covered by rental insurance. Learn how to secure specialized travel insurance policies with Search & Rescue and weather delay riders.",
+      "summaryZh": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
+      "summary": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "租車公司保險不包含拖吊費（Towing Fee），若因天候受困一般公路，可求助 ICE-SAR 但商用拖車仍需收費。",
+        "投保海外旅遊不便險時，需確認『因惡劣天候導致班機延誤或住宿受困』之實支實付理賠額度。",
+        "參加冰川健行、雪上摩托車或攀冰等行程前，必須確認保單未將『極地高風險戶外活動』列為除外責任。"
+      ],
+      "keyTakeawaysEn": [
+        "Vehicle rental CDW does not cover towing; commercial towing off remote roads starts at 1,500+ EUR.",
+        "Ensure your trip interruption policy covers accommodation extensions caused by official blizzard road closures.",
+        "Verify that ice caving, glacier trekking, and snowmobiling are explicitly covered under adventure sports riders."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Travel Protection",
+        "keywordZh": "冰島旅遊保險",
+        "labelEn": "Adventure Travel Insurance",
+        "labelZh": "極地戶外活動保險指南"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
+          "bodyEn": "Off-road towing in Iceland costs thousands of Euros and is never covered by rental insurance. Learn how to secure specialized travel insurance policies with Search & Rescue and weather delay riders."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 租車公司保險不包含拖吊費（Towing Fee），若因天候受困一般公路，可求助 ICE-SAR 但商用拖車仍需收費。\n • 投保海外旅遊不便險時，需確認『因惡劣天候導致班機延誤或住宿受困』之實支實付理賠額度。\n • 參加冰川健行、雪上摩托車或攀冰等行程前，必須確認保單未將『極地高風險戶外活動』列為除外責任。",
+          "bodyEn": " • Vehicle rental CDW does not cover towing; commercial towing off remote roads starts at 1,500+ EUR.\n • Ensure your trip interruption policy covers accommodation extensions caused by official blizzard road closures.\n • Verify that ice caving, glacier trekking, and snowmobiling are explicitly covered under adventure sports riders."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：極地戶外活動保險指南，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Adventure Travel Insurance. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-07-london-heathrow-(lhr)-and-gatw",
+      "volNumber": "Vol. 07",
+      "volume": "VOL. 07",
+      "titleEn": "Vol. 07 | London Heathrow (LHR) & Gatwick (LGW) Transit Survival",
+      "titleZh": "倫敦雙機場過夜與洗澡指南：T2/T5 貴賓室淋浴點與跨機場接駁巴士",
+      "title": "倫敦雙機場過夜與洗澡指南：T2/T5 貴賓室淋浴點與跨機場接駁巴士",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Navigating cross-airport transfers between Heathrow and Gatwick, finding Pay-per-use shower suites at Plaza Premium lounges, and snagging the best flat sleeping benches during long night layovers.",
+      "summaryZh": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
+      "summary": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "LHR 跨機場前往 LGW 需搭乘 National Express 巴士，車程約 75 分鐘，尖峰時間務必多預留 1 小時防塞車。",
+        "希斯洛 Terminal 2 與 Terminal 5 均設有 Plaza Premium 自費淋浴間，提供熱水、毛巾與洗沐備品。",
+        "英國轉機若需更換機場，非免簽國家旅客必須持有有效英國過境簽證（Direct Airside Transit Visa 或 Visitor in Transit）。"
+      ],
+      "keyTakeawaysEn": [
+        "National Express coach between LHR and LGW takes 75 mins; allow 4+ hours total connection time during rush hours.",
+        "Plaza Premium lounges at LHR T2 & T5 provide walk-in paid shower suites with towels and toiletries.",
+        "Verify UK transit visa requirements if your itinerary requires traveling between separate London airports."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "LON",
+        "keywordZh": "倫敦",
+        "labelEn": "London Flights & Transit",
+        "labelZh": "倫敦機票查價與轉機"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
+          "bodyEn": "Navigating cross-airport transfers between Heathrow and Gatwick, finding Pay-per-use shower suites at Plaza Premium lounges, and snagging the best flat sleeping benches during long night layovers."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • LHR 跨機場前往 LGW 需搭乘 National Express 巴士，車程約 75 分鐘，尖峰時間務必多預留 1 小時防塞車。\n • 希斯洛 Terminal 2 與 Terminal 5 均設有 Plaza Premium 自費淋浴間，提供熱水、毛巾與洗沐備品。\n • 英國轉機若需更換機場，非免簽國家旅客必須持有有效英國過境簽證（Direct Airside Transit Visa 或 Visitor in Transit）。",
+          "bodyEn": " • National Express coach between LHR and LGW takes 75 mins; allow 4+ hours total connection time during rush hours.\n • Plaza Premium lounges at LHR T2 & T5 provide walk-in paid shower suites with towels and toiletries.\n • Verify UK transit visa requirements if your itinerary requires traveling between separate London airports."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：倫敦機票查價與轉機，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: London Flights & Transit. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-08-amsterdam-schiphol-(ams)-layov",
+      "volNumber": "Vol. 08",
+      "volume": "VOL. 08",
+      "titleEn": "Vol. 08 | Amsterdam Schiphol (AMS) Layover: YOTELAIR & Showers",
+      "titleZh": "阿姆斯特丹史基浦過夜：禁區內 YOTELAIR 膠囊旅館、免費躺椅與熱水淋浴",
+      "title": "阿姆斯特丹史基浦過夜：禁區內 YOTELAIR 膠囊旅館、免費躺椅與熱水淋浴",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Schiphol is Europe's coziest transit hub. Discover airside hourly cabins at YOTELAIR, free ergonomic recliner clusters near Piers D & E, and 24-hour shower facilities.",
+      "summaryZh": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
+      "summary": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "禁區內的 YOTELAIR 支援最少 4 小時預訂，適合長途飛行後梳洗整裝再登機前往冰島。",
+        "Pier D 與 E 候機區設有免費皮質弧形貴妃躺椅，自備眼罩與耳塞即可享有媲美商務艙的睡眠空間。",
+        "在史基浦完成申根入境蓋章後，飛往冰島 KEF 視同境內航班，抵達後無須再次通過海關查驗。"
+      ],
+      "keyTakeawaysEn": [
+        "YOTELAIR inside transit security books in 4-hour blocks—ideal for a refreshing hot shower and power nap.",
+        "Quiet relaxation zones with contoured leather loungers are located around upper levels of Piers D & E.",
+        "Clear Schengen passport control at AMS; your onward flight to KEF is treated as a domestic Schengen leg."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Amsterdam Airport Schiphol",
+        "keywordZh": "阿姆斯特丹機場飯店",
+        "labelEn": "AMS Transit Hotels",
+        "labelZh": "阿姆斯特丹機場過夜飯店"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
+          "bodyEn": "Schiphol is Europe's coziest transit hub. Discover airside hourly cabins at YOTELAIR, free ergonomic recliner clusters near Piers D & E, and 24-hour shower facilities."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 禁區內的 YOTELAIR 支援最少 4 小時預訂，適合長途飛行後梳洗整裝再登機前往冰島。\n • Pier D 與 E 候機區設有免費皮質弧形貴妃躺椅，自備眼罩與耳塞即可享有媲美商務艙的睡眠空間。\n • 在史基浦完成申根入境蓋章後，飛往冰島 KEF 視同境內航班，抵達後無須再次通過海關查驗。",
+          "bodyEn": " • YOTELAIR inside transit security books in 4-hour blocks—ideal for a refreshing hot shower and power nap.\n • Quiet relaxation zones with contoured leather loungers are located around upper levels of Piers D & E.\n • Clear Schengen passport control at AMS; your onward flight to KEF is treated as a domestic Schengen leg."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹機場過夜飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: AMS Transit Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-09-frankfurt-airport-(fra)-termin",
+      "volNumber": "Vol. 09",
+      "volume": "VOL. 09",
+      "titleEn": "Vol. 09 | Frankfurt Airport (FRA) Terminal 1 & 2 Transit Guide",
+      "titleZh": "法蘭克福機場漢莎聯程直掛全攻略：申根區出入境通關動線與淋浴據點",
+      "title": "法蘭克福機場漢莎聯程直掛全攻略：申根區出入境通關動線與淋浴據點",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Navigate Frankfurt's massive sprawling hub: luggage through-check on Lufthansa Star Alliance itineraries, 6 EUR public shower rooms, and Skyline transit monorails between terminals.",
+      "summaryZh": "法蘭克福機場（FRA）動線龐大複雜。若搭乘漢莎航空（Lufthansa）聯程機票，行李可自台北或香港直掛冰島 KEF。本文解析 B 區自費淋浴中心（Shower Suites）與跨航廈 Skyline 免費電車搭乘指南。",
+      "summary": "法蘭克福機場（FRA）動線龐大複雜。若搭乘漢莎航空（Lufthansa）聯程機票，行李可自台北或香港直掛冰島 KEF。本文解析 B 區自費淋浴中心（Shower Suites）與跨航廈 Skyline 免費電車搭乘指南。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "Terminal 1 Concourse B 購物區設有官方付費淋浴間（約 6-8 歐元），附吹風機與浴巾。",
+        "法蘭克福申根入境排隊人潮眾多，非歐盟護照通道於早晨尖峰期排隊常達 45-60 分鐘，轉機請預留至少 2 小時。",
+        "若持不同航空公司非聯程機票，必須在 FRA 提領托運行李並重新在出境大廳辦理 check-in。"
+      ],
+      "keyTakeawaysEn": [
+        "Official public shower suites in Terminal 1 (Concourse B) cost around 6-8 EUR including fresh towels.",
+        "Non-EU Schengen border lines peak between 06:00-09:00; ensure at least 2 hours connecting time.",
+        "Self-transfer itineraries on separate tickets require picking up bags and re-checking at departure counters."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "FRA",
+        "keywordZh": "法蘭克福",
+        "labelEn": "Frankfurt KEF Flights",
+        "labelZh": "法蘭克福飛冰島特惠機票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "法蘭克福機場（FRA）動線龐大複雜。若搭乘漢莎航空（Lufthansa）聯程機票，行李可自台北或香港直掛冰島 KEF。本文解析 B 區自費淋浴中心（Shower Suites）與跨航廈 Skyline 免費電車搭乘指南。",
+          "bodyEn": "Navigate Frankfurt's massive sprawling hub: luggage through-check on Lufthansa Star Alliance itineraries, 6 EUR public shower rooms, and Skyline transit monorails between terminals."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Terminal 1 Concourse B 購物區設有官方付費淋浴間（約 6-8 歐元），附吹風機與浴巾。\n • 法蘭克福申根入境排隊人潮眾多，非歐盟護照通道於早晨尖峰期排隊常達 45-60 分鐘，轉機請預留至少 2 小時。\n • 若持不同航空公司非聯程機票，必須在 FRA 提領托運行李並重新在出境大廳辦理 check-in。",
+          "bodyEn": " • Official public shower suites in Terminal 1 (Concourse B) cost around 6-8 EUR including fresh towels.\n • Non-EU Schengen border lines peak between 06:00-09:00; ensure at least 2 hours connecting time.\n • Self-transfer itineraries on separate tickets require picking up bags and re-checking at departure counters."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：法蘭克福飛冰島特惠機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Frankfurt KEF Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-10-copenhagen-airport-(cph)-quick",
+      "volNumber": "Vol. 10",
+      "volume": "VOL. 10",
+      "titleEn": "Vol. 10 | Copenhagen Airport (CPH) Quick Layover & City Dash",
+      "titleZh": "哥本哈根機場極速轉機：15 分鐘進市區新港散步與北歐設計免稅店",
+      "title": "哥本哈根機場極速轉機：15 分鐘進市區新港散步與北歐設計免稅店",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "CPH boasts ultra-compact Nordic efficiency. Metro line M2 takes you straight from the terminal to Nyhavn in 13 minutes, making a 5-hour layover an exciting Danish city excursion.",
+      "summaryZh": "哥本哈根凱斯楚普機場（CPH）被譽為北歐動線最順暢的機場。機場地底直通高鐵與地鐵，搭乘 M2 地鐵僅需 13 分鐘即可抵達新港（Nyhavn）吃丹麥肉丸，適合轉機時間大於 5 小時的旅人出境微旅行。",
+      "summary": "哥本哈根凱斯楚普機場（CPH）被譽為北歐動線最順暢的機場。機場地底直通高鐵與地鐵，搭乘 M2 地鐵僅需 13 分鐘即可抵達新港（Nyhavn）吃丹麥肉丸，適合轉機時間大於 5 小時的旅人出境微旅行。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "CPH 機場第三航廈地下即為地鐵站，刷信用卡感應即可直接進站搭乘 M2 線直達市中心 Kongens Nytorv。",
+        "航廈免稅區匯集 HAY、Georg Jensen 等頂尖北歐設計品牌，是採買高品質旅行生活好物的絕佳站點。",
+        "安檢通道採用最新 3D 電腦斷層掃描儀，筆電與液體無須自隨身包中取出，通關速度名列全歐前茅。"
+      ],
+      "keyTakeawaysEn": [
+        "Metro station right beneath Terminal 3 connects directly to downtown Kongens Nytorv in 13 minutes with contactless card tap.",
+        "Duty-free zones feature premier Danish design houses like HAY, Royal Copenhagen, and Georg Jensen.",
+        "Modern 3D CT security scanners eliminate the need to take out laptops or toiletries."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "CPH",
+        "keywordZh": "哥本哈根",
+        "labelEn": "Copenhagen Flights",
+        "labelZh": "哥本哈根轉機機票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "哥本哈根凱斯楚普機場（CPH）被譽為北歐動線最順暢的機場。機場地底直通高鐵與地鐵，搭乘 M2 地鐵僅需 13 分鐘即可抵達新港（Nyhavn）吃丹麥肉丸，適合轉機時間大於 5 小時的旅人出境微旅行。",
+          "bodyEn": "CPH boasts ultra-compact Nordic efficiency. Metro line M2 takes you straight from the terminal to Nyhavn in 13 minutes, making a 5-hour layover an exciting Danish city excursion."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • CPH 機場第三航廈地下即為地鐵站，刷信用卡感應即可直接進站搭乘 M2 線直達市中心 Kongens Nytorv。\n • 航廈免稅區匯集 HAY、Georg Jensen 等頂尖北歐設計品牌，是採買高品質旅行生活好物的絕佳站點。\n • 安檢通道採用最新 3D 電腦斷層掃描儀，筆電與液體無須自隨身包中取出，通關速度名列全歐前茅。",
+          "bodyEn": " • Metro station right beneath Terminal 3 connects directly to downtown Kongens Nytorv in 13 minutes with contactless card tap.\n • Duty-free zones feature premier Danish design houses like HAY, Royal Copenhagen, and Georg Jensen.\n • Modern 3D CT security scanners eliminate the need to take out laptops or toiletries."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：哥本哈根轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Copenhagen Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-11-paris-charles-de-gaulle-(cdg)-",
+      "volNumber": "Vol. 11",
+      "volume": "VOL. 11",
+      "titleEn": "Vol. 11 | Paris Charles de Gaulle (CDG) Transfer Pitfalls",
+      "titleZh": "巴黎戴高樂轉機 3 小時防丟行李：航廈接駁車與海關安檢排隊實測",
+      "title": "巴黎戴高樂轉機 3 小時防丟行李：航廈接駁車與海關安檢排隊實測",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Mastering the notoriously labyrinthine layout of Paris CDG: transit shuttle bus transfers between 2E and 2F/2D, avoiding luggage mishaps, and navigating French customs checkpoints.",
+      "summaryZh": "戴高樂機場（CDG）以航廈分散與標示複雜著稱。長途航班多在 2E 降落，而飛冰島航班常由 2D 或 2F 出發。本文詳解免費接駁巴士動線、申根出入境蓋章點與遺失行李高發期應對手段。",
+      "summary": "戴高樂機場（CDG）以航廈分散與標示複雜著稱。長途航班多在 2E 降落，而飛冰島航班常由 2D 或 2F 出發。本文詳解免費接駁巴士動線、申根出入境蓋章點與遺失行李高發期應對手段。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "戴高樂機場跨航廈轉乘務必預留至少 3 小時，跟隨『Navette（穿梭巴士）』標示移動，切勿隨意走出管制區。",
+        "2E 轉 2F 設有專用空側步行通道，步程約 12-18 分鐘，沿途需通過一次申根海關護照查驗。",
+        "冬季 CDG 行李地勤延誤率較高，強烈建議在托運行李內放置 Apple AirTag 即時追蹤行李定位。"
+      ],
+      "keyTakeawaysEn": [
+        "Allocate at least 3 hours for terminal transfers at CDG; follow airside 'Navette' bus icons closely.",
+        "The airside pedestrian corridor between 2E and 2F takes 12-18 mins through passport control.",
+        "Pack an Apple AirTag in checked luggage due to higher seasonal baggage handling delays at CDG."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "CDG",
+        "keywordZh": "巴黎",
+        "labelEn": "Paris CDG Flights",
+        "labelZh": "巴黎戴高樂轉機機票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "戴高樂機場（CDG）以航廈分散與標示複雜著稱。長途航班多在 2E 降落，而飛冰島航班常由 2D 或 2F 出發。本文詳解免費接駁巴士動線、申根出入境蓋章點與遺失行李高發期應對手段。",
+          "bodyEn": "Mastering the notoriously labyrinthine layout of Paris CDG: transit shuttle bus transfers between 2E and 2F/2D, avoiding luggage mishaps, and navigating French customs checkpoints."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 戴高樂機場跨航廈轉乘務必預留至少 3 小時，跟隨『Navette（穿梭巴士）』標示移動，切勿隨意走出管制區。\n • 2E 轉 2F 設有專用空側步行通道，步程約 12-18 分鐘，沿途需通過一次申根海關護照查驗。\n • 冬季 CDG 行李地勤延誤率較高，強烈建議在托運行李內放置 Apple AirTag 即時追蹤行李定位。",
+          "bodyEn": " • Allocate at least 3 hours for terminal transfers at CDG; follow airside 'Navette' bus icons closely.\n • The airside pedestrian corridor between 2E and 2F takes 12-18 mins through passport control.\n • Pack an Apple AirTag in checked luggage due to higher seasonal baggage handling delays at CDG."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：巴黎戴高樂轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Paris CDG Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-12-helsinki-vantaa-(hel)-shortest",
+      "volNumber": "Vol. 12",
+      "volume": "VOL. 12",
+      "titleEn": "Vol. 12 | Helsinki Vantaa (HEL) Shortest Asia-Arctic Route",
+      "titleZh": "赫爾辛基萬塔機場：亞洲飛冰島最短航線、芬蘭浴桑拿與全自動通關門",
+      "title": "赫爾辛基萬塔機場：亞洲飛冰島最短航線、芬蘭浴桑拿與全自動通關門",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Survival",
+      "seriesNameZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryZh": "歐洲轉機機場與過夜洗澡生存術",
+      "categoryEn": "European Layover Airports & Transit Survival",
+      "category": "歐洲轉機機場與過夜洗澡生存術",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Helsinki Vantaa offers the fastest northern polar flight path from East Asia to the Arctic. Experience world-renowned Finnish saunas in airport lounges and lightning-fast biometric e-Gates.",
+      "summaryZh": "芬蘭航空（Finnair）走極北大圓航線，是東亞飛往北歐航程最短之樞紐。萬塔機場（HEL）全面翻新，設有正宗芬蘭蒸氣桑拿浴室與持台灣生物特徵護照適用的自動化電子通關門（e-Gates）。",
+      "summary": "芬蘭航空（Finnair）走極北大圓航線，是東亞飛往北歐航程最短之樞紐。萬塔機場（HEL）全面翻新，設有正宗芬蘭蒸氣桑拿浴室與持台灣生物特徵護照適用的自動化電子通關門（e-Gates）。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "持台灣、日韓等晶片護照旅客在 HEL 可直接使用全自動電子通關閘門，30 秒內即可完成申根入境。",
+        "Finnair Lounge 附設正宗高溫芬蘭木質桑拿房，在轉機間隙體驗熱氣騰騰的北歐三溫暖醒腦舒壓。",
+        "HEL 機場所有登機門集中於同一單一屋頂建築內，轉機最短步行時間僅需 15 分鐘，極度省心。"
+      ],
+      "keyTakeawaysEn": [
+        "Biometric passport holders from Taiwan, Japan, and Korea can utilize automated e-Gates for 30-second entry.",
+        "The non-Schengen Finnair Platinum Lounge features a traditional Finnish dry sauna for travelers.",
+        "Compact single-terminal layout allows connections between international gates in under 15 minutes."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "HEL",
+        "keywordZh": "赫爾辛基",
+        "labelEn": "Helsinki Transit Flights",
+        "labelZh": "赫爾辛基轉機飛冰島"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "芬蘭航空（Finnair）走極北大圓航線，是東亞飛往北歐航程最短之樞紐。萬塔機場（HEL）全面翻新，設有正宗芬蘭蒸氣桑拿浴室與持台灣生物特徵護照適用的自動化電子通關門（e-Gates）。",
+          "bodyEn": "Helsinki Vantaa offers the fastest northern polar flight path from East Asia to the Arctic. Experience world-renowned Finnish saunas in airport lounges and lightning-fast biometric e-Gates."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 持台灣、日韓等晶片護照旅客在 HEL 可直接使用全自動電子通關閘門，30 秒內即可完成申根入境。\n • Finnair Lounge 附設正宗高溫芬蘭木質桑拿房，在轉機間隙體驗熱氣騰騰的北歐三溫暖醒腦舒壓。\n • HEL 機場所有登機門集中於同一單一屋頂建築內，轉機最短步行時間僅需 15 分鐘，極度省心。",
+          "bodyEn": " • Biometric passport holders from Taiwan, Japan, and Korea can utilize automated e-Gates for 30-second entry.\n • The non-Schengen Finnair Platinum Lounge features a traditional Finnish dry sauna for travelers.\n • Compact single-terminal layout allows connections between international gates in under 15 minutes."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：赫爾辛基轉機飛冰島，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Helsinki Transit Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-13-kef-airport-car-rental-pick-up",
+      "volNumber": "Vol. 13",
+      "volume": "VOL. 13",
+      "titleEn": "Vol. 13 | KEF Airport Car Rental Pick-Up & Inspection Checklist",
+      "titleZh": "凱夫拉維克機場取車檢驗全手冊：車漆刮痕錄影、底盤胎紋與合約陷阱",
+      "title": "凱夫拉維克機場取車檢驗全手冊：車漆刮痕錄影、底盤胎紋與合約陷阱",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1500000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Documenting every existing scratch, rim scuff, and micro windshield chip via continuous 4K video before leaving the KEF rental lot protects you from disputed damage claims.",
+      "summaryZh": "取車現場錄影繞車一圈，拍下前保險桿、輪圈刮痕與擋風玻璃微小石子撞擊點，是免除還車爭議的最佳護身符。",
+      "summary": "取車現場錄影繞車一圈，拍下前保險桿、輪圈刮痕與擋風玻璃微小石子撞擊點，是免除還車爭議的最佳護身符。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "拿取車鑰匙後，務必先以手機 4K 錄影將車身外觀、輪胎胎紋深度與四個車窗全部拍攝留證。",
+        "檢查備胎、千斤頂、警示三角架與高反光黃背心是否齊備，此四項在冰島法規中為強制車載裝備。",
+        "確認合約上的碎石險（GP）與防風沙險（SAAP）已正式載明免責自負額上限（建議為零自負額）。"
+      ],
+      "keyTakeawaysEn": [
+        "Shoot a continuous 4K video of all body panels, tire tread depth, and glass before ignition.",
+        "Check that spare tire, jack, warning triangle, and reflective vests are present in the trunk.",
+        "Ensure Gravel Protection (GP) and Sand/Ash Protection (SAAP) zero-excess riders are recorded on contract."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Car Rental KEF",
+        "keywordZh": "冰島 租車 機場",
+        "labelEn": "KEF 4x4 Rental",
+        "labelZh": "凱夫拉維克機場四驅租車"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "取車現場錄影繞車一圈，拍下前保險桿、輪圈刮痕與擋風玻璃微小石子撞擊點，是免除還車爭議的最佳護身符。",
+          "bodyEn": "Documenting every existing scratch, rim scuff, and micro windshield chip via continuous 4K video before leaving the KEF rental lot protects you from disputed damage claims."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 拿取車鑰匙後，務必先以手機 4K 錄影將車身外觀、輪胎胎紋深度與四個車窗全部拍攝留證。\n • 檢查備胎、千斤頂、警示三角架與高反光黃背心是否齊備，此四項在冰島法規中為強制車載裝備。\n • 確認合約上的碎石險（GP）與防風沙險（SAAP）已正式載明免責自負額上限（建議為零自負額）。",
+          "bodyEn": " • Shoot a continuous 4K video of all body panels, tire tread depth, and glass before ignition.\n • Check that spare tire, jack, warning triangle, and reflective vests are present in the trunk.\n • Ensure Gravel Protection (GP) and Sand/Ash Protection (SAAP) zero-excess riders are recorded on contract."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：凱夫拉維克機場四驅租車，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: KEF 4x4 Rental. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-14-2wd-vs-4wd:-seasonal-vehicle-s",
+      "volNumber": "Vol. 14",
+      "volume": "VOL. 14",
+      "titleEn": "Vol. 14 | 2WD vs 4WD: Seasonal Vehicle Selection Matrix",
+      "titleZh": "二驅轎車還是四驅越野？四季車型抉擇矩陣與 F-Road 法定准入標準",
+      "title": "二驅轎車還是四驅越野？四季車型抉擇矩陣與 F-Road 法定准入標準",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1500000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Outside of summer (Oct-May), Iceland's unpredictable weather dictates a strictly 4WD SUV choice for traction on snow and gravel, while high-clearance 4x4s are legally mandated for F-Roads.",
+      "summaryZh": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+      "summary": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。",
+        "內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。",
+        "冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。"
+      ],
+      "keyTakeawaysEn": [
+        "2WD hatchbacks are acceptable for paved Ring Road travel strictly during peak summer (Jun-Aug).",
+        "F-Roads strictly prohibit 2WD vehicles by law; violators face void insurance and heavy fines.",
+        "Winter driving requires high-clearance 4WD SUVs (e.g. RAV4 or Land Cruiser) across all sectors."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland 4WD Rental",
+        "keywordZh": "冰島 4WD 四驅租車",
+        "labelEn": "Iceland 4WD Rental",
+        "labelZh": "冰島 4x4 休旅車租賃"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+          "bodyEn": "Outside of summer (Oct-May), Iceland's unpredictable weather dictates a strictly 4WD SUV choice for traction on snow and gravel, while high-clearance 4x4s are legally mandated for F-Roads."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。\n • 內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。\n • 冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。",
+          "bodyEn": " • 2WD hatchbacks are acceptable for paved Ring Road travel strictly during peak summer (Jun-Aug).\n • F-Roads strictly prohibit 2WD vehicles by law; violators face void insurance and heavy fines.\n • Winter driving requires high-clearance 4WD SUVs (e.g. RAV4 or Land Cruiser) across all sectors."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島 4x4 休旅車租賃，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Iceland 4WD Rental. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-15-metal-studded-tires-vs-snow-ch",
+      "volNumber": "Vol. 15",
+      "volume": "VOL. 15",
+      "titleEn": "Vol. 15 | Metal Studded Tires vs Snow Chains Explained",
+      "titleZh": "冬季金屬鋼釘雪胎與雪鏈解析：冰島法規強制期與黑冰咬地力極限",
+      "title": "冬季金屬鋼釘雪胎與雪鏈解析：冰島法規強制期與黑冰咬地力極限",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1500000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Tungsten carbide studded tires give vehicles critical grip over black ice. Learn Iceland's legal winter tire mandates (Nov-Apr) and realistic speed safety limits on icy tarmac.",
+      "summaryZh": "冰島冬季自駕之所以能在薄冰上穩定行駛，全靠輪胎表面數百顆鎢合金鋼釘。認識每年 11 月至 4 月的鋼釘胎法定配備標準與限速守則。",
+      "summary": "冰島冬季自駕之所以能在薄冰上穩定行駛，全靠輪胎表面數百顆鎢合金鋼釘。認識每年 11 月至 4 月的鋼釘胎法定配備標準與限速守則。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。",
+        "鋼釘胎並非無敵！在遭遇鏡面黑冰（Black Ice）時，行車時速應主動降至 50-60km/h，並拉開 3 倍跟車距離。",
+        "冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。"
+      ],
+      "keyTakeawaysEn": [
+        "Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.",
+        "Studded tires cannot defy physics on black ice; reduce cruising speed to 50-60 km/h and triple following distance.",
+        "Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Winter Driving Tour",
+        "keywordZh": "冰島冬季自駕",
+        "labelEn": "Winter Driving Package",
+        "labelZh": "冰島冬季自駕指南"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島冬季自駕之所以能在薄冰上穩定行駛，全靠輪胎表面數百顆鎢合金鋼釘。認識每年 11 月至 4 月的鋼釘胎法定配備標準與限速守則。",
+          "bodyEn": "Tungsten carbide studded tires give vehicles critical grip over black ice. Learn Iceland's legal winter tire mandates (Nov-Apr) and realistic speed safety limits on icy tarmac."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。\n • 鋼釘胎並非無敵！在遭遇鏡面黑冰（Black Ice）時，行車時速應主動降至 50-60km/h，並拉開 3 倍跟車距離。\n • 冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。",
+          "bodyEn": " • Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.\n • Studded tires cannot defy physics on black ice; reduce cruising speed to 50-60 km/h and triple following distance.\n • Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島冬季自駕指南，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Winter Driving Package. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-16-novice-test-drive-circuit-arou",
+      "volNumber": "Vol. 16",
+      "volume": "VOL. 16",
+      "titleEn": "Crossing the Highlands: F-Road & River Fording",
+      "titleZh": "內陸高地與涉水駕駛法則：四驅車底盤與水流判讀",
+      "title": "內陸高地與涉水駕駛法則：四驅車底盤與水流判讀",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "8 MIN READ",
+      "readTimeZh": "8 分鐘閱讀",
+      "readTimeEn": "8 MIN READ",
+      "accentColor": "emerald",
+      "coverImage": "https://images.unsplash.com/photo-1500000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Essential guidance for summer F-Roads and river crossings: vehicle ground clearance, reading water currents, and insurance exclusions on chassis flooding.",
+      "summaryZh": "解析夏季 F-Road 高地山路通行法規、V 字型水流深淺觀察法，以及全島車險不涵蓋底盤進水的關鍵界線。",
+      "summary": "解析夏季 F-Road 高地山路通行法規、V 字型水流深淺觀察法，以及全島車險不涵蓋底盤進水的關鍵界線。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島所有以『F』開頭的高地山路（F-Roads）法律嚴格規定僅限四輪驅動（4x4）車輛通行，普通二驅車進入屬違法行為並面臨高額罰款。",
+        "所有租車公司與保險合約（包含最高級別的零自負全險）一律將『涉水進水、底盤損壞與引擎吸水』列為絕對免責條款，修復費用動輒數萬歐元。",
+        "涉水過河切勿直衝中央，應先下車觀察水波紋，選擇水流平緩且有前車輪胎痕跡的淺灘，沿水流斜向（下游方向）等速緩慢推進。"
+      ],
+      "keyTakeawaysEn": [
+        "All F-Roads strictly mandate 4x4 vehicles by Icelandic law; attempting F-roads in a 2WD vehicle incurs severe legal penalties and voided rental contracts.",
+        "Water submersion, flooded chassis, and engine hydralock are universal exclusions across all Icelandic rental insurance tiers, requiring full out-of-pocket payment.",
+        "Never cross rivers blindly: inspect water velocity and depth on foot, follow existing tire trajectories, and ford smoothly angling slightly downstream."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "en": "Landmannalaugar 4x4 Tour",
+        "zh": "蘭曼納勞卡 高地越野",
+        "keywordEn": "Landmannalaugar 4x4 Tour",
+        "keywordZh": "蘭曼納勞卡 高地越野",
+        "labelEn": "Join a Highland 4x4 Expedition",
+        "labelZh": "預約高地超級吉普專車"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "高地 F-Road 的法規要求與開放季節",
+          "headingEn": "F-Road Legal Mandates & Seasonal Openings",
+          "bodyZh": "冰島中央高地（Highlands）包含蘭曼納勞卡（Landmannalaugar）、索斯莫克（Þórsmörk）等極地奇景，其聯外道路皆為未鋪設鋪裝的 F 級山路。高地道路每年僅在夏季（通常為 6 月下旬至 9 月初）視雪融狀況開放。冰島法律規定非四驅車嚴禁進入，否則不但合約失效，且將面臨數十萬冰島克朗的高額罰金。",
+          "bodyEn": "The Icelandic Highlands are accessible via unpaved F-roads typically open only from late June to early September. Driving any 2WD vehicle onto F-roads is illegal under Icelandic traffic law and results in hefty fines and total forfeiture of insurance coverage."
+        },
+        {
+          "headingZh": "涉水過河核心觀察法與水流判讀",
+          "headingEn": "River Fording Dynamics & Water Current Analysis",
+          "bodyZh": "高地河流沒有橋樑，涉水時切勿盲目加速衝入。深色平靜的水面往往最深，而泛起白色水花的水面通常較淺但暗藏大石。涉水前應先停在河岸觀察其他改裝車的行進軌跡，以低速檔（Low Gear）緩推形成車頭前方『推波』，順著水流斜向前進，切忌在水中央換檔或停車。",
+          "bodyEn": "Glacial rivers shift daily. Calm water often indicates greater depth, while rippling water reveals shallower gravel bars. Engage low gear, follow the bow wave smoothly without stopping or shifting gears in mid-stream, and avoid rushing into swollen afternoon glacial melt."
+        },
+        {
+          "headingZh": "保險底線界限與超級吉普替代方案",
+          "headingEn": "Insurance Boundaries & Super Jeep Alternatives",
+          "bodyZh": "必須明確認知：冰島任何車險皆不理賠涉水進水引起的引擎與傳動軸損壞。如果缺乏高地涉水經驗，最明智且無風險的方式是將租車停在外部接駁點，改搭高地專業巡邏車或預約高地超級吉普專車，由持證專業嚮導代勞越野航段。",
+          "bodyEn": "Because vehicle chassis flooding is an absolute exclusion in all rental insurance, travelers without river-crossing expertise should consider guided transit: Join a Highland 4x4 Expedition with certified arctic drivers."
+        }
+      ]
+    },
+    {
+      "id": "vol-17-self-service-gas-stations,-n1-",
+      "volNumber": "Vol. 17",
+      "volume": "VOL. 17",
+      "titleEn": "Vol. 17 | Self-Service Gas Stations, N1 Fuel Cards & Pre-Auth Traps",
+      "titleZh": "無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法",
+      "title": "無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1500000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Decoding Iceland's unattended gas pumps: numeric keypad sequence, preventing catastrophic diesel vs 95 petrol misfueling, and purchasing pre-paid N1 gas cards.",
+      "summaryZh": "冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。",
+      "summary": "冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "綠色油槍為 95 汽油（Bensín），黑色油槍為柴油（Dísil），加錯油將導致引擎報廢且保險完全不賠。",
+        "若手頭信用卡無法通過 4 位數 PIN 碼驗證，可在白天有人值守之 N1 超市購買 10,000 ISK 實體加油儲值卡。",
+        "螢幕顯示金額選項時，請務必選擇如 5,000 或 10,000 ISK，若選『Full / Fill-Up』系統將先凍結 25,000 ISK 額度。"
+      ],
+      "keyTakeawaysEn": [
+        "Green nozzle = 95 Petrol (Bensin); Black nozzle = Diesel (Disil). Misfueling destroys engines with zero insurance coverage.",
+        "If your credit card lacks a working 4-digit chip PIN, purchase pre-paid physical N1 fuel cards at staffed stations.",
+        "Always select fixed fuel values (5,000 or 10,000 ISK) to avoid 25,000 ISK temporary pending bank pre-authorizations."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Golden Circle Tour",
+        "keywordZh": "冰島 黃金圈",
+        "labelEn": "Golden Circle Self-Drive",
+        "labelZh": "黃金圈自駕行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。",
+          "bodyEn": "Decoding Iceland's unattended gas pumps: numeric keypad sequence, preventing catastrophic diesel vs 95 petrol misfueling, and purchasing pre-paid N1 gas cards."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 綠色油槍為 95 汽油（Bensín），黑色油槍為柴油（Dísil），加錯油將導致引擎報廢且保險完全不賠。\n • 若手頭信用卡無法通過 4 位數 PIN 碼驗證，可在白天有人值守之 N1 超市購買 10,000 ISK 實體加油儲值卡。\n • 螢幕顯示金額選項時，請務必選擇如 5,000 或 10,000 ISK，若選『Full / Fill-Up』系統將先凍結 25,000 ISK 額度。",
+          "bodyEn": " • Green nozzle = 95 Petrol (Bensin); Black nozzle = Diesel (Disil). Misfueling destroys engines with zero insurance coverage.\n • If your credit card lacks a working 4-digit chip PIN, purchase pre-paid physical N1 fuel cards at staffed stations.\n • Always select fixed fuel values (5,000 or 10,000 ISK) to avoid 25,000 ISK temporary pending bank pre-authorizations."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：黃金圈自駕行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Golden Circle Self-Drive. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-18-drop-off-car-return-and-fuel-c",
+      "volNumber": "Vol. 18",
+      "volume": "VOL. 18",
+      "titleEn": "Vol. 18 | Drop-Off Car Return & Fuel Cleanliness Standards",
+      "titleZh": "還車驗車驗收免扣款秘技：洗車場自助高壓水槍免費沖洗與油錶拍照存證",
+      "title": "還車驗車驗收免扣款秘技：洗車場自助高壓水槍免費沖洗與油錶拍照存證",
+      "seriesId": "series-3",
+      "seriesNameEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "seriesNameZh": "冰島租車、取還車與新手練車指南",
+      "categoryZh": "冰島租車、取還車與新手練車指南",
+      "categoryEn": "Rental Cars, Pick-up Protocol & Novice Driving",
+      "category": "冰島租車、取還車與新手練車指南",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1500000555555?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Prevent exorbitant post-rental cleaning surcharges by using Iceland's ubiquitous free gas station wash bays and high-pressure spray lances to blast off volcanic grime before return.",
+      "summaryZh": "還車前若車身全被火山灰泥覆蓋，車行可能額外加收數百歐元清潔費。善用冰島加油站隨附的免費高壓水槍與長柄刷，10 分鐘完成車體清潔。",
+      "summary": "還車前若車身全被火山灰泥覆蓋，車行可能額外加收數百歐元清潔費。善用冰島加油站隨附的免費高壓水槍與長柄刷，10 分鐘完成車體清潔。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島絕大多數大型加油站（如 N1、Olís、Orkan）皆設有免費的戶外自助洗車水槍與長柄刷槽。",
+        "還車前將整車外觀火山黑泥與底盤積雪沖洗乾淨，並在最後一次加油完畢時拍下儀表板滿油指針與總里程數。",
+        "還車點交時要求工作人員現場簽署『零車損確認單（Check-in Sheet）』，並拍照保存紙本以防後續信用卡爭議。"
+      ],
+      "keyTakeawaysEn": [
+        "Most major gas stations (N1, Olis, Orkan) provide free outdoor self-wash water hoses and foam brushes.",
+        "Wash off crusted volcanic mud and photograph the full fuel gauge and odometer at the final airport pump.",
+        "Request a signed, zero-damage return receipt from the agent on-site and retain the photo copy."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Keflavik Airport Hotel",
+        "keywordZh": "凱夫拉維克機場飯店",
+        "labelEn": "KEF Airport Stays",
+        "labelZh": "凱夫拉維克機場住宿"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "還車前若車身全被火山灰泥覆蓋，車行可能額外加收數百歐元清潔費。善用冰島加油站隨附的免費高壓水槍與長柄刷，10 分鐘完成車體清潔。",
+          "bodyEn": "Prevent exorbitant post-rental cleaning surcharges by using Iceland's ubiquitous free gas station wash bays and high-pressure spray lances to blast off volcanic grime before return."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島絕大多數大型加油站（如 N1、Olís、Orkan）皆設有免費的戶外自助洗車水槍與長柄刷槽。\n • 還車前將整車外觀火山黑泥與底盤積雪沖洗乾淨，並在最後一次加油完畢時拍下儀表板滿油指針與總里程數。\n • 還車點交時要求工作人員現場簽署『零車損確認單（Check-in Sheet）』，並拍照保存紙本以防後續信用卡爭議。",
+          "bodyEn": " • Most major gas stations (N1, Olis, Orkan) provide free outdoor self-wash water hoses and foam brushes.\n • Wash off crusted volcanic mud and photograph the full fuel gauge and odometer at the final airport pump.\n • Request a signed, zero-damage return receipt from the agent on-site and retain the photo copy."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：凱夫拉維克機場住宿，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: KEF Airport Stays. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-19-holding-vehicle-doors-with-bot",
+      "volNumber": "Vol. 19",
+      "volume": "VOL. 19",
+      "titleEn": "Vol. 19 | Holding Vehicle Doors with Both Hands in Extreme Wind",
+      "titleZh": "下車雙手握門黃金鐵則：冰島風門險（Car Door Wind Damage）保險不理賠真相",
+      "title": "下車雙手握門黃金鐵則：冰島風門險（Car Door Wind Damage）保險不理賠真相",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1501000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Icelandic gales frequently exceed 40m/s. Pushing a car door open without gripping it with both hands allows headwinds to bend door hinges backward, causing catastrophic uninsurable damage.",
+      "summaryZh": "冰島陣風風速可瞬間飆破 40m/s。開車門時若未雙手握緊門把，強風會像巨大槓桿般將車門絞頁直接折斷，造成高達數千歐元的車損，且一般租車保險幾乎全列為除外條款！",
+      "summary": "冰島陣風風速可瞬間飆破 40m/s。開車門時若未雙手握緊門把，強風會像巨大槓桿般將車門絞頁直接折斷，造成高達數千歐元的車損，且一般租車保險幾乎全列為除外條款！",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "停車時盡量將車頭朝向逆風處，開門時逆著風向不易被瞬間狂風猛扯推開。",
+        "推開門縫前，一手握住內側把手、另一手緊扣外門緣，雙手同時施力，緩慢開出容納身體側身出去的窄縫。",
+        "車內副駕駛與後座乘客下車前，駕駛人應主動以口頭提醒：『兩手抓緊車門！』以防同伴失手。"
+      ],
+      "keyTakeawaysEn": [
+        "Always park facing into the wind whenever possible so airflow presses doors shut rather than yanking them open.",
+        "Hold the interior door pull with one hand while gripping the outer door frame with the other before cracking the door.",
+        "Drivers should verbally remind all passengers to grip doors with two hands prior to unlocking."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland South Coast Tour",
+        "keywordZh": "冰島 南岸",
+        "labelEn": "South Coast Tour",
+        "labelZh": "冰島南岸一日遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島陣風風速可瞬間飆破 40m/s。開車門時若未雙手握緊門把，強風會像巨大槓桿般將車門絞頁直接折斷，造成高達數千歐元的車損，且一般租車保險幾乎全列為除外條款！",
+          "bodyEn": "Icelandic gales frequently exceed 40m/s. Pushing a car door open without gripping it with both hands allows headwinds to bend door hinges backward, causing catastrophic uninsurable damage."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 停車時盡量將車頭朝向逆風處，開門時逆著風向不易被瞬間狂風猛扯推開。\n • 推開門縫前，一手握住內側把手、另一手緊扣外門緣，雙手同時施力，緩慢開出容納身體側身出去的窄縫。\n • 車內副駕駛與後座乘客下車前，駕駛人應主動以口頭提醒：『兩手抓緊車門！』以防同伴失手。",
+          "bodyEn": " • Always park facing into the wind whenever possible so airflow presses doors shut rather than yanking them open.\n • Hold the interior door pull with one hand while gripping the outer door frame with the other before cracking the door.\n • Drivers should verbally remind all passengers to grip doors with two hands prior to unlocking."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島南岸一日遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: South Coast Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-20-black-ice-and-slush:-defensive",
+      "volNumber": "Vol. 20",
+      "volume": "VOL. 20",
+      "titleEn": "Vol. 20 | Black Ice & Slush: Defensive Braking & Steering Tactics",
+      "titleZh": "暗冰與泥雪混合路面防滑心法：ABS 作動腳感、點煞與方向盤順修技巧",
+      "title": "暗冰與泥雪混合路面防滑心法：ABS 作動腳感、點煞與方向盤順修技巧",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1501000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Transparent black ice on asphalt is Iceland's deadliest road threat. Learn how to recognize micro surface sheen, feather throttle control, and steer into skids smoothly.",
+      "summaryZh": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
+      "summary": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "氣溫在 -2°C 至 +2°C 之間且路面呈水潤光澤時，九成以上為黑冰，此時絕不可猛打方向盤或深踩煞車。",
+        "若感覺車尾向右側滑出，方向盤應柔和順著向右順修，切忌驚慌向左反打導致車輛重心失控劇烈擺盪。",
+        "行經橋面、背陰處與臨海路段時黑冰最易形成，提前於直線乾燥處收油減速，切勿在彎道中急煞。"
+      ],
+      "keyTakeawaysEn": [
+        "Temperatures between -2C and +2C with glossy pavement signify black ice; never make abrupt steering or braking inputs.",
+        "If the rear slides right, gently steer into the skid (turn right); avoid overcorrecting violently.",
+        "Bridge surfaces, shaded mountain cuts, and coastal causeways freeze first; bleed off speed well ahead of turns."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Solheimajokull Glacier Hike",
+        "keywordZh": "索爾黑馬冰川健行",
+        "labelEn": "Solheimajokull Hike",
+        "labelZh": "索爾黑馬健行行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
+          "bodyEn": "Transparent black ice on asphalt is Iceland's deadliest road threat. Learn how to recognize micro surface sheen, feather throttle control, and steer into skids smoothly."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 氣溫在 -2°C 至 +2°C 之間且路面呈水潤光澤時，九成以上為黑冰，此時絕不可猛打方向盤或深踩煞車。\n • 若感覺車尾向右側滑出，方向盤應柔和順著向右順修，切忌驚慌向左反打導致車輛重心失控劇烈擺盪。\n • 行經橋面、背陰處與臨海路段時黑冰最易形成，提前於直線乾燥處收油減速，切勿在彎道中急煞。",
+          "bodyEn": " • Temperatures between -2C and +2C with glossy pavement signify black ice; never make abrupt steering or braking inputs.\n • If the rear slides right, gently steer into the skid (turn right); avoid overcorrecting violently.\n • Bridge surfaces, shaded mountain cuts, and coastal causeways freeze first; bleed off speed well ahead of turns."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：索爾黑馬健行行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Solheimajokull Hike. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-21-parking-on-ice:-downwind-headi",
+      "volNumber": "Vol. 21",
+      "volume": "VOL. 21",
+      "titleEn": "Vol. 21 | Parking on Ice: Downwind Heading & Handbrake Defense",
+      "titleZh": "暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起",
+      "title": "暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1501000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Sub-zero blizzard nights can seize emergency brake cables and weld rubber wiper blades to glass. Master arctic overnight parking protocols including gear engagement and wiper lifts.",
+      "summaryZh": "在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。",
+      "summary": "在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "嚴寒暴雪之夜停車時，自排車排入 P 檔（手排車排入 1 檔或倒車檔），盡量避免拉滿傳統機械手煞車防纜線凍死。",
+        "下車時務必將前擋與後擋雨刷手動立起，避免橡膠刮水條與融冰凍結黏死在玻璃表面導致馬達燒毀。",
+        "車身切勿緊貼建築物屋簷停放，防止日間屋頂積雪融化形成巨大冰錐或雪崩砸毀車頂玻璃。"
+      ],
+      "keyTakeawaysEn": [
+        "In deep winter, leave automatics in Park (manuals in 1st/Reverse) and avoid setting mechanical parking brakes if frozen cables are a risk.",
+        "Lift wiper arms away from glass to stop rubber blades freezing directly onto the windshield.",
+        "Never park directly below roof overhangs where massive falling icicles or snow slides can crush vehicle roofs."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Vik",
+        "keywordZh": "維克",
+        "labelEn": "Vik Accommodations",
+        "labelZh": "維克小鎮住宿"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。",
+          "bodyEn": "Sub-zero blizzard nights can seize emergency brake cables and weld rubber wiper blades to glass. Master arctic overnight parking protocols including gear engagement and wiper lifts."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 嚴寒暴雪之夜停車時，自排車排入 P 檔（手排車排入 1 檔或倒車檔），盡量避免拉滿傳統機械手煞車防纜線凍死。\n • 下車時務必將前擋與後擋雨刷手動立起，避免橡膠刮水條與融冰凍結黏死在玻璃表面導致馬達燒毀。\n • 車身切勿緊貼建築物屋簷停放，防止日間屋頂積雪融化形成巨大冰錐或雪崩砸毀車頂玻璃。",
+          "bodyEn": " • In deep winter, leave automatics in Park (manuals in 1st/Reverse) and avoid setting mechanical parking brakes if frozen cables are a risk.\n • Lift wiper arms away from glass to stop rubber blades freezing directly onto the windshield.\n • Never park directly below roof overhangs where massive falling icicles or snow slides can crush vehicle roofs."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：維克小鎮住宿，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Vik Accommodations. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-22-whiteout-lockdown:-surviving-z",
+      "volNumber": "Vol. 22",
+      "volume": "VOL. 22",
+      "titleEn": "Vol. 22 | Whiteout Lockdown: Surviving Zero-Visibility Blizzards",
+      "titleZh": "白矇天（Whiteout）能見度歸零：路旁黃色標桿引導與安全避難臨停",
+      "title": "白矇天（Whiteout）能見度歸零：路旁黃色標桿引導與安全避難臨停",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1501000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When ground blizzards obliterate horizons into total whiteout, vision drops to zero. Navigate by roadside yellow reflector marker poles (stikur) and locate emergency pullouts safely.",
+      "summaryZh": "當強風將地面積雪吹起形成地吹雪（Ground Blizzard），天地將瞬間化為無邊白茫，能見度降至 2 公尺。利用冰島公路兩側的黃色反光柱（Stikan）自我定位與避難判斷。",
+      "summary": "當強風將地面積雪吹起形成地吹雪（Ground Blizzard），天地將瞬間化為無邊白茫，能見度降至 2 公尺。利用冰島公路兩側的黃色反光柱（Stikan）自我定位與避難判斷。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島公路兩側每隔 50 公尺豎立黃色反光標桿（Stika），白矇天時減速至 20km/h，緊盯右側黃桿邊界前行。",
+        "若能見度完全歸零無法看清下一根黃桿，切勿在車道中央停下，應以超低速將車輛開向順風側路肩外緣。",
+        "開啟雙黃危險警告燈，留在車內，並隨時透過 SafeTravel.is 或手機撥打 112 回報目前公里數標記。"
+      ],
+      "keyTakeawaysEn": [
+        "Yellow roadside reflector posts (stikur) every 50m delineate road edges; in whiteouts, slow to 20 km/h and track right-side posts.",
+        "If visibility drops below 2 meters, never halt in travel lanes; crawl gently onto the downwind shoulder edge.",
+        "Activate emergency hazard flashers, remain in the cabin, and report your kilometer marker position to 112."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Hofn",
+        "keywordZh": "赫本",
+        "labelEn": "Hofn Stays",
+        "labelZh": "赫本景觀飯店"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "當強風將地面積雪吹起形成地吹雪（Ground Blizzard），天地將瞬間化為無邊白茫，能見度降至 2 公尺。利用冰島公路兩側的黃色反光柱（Stikan）自我定位與避難判斷。",
+          "bodyEn": "When ground blizzards obliterate horizons into total whiteout, vision drops to zero. Navigate by roadside yellow reflector marker poles (stikur) and locate emergency pullouts safely."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島公路兩側每隔 50 公尺豎立黃色反光標桿（Stika），白矇天時減速至 20km/h，緊盯右側黃桿邊界前行。\n • 若能見度完全歸零無法看清下一根黃桿，切勿在車道中央停下，應以超低速將車輛開向順風側路肩外緣。\n • 開啟雙黃危險警告燈，留在車內，並隨時透過 SafeTravel.is 或手機撥打 112 回報目前公里數標記。",
+          "bodyEn": " • Yellow roadside reflector posts (stikur) every 50m delineate road edges; in whiteouts, slow to 20 km/h and track right-side posts.\n • If visibility drops below 2 meters, never halt in travel lanes; crawl gently onto the downwind shoulder edge.\n • Activate emergency hazard flashers, remain in the cabin, and report your kilometer marker position to 112."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：赫本景觀飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Hofn Stays. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-23-stuck-in-deep-powder:-esp-deac",
+      "volNumber": "Vol. 23",
+      "volume": "VOL. 23",
+      "titleEn": "Vol. 23 | Stuck in Deep Powder: ESP Deactivation & Floor Mat Traction",
+      "titleZh": "積雪陷車脫困三部曲：關閉 ESP、前後微動擺盪與橡膠腳踏墊鋪墊法",
+      "title": "積雪陷車脫困三部曲：關閉 ESP、前後微動擺盪與橡膠腳踏墊鋪墊法",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1501000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Spinning tires in deep powder digs the chassis deeper into ice. Master turning off ESP/TCS traction control, vehicle rocking momentum, and improvised tire friction aids.",
+      "summaryZh": "車輪陷入厚雪空轉時，越用力踩油門只會將輪胎越陷越深。詳解關閉 ESP 防滑循跡控制、利用車輛慣性前後搖擺（Rocking），以及取材車內物品自救法。",
+      "summary": "車輪陷入厚雪空轉時，越用力踩油門只會將輪胎越陷越深。詳解關閉 ESP 防滑循跡控制、利用車輛慣性前後搖擺（Rocking），以及取材車內物品自救法。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "陷雪第一步：按下中控台按鈕關閉 ESP / Traction Control，解除系統因打滑而強制截斷引擎馬力的保護機制。",
+        "排入 D 檔輕踩油門前進 30 公分，鬆油門趁車輛回彈時立刻排入 R 檔後退 30 公分，利用擺盪動能壓平雪道。",
+        "若仍無法脫困，將車內厚橡膠腳踏墊（All-Weather Mats）或後車廂毛毯塞在驅動輪的正下方提供初始抓地摩擦力。"
+      ],
+      "keyTakeawaysEn": [
+        "Step 1: Press the console button to deactivate ESP/TCS, preventing the ECU from cutting engine power during wheel slippage.",
+        "Shift between D and R with light rhythmic throttle, using vehicle rocking momentum to pack down a small ramp.",
+        "Shove rubber floor mats or luggage blankets directly beneath the drive wheels to gain traction."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Vatnajokull Glacier Ice Cave",
+        "keywordZh": "瓦特納藍冰洞",
+        "labelEn": "Vatnajokull Ice Cave",
+        "labelZh": "瓦特納水晶藍冰洞"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "車輪陷入厚雪空轉時，越用力踩油門只會將輪胎越陷越深。詳解關閉 ESP 防滑循跡控制、利用車輛慣性前後搖擺（Rocking），以及取材車內物品自救法。",
+          "bodyEn": "Spinning tires in deep powder digs the chassis deeper into ice. Master turning off ESP/TCS traction control, vehicle rocking momentum, and improvised tire friction aids."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 陷雪第一步：按下中控台按鈕關閉 ESP / Traction Control，解除系統因打滑而強制截斷引擎馬力的保護機制。\n • 排入 D 檔輕踩油門前進 30 公分，鬆油門趁車輛回彈時立刻排入 R 檔後退 30 公分，利用擺盪動能壓平雪道。\n • 若仍無法脫困，將車內厚橡膠腳踏墊（All-Weather Mats）或後車廂毛毯塞在驅動輪的正下方提供初始抓地摩擦力。",
+          "bodyEn": " • Step 1: Press the console button to deactivate ESP/TCS, preventing the ECU from cutting engine power during wheel slippage.\n • Shift between D and R with light rhythmic throttle, using vehicle rocking momentum to pack down a small ramp.\n • Shove rubber floor mats or luggage blankets directly beneath the drive wheels to gain traction."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：瓦特納水晶藍冰洞，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Vatnajokull Ice Cave. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-24-carbon-monoxide-defense:-tailp",
+      "volNumber": "Vol. 24",
+      "volume": "VOL. 24",
+      "titleEn": "Vol. 24 | Carbon Monoxide Defense: Tailpipe Snow Clearing SOP",
+      "titleZh": "受困車內防一氧化碳中毒：每 20 分鐘排氣管清雪與車窗通風縫隙安全守則",
+      "title": "受困車內防一氧化碳中毒：每 20 分鐘排氣管清雪與車窗通風縫隙安全守則",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1501000555555?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When stranded in a running vehicle during a blizzard, the silent killer is carbon monoxide poisoning from a snow-choked exhaust. Strict tailpipe clearance and ventilation protocols.",
+      "summaryZh": "暴風雪夜間困在車內發動暖氣取暖，致命危險不是凍死，而是被自己車輛排氣管回堵的一氧化碳窒息！守護生命的清雪與通風時間表。",
+      "summary": "暴風雪夜間困在車內發動暖氣取暖，致命危險不是凍死，而是被自己車輛排氣管回堵的一氧化碳窒息！守護生命的清雪與通風時間表。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "車尾若被暴風雪積雪堆積覆蓋，廢氣將沿底盤孔隙回灌車廂，一氧化碳無色無味，可在數分鐘內致人昏迷。",
+        "若必須發動引擎吹暖氣，每隔 20-30 分鐘必須穿妥防風外衣下車，以雪鏟或鞋子挖空排氣管周圍至少 1 公尺積雪。",
+        "座艙背風側的車窗上方務必留出約 0.5 公分的縫隙，確保車內空氣隨時與外界進行對流換氣。"
+      ],
+      "keyTakeawaysEn": [
+        "Snow drifts blocking the exhaust tailpipe force lethal odorless carbon monoxide into the passenger cabin.",
+        "If running the engine for heat, step outside every 20-30 minutes to clear a 1-meter radius around the exhaust pipe.",
+        "Crack open a downwind window by roughly 0.5 cm to ensure continuous fresh air circulation."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Kirkjubaejarklaustur",
+        "keywordZh": "教堂鎮",
+        "labelEn": "Kirkjubaejarklaustur Hotels",
+        "labelZh": "教堂鎮小木屋住宿"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "暴風雪夜間困在車內發動暖氣取暖，致命危險不是凍死，而是被自己車輛排氣管回堵的一氧化碳窒息！守護生命的清雪與通風時間表。",
+          "bodyEn": "When stranded in a running vehicle during a blizzard, the silent killer is carbon monoxide poisoning from a snow-choked exhaust. Strict tailpipe clearance and ventilation protocols."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 車尾若被暴風雪積雪堆積覆蓋，廢氣將沿底盤孔隙回灌車廂，一氧化碳無色無味，可在數分鐘內致人昏迷。\n • 若必須發動引擎吹暖氣，每隔 20-30 分鐘必須穿妥防風外衣下車，以雪鏟或鞋子挖空排氣管周圍至少 1 公尺積雪。\n • 座艙背風側的車窗上方務必留出約 0.5 公分的縫隙，確保車內空氣隨時與外界進行對流換氣。",
+          "bodyEn": " • Snow drifts blocking the exhaust tailpipe force lethal odorless carbon monoxide into the passenger cabin.\n • If running the engine for heat, step outside every 20-30 minutes to clear a 1-meter radius around the exhaust pipe.\n • Crack open a downwind window by roughly 0.5 cm to ensure continuous fresh air circulation."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：教堂鎮小木屋住宿，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Kirkjubaejarklaustur Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-25-emergency-112-sos-and-exact-gp",
+      "volNumber": "Vol. 25",
+      "volume": "VOL. 25",
+      "titleEn": "Vol. 25 | Emergency 112 SOS & Exact GPS Coordinates Broadcast",
+      "titleZh": "直撥 112 求救與 SMS 報案：離線獲取經緯度通報冰島救難隊（ICE-SAR）",
+      "title": "直撥 112 求救與 SMS 報案：離線獲取經緯度通報冰島救難隊（ICE-SAR）",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1501000666666?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately.",
+      "summaryZh": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
+      "summary": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。",
+        "向接線員通報資訊優先順序：1. 人員受傷狀況與人數 ➔ 2. 當前精確經緯度（如 64.0163° N, 16.9667° W）➔ 3. 車型車號與外觀顏色。",
+        "打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。"
+      ],
+      "keyTakeawaysEn": [
+        "Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.",
+        "Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.",
+        "Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Katla Ice Cave Super Jeep",
+        "keywordZh": "卡特拉黑冰洞",
+        "labelEn": "Katla Super Jeep Tour",
+        "labelZh": "卡特拉吉普車行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
+          "bodyEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。\n • 向接線員通報資訊優先順序：1. 人員受傷狀況與人數 ➔ 2. 當前精確經緯度（如 64.0163° N, 16.9667° W）➔ 3. 車型車號與外觀顏色。\n • 打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。",
+          "bodyEn": " • Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.\n • Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.\n • Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：卡特拉吉普車行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Katla Super Jeep Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-26-f-road-river-crossings:-wading",
+      "volNumber": "Vol. 26",
+      "volume": "VOL. 26",
+      "titleEn": "Vol. 26 | F-Road River Crossings: Wading Depth & Current Evaluation",
+      "titleZh": "夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法",
+      "title": "夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法",
+      "seriesId": "series-4",
+      "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "categoryEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
+      "category": "雪地停車、暴風雪駕駛與荒野救援 SOP",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1501000777777?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Summer river fording in the Southern Highlands: measuring water depth, locating riverbed gravel bars, and angling with current to prevent hydraulic engine destruction.",
+      "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "涉水前務必下車觀察：若河水漫過膝蓋或水流湍急產生白色浪花，一般四驅休旅車絕對嚴禁渡河。",
+        "渡河路線應順著水流方向微斜向下游切入，切忌垂直硬衝水流，並維持低速檔均速前行，在車頭前推起平穩波浪弓。",
+        "租車保險條款明文規定『渡河致引擎進水（Water Ingestion）或底盤被激流沖毀』百分之百由租客全額自費賠償。"
+      ],
+      "keyTakeawaysEn": [
+        "Always inspect on foot first; if current produces white foam or reaches above knees, do not attempt to ford in standard SUVs.",
+        "Angle slightly downstream with the current rather than fighting straight across; maintain steady low-gear throttle to create a bow wave.",
+        "All car rental insurance policies explicitly exclude engine water ingestion and submerged chassis recovery costs."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Landmannalaugar Super Jeep",
+        "keywordZh": "彩虹火山高地吉普",
+        "labelEn": "Highland Super Jeep",
+        "labelZh": "蘭曼納勞卡高地行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+          "bodyEn": "Summer river fording in the Southern Highlands: measuring water depth, locating riverbed gravel bars, and angling with current to prevent hydraulic engine destruction."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 涉水前務必下車觀察：若河水漫過膝蓋或水流湍急產生白色浪花，一般四驅休旅車絕對嚴禁渡河。\n • 渡河路線應順著水流方向微斜向下游切入，切忌垂直硬衝水流，並維持低速檔均速前行，在車頭前推起平穩波浪弓。\n • 租車保險條款明文規定『渡河致引擎進水（Water Ingestion）或底盤被激流沖毀』百分之百由租客全額自費賠償。",
+          "bodyEn": " • Always inspect on foot first; if current produces white foam or reaches above knees, do not attempt to ford in standard SUVs.\n • Angle slightly downstream with the current rather than fighting straight across; maintain steady low-gear throttle to create a bow wave.\n • All car rental insurance policies explicitly exclude engine water ingestion and submerged chassis recovery costs."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：蘭曼納勞卡高地行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Highland Super Jeep. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-27-the-ultimate-arctic-toilet-sur",
+      "volNumber": "Vol. 27",
+      "volume": "VOL. 27",
+      "titleEn": "Vol. 27 | The Ultimate Arctic Toilet Survival Guide",
+      "titleZh": "冰島荒野沒廁所怎麼辦？全島公廁地圖、加油站洗手間與暴風雪成人紙尿褲實測",
+      "title": "冰島荒野沒廁所怎麼辦？全島公廁地圖、加油站洗手間與暴風雪成人紙尿褲實測",
+      "seriesId": "series-5",
+      "seriesNameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "seriesNameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "category": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1502000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When stranded on 300km remote highway stretches with sub-zero blizzards, public restrooms are nonexistent. Restroom mapping apps, gas station facilities, and the surprising practicality of adult thermal diapers.",
+      "summaryZh": "在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。",
+      "summary": "在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島景點公廁多需刷信用卡感應付費（約 200-500 ISK），偏遠地區加油站是主要的免費洗手間據點。",
+        "冬季追極光時動輒在荒野車內蹲守 5 小時以上，穿戴成人吸水紙尿褲能徹底消除在 -10°C 暴風雪中脫褲受凍的折磨。",
+        "下載『Flush』或『Toilet Finder』離線 App，提前標記下一座備有開放洗手間的小鎮與景點服務中心。"
+      ],
+      "keyTakeawaysEn": [
+        "Attraction toilets require contactless card payments (200-500 ISK); rural gas stations are key reliable stops.",
+        "During multi-hour winter aurora hunts, adult absorbent undergarments prevent hazardous exposure to -10C blizzards outdoors.",
+        "Pre-load apps like 'Flush' to pinpoint verified public restrooms along your driving route."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Ring Road Tour",
+        "keywordZh": "冰島環島行程",
+        "labelEn": "Ring Road Expeditions",
+        "labelZh": "環島包車多日遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。",
+          "bodyEn": "When stranded on 300km remote highway stretches with sub-zero blizzards, public restrooms are nonexistent. Restroom mapping apps, gas station facilities, and the surprising practicality of adult thermal diapers."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島景點公廁多需刷信用卡感應付費（約 200-500 ISK），偏遠地區加油站是主要的免費洗手間據點。\n • 冬季追極光時動輒在荒野車內蹲守 5 小時以上，穿戴成人吸水紙尿褲能徹底消除在 -10°C 暴風雪中脫褲受凍的折磨。\n • 下載『Flush』或『Toilet Finder』離線 App，提前標記下一座備有開放洗手間的小鎮與景點服務中心。",
+          "bodyEn": " • Attraction toilets require contactless card payments (200-500 ISK); rural gas stations are key reliable stops.\n • During multi-hour winter aurora hunts, adult absorbent undergarments prevent hazardous exposure to -10C blizzards outdoors.\n • Pre-load apps like 'Flush' to pinpoint verified public restrooms along your driving route."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：環島包車多日遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Ring Road Expeditions. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-28-outdoor-toilet-etiquette-and-l",
+      "volNumber": "Vol. 28",
+      "volume": "VOL. 28",
+      "titleEn": "Vol. 28 | Outdoor Toilet Etiquette & Leave No Trace Principles",
+      "titleZh": "荒野無廁所緊急就地解決守則：背風遮蔽技巧、夾鏈密封袋帶走衛生紙不留痕跡",
+      "title": "荒野無廁所緊急就地解決守則：背風遮蔽技巧、夾鏈密封袋帶走衛生紙不留痕跡",
+      "seriesId": "series-5",
+      "seriesNameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "seriesNameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "category": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1502000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When nature calls in the vast tundra with zero facilities, learn Leave No Trace emergency field protocols: leeward door blinds, sealing waste paper in ziplock bags, and moss preservation.",
+      "summaryZh": "若遭遇生理極限且方圓數十里無任何設施，如何尊重大自然且不觸犯冰島法規？背風車門遮蔽角、掩埋與百分之百打包衛生紙的無痕山林（LNT）法則。",
+      "summary": "若遭遇生理極限且方圓數十里無任何設施，如何尊重大自然且不觸犯冰島法規？背風車門遮蔽角、掩埋與百分之百打包衛生紙的無痕山林（LNT）法則。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "嚴禁將衛生紙隨意丟棄在苔原上！冰島低溫乾燥氣候使衛生紙數年無法分解，且容易被強風吹散破壞脆弱生態。",
+        "隨車必備黑色不透光夾鏈袋（Ziplock Bag）與濕紙巾，將擦拭過之廢棄衛生紙密封帶回車內垃圾桶丟棄。",
+        "絕對嚴禁踩踏或挖開火山苔原（Moss），應尋找堅硬沙石地面或背風岩石隱蔽處進行應急。"
+      ],
+      "keyTakeawaysEn": [
+        "Never discard toilet tissue on the ground; arctic decomposition is extremely slow and winds scatter litter across ecosystems.",
+        "Carry opaque ziplock bags and wet wipes in your car glovebox to pack out all used paper back to civilization.",
+        "Never disturb or dig into delicate volcanic moss; seek gravel or rocky leeward ground if emergencies arise."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Snaefellsnes Peninsula Tour",
+        "keywordZh": "斯奈山半島一日遊",
+        "labelEn": "Snaefellsnes Day Tour",
+        "labelZh": "斯奈山半島行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "若遭遇生理極限且方圓數十里無任何設施，如何尊重大自然且不觸犯冰島法規？背風車門遮蔽角、掩埋與百分之百打包衛生紙的無痕山林（LNT）法則。",
+          "bodyEn": "When nature calls in the vast tundra with zero facilities, learn Leave No Trace emergency field protocols: leeward door blinds, sealing waste paper in ziplock bags, and moss preservation."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 嚴禁將衛生紙隨意丟棄在苔原上！冰島低溫乾燥氣候使衛生紙數年無法分解，且容易被強風吹散破壞脆弱生態。\n • 隨車必備黑色不透光夾鏈袋（Ziplock Bag）與濕紙巾，將擦拭過之廢棄衛生紙密封帶回車內垃圾桶丟棄。\n • 絕對嚴禁踩踏或挖開火山苔原（Moss），應尋找堅硬沙石地面或背風岩石隱蔽處進行應急。",
+          "bodyEn": " • Never discard toilet tissue on the ground; arctic decomposition is extremely slow and winds scatter litter across ecosystems.\n • Carry opaque ziplock bags and wet wipes in your car glovebox to pack out all used paper back to civilization.\n • Never disturb or dig into delicate volcanic moss; seek gravel or rocky leeward ground if emergencies arise."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：斯奈山半島行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Snaefellsnes Day Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-29-3-layer-onion-layering:-breath",
+      "volNumber": "Vol. 29",
+      "volume": "VOL. 29",
+      "titleEn": "Why Sneakers Fail on the Ice: Glacier Footwear Standards",
+      "titleZh": "為什麼穿球鞋會被拒絕登冰？冰川健行鞋款與冰爪規範",
+      "title": "為什麼穿球鞋會被拒絕登冰？冰川健行鞋款與冰爪規範",
+      "seriesId": "series-5",
+      "seriesNameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "seriesNameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "category": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "readTime": "8 MIN READ",
+      "readTimeZh": "8 分鐘閱讀",
+      "readTimeEn": "8 MIN READ",
+      "accentColor": "amber",
+      "coverImage": "https://images.unsplash.com/photo-1502000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "An insider look at glacial safety inspections: why flexible sneakers fail crampon tests and how B2-rated rigid ankle boots ensure certified access.",
+      "summaryZh": "還原冰川嚮導現場驗鞋標準，說明 B2 硬底高筒登山鞋如何固定 12 齒冰爪，避免到了集合點卻無法登冰。",
+      "summary": "還原冰川嚮導現場驗鞋標準，說明 B2 硬底高筒登山鞋如何固定 12 齒冰爪，避免到了集合點卻無法登冰。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰川健行使用的專業 12 齒鋼製冰爪需要透過高磅數綁帶緊密咬合鞋體，軟底球鞋在受力時會扭曲變形，導致冰爪脫落或割傷腳踝。",
+        "合格標準為『高筒（覆蓋腳踝以上）』且『鞋底堅硬不易彎曲（B1/B2 登山鞋標準）』，以提供踝關節在冰隙側坡行走時的足夠抗扭支撐。",
+        "若出發時穿著日常運動鞋，現場嚮導會嚴格拒絕登冰，通常需在遊客中心現場花費約 1,500–2,000 ISK 臨時租借符合標準的專業登山鞋。"
+      ],
+      "keyTakeawaysEn": [
+        "Steel 12-point crampons require a torsionally rigid sole to hold strapping tension; soft sneakers flex under load, causing crampons to pop off dangerously on seracs.",
+        "Certified criteria require ankle-high uppers with stiff Vibram/B-rated soles capable of supporting sideways ankle strain on crevasse slopes.",
+        "Guides maintain strict safety mandates to deny glacier access to unsuitably shod participants; rental boots are typically available on-site for a modest fee."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "en": "Skaftafell Glacier Hike",
+        "zh": "斯卡夫塔山 冰川健行",
+        "keywordEn": "Skaftafell Glacier Hike",
+        "keywordZh": "斯卡夫塔山 冰川健行",
+        "labelEn": "Book Certified Glacier Hike",
+        "labelZh": "預約持證嚮導冰川健行"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "冰川嚮導現場驗鞋的第一道安全防線",
+          "headingEn": "The Safety Checkpoint: Why Guides Reject Soft Soles",
+          "bodyZh": "在斯卡夫塔山（Skaftafell）或索爾黑馬冰川（Sólheimajökull）集合時，嚮導的第一項任務就是逐一檢查每位隊員的鞋履。很多人以為穿厚底慢跑鞋或時尚靴即可，但只要雙手握住鞋頭與鞋跟能輕易對折扭轉的鞋款，就會在出發前被直接攔截。這是基於極端冰面安全的嚴格準則。",
+          "bodyEn": "Glacier guides inspect boots before boarding shuttle buses. Any footwear where the sole can be bent with two hands is immediately rejected, as flexible outsoles cannot maintain structural tension with crampon metal bindings."
+        },
+        {
+          "headingZh": "12 齒冰爪的機械受力與高筒支撐原理",
+          "headingEn": "Crampon Mechanics & Ankle Torsional Support",
+          "bodyZh": "冰川表面並非平坦滑冰場，而是充滿銳利冰脊、冰裂縫與斜坡。套上 12 齒登山冰爪後，全身重力集中於鞋底數公分的鋼齒上。硬底登山靴（B1/B2 級別）能將受力均勻分散至全腳掌，高筒設計則能在側向傾斜時鎖定腳踝，避免扭傷或被對側冰爪尖刺劃破褲管造成割傷。",
+          "bodyEn": "Walking on ice ridges concentrates dynamic bodyweight onto sharp steel points. Rigid mountain boots distribute load evenly across the foot while robust high cuffs protect ankles from sprains and accidental crampon puncture strikes."
+        },
+        {
+          "headingZh": "行前鞋靴挑選與持證冰川行程整合",
+          "headingEn": "Footwear Selection & Guided Expedition Planning",
+          "bodyZh": "若個人裝備不符合標準，冰川營地通常提供現場付費租借服務，但尖峰期常有黃金鞋號缺貨風險。行前預約時務必確認合適的尺寸規格，並建議提早：預約持證嚮導冰川健行，讓整趟極地冰原體驗安全無虞且節奏從容。",
+          "bodyEn": "To avoid boot rental shortages at base camps during high season, specify sizing in advance when arranging your trip: Book Certified Glacier Hike with fully certified mountain safety teams."
+        }
+      ]
+    },
+    {
+      "id": "vol-30-b2-hiking-boots-and-crampon-co",
+      "volNumber": "Vol. 30",
+      "volume": "VOL. 30",
+      "titleEn": "Vol. 30 | B2 Hiking Boots & Crampon Compatibility Standards",
+      "titleZh": "高筒 B2 登山鞋與冰爪相容性：護踝支撐力、防潑水鞋面與現場租鞋實測",
+      "title": "高筒 B2 登山鞋與冰爪相容性：護踝支撐力、防潑水鞋面與現場租鞋實測",
+      "seriesId": "series-5",
+      "seriesNameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "seriesNameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "category": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1502000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Why low-cut sneakers and soft winter boots are rejected by glacier guides at Skaftafell. Understand ankle support standards, rigid soles for crampon straps, and rental counter logistics.",
+      "summaryZh": "參加瓦特納或索爾黑馬冰川健行，低筒球鞋或軟底雪靴會被嚮導現場強制打槍拒絕參團！解讀 B2 登山硬底鞋規格與現場租借費用。",
+      "summary": "參加瓦特納或索爾黑馬冰川健行，低筒球鞋或軟底雪靴會被嚮導現場強制打槍拒絕參團！解讀 B2 登山硬底鞋規格與現場租借費用。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰川健行所綁之鋼製冰爪需強大拉力固定於鞋底，軟底球鞋會因鞋身彎曲導致冰爪在中途鬆脫造成滑墜危險。",
+        "合格的冰川徒步鞋必須為高筒且能完全包覆腳踝關節，鞋底必須堅硬無法被雙手輕易對折（兼容通用型綁帶式冰爪）。",
+        "若不想自備厚重登山鞋，各大冰川團集合點現場皆提供合格高筒登山鞋租借服務（租金約 1,000-1,500 ISK）。"
+      ],
+      "keyTakeawaysEn": [
+        "Glacier crampon binding straps exert heavy tension; soft-soled sneakers flex and shed crampons on steep ice slopes.",
+        "Approved glacier hiking boots must feature high-cut rigid ankle support and stiff soles that resist bending by hand.",
+        "Glacier tour base camps rent approved B2 boots on-site for approximately 1,000 to 1,500 ISK per trek."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Skaftafell Glacier Hike",
+        "keywordZh": "斯卡夫塔山冰川健行",
+        "labelEn": "Skaftafell Glacier Hike",
+        "labelZh": "斯卡夫塔山健行"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "參加瓦特納或索爾黑馬冰川健行，低筒球鞋或軟底雪靴會被嚮導現場強制打槍拒絕參團！解讀 B2 登山硬底鞋規格與現場租借費用。",
+          "bodyEn": "Why low-cut sneakers and soft winter boots are rejected by glacier guides at Skaftafell. Understand ankle support standards, rigid soles for crampon straps, and rental counter logistics."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰川健行所綁之鋼製冰爪需強大拉力固定於鞋底，軟底球鞋會因鞋身彎曲導致冰爪在中途鬆脫造成滑墜危險。\n • 合格的冰川徒步鞋必須為高筒且能完全包覆腳踝關節，鞋底必須堅硬無法被雙手輕易對折（兼容通用型綁帶式冰爪）。\n • 若不想自備厚重登山鞋，各大冰川團集合點現場皆提供合格高筒登山鞋租借服務（租金約 1,000-1,500 ISK）。",
+          "bodyEn": " • Glacier crampon binding straps exert heavy tension; soft-soled sneakers flex and shed crampons on steep ice slopes.\n • Approved glacier hiking boots must feature high-cut rigid ankle support and stiff soles that resist bending by hand.\n • Glacier tour base camps rent approved B2 boots on-site for approximately 1,000 to 1,500 ISK per trek."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：斯卡夫塔山健行，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Skaftafell Glacier Hike. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-31-thermal-accessories:-gloves,-b",
+      "volNumber": "Vol. 31",
+      "volume": "VOL. 31",
+      "titleEn": "Vol. 31 | Thermal Accessories: Gloves, Balaclava & Reusable Heat Packs",
+      "titleZh": "防風保暖配件清單：觸控保暖手套、防風面罩抓絨脖圍與暖暖包冰島海關規範",
+      "title": "防風保暖配件清單：觸控保暖手套、防風面罩抓絨脖圍與暖暖包冰島海關規範",
+      "seriesId": "series-5",
+      "seriesNameEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "seriesNameZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryZh": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "categoryEn": "Arctic Restroom Survival & Cold-Weather Gear",
+      "category": "極地如廁生存術（含紙尿褲實測）與穿搭裝備",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1502000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Head and extremities radiate the vast majority of body heat in freezing wind. Essential touchscreen windstopper gloves, fleece balaclavas, and air-activated thermal handwarmers.",
+      "summaryZh": "身體主幹穿得再厚，若頭部與四肢末梢暴露在 20m/s 強風中，熱量將迅速散失。選購雙層防風手套、羊毛滑雪襪與拋棄式鐵粉暖暖包之實測搭配。",
+      "summary": "身體主幹穿得再厚，若頭部與四肢末梢暴露在 20m/s 強風中，熱量將迅速散失。選購雙層防風手套、羊毛滑雪襪與拋棄式鐵粉暖暖包之實測搭配。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "拍照必備：內層穿薄款觸控排汗手套、外層套厚防風皮手套，按快門時僅需短暫脫下外層即可操作手機與相機。",
+        "傳統圍巾在強風中極易鬆脫隨風飄散，應一律替換為管狀防風抓絨脖圍（Neck Gaiter）或全罩式滑雪面罩（Balaclava）。",
+        "暖暖包內含鐵粉與活性碳，冰島海關允許自用攜帶，但在極低溫零下強風中發熱效率會下降，應貼在衣物內層而非暴露在外。"
+      ],
+      "keyTakeawaysEn": [
+        "Layer your hands: wear thin touch-sensitive liner gloves inside thick windproof mitts to manipulate cameras without freezing.",
+        "Loose knitted scarves flap away in 20m/s winds; replace them with tube fleece neck gaiters or windproof balaclavas.",
+        "Iron-powder heat packs are permitted in checked baggage; stick them between mid-layers rather than exterior pockets for heat retention."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik Northern Lights Tour",
+        "keywordZh": "雷克雅維克極光團",
+        "labelEn": "Northern Lights Night Tour",
+        "labelZh": "雷克雅維克追極光"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "身體主幹穿得再厚，若頭部與四肢末梢暴露在 20m/s 強風中，熱量將迅速散失。選購雙層防風手套、羊毛滑雪襪與拋棄式鐵粉暖暖包之實測搭配。",
+          "bodyEn": "Head and extremities radiate the vast majority of body heat in freezing wind. Essential touchscreen windstopper gloves, fleece balaclavas, and air-activated thermal handwarmers."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 拍照必備：內層穿薄款觸控排汗手套、外層套厚防風皮手套，按快門時僅需短暫脫下外層即可操作手機與相機。\n • 傳統圍巾在強風中極易鬆脫隨風飄散，應一律替換為管狀防風抓絨脖圍（Neck Gaiter）或全罩式滑雪面罩（Balaclava）。\n • 暖暖包內含鐵粉與活性碳，冰島海關允許自用攜帶，但在極低溫零下強風中發熱效率會下降，應貼在衣物內層而非暴露在外。",
+          "bodyEn": " • Layer your hands: wear thin touch-sensitive liner gloves inside thick windproof mitts to manipulate cameras without freezing.\n • Loose knitted scarves flap away in 20m/s winds; replace them with tube fleece neck gaiters or windproof balaclavas.\n • Iron-powder heat packs are permitted in checked baggage; stick them between mid-layers rather than exterior pockets for heat retention."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克追極光，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Northern Lights Night Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-32-guesthouse-shared-kitchen-etiq",
+      "volNumber": "Vol. 32",
+      "volume": "VOL. 32",
+      "titleEn": "Vol. 32 | Guesthouse Shared Kitchen Etiquette & Quiet Hours",
+      "titleZh": "冰島民宿共用廚房潛規則：油煙排風防警報、廚具洗淨歸位與安靜時段（22:00-07:00）",
+      "title": "冰島民宿共用廚房潛規則：油煙排風防警報、廚具洗淨歸位與安靜時段（22:00-07:00）",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1503000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Cooking high-heat Asian dishes in guesthouses frequently trips sensitive fire alarms, summoning fire departments with massive fees. Mastering communal kitchen courtesies and strict 22:00 quiet hours.",
+      "summaryZh": "許多亞洲旅客在民宿大火煎牛排炒辣椒引發全棟火災警報、消防隊出動罰款數萬克朗！遵守共用廚房油煙管理與北歐深夜靜音守則。",
+      "summary": "許多亞洲旅客在民宿大火煎牛排炒辣椒引發全棟火災警報、消防隊出動罰款數萬克朗！遵守共用廚房油煙管理與北歐深夜靜音守則。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島室內火災偵煙感應器極度靈敏，嚴禁大火熱油爆炒或煎牛排；料理前務必將抽油煙機開至最大並打開微開窗戶。",
+        "共用廚房用餐完畢後，所有鍋碗瓢盆必須立即使用洗碗機或手洗擦乾歸位，嚴禁堆置水槽等待隔日再洗。",
+        "嚴格遵守 22:00 至 07:00 之靜音時段（Quiet Hours），放輕腳步並關閉廚房公共區大燈，尊重其他各國旅人睡眠。"
+      ],
+      "keyTakeawaysEn": [
+        "Sensitive optical smoke detectors trip quickly on hot wok oil; avoid stir-frying and always run range hoods on maximum.",
+        "Clean, dry, and stow all cookware and plates immediately after eating; never leave dishes soaking in communal sinks.",
+        "Respect quiet hours from 22:00 to 07:00 by lowering conversation volumes and treading lightly across wooden floors."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Akureyri Guesthouse",
+        "keywordZh": "阿克雷里民宿",
+        "labelEn": "Akureyri Guesthouses",
+        "labelZh": "阿克雷里特色民宿"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "許多亞洲旅客在民宿大火煎牛排炒辣椒引發全棟火災警報、消防隊出動罰款數萬克朗！遵守共用廚房油煙管理與北歐深夜靜音守則。",
+          "bodyEn": "Cooking high-heat Asian dishes in guesthouses frequently trips sensitive fire alarms, summoning fire departments with massive fees. Mastering communal kitchen courtesies and strict 22:00 quiet hours."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島室內火災偵煙感應器極度靈敏，嚴禁大火熱油爆炒或煎牛排；料理前務必將抽油煙機開至最大並打開微開窗戶。\n • 共用廚房用餐完畢後，所有鍋碗瓢盆必須立即使用洗碗機或手洗擦乾歸位，嚴禁堆置水槽等待隔日再洗。\n • 嚴格遵守 22:00 至 07:00 之靜音時段（Quiet Hours），放輕腳步並關閉廚房公共區大燈，尊重其他各國旅人睡眠。",
+          "bodyEn": " • Sensitive optical smoke detectors trip quickly on hot wok oil; avoid stir-frying and always run range hoods on maximum.\n • Clean, dry, and stow all cookware and plates immediately after eating; never leave dishes soaking in communal sinks.\n • Respect quiet hours from 22:00 to 07:00 by lowering conversation volumes and treading lightly across wooden floors."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿克雷里特色民宿，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Akureyri Guesthouses. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-33-asian-souvenirs-for-icelandic-",
+      "volNumber": "Vol. 33",
+      "volume": "VOL. 33",
+      "titleEn": "Vol. 33 | Asian Souvenirs for Icelandic Hosts: What Locals Appreciate",
+      "titleZh": "送冰島房東的暖心伴手禮推薦：台灣鳳梨酥、高山烏龍茶與日本抹茶小點",
+      "title": "送冰島房東的暖心伴手禮推薦：台灣鳳梨酥、高山烏龍茶與日本抹茶小點",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1503000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Ice-breaking cultural gifts for Icelandic hosts: selecting shelf-stable, compact Asian delicacies compliant with customs quarantine laws, from pineapple cakes to alpine oolong teas.",
+      "summaryZh": "與冰島民宿主人建立深厚情誼的破冰法寶！挑選體積小、保存期限長、具文化特色且合乎海關檢疫規定的東亞點心與茶品。",
+      "summary": "與冰島民宿主人建立深厚情誼的破冰法寶！挑選體積小、保存期限長、具文化特色且合乎海關檢疫規定的東亞點心與茶品。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "鳳梨酥、太陽餅與真空包裝蛋黃酥深獲歐洲人喜愛，甜而不膩且包裝精緻，非常適合作為入住時的見面問候禮。",
+        "冰島海關嚴禁攜帶未經完全烹煮之肉製品（如肉乾、肉鬆、含肉生鮮），送禮切忌包含豬肉或牛肉成分以防被海關沒收開罰。",
+        "高山烏龍茶包或煎茶小茶葉罐輕巧不佔行李重量，附上一張親手手寫的英文問候卡片更能讓冰島房東備感溫暖。"
+      ],
+      "keyTakeawaysEn": [
+        "Pineapple cakes and tea pastries are universally enjoyed by European hosts for their balanced sweetness and beautiful packaging.",
+        "Icelandic customs strictly bans personal imports of unpasteurized meats (pork jerky, sausages, cured meats).",
+        "Single-origin high mountain oolong tea bags with a handwritten appreciation card make warm, lightweight keepsakes."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Selfoss Cottage",
+        "keywordZh": "塞爾福斯木屋",
+        "labelEn": "Selfoss Cottages",
+        "labelZh": "塞爾福斯鄉村小木屋"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "與冰島民宿主人建立深厚情誼的破冰法寶！挑選體積小、保存期限長、具文化特色且合乎海關檢疫規定的東亞點心與茶品。",
+          "bodyEn": "Ice-breaking cultural gifts for Icelandic hosts: selecting shelf-stable, compact Asian delicacies compliant with customs quarantine laws, from pineapple cakes to alpine oolong teas."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 鳳梨酥、太陽餅與真空包裝蛋黃酥深獲歐洲人喜愛，甜而不膩且包裝精緻，非常適合作為入住時的見面問候禮。\n • 冰島海關嚴禁攜帶未經完全烹煮之肉製品（如肉乾、肉鬆、含肉生鮮），送禮切忌包含豬肉或牛肉成分以防被海關沒收開罰。\n • 高山烏龍茶包或煎茶小茶葉罐輕巧不佔行李重量，附上一張親手手寫的英文問候卡片更能讓冰島房東備感溫暖。",
+          "bodyEn": " • Pineapple cakes and tea pastries are universally enjoyed by European hosts for their balanced sweetness and beautiful packaging.\n • Icelandic customs strictly bans personal imports of unpasteurized meats (pork jerky, sausages, cured meats).\n • Single-origin high mountain oolong tea bags with a handwritten appreciation card make warm, lightweight keepsakes."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：塞爾福斯鄉村小木屋，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Selfoss Cottages. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-34-understanding-the-icelandic-mi",
+      "volNumber": "Vol. 34",
+      "volume": "VOL. 34",
+      "titleEn": "Vol. 34 | Understanding the Icelandic Mindset: 'Þetta Reddast' Philosophy",
+      "titleZh": "解讀冰島人國民哲學『Þetta Reddast』：凡事終將好轉的極地鬆弛感與應變智慧",
+      "title": "解讀冰島人國民哲學『Þetta Reddast』：凡事終將好轉的極地鬆弛感與應變智慧",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1503000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "When blizzards shut down Ring Road and flights cancel, locals smile and say 'Þetta reddast' (it will all work out). Embrace Iceland's cultural mindset to turn travel disruptions into spontaneous discoveries.",
+      "summaryZh": "當暴風雪封路、飛機停飛或行程被吹翻，冰島人總會笑著說『Þetta reddast』。了解這句代代相傳的極地生存哲學，化解旅行焦慮。",
+      "summary": "當暴風雪封路、飛機停飛或行程被吹翻，冰島人總會笑著說『Þetta reddast』。了解這句代代相傳的極地生存哲學，化解旅行焦慮。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "『Þetta reddast』並非消極擺爛，而是在面對大自然不可抗力時，保持平靜彈性、快速調整替代方案的生活智慧。",
+        "在冰島旅行切忌將每日排程精準固定至每一小時，每趟行程至少應保留 1 至 2 天的彈性機動緩衝日以備天候延誤。",
+        "遇到道路封閉被困小鎮時，放慢腳步走進當地公共溫泉泳池與當地人聊天，往往能收穫最道地的冰島文化體驗。"
+      ],
+      "keyTakeawaysEn": [
+        "'Þetta reddast' isn't reckless apathy—it is calm adaptability forged by centuries of extreme volcanic and arctic survival.",
+        "Never over-pack your daily itinerary; always build in a 1 to 2-day contingency buffer for weather disruptions.",
+        "When trapped by closed roads, head to the local town geothermal swimming pool to chat with locals and unwind."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik Walking Tour",
+        "keywordZh": "雷克雅維克步行導覽",
+        "labelEn": "Reykjavik Culture Tour",
+        "labelZh": "雷克雅維克文化漫步"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "當暴風雪封路、飛機停飛或行程被吹翻，冰島人總會笑著說『Þetta reddast』。了解這句代代相傳的極地生存哲學，化解旅行焦慮。",
+          "bodyEn": "When blizzards shut down Ring Road and flights cancel, locals smile and say 'Þetta reddast' (it will all work out). Embrace Iceland's cultural mindset to turn travel disruptions into spontaneous discoveries."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 『Þetta reddast』並非消極擺爛，而是在面對大自然不可抗力時，保持平靜彈性、快速調整替代方案的生活智慧。\n • 在冰島旅行切忌將每日排程精準固定至每一小時，每趟行程至少應保留 1 至 2 天的彈性機動緩衝日以備天候延誤。\n • 遇到道路封閉被困小鎮時，放慢腳步走進當地公共溫泉泳池與當地人聊天，往往能收穫最道地的冰島文化體驗。",
+          "bodyEn": " • 'Þetta reddast' isn't reckless apathy—it is calm adaptability forged by centuries of extreme volcanic and arctic survival.\n • Never over-pack your daily itinerary; always build in a 1 to 2-day contingency buffer for weather disruptions.\n • When trapped by closed roads, head to the local town geothermal swimming pool to chat with locals and unwind."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克文化漫步，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjavik Culture Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-35-garbage-sorting-and-recycling-",
+      "volNumber": "Vol. 35",
+      "volume": "VOL. 35",
+      "titleEn": "Vol. 35 | Garbage Sorting & Recycling Protocol in Rural Cottages",
+      "titleZh": "冰島鄉村小木屋垃圾分類指南：廚餘、紙類、金屬塑料與寶特瓶押金退款（Endurvinnslan）",
+      "title": "冰島鄉村小木屋垃圾分類指南：廚餘、紙類、金屬塑料與寶特瓶押金退款（Endurvinnslan）",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1503000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Icelanders take environmental stewardship seriously. Navigating rural cottage recycling bins: paper, plastic, organic compost, and redeeming bottle return deposits (Pant) at Endurvinnslan machines.",
+      "summaryZh": "冰島對環境保護有極高道德標準。入住小木屋時，解析一般垃圾、有機廚餘、紙箱與可退押金飲料瓶（Pant）的分類收納規範。",
+      "summary": "冰島對環境保護有極高道德標準。入住小木屋時，解析一般垃圾、有機廚餘、紙箱與可退押金飲料瓶（Pant）的分類收納規範。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "小木屋垃圾桶通常清楚標示四類：一般廢棄物（Almennt sorp）、紙類（Pappír）、塑膠包裝（Plast）與有機廚餘（Matarúrgangur）。",
+        "在超市購買之所有鋁罐、寶特瓶與玻璃瓶，瓶身皆標有押金符號，可在各大城鎮的 Endurvinnslan 自動回收機退回現金或折抵超市購物。",
+        "退房時請依房東規定將垃圾袋綁緊並分類丟入戶外大垃圾箱中，切勿將未分類垃圾堆在室內廚房。"
+      ],
+      "keyTakeawaysEn": [
+        "Cottage bins distinguish four main streams: general waste (Almennt sorp), paper (Pappir), plastics (Plast), and food compost (Matarurgangur).",
+        "Cans and plastic bottles feature bottle return deposits redeemable for cash or grocery credits at Endurvinnslan depots.",
+        "Tie trash bags securely and transfer them to outdoor curb bins upon checkout according to house rules."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Grundarfjordur",
+        "keywordZh": "格倫達菲厄澤",
+        "labelEn": "Kirkjufell Stays",
+        "labelZh": "草帽山周邊景觀房"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島對環境保護有極高道德標準。入住小木屋時，解析一般垃圾、有機廚餘、紙箱與可退押金飲料瓶（Pant）的分類收納規範。",
+          "bodyEn": "Icelanders take environmental stewardship seriously. Navigating rural cottage recycling bins: paper, plastic, organic compost, and redeeming bottle return deposits (Pant) at Endurvinnslan machines."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 小木屋垃圾桶通常清楚標示四類：一般廢棄物（Almennt sorp）、紙類（Pappír）、塑膠包裝（Plast）與有機廚餘（Matarúrgangur）。\n • 在超市購買之所有鋁罐、寶特瓶與玻璃瓶，瓶身皆標有押金符號，可在各大城鎮的 Endurvinnslan 自動回收機退回現金或折抵超市購物。\n • 退房時請依房東規定將垃圾袋綁緊並分類丟入戶外大垃圾箱中，切勿將未分類垃圾堆在室內廚房。",
+          "bodyEn": " • Cottage bins distinguish four main streams: general waste (Almennt sorp), paper (Pappir), plastics (Plast), and food compost (Matarurgangur).\n • Cans and plastic bottles feature bottle return deposits redeemable for cash or grocery credits at Endurvinnslan depots.\n • Tie trash bags securely and transfer them to outdoor curb bins upon checkout according to house rules."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：草帽山周邊景觀房，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Kirkjufell Stays. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-36-geothermal-tap-water:-drinking",
+      "volNumber": "Vol. 36",
+      "volume": "VOL. 36",
+      "titleEn": "Vol. 36 | Geothermal Tap Water: Drinking the Cold, Tolerating the Hot",
+      "titleZh": "冰島冷水甘甜如甘泉、熱水滿滿硫磺味？自來水飲用禁忌與管線水質解析",
+      "title": "冰島冷水甘甜如甘泉、熱水滿滿硫磺味？自來水飲用禁忌與管線水質解析",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1503000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Cold tap water in Iceland is pure prehistoric glacial runoff, while hot tap water is pumped straight from geothermal fissures with a pungent sulfur smell. Safety rules for drinking and boiling water.",
+      "summaryZh": "在冰島打開冷水龍頭是全球最純淨的萬年冰川天然礦泉水，但熱水龍頭卻飄散濃烈溫泉硫磺味！自來水安全飲用須知與煮水實戰指南。",
+      "summary": "在冰島打開冷水龍頭是全球最純淨的萬年冰川天然礦泉水，但熱水龍頭卻飄散濃烈溫泉硫磺味！自來水安全飲用須知與煮水實戰指南。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冷水是經過數百年火山玄武岩自然過濾的純淨冰泉，可直接打開水龍頭大口生飲，完全無需購買瓶裝水。",
+        "熱水直接抽取自地熱深井，富含天然硫化氫，聞起來有煮雞蛋硫磺味；嚴禁使用熱水水龍頭接水煮湯或泡茶！",
+        "若欲泡熱茶或煮咖啡，必須接『純冷水』後倒入熱水壺中加熱，方能品嚐到冰島水質甘甜清冽的原味。"
+      ],
+      "keyTakeawaysEn": [
+        "Cold tap water is filtered through centuries of subterranean basalt; it is 100% pristine and superior to bottled water.",
+        "Hot tap water is pumped directly from geothermal steam fields with harmless sulfur smell; never use hot tap water for cooking or tea.",
+        "Always draw cold water into kettles before boiling to ensure delicious, unblemished flavor in coffee and soups."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Myvatn",
+        "keywordZh": "米湖",
+        "labelEn": "Lake Myvatn Hotels",
+        "labelZh": "米湖地熱溫泉飯店"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在冰島打開冷水龍頭是全球最純淨的萬年冰川天然礦泉水，但熱水龍頭卻飄散濃烈溫泉硫磺味！自來水安全飲用須知與煮水實戰指南。",
+          "bodyEn": "Cold tap water in Iceland is pure prehistoric glacial runoff, while hot tap water is pumped straight from geothermal fissures with a pungent sulfur smell. Safety rules for drinking and boiling water."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冷水是經過數百年火山玄武岩自然過濾的純淨冰泉，可直接打開水龍頭大口生飲，完全無需購買瓶裝水。\n • 熱水直接抽取自地熱深井，富含天然硫化氫，聞起來有煮雞蛋硫磺味；嚴禁使用熱水水龍頭接水煮湯或泡茶！\n • 若欲泡熱茶或煮咖啡，必須接『純冷水』後倒入熱水壺中加熱，方能品嚐到冰島水質甘甜清冽的原味。",
+          "bodyEn": " • Cold tap water is filtered through centuries of subterranean basalt; it is 100% pristine and superior to bottled water.\n • Hot tap water is pumped directly from geothermal steam fields with harmless sulfur smell; never use hot tap water for cooking or tea.\n • Always draw cold water into kettles before boiling to ensure delicious, unblemished flavor in coffee and soups."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：米湖地熱溫泉飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Lake Myvatn Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-37-tipping-culture-and-card-etiqu",
+      "volNumber": "Vol. 37",
+      "volume": "VOL. 37",
+      "titleEn": "Vol. 37 | Tipping Culture & Card Etiquette Across Iceland",
+      "titleZh": "冰島不收小費的北歐平等哲學：帳單明細、洗手間刷卡小額扣款與服務費規範",
+      "title": "冰島不收小費的北歐平等哲學：帳單明細、洗手間刷卡小額扣款與服務費規範",
+      "seriesId": "series-6",
+      "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "categoryEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
+      "category": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1503000555555?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Do you need to tip in Iceland? Understanding Nordic egalitarian wage structures, service inclusion laws, and why tip jars are purely voluntary across restaurants and tour guides.",
+      "summaryZh": "去餐廳結帳需要給 15% 小費嗎？冰島服務業薪資制度解析、各類小費箱本質，以及在偏遠景點刷卡 200 克朗上廁所的日常實務。",
+      "summary": "去餐廳結帳需要給 15% 小費嗎？冰島服務業薪資制度解析、各類小費箱本質，以及在偏遠景點刷卡 200 克朗上廁所的日常實務。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "在冰島餐廳用餐、搭乘計程車或參加探險行程，皆無給予小費之文化義務；所有服務費與稅金均已依法強制包含在帳單總價中。",
+        "餐廳刷卡機若偶爾跳出小費輸入百分比選項，可直接按確認跳過，服務人員絕對不會因此感到不悅或給予冷落態度。",
+        "若對專業高山冰川嚮導或私人導遊表現極為讚賞，給予 1,000-2,000 ISK 小費代表個人心意，當地人會感謝但絕不強求。"
+      ],
+      "keyTakeawaysEn": [
+        "Tipping is never expected in Iceland; living wages and service charges are legally bundled into all menu and invoice prices.",
+        "If payment terminals prompt for discretionary tip percentages, feel free to press '0' or skip without awkwardness.",
+        "Leaving a small tip for exceptional glacier guides is appreciated as a generous gesture but entirely optional."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik Food Walk",
+        "keywordZh": "雷克雅維克美食漫步",
+        "labelEn": "Reykjavik Food Walk",
+        "labelZh": "雷克雅維克在地美食團"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "去餐廳結帳需要給 15% 小費嗎？冰島服務業薪資制度解析、各類小費箱本質，以及在偏遠景點刷卡 200 克朗上廁所的日常實務。",
+          "bodyEn": "Do you need to tip in Iceland? Understanding Nordic egalitarian wage structures, service inclusion laws, and why tip jars are purely voluntary across restaurants and tour guides."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 在冰島餐廳用餐、搭乘計程車或參加探險行程，皆無給予小費之文化義務；所有服務費與稅金均已依法強制包含在帳單總價中。\n • 餐廳刷卡機若偶爾跳出小費輸入百分比選項，可直接按確認跳過，服務人員絕對不會因此感到不悅或給予冷落態度。\n • 若對專業高山冰川嚮導或私人導遊表現極為讚賞，給予 1,000-2,000 ISK 小費代表個人心意，當地人會感謝但絕不強求。",
+          "bodyEn": " • Tipping is never expected in Iceland; living wages and service charges are legally bundled into all menu and invoice prices.\n • If payment terminals prompt for discretionary tip percentages, feel free to press '0' or skip without awkwardness.\n • Leaving a small tip for exceptional glacier guides is appreciated as a generous gesture but entirely optional."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克在地美食團，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjavik Food Walk. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-38-reykjadalur-hot-spring-river:-",
+      "volNumber": "Vol. 38",
+      "volume": "VOL. 38",
+      "titleEn": "Vol. 38 | Reykjadalur Hot Spring River: Hiking & Bathing Guide",
+      "titleZh": "雷克雅達魯野溪溫泉健行實測：單程 1 小時山谷步道、木棧更衣台與水溫漸層分佈",
+      "title": "雷克雅達魯野溪溫泉健行實測：單程 1 小時山谷步道、木棧更衣台與水溫漸層分佈",
+      "seriesId": "series-7",
+      "seriesNameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "seriesNameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "category": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1504000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Trek 3.5km through steaming geothermal valleys to bathe in a naturally flowing warm thermal river. Learn trail conditions, outdoor wooden changing screens, and temperature zones.",
+      "summaryZh": "漫步在冒著白色地熱蒸氣的高山峽谷中，跳入天然流淌的溫暖溪流！前往雷克雅達魯（Reykjadalur）野溪溫泉的單程 3.5 公里健行全攻略。",
+      "summary": "漫步在冒著白色地熱蒸氣的高山峽谷中，跳入天然流淌的溫暖溪流！前往雷克雅達魯（Reykjadalur）野溪溫泉的單程 3.5 公里健行全攻略。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "健行單程約 3.5 公里（爬升約 250 公尺），夏秋步道平緩好走約需 50 分鐘，冬季步道結冰強烈建議穿著微型簡易冰爪（Microspikes）。",
+        "野溪溫泉水溫呈現『越往上游水溫越高』的漸層分佈，建議先用手試水溫，尋找約 38-40°C 最舒適的水域泡湯。",
+        "現場僅設有露天木製擋風更衣隔板（無門、無屋頂），建議預先在飯店內將泳裝穿在保暖衣物內層，並攜帶吸水快乾大毛巾。"
+      ],
+      "keyTakeawaysEn": [
+        "The 3.5km trail ascends 250m; it takes ~50 mins in summer but requires microspikes during icy winter freeze cycles.",
+        "River water temperature increases the further upstream you wade; test with your hand to locate the 38-40C sweet spot.",
+        "Changing facilities are open-air wooden privacy screens without roofs; wear swimwear under clothes before hiking."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjadalur Hot Spring Tour",
+        "keywordZh": "雷克雅達魯野溪溫泉",
+        "labelEn": "Reykjadalur Tour",
+        "labelZh": "野溪溫泉健行行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "漫步在冒著白色地熱蒸氣的高山峽谷中，跳入天然流淌的溫暖溪流！前往雷克雅達魯（Reykjadalur）野溪溫泉的單程 3.5 公里健行全攻略。",
+          "bodyEn": "Trek 3.5km through steaming geothermal valleys to bathe in a naturally flowing warm thermal river. Learn trail conditions, outdoor wooden changing screens, and temperature zones."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 健行單程約 3.5 公里（爬升約 250 公尺），夏秋步道平緩好走約需 50 分鐘，冬季步道結冰強烈建議穿著微型簡易冰爪（Microspikes）。\n • 野溪溫泉水溫呈現『越往上游水溫越高』的漸層分佈，建議先用手試水溫，尋找約 38-40°C 最舒適的水域泡湯。\n • 現場僅設有露天木製擋風更衣隔板（無門、無屋頂），建議預先在飯店內將泳裝穿在保暖衣物內層，並攜帶吸水快乾大毛巾。",
+          "bodyEn": " • The 3.5km trail ascends 250m; it takes ~50 mins in summer but requires microspikes during icy winter freeze cycles.\n • River water temperature increases the further upstream you wade; test with your hand to locate the 38-40C sweet spot.\n • Changing facilities are open-air wooden privacy screens without roofs; wear swimwear under clothes before hiking."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：野溪溫泉健行行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjadalur Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-39-blue-lagoon-vs-sky-lagoon:-com",
+      "volNumber": "Vol. 39",
+      "volume": "VOL. 39",
+      "titleEn": "Vol. 39 | Blue Lagoon vs Sky Lagoon: Complete Comparison Matrix",
+      "titleZh": "藍湖（Blue Lagoon）對決天空之湖（Sky Lagoon）：地熱矽泥泉質、儀式感與景觀比對",
+      "title": "藍湖（Blue Lagoon）對決天空之湖（Sky Lagoon）：地熱矽泥泉質、儀式感與景觀比對",
+      "seriesId": "series-7",
+      "seriesNameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "seriesNameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "category": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1504000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Head-to-head breakdown of Iceland's top geothermal spas: classic milky-blue mineral waters of Blue Lagoon vs. cliffside coastal infinity pools and 7-step rituals at Sky Lagoon.",
+      "summaryZh": "世界聞名的奶藍色藍湖，與雷克雅維克市區懸崖邊的無邊際天空之湖究竟該選誰？深入比對票價、七步水療儀式、交通時間與拍照氛圍。",
+      "summary": "世界聞名的奶藍色藍湖，與雷克雅維克市區懸崖邊的無邊際天空之湖究竟該選誰？深入比對票價、七步水療儀式、交通時間與拍照氛圍。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "藍湖（Blue Lagoon）鄰近 KEF 機場，以富含二氧化矽（Silica）的乳藍色火山泉水聞名，極適合排在抵達第一天或返程最後一天。",
+        "天空之湖（Sky Lagoon）距離雷克雅維克市區僅 15 分鐘車程，坐擁北大西洋懸崖無邊際海景與招牌『七步極地水療儀式（The 7-Step Ritual）』。",
+        "兩大溫泉皆必須提前數週至數月線上預約熱門時段，現場不販售未預約之散客門票。"
+      ],
+      "keyTakeawaysEn": [
+        "Blue Lagoon sits near KEF Airport with iconic milky-blue silica water, ideal for arrival or departure days.",
+        "Sky Lagoon is 15 mins from downtown Reykjavik, offering Atlantic cliffside infinity views and its signature 7-step ritual.",
+        "Both thermal spas require advance online booking; walk-in tickets during peak hours are virtually never available."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Sky Lagoon Pure Pass",
+        "keywordZh": "天空之湖門票",
+        "labelEn": "Sky Lagoon Booking",
+        "labelZh": "天空之湖溫泉門票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "世界聞名的奶藍色藍湖，與雷克雅維克市區懸崖邊的無邊際天空之湖究竟該選誰？深入比對票價、七步水療儀式、交通時間與拍照氛圍。",
+          "bodyEn": "Head-to-head breakdown of Iceland's top geothermal spas: classic milky-blue mineral waters of Blue Lagoon vs. cliffside coastal infinity pools and 7-step rituals at Sky Lagoon."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 藍湖（Blue Lagoon）鄰近 KEF 機場，以富含二氧化矽（Silica）的乳藍色火山泉水聞名，極適合排在抵達第一天或返程最後一天。\n • 天空之湖（Sky Lagoon）距離雷克雅維克市區僅 15 分鐘車程，坐擁北大西洋懸崖無邊際海景與招牌『七步極地水療儀式（The 7-Step Ritual）』。\n • 兩大溫泉皆必須提前數週至數月線上預約熱門時段，現場不販售未預約之散客門票。",
+          "bodyEn": " • Blue Lagoon sits near KEF Airport with iconic milky-blue silica water, ideal for arrival or departure days.\n • Sky Lagoon is 15 mins from downtown Reykjavik, offering Atlantic cliffside infinity views and its signature 7-step ritual.\n • Both thermal spas require advance online booking; walk-in tickets during peak hours are virtually never available."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：天空之湖溫泉門票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Sky Lagoon Booking. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-40-icelandic-communal-shower-etiq",
+      "volNumber": "Vol. 40",
+      "volume": "VOL. 40",
+      "titleEn": "Vol. 40 | Icelandic Communal Shower Etiquette: Nudity Protocol",
+      "titleZh": "冰島公共泳池淋浴禮儀：入池前全裸徹底沐浴專用肥皂點位與在地人社交文化",
+      "title": "冰島公共泳池淋浴禮儀：入池前全裸徹底沐浴專用肥皂點位與在地人社交文化",
+      "seriesId": "series-7",
+      "seriesNameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "seriesNameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "category": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1504000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Icelandic pool culture mandates washing thoroughly with soap completely naked before donning swimwear. Understanding sanitation diagrams, cultural hygiene codes, and communal norms.",
+      "summaryZh": "冰島地熱溫泉使用最天然泉水且多不加氯消毒，因此對衛生規範極其嚴格！圖解男女分開淋浴間的全裸清潔重點部位與在地人文化禁忌。",
+      "summary": "冰島地熱溫泉使用最天然泉水且多不加氯消毒，因此對衛生規範極其嚴格！圖解男女分開淋浴間的全裸清潔重點部位與在地人文化禁忌。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "在穿上泳褲/泳裝進入溫泉池之前，法律明文規定必須在男女分開的淋浴區『全裸脫光』，用肥皂清洗全身。",
+        "淋浴區牆面皆貼有紅色重點清潔圖示：頭部頭髮、腋下、鼠蹊部腹股溝與雙腳，為四大必須用沐浴乳搓洗之部位。",
+        "洗淨後穿好泳裝，務必在步入更衣置物櫃前用毛巾將身體擦乾，保持更衣室地板乾爽，是北歐公共生活的基本素養。"
+      ],
+      "keyTakeawaysEn": [
+        "Icelandic thermal pools use untreated spring water; showering completely naked with soap before entering is legally required.",
+        "Wall diagrams highlight mandatory wash zones: hair/head, underarms, groin/genital area, and feet.",
+        "Towel dry completely before stepping out of shower stalls into locker areas to keep wooden floorboards dry."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Laugarvatn Fontana Spa",
+        "keywordZh": "楓丹地熱麵包溫泉",
+        "labelEn": "Fontana Geothermal Spa",
+        "labelZh": "豐塔納地熱溫泉"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島地熱溫泉使用最天然泉水且多不加氯消毒，因此對衛生規範極其嚴格！圖解男女分開淋浴間的全裸清潔重點部位與在地人文化禁忌。",
+          "bodyEn": "Icelandic pool culture mandates washing thoroughly with soap completely naked before donning swimwear. Understanding sanitation diagrams, cultural hygiene codes, and communal norms."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 在穿上泳褲/泳裝進入溫泉池之前，法律明文規定必須在男女分開的淋浴區『全裸脫光』，用肥皂清洗全身。\n • 淋浴區牆面皆貼有紅色重點清潔圖示：頭部頭髮、腋下、鼠蹊部腹股溝與雙腳，為四大必須用沐浴乳搓洗之部位。\n • 洗淨後穿好泳裝，務必在步入更衣置物櫃前用毛巾將身體擦乾，保持更衣室地板乾爽，是北歐公共生活的基本素養。",
+          "bodyEn": " • Icelandic thermal pools use untreated spring water; showering completely naked with soap before entering is legally required.\n • Wall diagrams highlight mandatory wash zones: hair/head, underarms, groin/genital area, and feet.\n • Towel dry completely before stepping out of shower stalls into locker areas to keep wooden floorboards dry."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：豐塔納地熱溫泉，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Fontana Geothermal Spa. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-41-secret-wild-hot-springs-in-wes",
+      "volNumber": "Vol. 41",
+      "volume": "VOL. 41",
+      "titleEn": "Vol. 41 | Secret Wild Hot Springs in Westfjords & North Iceland",
+      "titleZh": "西峽灣與北部秘境野湯特輯：Hellulaug 海邊石池、Gudrunarlaug 與米湖天然泉",
+      "title": "西峽灣與北部秘境野湯特輯：Hellulaug 海邊石池、Gudrunarlaug 與米湖天然泉",
+      "seriesId": "series-7",
+      "seriesNameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "seriesNameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "category": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1504000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Escape tour bus crowds at authentic wild thermal baths: coastal oceanside stone pools in the Westfjords, historic turf-shack baths, and North Iceland's mineral wonderlands.",
+      "summaryZh": "遠離觀光巴士人潮的野奢秘湯！探訪西峽灣潮汐拍打的天然海邊石池、古老薩迦史詩記載的石砌溫泉，以及北部米湖藍色地熱仙境。",
+      "summary": "遠離觀光巴士人潮的野奢秘湯！探訪西峽灣潮汐拍打的天然海邊石池、古老薩迦史詩記載的石砌溫泉，以及北部米湖藍色地熱仙境。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "西峽灣 Hellulaug 溫泉坐落於峽灣海灘礁石旁，水溫常年維持在 38°C，一邊泡湯一邊可近距離眺望壯闊大西洋潮汐。",
+        "Guðrúnarlaug 位於西冰島，依據中世紀薩迦文學重建，水池旁建有傳統冰島草皮屋頂更衣小石室，充滿濃郁北歐神話氣息。",
+        "野溪溫泉周遭多無人工垃圾桶與管理員，嚴禁在池中飲酒打翻或留下任何垃圾，離開時請務必恢復大自然原貌。"
+      ],
+      "keyTakeawaysEn": [
+        "Hellulaug in the Westfjords sits directly on coastal ocean rocks, maintaining 38C geothermal warmth year-round.",
+        "Gudrunarlaug in West Iceland reconstructs medieval Saga lore with traditional sod-roof stone changing shacks.",
+        "Wild hot pots lack trash collectors; never bring glass containers and pack out every scrap of waste."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Myvatn Nature Baths",
+        "keywordZh": "米湖天然溫泉",
+        "labelEn": "Myvatn Nature Baths",
+        "labelZh": "米湖天然溫泉門票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "遠離觀光巴士人潮的野奢秘湯！探訪西峽灣潮汐拍打的天然海邊石池、古老薩迦史詩記載的石砌溫泉，以及北部米湖藍色地熱仙境。",
+          "bodyEn": "Escape tour bus crowds at authentic wild thermal baths: coastal oceanside stone pools in the Westfjords, historic turf-shack baths, and North Iceland's mineral wonderlands."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 西峽灣 Hellulaug 溫泉坐落於峽灣海灘礁石旁，水溫常年維持在 38°C，一邊泡湯一邊可近距離眺望壯闊大西洋潮汐。\n • Guðrúnarlaug 位於西冰島，依據中世紀薩迦文學重建，水池旁建有傳統冰島草皮屋頂更衣小石室，充滿濃郁北歐神話氣息。\n • 野溪溫泉周遭多無人工垃圾桶與管理員，嚴禁在池中飲酒打翻或留下任何垃圾，離開時請務必恢復大自然原貌。",
+          "bodyEn": " • Hellulaug in the Westfjords sits directly on coastal ocean rocks, maintaining 38C geothermal warmth year-round.\n • Gudrunarlaug in West Iceland reconstructs medieval Saga lore with traditional sod-roof stone changing shacks.\n • Wild hot pots lack trash collectors; never bring glass containers and pack out every scrap of waste."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：米湖天然溫泉門票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Myvatn Nature Baths. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-42-top-5-luxury-geothermal-hotel-",
+      "volNumber": "Vol. 42",
+      "volume": "VOL. 42",
+      "titleEn": "Vol. 42 | Top 5 Luxury Geothermal Hotel Resorts for Aurora Viewing",
+      "titleZh": "邊泡湯邊看極光！全島 5 大奢華地熱溫泉飯店：私人露天熱水池與極光喚醒服務",
+      "title": "邊泡湯邊看極光！全島 5 大奢華地熱溫泉飯店：私人露天熱水池與極光喚醒服務",
+      "seriesId": "series-7",
+      "seriesNameEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "seriesNameZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryZh": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "categoryEn": "Wild Hot Springs, Sauna Rituals & Spa Resorts",
+      "category": "野溪溫泉、桑拿文化與溫泉飯店攻略",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1504000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Skip standing in sub-zero gale force winds. Top 5 boutique luxury resorts across Iceland featuring private outdoor hot tubs, dark-sky positions, and automated aurora wake-up calls.",
+      "summaryZh": "不想頂著零下低溫在荒野吹風等極光？精選全島 5 間客房配備戶外私人熱水池（Hot Tub）或溫泉湖景的奢華度假飯店，享受暖呼呼的極光之夜。",
+      "summary": "不想頂著零下低溫在荒野吹風等極光？精選全島 5 間客房配備戶外私人熱水池（Hot Tub）或溫泉湖景的奢華度假飯店，享受暖呼呼的極光之夜。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "南岸海拉的 Hotel Rangá 擁有面向星空的戶外地熱浴池、專業天文觀測圓頂望遠鏡與深夜極光專人電話喚醒服務。",
+        "藍湖矽谷飯店（The Retreat at Blue Lagoon）享有住客專屬的隱密岩石溫泉水域，免受日間公眾觀光人潮打擾。",
+        "預訂溫泉飯店時建議選擇遠離城鎮光害的獨立郊外據點，只要天氣晴朗、KP 指數大於 2，在泡湯池中即可仰望漫天綠光。"
+      ],
+      "keyTakeawaysEn": [
+        "Hotel Ranga in Hella features stargazing thermal hot tubs, an astronomical observatory, and automated night aurora wake-up calls.",
+        "The Retreat at Blue Lagoon offers private mineral canyon waterways secluded from day-visitor crowds.",
+        "Rural dark-sky locations allow aurora viewing straight from hot tubs whenever KP index rises above 2 on clear nights."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Hotel Ranga",
+        "keywordZh": "海拉 朗加飯店",
+        "labelEn": "Hotel Ranga Aurora Stays",
+        "labelZh": "朗加觀星極光飯店"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "不想頂著零下低溫在荒野吹風等極光？精選全島 5 間客房配備戶外私人熱水池（Hot Tub）或溫泉湖景的奢華度假飯店，享受暖呼呼的極光之夜。",
+          "bodyEn": "Skip standing in sub-zero gale force winds. Top 5 boutique luxury resorts across Iceland featuring private outdoor hot tubs, dark-sky positions, and automated aurora wake-up calls."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 南岸海拉的 Hotel Rangá 擁有面向星空的戶外地熱浴池、專業天文觀測圓頂望遠鏡與深夜極光專人電話喚醒服務。\n • 藍湖矽谷飯店（The Retreat at Blue Lagoon）享有住客專屬的隱密岩石溫泉水域，免受日間公眾觀光人潮打擾。\n • 預訂溫泉飯店時建議選擇遠離城鎮光害的獨立郊外據點，只要天氣晴朗、KP 指數大於 2，在泡湯池中即可仰望漫天綠光。",
+          "bodyEn": " • Hotel Ranga in Hella features stargazing thermal hot tubs, an astronomical observatory, and automated night aurora wake-up calls.\n • The Retreat at Blue Lagoon offers private mineral canyon waterways secluded from day-visitor crowds.\n • Rural dark-sky locations allow aurora viewing straight from hot tubs whenever KP index rises above 2 on clear nights."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：朗加觀星極光飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Hotel Ranga Aurora Stays. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-43-bónus-vs-krónan-supermarket-ba",
+      "volNumber": "Vol. 43",
+      "volume": "VOL. 43",
+      "titleEn": "Vol. 43 | Bónus vs Krónan Supermarket Battle: Price & Selection",
+      "titleZh": "粉紅小豬（Bónus）與黃笑臉（Krónan）超級市場大對決：營業時間、即食生鮮與比價攻略",
+      "title": "粉紅小豬（Bónus）與黃笑臉（Krónan）超級市場大對決：營業時間、即食生鮮與比價攻略",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1505000000000?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Decoding Iceland's grocery giants: Bónus (lowest budget staple prices) vs. Krónan (fresher produce and organic selections). Store operating hours, meat cuts, and road food shopping.",
+      "summaryZh": "在物價高昂的冰島自駕，平價超市是旅人的生命線！深入評比全島兩大平價連鎖超市 Bónus 與 Krónan 的招牌商品、營業時間限制與採買策略。",
+      "summary": "在物價高昂的冰島自駕，平價超市是旅人的生命線！深入評比全島兩大平價連鎖超市 Bónus 與 Krónan 的招牌商品、營業時間限制與採買策略。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "Bónus（粉紅小豬）乾貨、義大利麵、罐頭與冷凍肉品價格全島最便宜，但平日營業時間通常較晚（10:00 或 11:00 開門，18:30 打烊）。",
+        "Krónan（黃笑臉）生鮮蔬菜、水果、熟食沙拉吧與亞洲醬料選擇更豐富，營業時間多半延長至 20:00 或 21:00，補貨更便利。",
+        "強烈避免在 10-11 超市採買日常生鮮，該便利商店定位為觀光客急用，同款商品價格常高達 Bónus 的 2 至 3 倍！"
+      ],
+      "keyTakeawaysEn": [
+        "Bonus offers the lowest prices on dry pasta, canned goods, and frozen meats; typical hours run 10:00/11:00 to 18:30.",
+        "Kronan provides superior fresh produce, ready-to-eat salad bars, and longer opening hours (often until 20:00/21:00).",
+        "Avoid doing primary grocery runs at 10-11 convenience stores, where prices are up to 2-3x higher than Bonus."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Self Drive Package",
+        "keywordZh": "冰島 自駕環島",
+        "labelEn": "Iceland Self-Drive",
+        "labelZh": "冰島自駕自由行"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在物價高昂的冰島自駕，平價超市是旅人的生命線！深入評比全島兩大平價連鎖超市 Bónus 與 Krónan 的招牌商品、營業時間限制與採買策略。",
+          "bodyEn": "Decoding Iceland's grocery giants: Bónus (lowest budget staple prices) vs. Krónan (fresher produce and organic selections). Store operating hours, meat cuts, and road food shopping."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Bónus（粉紅小豬）乾貨、義大利麵、罐頭與冷凍肉品價格全島最便宜，但平日營業時間通常較晚（10:00 或 11:00 開門，18:30 打烊）。\n • Krónan（黃笑臉）生鮮蔬菜、水果、熟食沙拉吧與亞洲醬料選擇更豐富，營業時間多半延長至 20:00 或 21:00，補貨更便利。\n • 強烈避免在 10-11 超市採買日常生鮮，該便利商店定位為觀光客急用，同款商品價格常高達 Bónus 的 2 至 3 倍！",
+          "bodyEn": " • Bonus offers the lowest prices on dry pasta, canned goods, and frozen meats; typical hours run 10:00/11:00 to 18:30.\n • Kronan provides superior fresh produce, ready-to-eat salad bars, and longer opening hours (often until 20:00/21:00).\n • Avoid doing primary grocery runs at 10-11 convenience stores, where prices are up to 2-3x higher than Bonus."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島自駕自由行，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Iceland Self-Drive. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-44-budget-self-catering:-7-easy-g",
+      "volNumber": "Vol. 44",
+      "volume": "VOL. 44",
+      "titleEn": "Vol. 44 | Budget Self-Catering: 7 Easy Guesthouse Campfire Dinners",
+      "titleZh": "旅人省錢自炊神菜單：羊肉爐、白酒奶油青口貽貝與高蛋白質 Skyr 乳酪甜點",
+      "title": "旅人省錢自炊神菜單：羊肉爐、白酒奶油青口貽貝與高蛋白質 Skyr 乳酪甜點",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1505000111111?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Dine like royalty on a shoestring budget. Seven guesthouse-tested meals using pristine Icelandic grass-fed lamb, fresh blue mussels, and protein-packed Skyr parfaits.",
+      "summaryZh": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
+      "summary": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島草飼羊肉（Icelandic Lamb）以肉質純淨無羊羶味聞名，在超市購買羊肋排或火鍋肉片，搭配洋蔥胡蘿蔔即可煮出鮮美羊肉湯。",
+        "冷藏區的真空包裝新鮮淡菜（Mussels）一公斤僅需約 800-1,200 ISK，加入蒜碎、奶油與白酒悶煮 8 分鐘，媲美高級法式餐廳。",
+        "冰島傳統乳酪 Skyr 含有極高蛋白質且低脂，搭配一匙藍莓果醬與堅果，是自駕途中最完美的提神高能量早餐。"
+      ],
+      "keyTakeawaysEn": [
+        "Icelandic grass-fed lamb is naturally tender and game-free; stew lamb shanks with carrots and onions for incredible hearty dinners.",
+        "Fresh local blue mussels cost under 1,200 ISK per kilo; steam them in garlic, butter, and white wine for 8 minutes.",
+        "Traditional Icelandic Skyr delivers massive protein with near-zero fat; pair with berries and nuts for instant road trip energy."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Vatnajokull Guesthouse",
+        "keywordZh": "瓦特納冰川木屋",
+        "labelEn": "Glacier Guesthouses",
+        "labelZh": "瓦特納冰川周邊木屋"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
+          "bodyEn": "Dine like royalty on a shoestring budget. Seven guesthouse-tested meals using pristine Icelandic grass-fed lamb, fresh blue mussels, and protein-packed Skyr parfaits."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 冰島草飼羊肉（Icelandic Lamb）以肉質純淨無羊羶味聞名，在超市購買羊肋排或火鍋肉片，搭配洋蔥胡蘿蔔即可煮出鮮美羊肉湯。\n • 冷藏區的真空包裝新鮮淡菜（Mussels）一公斤僅需約 800-1,200 ISK，加入蒜碎、奶油與白酒悶煮 8 分鐘，媲美高級法式餐廳。\n • 冰島傳統乳酪 Skyr 含有極高蛋白質且低脂，搭配一匙藍莓果醬與堅果，是自駕途中最完美的提神高能量早餐。",
+          "bodyEn": " • Icelandic grass-fed lamb is naturally tender and game-free; stew lamb shanks with carrots and onions for incredible hearty dinners.\n • Fresh local blue mussels cost under 1,200 ISK per kilo; steam them in garlic, butter, and white wine for 8 minutes.\n • Traditional Icelandic Skyr delivers massive protein with near-zero fat; pair with berries and nuts for instant road trip energy."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：瓦特納冰川周邊木屋，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Glacier Guesthouses. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-45-lýsi-cod-liver-oil-and-arctic-",
+      "volNumber": "Vol. 45",
+      "volume": "VOL. 45",
+      "titleEn": "Vol. 45 | Lýsi Cod Liver Oil & Arctic Sea Salt Buying Guide",
+      "titleZh": "冰島必買伴手禮清單：Lýsi 頂級液態魚油膠囊、黑熔岩海鹽與魚子醬牙膏保存",
+      "title": "冰島必買伴手禮清單：Lýsi 頂級液態魚油膠囊、黑熔岩海鹽與魚子醬牙膏保存",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1505000222222?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "The ultimate souvenir haul: world-renowned Lýsi Arctic cod liver oil, black volcanic lava salt flakes from Saltverk, and savory smoked fish roe tubes (Kaviar).",
+      "summaryZh": "回國行李箱最值得裝載的健康好物！創立於 1928 年的國寶級 Lýsi 魚油選購指南、富含活性碳的黑色熔岩鹽與鱈魚子醬（Kaviar）常溫保存密技。",
+      "summary": "回國行李箱最值得裝載的健康好物！創立於 1928 年的國寶級 Lýsi 魚油選購指南、富含活性碳的黑色熔岩鹽與鱈魚子醬（Kaviar）常溫保存密技。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "Lýsi 魚油以北大西洋深海野生鱈魚提煉，富含 Omega-3 與維他命 D；液態檸檬風味吸收率最高，膠囊包裝則最便於出國攜帶。",
+        "西峽灣 Saltverk 採用 100% 地熱能蒸發製鹽，招牌『黑色熔岩海鹽（Lava Salt）』與『樺木煙燻鹽』是佐牛排與海鮮的頂級調味料。",
+        "鱈魚子牙膏（Kaviar）屬於醃漬加工食品，未開封前可在冬季常溫下托運攜帶，開封後則必須冷藏保存。"
+      ],
+      "keyTakeawaysEn": [
+        "Lysi Arctic cod liver oil packs potent Omega-3 and Vitamin D; lemon liquid is purest, while capsules travel easiest.",
+        "Saltverk flaky sea salt uses 100% geothermal energy; the iconic Black Lava Salt and Birch Smoked Salt elevate grilled steaks.",
+        "Smoked cod roe spread tubes (Kaviar) can withstand cool winter checked baggage, but require refrigeration after opening."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik Souvenir Walk",
+        "keywordZh": "雷克雅維克購物",
+        "labelEn": "Reykjavik Souvenirs",
+        "labelZh": "雷克雅維克市區巡禮"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "回國行李箱最值得裝載的健康好物！創立於 1928 年的國寶級 Lýsi 魚油選購指南、富含活性碳的黑色熔岩鹽與鱈魚子醬（Kaviar）常溫保存密技。",
+          "bodyEn": "The ultimate souvenir haul: world-renowned Lýsi Arctic cod liver oil, black volcanic lava salt flakes from Saltverk, and savory smoked fish roe tubes (Kaviar)."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Lýsi 魚油以北大西洋深海野生鱈魚提煉，富含 Omega-3 與維他命 D；液態檸檬風味吸收率最高，膠囊包裝則最便於出國攜帶。\n • 西峽灣 Saltverk 採用 100% 地熱能蒸發製鹽，招牌『黑色熔岩海鹽（Lava Salt）』與『樺木煙燻鹽』是佐牛排與海鮮的頂級調味料。\n • 鱈魚子牙膏（Kaviar）屬於醃漬加工食品，未開封前可在冬季常溫下托運攜帶，開封後則必須冷藏保存。",
+          "bodyEn": " • Lysi Arctic cod liver oil packs potent Omega-3 and Vitamin D; lemon liquid is purest, while capsules travel easiest.\n • Saltverk flaky sea salt uses 100% geothermal energy; the iconic Black Lava Salt and Birch Smoked Salt elevate grilled steaks.\n • Smoked cod roe spread tubes (Kaviar) can withstand cool winter checked baggage, but require refrigeration after opening."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克市區巡禮，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjavik Souvenirs. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-46-omnom-chocolate-and-wool-lopap",
+      "volNumber": "Vol. 46",
+      "volume": "VOL. 46",
+      "titleEn": "Vol. 46 | Omnom Chocolate & Wool Lopapeysa Authenticity Check",
+      "titleZh": "Omnom 精品巧克力的極地包裝美學與冰島純羊毛毛衣（Lopapeysa）防假貨指南",
+      "title": "Omnom 精品巧克力的極地包裝美學與冰島純羊毛毛衣（Lopapeysa）防假貨指南",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1505000333333?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Spotting authentic handknitted Icelandic Lopapeysa wool sweaters vs. offshore knockoffs, alongside design awards and bean-to-bar craftsmanship behind Omnom Chocolate.",
+      "summaryZh": "雷克雅維克出產的文青巧克力與傳統羊毛衣選購指南！辨識原產地標籤（Handknitted in Iceland）與進口混紡毛衣差異，支持在地手工藝人。",
+      "summary": "雷克雅維克出產的文青巧克力與傳統羊毛衣選購指南！辨識原產地標籤（Handknitted in Iceland）與進口混紡毛衣差異，支持在地手工藝人。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "Omnom Chocolate 以幾何動物圖騰包裝與海鹽焦糖（Sea Salted Toffee）聞名，工廠位於雷克雅維克碼頭區，是頂級伴手禮代表。",
+        "真正的傳統冰島毛衣（Lopapeysa）使用未經紡紗的冰島雙層羊毛（Lopi），具備驚人的防風、潑水與輕量保暖性能。",
+        "選購毛衣時務必尋找『Handknitted Association of Iceland』官方手工認證標籤，防範市面上外國代工的混紡廉價仿冒品。"
+      ],
+      "keyTakeawaysEn": [
+        "Omnom Chocolate in Reykjavik Harbor crafts award-winning bean-to-bar slabs with geometric origami animal wrappers.",
+        "Authentic Lopapeysa sweaters use unspun Icelandic Lopi sheep wool, offering natural water-repellency and thermal warmth.",
+        "Verify the official 'Handknitted Association of Iceland' label to ensure genuine cottage-industry craftsmanship."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Reykjavik City Highlights",
+        "keywordZh": "雷克雅維克景點",
+        "labelEn": "Reykjavik City Tour",
+        "labelZh": "雷克雅維克城市漫遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "雷克雅維克出產的文青巧克力與傳統羊毛衣選購指南！辨識原產地標籤（Handknitted in Iceland）與進口混紡毛衣差異，支持在地手工藝人。",
+          "bodyEn": "Spotting authentic handknitted Icelandic Lopapeysa wool sweaters vs. offshore knockoffs, alongside design awards and bean-to-bar craftsmanship behind Omnom Chocolate."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Omnom Chocolate 以幾何動物圖騰包裝與海鹽焦糖（Sea Salted Toffee）聞名，工廠位於雷克雅維克碼頭區，是頂級伴手禮代表。\n • 真正的傳統冰島毛衣（Lopapeysa）使用未經紡紗的冰島雙層羊毛（Lopi），具備驚人的防風、潑水與輕量保暖性能。\n • 選購毛衣時務必尋找『Handknitted Association of Iceland』官方手工認證標籤，防範市面上外國代工的混紡廉價仿冒品。",
+          "bodyEn": " • Omnom Chocolate in Reykjavik Harbor crafts award-winning bean-to-bar slabs with geometric origami animal wrappers.\n • Authentic Lopapeysa sweaters use unspun Icelandic Lopi sheep wool, offering natural water-repellency and thermal warmth.\n • Verify the official 'Handknitted Association of Iceland' label to ensure genuine cottage-industry craftsmanship."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克城市漫遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Reykjavik City Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-47-ring-road-clockwise-vs-counter",
+      "volNumber": "Vol. 47",
+      "volume": "VOL. 47",
+      "titleEn": "Vol. 47 | Ring Road Clockwise vs Counter-Clockwise Debate",
+      "titleZh": "1 號環島逆時針還是順時針？南岸精華優先 vs 北部米湖漸進之行程編排",
+      "title": "1 號環島逆時針還是順時針？南岸精華優先 vs 北部米湖漸進之行程編排",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1505000444444?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "The eternal Ring Road dilemma: counter-clockwise (South Coast waterfalls first) vs. clockwise (quiet North first). How to decide based on live Vedur wind patterns and seasonal daylight.",
+      "summaryZh": "環島自駕的第一個世紀難題：逆時針先玩南岸，還是順時針直奔西部與北部？依據天候雲層預測、體力分配與季節日照的決策模型。",
+      "summary": "環島自駕的第一個世紀難題：逆時針先玩南岸，還是順時針直奔西部與北部？依據天候雲層預測、體力分配與季節日照的決策模型。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "逆時針走法（Counter-Clockwise）為主流首選：出發前幾天體力最充沛時探索南岸黑沙灘、冰川健行與藍冰洞等重量級大景。",
+        "順時針走法（Clockwise）優勢在於避開首日龐大人潮，先穿過斯奈山半島與北部米湖地熱，最後再收穫南岸壯景。",
+        "在深冬季節，出發前一天務必查閱 Vedur 與 Road.is 風暴走向，哪邊天氣晴朗先往哪邊走，彈性順應天候是最高原則。"
+      ],
+      "keyTakeawaysEn": [
+        "Counter-clockwise is the classic route: tackle world-class South Coast glacier hikes while energy is highest during week one.",
+        "Clockwise distributes driving hours quietly through the tranquil North before climaxing with Southern waterfalls.",
+        "In deep winter, check real-time 3-day blizzard tracks; always steer toward clear weather sectors first."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Ring Road Tour",
+        "keywordZh": "冰島 環島公路",
+        "labelEn": "Ring Road Package",
+        "labelZh": "經典一號公路行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "環島自駕的第一個世紀難題：逆時針先玩南岸，還是順時針直奔西部與北部？依據天候雲層預測、體力分配與季節日照的決策模型。",
+          "bodyEn": "The eternal Ring Road dilemma: counter-clockwise (South Coast waterfalls first) vs. clockwise (quiet North first). How to decide based on live Vedur wind patterns and seasonal daylight."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 逆時針走法（Counter-Clockwise）為主流首選：出發前幾天體力最充沛時探索南岸黑沙灘、冰川健行與藍冰洞等重量級大景。\n • 順時針走法（Clockwise）優勢在於避開首日龐大人潮，先穿過斯奈山半島與北部米湖地熱，最後再收穫南岸壯景。\n • 在深冬季節，出發前一天務必查閱 Vedur 與 Road.is 風暴走向，哪邊天氣晴朗先往哪邊走，彈性順應天候是最高原則。",
+          "bodyEn": " • Counter-clockwise is the classic route: tackle world-class South Coast glacier hikes while energy is highest during week one.\n • Clockwise distributes driving hours quietly through the tranquil North before climaxing with Southern waterfalls.\n • In deep winter, check real-time 3-day blizzard tracks; always steer toward clear weather sectors first."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：經典一號公路行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Ring Road Package. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-48-golden-circle-in-one-day:-rout",
+      "volNumber": "Vol. 48",
+      "volume": "VOL. 48",
+      "titleEn": "The Untamed Westfjords: Beyond the Ring Road",
+      "titleZh": "遺世獨立的西峽灣秘境：丁堅地瀑布與拉特拉爾角海鸚",
+      "title": "遺世獨立的西峽灣秘境：丁堅地瀑布與拉特拉爾角海鸚",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "9 MIN READ",
+      "readTimeZh": "9 分鐘閱讀",
+      "readTimeEn": "9 MIN READ",
+      "accentColor": "rose",
+      "coverImage": "https://images.unsplash.com/photo-1505000555555?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "The definitive circuit for 12-to-14-day expeditions: venture beyond Route 1 to witness Dynjandi's tiered cascade, cliffside puffins at Látrabjarg, and geothermal coastal pools.",
+      "summaryZh": "適合 12 至 14 天深度旅人的終極路線，避開一號公路人潮，探索最西端懸崖觀賞帕芬鳥與海景野溪溫泉。",
+      "summary": "適合 12 至 14 天深度旅人的終極路線，避開一號公路人潮，探索最西端懸崖觀賞帕芬鳥與海景野溪溫泉。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "西峽灣（Vestfirðir）是冰島地質最古老且遊客最少的區域，主要公路多為蜿蜒峽灣碎石路與陡峭山口，建議安排至少 3 至 4 天深入探訪。",
+        "歐洲最西端的拉特拉爾角（Látrabjarg）高達數百公尺的巨型海崖是每年 5 至 8 月觀察海鸚（Puffin）近距離築巢的傳奇聖地。",
+        "丁堅地瀑布（Dynjandi）如新娘面紗般層層展開，沿途還散落著諸如 Hellulaug 等依偎著北大西洋的天然免費無人野溪溫泉池。"
+      ],
+      "keyTakeawaysEn": [
+        "The Westfjords represent Iceland's oldest geological sector and least-traveled terrain, requiring at least 3-4 days to navigate winding fjord cliffs safely.",
+        "Látrabjarg, Europe's westernmost sea cliff, provides intimate encounters with millions of nesting Atlantic puffins between May and mid-August.",
+        "The bridal-veil tiered cascade of Dynjandi and oceanside geothermal pools like Hellulaug offer peaceful alternatives to crowded southern circuits."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "en": "Westfjords",
+        "zh": "西峽灣",
+        "keywordEn": "Westfjords",
+        "keywordZh": "西峽灣",
+        "labelEn": "Discover Westfjords Stays",
+        "labelZh": "探索西峽灣秘境旅宿"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "跳脫一號公路的荒野淨土地理特性",
+          "headingEn": "Beyond the Ring Road: Geologic Isolation & Grandeur",
+          "bodyZh": "多數環島旅人往往因時間有限而錯過地圖左上角伸出的西峽灣。這裡擁有冰島最古老的玄武岩地質，峽灣深邃而鋸齒交錯，夏季遊客量僅為南岸的十分之一。對於天數充裕（12 天以上）的旅人而言，這裡是感受真正與世隔絕與純粹北歐自然的終極去處。",
+          "bodyEn": "Protruding from Iceland's northwest corner, the Westfjords boast pristine basalt valleys carved by ancient glaciers. Receiving only a fraction of Route 1's tourism, this remote peninsula rewards deliberate 12-14 day travelers with untamed tranquility."
+        },
+        {
+          "headingZh": "丁堅地瀑布與崖邊海鸚的生態奇蹟",
+          "headingEn": "Dynjandi Cascades & Látrabjarg Puffin Cliffs",
+          "bodyZh": "高達百米的丁堅地瀑布（Dynjandi）頂部寬 30 公尺、底部擴展至 60 公尺，壯麗水勢如階梯式面紗傾瀉而下；而拉特拉爾角（Látrabjarg）則是北大西洋最大的海鳥懸崖，數以百萬計的海鸚在此築巢。夏季傍晚趴在草甸邊緣，能以極近距離安靜觀察海鸚嘴銜小魚的溫馨畫面。",
+          "bodyEn": "Dynjandi cascades across seven tiered ledges like a colossal bridal veil. Further west at Látrabjarg, colossal cliffs host millions of seabirds; during summer evenings, Atlantic puffins rest peacefully just meters from patient, respectful observers."
+        },
+        {
+          "headingZh": "峽灣路況考驗與秘境聚落旅宿規劃",
+          "headingEn": "Fjord Road Navigation & Remote Stay Logistics",
+          "bodyZh": "西峽灣道路多依山傍海，部分路段尚未完全鋪設柏油，冬季常因大雪封閉，最佳探訪季節為 6 月至 9 月初。由於聚落分散，加油站與住宿點較為稀疏，建議提前鎖定伊薩菲厄澤（Ísafjörður）或帕特雷克斯菲厄澤周邊據點：探索西峽灣秘境旅宿，享受推開窗即是峽灣水色與靜謐極光的愜意時光。",
+          "bodyEn": "Winding coastal passes demand mindful driving, with June through early September offering optimal access. With sparse services, secure remote guesthouses in advance: Discover Westfjords Stays across Ísafjörður and tranquil fishing havens."
+        }
+      ]
+    },
+    {
+      "id": "vol-49-south-coast-road-book:-waterfa",
+      "volNumber": "Vol. 49",
+      "volume": "VOL. 49",
+      "titleEn": "Vol. 49 | South Coast Road Book: Waterfalls, Canyons & Black Sands",
+      "titleZh": "南岸瀑布與黑沙灘深度路書：塞里雅蘭水濂洞、斯科加彩虹瀑布與羽毛峽谷避人潮",
+      "title": "南岸瀑布與黑沙灘深度路書：塞里雅蘭水濂洞、斯科加彩虹瀑布與羽毛峽谷避人潮",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1505000666666?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "Comprehensive road book for Iceland's dramatic Southern ribbon: navigating icy trails behind Seljalandsfoss, Skogafoss stairs, and deadly sneaker wave zones at Reynisfjara.",
+      "summaryZh": "冰島最壯美也最多變的 200 公里景觀長廊！塞里雅蘭瀑布背後步道結冰封閉應對、斯科加瀑布 500 階梯視角與雷尼斯黑沙灘致命瘋狗浪安全界線。",
+      "summary": "冰島最壯美也最多變的 200 公里景觀長廊！塞里雅蘭瀑布背後步道結冰封閉應對、斯科加瀑布 500 階梯視角與雷尼斯黑沙灘致命瘋狗浪安全界線。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "塞里雅蘭瀑布（Seljalandsfoss）冬季水濂後方步道常因落冰封閉，切勿越過警戒黃線；隔壁步行 5 分鐘的秘境洞穴瀑布（Gljufrabui）千萬別錯過。",
+        "雷尼斯黑沙灘（Reynisfjara）的『瘋狗浪（Sneaker Waves）』極具殺傷力，無論拍照多精彩，嚴禁背對海浪，且務必與水線保持至少 30 公尺安全距離！",
+        "羽毛峽谷（Fjaðrárgljúfur）設有保護木棧道，全面嚴禁跨越圍欄踩踏脆弱苔原，違者將面臨國家公園巡邏員重罰。"
+      ],
+      "keyTakeawaysEn": [
+        "Seljalandsfoss cave path closes during icy winter spray; never cross safety ropes, and explore hidden Gljufrabui nearby.",
+        "Reynisfjara sneaker waves pull travelers into frigid surf; never turn your back on the Atlantic ocean and stay 30m away.",
+        "Fjadrargljufur canyon has designated boardwalks; crossing ropes to tread on moss draws heavy park ranger fines."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland South Coast Tour",
+        "keywordZh": "冰島 南岸",
+        "labelEn": "South Coast Full Day",
+        "labelZh": "冰島南岸精華一日遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島最壯美也最多變的 200 公里景觀長廊！塞里雅蘭瀑布背後步道結冰封閉應對、斯科加瀑布 500 階梯視角與雷尼斯黑沙灘致命瘋狗浪安全界線。",
+          "bodyEn": "Comprehensive road book for Iceland's dramatic Southern ribbon: navigating icy trails behind Seljalandsfoss, Skogafoss stairs, and deadly sneaker wave zones at Reynisfjara."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 塞里雅蘭瀑布（Seljalandsfoss）冬季水濂後方步道常因落冰封閉，切勿越過警戒黃線；隔壁步行 5 分鐘的秘境洞穴瀑布（Gljufrabui）千萬別錯過。\n • 雷尼斯黑沙灘（Reynisfjara）的『瘋狗浪（Sneaker Waves）』極具殺傷力，無論拍照多精彩，嚴禁背對海浪，且務必與水線保持至少 30 公尺安全距離！\n • 羽毛峽谷（Fjaðrárgljúfur）設有保護木棧道，全面嚴禁跨越圍欄踩踏脆弱苔原，違者將面臨國家公園巡邏員重罰。",
+          "bodyEn": " • Seljalandsfoss cave path closes during icy winter spray; never cross safety ropes, and explore hidden Gljufrabui nearby.\n • Reynisfjara sneaker waves pull travelers into frigid surf; never turn your back on the Atlantic ocean and stay 30m away.\n • Fjadrargljufur canyon has designated boardwalks; crossing ropes to tread on moss draws heavy park ranger fines."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島南岸精華一日遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: South Coast Full Day. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ]
+    },
+    {
+      "id": "vol-50-diamond-circle-and-eastfjords-",
+      "volNumber": "Vol. 50",
+      "volume": "VOL. 50",
+      "titleEn": "Midnight Sun vs. Polar Night: Choosing Your Iceland",
+      "titleZh": "午夜陽光與極夜藍調：冰島冬夏雙季終極路線對決",
+      "title": "午夜陽光與極夜藍調：冰島冬夏雙季終極路線對決",
+      "seriesId": "series-8",
+      "seriesNameEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "seriesNameZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryZh": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "categoryEn": "Bónus Cooking, Local Souvenirs & Ring Road Circuits",
+      "category": "小豬超市自炊、魚油/海鹽伴手禮與環島路線",
+      "readTime": "8 MIN READ",
+      "readTimeZh": "8 分鐘閱讀",
+      "readTimeEn": "8 MIN READ",
+      "accentColor": "purple",
+      "coverImage": "https://images.unsplash.com/photo-1505000777777?auto=format&fit=crop&w=1200&q=80",
+      "summaryEn": "The ultimate seasonal comparison: weighing 20 hours of summer daylight against crystalline blue ice caves and dancing polar auroras to plan your inaugural journey.",
+      "summaryZh": "對比夏季 20 小時日照環島與冬季藍冰洞、極光追逐的路線節奏，幫你決定人生第一趟冰島該選哪個季節。",
+      "summary": "對比夏季 20 小時日照環島與冬季藍冰洞、極光追逐的路線節奏，幫你決定人生第一趟冰島該選哪個季節。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "夏季（6–8月）擁有長達 20–24 小時的午夜陽光，路況全島暢通，高地 F-Road 開放，適合熱愛健行、賞海鸚與高效長天數環島自駕的旅人。",
+        "冬季（11–3月）日照僅 4–6 小時，擁有純天然藍冰洞、極夜藍調晨昏光影與歐若拉極光跳躍，但面臨暴風雪封路與路面結冰挑戰，建議自駕節奏放慢至少 50%。",
+        "若追求安全舒適、豐富地貌與全島自駕，首推夏季；若執著於天然冰洞與夢幻極光，則冬季具備無可替代的魔幻魅力。"
+      ],
+      "keyTakeawaysEn": [
+        "Summer (June–August) features 20+ hours of daylight, clear roads, highland F-road openings, and blooming lupines, ideal for expansive loop itineraries.",
+        "Winter (November–March) yields 4-6 hours of golden daylight, illuminated auroras, and crystalline blue ice caves, requiring flexible pacing for winter weather.",
+        "First-time visitors wanting low-stress driving should favor summer; travelers yearning for arctic ice phenomena and northern lights will find winter unparalleled."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "en": "Iceland Crystal Ice Cave",
+        "zh": "冰島 藍冰洞",
+        "keywordEn": "Iceland Crystal Ice Cave",
+        "keywordZh": "冰島 藍冰洞",
+        "labelEn": "Explore Seasonal Expeditions",
+        "labelZh": "瀏覽當季限定探險行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "光影的極端律動：午夜太陽與極夜藍調",
+          "headingEn": "The Extremes of Light: Midnight Sun vs. Polar Twilight",
+          "bodyZh": "冰島的地理緯度創造了地球上最劇烈的季節對比。6 月夏至前後，太陽幾乎不落入地平線以下，清晨兩點依然如同薄暮，你可以完全避開觀光團在午夜漫步傑古沙龍冰河湖；而 12 月冬至，天光在上午 11 點微明、下午 3 點即沉入深藍黑夜，天空則成為極光最佳的投影幕布。",
+          "bodyEn": "Straddling the Arctic Circle, Iceland alternates between 24 hours of summer sunlight and prolonged winter twilights. Summer permits sightseeing at 2 AM under serene golden glows, while winter provides deep indigo backdrops for vibrant aurora displays."
+        },
+        {
+          "headingZh": "路線通行能力與自駕節奏的本質差異",
+          "headingEn": "Road Accessibility & Pacing Differentials",
+          "bodyZh": "季節直接決定了旅行的地理範圍。夏季全島環島 10 至 12 天即可從容完成，中央高地與西峽灣皆可通行；冬季自駕則強烈建議將活動範圍濃縮在南岸與雷克雅維克周邊，預留暴風雪封路待援的彈性天數，每日駕駛里程不宜超過 150 公里，安全至上。",
+          "bodyEn": "Season dictates your travel geography. Summer easily accommodates full 10-14 day ring road journeys and highland detours. Winter demands conservative planning: focus strictly on the southern corridor, cap daily driving under 150 km, and budget storm weather buffers."
+        },
+        {
+          "headingZh": "限定景致抉擇與當季探險行程配置",
+          "headingEn": "Seasonal Exclusives & Adventure Curation",
+          "bodyZh": "冰川底部的天然藍冰洞完全是冬季限定（每年 11 月至 3 月初最為穩定清澈）；而綠意盎然的高地彩色火山與魯冰花海則是盛夏專屬。釐清自己內心最渴望見證的景觀：瀏覽當季限定探險行程，無論選擇哪一個季節出發，冰島都能展現無可取代的震撼地質力量。",
+          "bodyEn": "Natural sub-glacial crystal ice caves exist exclusively in cold winter months, whereas vibrant rhyolite highland valleys thrive in summer. Align your expedition with your bucket-list priorities: Explore Seasonal Expeditions for unforgettable polar memories."
+        }
+      ]
+    }
+  ],
+  "stormAlertConfig": {
+    "systemTitleZh": "冰島全境暴風雪燈號警報 ＆ 112 極地緊急救援協議",
+    "systemTitleEn": "Iceland National Blizzard Warning Levels & 112 Emergency Protocol",
+    "stormLevels": [
+      {
+        "level": "green",
+        "code": "NORMAL",
+        "nameZh": "綠燈：全線通暢 (Safe & Clear)",
+        "nameEn": "Green: Safe & Clear",
+        "windSpeedZh": "風速 < 15 m/s (約 54 km/h 以下)",
+        "windSpeedEn": "Wind Speed < 15 m/s (< 54 km/h)",
+        "colorHex": "#22C55E",
+        "statusBadgeZh": "安全可通行",
+        "statusBadgeEn": "Passable & Normal",
+        "descriptionZh": "氣候穩定，道路無大範圍冰雪阻斷。冬季柏油路面可能局部存在肉眼難辨的黑冰（Black Ice），維持正常限速並保持 3 倍安全煞車車距即可安全行駛。",
+        "descriptionEn": "Stable weather conditions with no widespread hazards. Watch for localized black ice during winter months. Maintain safe following distances.",
+        "actionZh": "正常自駕行程，建議每日早晚各查看一次 Road.is 與 Vedur.is 掌握後續天候。",
+        "actionEn": "Standard travel. Check Road.is and Vedur.is morning and evening for upcoming forecasts."
+      },
+      {
+        "level": "yellow",
+        "code": "ATTENTION",
+        "nameZh": "黃燈：強風與吹雪警戒 (Strong Wind & Drifting Snow)",
+        "nameEn": "Yellow: Strong Wind & Drifting Snow",
+        "windSpeedZh": "風速 15–20 m/s (陣風可達 25 m/s，約 70–90 km/h)",
+        "windSpeedEn": "Wind Speed 15–20 m/s (Gusts up to 25 m/s)",
+        "colorHex": "#EAB308",
+        "statusBadgeZh": "注意車門與強側風",
+        "statusBadgeEn": "Door Hazard & High Crosswinds",
+        "descriptionZh": "強風易引發車身劇烈搖晃，高底盤車輛與露營車受風面積大需特別謹慎。南岸黑沙路段可能伴隨黑沙塵暴；開車門時必須雙手緊握把手順風停車，嚴防車門被強風反折吹斷。",
+        "descriptionEn": "Severe crosswinds can destabilize tall campers. Blown sand or snow reduces visibility. Always park into the wind and hold doors firmly with both hands.",
+        "actionZh": "降低車速至 60-70 km/h 以下，避開高海拔山口；下車務必死抓車門，2WD 小車應考慮暫緩出發。",
+        "actionEn": "Reduce speed below 70 km/h, avoid exposed mountain passes, grip doors firmly, and 2WD cars should consider pausing."
+      },
+      {
+        "level": "orange",
+        "code": "WARNING",
+        "nameZh": "橙燈：烈風暴雪警報 (Severe Blizzard / Impending Closure)",
+        "nameEn": "Orange: Severe Blizzard / Impending Closure",
+        "windSpeedZh": "風速 20–28 m/s (陣風突破 35 m/s，約 100–125 km/h，達 11-12 級暴風)",
+        "windSpeedEn": "Wind Speed 20–28 m/s (Gusts > 35 m/s, Force 11-12)",
+        "colorHex": "#F97316",
+        "statusBadgeZh": "強烈建議停駛避難",
+        "statusBadgeEn": "Halt Driving & Seek Shelter",
+        "descriptionZh": "能見度驟降至 5–10 米以下，極易發生白矇（Whiteout）失去天際線方向感。山區公路隨時拉下閘門封閉，路面嚴重積雪結冰，剷雪車隨時可能停止作業。",
+        "descriptionEn": "Near-zero visibility due to heavy whiteouts. Roads rapidly accumulate impassable snowbanks. Mountain passes can close at any moment.",
+        "actionZh": "強烈建議完全中止當日行程！就近前往鄰近城鎮、飯店或加油站庇護所，嚴禁強闖山路或無人荒原。",
+        "actionEn": "Halt travel immediately! Take refuge at the nearest populated town, hotel, or station. Do not attempt passes."
+      },
+      {
+        "level": "red",
+        "code": "CLOSED",
+        "nameZh": "紅燈：全線封閉與極端颶風 (Road Closed / Impassable)",
+        "nameEn": "Red: Road Closed / Impassable",
+        "windSpeedZh": "風速 28 m/s+ (極端颶風，陣風達 45 m/s+，超過 160 km/h)",
+        "windSpeedEn": "Wind Speed 28+ m/s (Hurricane Gusts > 45 m/s)",
+        "colorHex": "#EF4444",
+        "statusBadgeZh": "嚴禁上路 • 依法封閉",
+        "statusBadgeEn": "Strictly Closed • Do Not Enter",
+        "descriptionZh": "公路局已正式將道路標示為『Lokað / Ófært (Closed / Impassable)』並鎖上物理柵欄。積雪超過輪胎高度，闖入封路區為違法行為且保險完全作廢，救援隊拖車費極其昂貴。",
+        "descriptionEn": "Roads are legally closed (Lokað/Ófært) with locked physical gates. Snow depths exceed car clearance. Entering closed roads voids insurance completely.",
+        "actionZh": "絕對嚴禁上路！留在室內安全避難所，緊閉門窗，備妥水與糧食，靜候公路局剷雪解封通報。",
+        "actionEn": "Do not drive under any circumstance! Stay indoors, seal windows, keep emergency supplies, and wait for official reopening."
+      }
+    ],
+    "officialPortals": [
+      {
+        "id": "vedur",
+        "nameZh": "Vedur.is (冰島國家氣象局)",
+        "nameEn": "Vedur.is (Icelandic Met Office)",
+        "url": "https://en.vedur.is",
+        "badgeZh": "氣象與極光權威",
+        "badgeEn": "Weather & Aurora",
+        "descriptionZh": "提供全島 72 小時分區精準天氣預報、極光指數預測（KP index 0-9）、高低空雲層覆蓋動態圖與官方風暴燈號警報。",
+        "descriptionEn": "Official 72-hour forecasts, Aurora KP index forecasts, interactive cloud cover maps, and national storm warnings."
+      },
+      {
+        "id": "road-is",
+        "nameZh": "Road.is (冰島公路局 Vegagerðin)",
+        "nameEn": "Road.is (Icelandic Road Administration)",
+        "url": "https://www.road.is",
+        "badgeZh": "即時路況第一站",
+        "badgeEn": "Live Road Conditions",
+        "descriptionZh": "全島公路即時路況地圖、全線即時道路攝影機 Webcam、各路段即時風速氣溫感測數據、除雪清運進度與封路公告。",
+        "descriptionEn": "Real-time road conditions, live traffic webcams, wind and temperature sensors per segment, and official road closure alerts."
+      },
+      {
+        "id": "safetravel",
+        "nameZh": "SafeTravel.is (冰島搜救隊官方安全門戶)",
+        "nameEn": "SafeTravel.is (Iceland Search & Rescue)",
+        "url": "https://safetravel.is",
+        "badgeZh": "搜救隊行程備案",
+        "badgeEn": "Search & Rescue Protocol",
+        "descriptionZh": "由冰島搜救總隊（ICE-SAR）營運，提供即時旅人安全警訊、自駕行前路況登錄備案（Travel Plan）、免費租借個人定位信標（PLB）。",
+        "descriptionEn": "Operated by ICE-SAR. Submit your travel route for emergency tracking, check daily safety warnings, and rent PLB beacons."
+      }
+    ],
+    "emergencyProtocol": {
+      "phone": "112",
+      "phoneLabelZh": "直撥 112 (全冰島通用緊急救援專線)",
+      "phoneLabelEn": "Dial 112 (Iceland National Emergency Service)",
+      "smsRescueNumber": "112",
+      "smsRescueLabelZh": "112 SMS 簡訊報案 (通訊不良時發送文字座標)",
+      "smsRescueLabelEn": "SMS 112 (Send text message when cellular voice signal is weak)",
+      "protocolStepsZh": [
+        "保持冷靜並留在車內：切勿盲目離開車輛徒步求援。在零能見度暴風雪中，離開車輛 10 公尺即有迷失凍死風險；車身是最佳防風避難所。",
+        "定期清理排氣管防一氧化碳：若引擎保持運轉供暖，必須每隔 30 分鐘下車清理排氣管積雪，避免排氣受阻使致命一氧化碳倒灌車室。",
+        "取得手機 GPS 精確座標：開啟手機 Google Maps 或羅盤 App，記下精確經緯度（例如：64.1484° N, 21.9378° W）、所在公路編號與最近里程標樁。",
+        "撥打 112 或發送 112 SMS：清晰向接線人員說明：(1) 人數與健康傷病狀態、(2) 精確 GPS 座標、(3) 車型與車牌號碼、(4) 剩餘油量與車內保暖衣物物資。",
+        "開啟危險警告雙黃燈並保存電量：開啟雙黃燈便於救援車輛辨識，手機開啟省電模式；靜候 ICE-SAR 搜救改裝巨輪大腳越野車（Superjeep）抵達。"
+      ],
+      "protocolStepsEn": [
+        "Stay Calm and Inside Vehicle: Never wander away from your car in a blizzard. You can easily lose sight of your vehicle within 10 meters and succumb to frostbite.",
+        "Clear Exhaust Pipe of Snow: If running the engine for heat, clear snow around the exhaust tailpipe every 30 minutes to prevent fatal carbon monoxide buildup.",
+        "Record Exact GPS Coordinates: Open Google Maps or Compass app to capture your exact latitude and longitude (e.g., 64.1484° N, 21.9378° W), road number, and nearest marker.",
+        "Call 112 or Send 112 SMS: Inform the dispatcher: (1) Number of occupants & medical status, (2) Exact GPS coordinates, (3) Vehicle model and plate number, (4) Fuel level and warm gear available.",
+        "Activate Hazard Lights & Conserve Battery: Turn on hazard flashers. Conserve phone battery by switching to Low Power Mode. Await ICE-SAR rescue team arrival."
+      ]
+    }
   }
-]
+}

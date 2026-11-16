@@ -9,10 +9,12 @@
   <meta name="theme-color" content="#06090e">
   <!-- Tailwind CSS CDN & Lucide Icons & Google Fonts -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/live-weather-aurora.js"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -33,13 +35,20 @@
           },
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
-            serif: ['"Playfair Display"', 'serif']
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
           }
         }
       }
     }
   </script>
   <style>
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    }
     .glass-frosted {
       background: rgba(255, 255, 255, 0.12);
       backdrop-filter: blur(20px);
@@ -114,23 +123,7 @@
       
       <!-- LOGO: 純文字無外框幾何與冰山折線 -->
       <a href="index.html" class="flex items-center gap-3 group shrink-0 focus:outline-none">
-        <div class="relative w-9 h-9 flex items-center justify-center">
-          <svg viewBox="0 0 36 36" fill="none" class="w-8 h-8 transform group-hover:scale-110 transition-transform">
-            <path d="M4 28L18 8L26 20L32 28H4Z" stroke="url(#ice-grad)" stroke-width="2.2" stroke-linejoin="round"/>
-            <path d="M12 28L18 19L24 28H12Z" fill="url(#ice-fill)" opacity="0.3"/>
-            <circle cx="27" cy="8" r="2.5" fill="#34D399" class="animate-pulse"/>
-            <defs>
-              <linearGradient id="ice-grad" x1="4" y1="8" x2="32" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#38BDF8"/>
-                <stop offset="1" stop-color="#34D399"/>
-              </linearGradient>
-              <linearGradient id="ice-fill" x1="12" y1="19" x2="24" y2="28" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#38BDF8"/>
-                <stop offset="1" stop-color="#2DD4BF"/>
-              </linearGradient>
-            </defs>
-          </svg>
-        </div>
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
         <div class="flex flex-col">
           <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
             NEXT STOP: ICELAND
@@ -143,23 +136,22 @@
       <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
         <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item text-cyan-300 font-semibold">冰島探險</a>
         <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white">追極光</a>
-        <a href="glacier.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川健行</a>
-        <a href="index.html#self-drive" data-i18n="selfDrive" class="nav-glow-item hover:text-white">自駕指南</a>
-        <a href="index.html#dining" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
-        <a href="index.html#articles" data-i18n="articles" class="nav-glow-item hover:text-white">冰島紀錄文章</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川與溫泉</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white">路線與自駕</a>
+        <a href="dining.html" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white">冰島紀錄文章</a>
       </div>
 
       <!-- 右側功能區: 警報按鈕 + 語言切換 + 手機漢堡 -->
       <div class="flex items-center gap-3">
         <!-- 暴風雪/路況警報膠囊 -->
-        <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3.5 py-1.5 rounded-full text-xs font-medium flex items-center gap-1.5 transition-all">
+        <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span class="hidden sm:inline" data-i18n="blizzardBtn">⚠️ 暴風雪警報</span>
-          <span class="sm:hidden">警報</span>
+          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
         </button>
 
         <!-- 雙語切換按鈕膠囊 -->
-        <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5">
+        <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3 py-1.5 rounded-none text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5">
           <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
           <span id="lang-text">EN</span>
         </button>
@@ -183,10 +175,10 @@
     <div class="flex flex-col gap-6 py-8 text-lg font-medium">
       <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="text-cyan-400 font-bold transition-colors">冰島探險</a>
       <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors">追極光</a>
-      <a href="glacier.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors">冰川健行</a>
-      <a href="index.html#self-drive" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors">自駕指南</a>
-      <a href="index.html#dining" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-cyan-400 transition-colors">全島餐廳</a>
-      <a href="index.html#articles" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors">冰島紀錄文章</a>
+      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors">冰川與溫泉</a>
+      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors">路線與自駕</a>
+      <a href="dining.html" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-cyan-400 transition-colors">全島餐廳</a>
+      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors">冰島紀錄文章</a>
     </div>
     <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
       <button onclick="openSosModal(); toggleMobileMenu();" class="w-full py-3 rounded-full bg-red-600/30 border border-red-500/50 text-red-200 font-semibold flex items-center justify-center gap-2">
@@ -221,16 +213,13 @@
     <div class="relative z-10 max-w-5xl mx-auto w-full text-center flex flex-col items-center">
       
       <!-- 主標題 (純英文大氣排版) -->
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-extrabold tracking-tight text-white leading-tight drop-shadow-2xl">
-        Unveil the Frozen Realm —<br class="hidden sm:inline"/>
-        <span class="bg-gradient-to-r from-cyan-200 via-sky-300 to-teal-200 bg-clip-text text-transparent">
-          Curated Iceland Expeditions
-        </span>
+      <h1 class="font-editorial text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-[0.04em] leading-[1.2] text-white drop-shadow-2xl">
+        Arctic Expeditions<br class="hidden sm:inline"/>
+        <span class="italic font-normal text-cyan-200">Glacier Hikes & Ice Caves</span>
       </h1>
 
-      <!-- 副標題 -->
-      <p class="mt-4 sm:mt-6 text-sm sm:text-lg text-slate-300 max-w-2xl font-light tracking-wide drop-shadow leading-relaxed">
-        Led by certified Icelandic mountain guides into ancient blue ice caves and volcanic fissures.
+      <p class="mt-3 font-sans font-light text-xs sm:text-sm tracking-[0.2em] text-white/75 leading-relaxed max-w-2xl mx-auto drop-shadow" data-i18n="heroSubtitle">
+        冰川攀登、活火山健行與極地冰原探索全指南。
       </p>
 
       <!-- 居中懸浮毛玻璃快篩卡 (Frosted Glass Quick-Search) -->
@@ -261,8 +250,11 @@
             </label>
             <select id="quick-season" onchange="applyQuickSearch()" class="w-full bg-slate-900/70 hover:bg-slate-900/90 text-white text-xs sm:text-sm rounded-xl px-3 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400">
               <option value="all" data-i18n="optSeaAll">不限季節 (All Seasons)</option>
-              <option value="winter" data-i18n="optSeaWin">冬季限定（11月–3月）</option>
-              <option value="year-round" data-i18n="optSeaYear">全年成行 (Year-round)</option>
+              <option value="spring" data-i18n="optSeaSpr">春季限定 (4–5月 Spring)</option>
+              <option value="summer" data-i18n="optSeaSum">夏季熱門 (6–8月 Summer)</option>
+              <option value="autumn" data-i18n="optSeaAut">秋季極光 (9–10月 Autumn)</option>
+              <option value="winter" data-i18n="optSeaWin">冬季雪國 (11–3月 Winter)</option>
+              <option value="year-round" data-i18n="optSeaYear">全年皆宜 (Year-round)</option>
             </select>
           </div>
 
@@ -304,9 +296,235 @@
   </section>
 
   <!-- ======================================================== -->
+  <!-- 2.5 冰島四季玩法與當季限定 (FOUR SEASONS INTERACTIVE MODULE) -->
+  <!-- 極夜深海藍暗色系 ＋ 半透明磨砂毛玻璃（Dark Nordic Arctic Aesthetic） -->
+  <!-- ======================================================== -->
+    <!-- ======================================================== -->
+  <!-- 2.5 冰島四季玩法與當季限定 (FOUR SEASONS EDITORIAL SHOWCASE) -->
+  <!-- 北歐旅遊雜誌畫報風：左圖右文 2 欄高級排版 ＋ 俐落直角 rounded-none -->
+  <!-- ======================================================== -->
+  <section id="seasons-module-section" class="max-w-6xl mx-auto px-6 py-16 scroll-mt-20">
+    <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-10 shadow-[0_25px_60px_rgba(0,0,0,0.5)] border border-white/10 text-slate-200 transition-all space-y-8">
+      
+      <!-- 模組頂部標題與極簡季節切換列 -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-white/10">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-300 block mb-1">
+            FOUR SEASONS OF ICELAND • 冰島四季指南
+          </span>
+          <h2 class="text-2xl sm:text-3xl leading-snug font-editorial font-normal tracking-[0.03em] text-white" data-i18n="seasonsHeading">
+            Seasonal Expeditions <span class="italic font-normal">&amp;</span> Timeless Wonders
+          </h2>
+          <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans max-w-2xl leading-relaxed" data-i18n="seasonsSub">
+            依照旅行月份掌握氣溫走勢、日照長短與路況特性。搭配官方認證當季限定體驗與極簡穿搭守則。
+          </p>
+        </div>
+
+        <!-- 頂部極簡季節切換列 (純英文大寫寬字距標籤 + 精巧中文月份) -->
+        <div class="shrink-0">
+          <div class="inline-flex flex-wrap p-1 bg-white/[0.03] border border-white/10 rounded-none gap-1.5" id="season-capsules">
+            <button onclick="switchSeasonTab('spring')" id="btn-season-spring" 
+                    class="season-tab-btn px-4 py-2 text-xs font-mono tracking-wider transition-all rounded-none bg-white/[0.04] text-slate-300 hover:text-white hover:bg-white/10 border border-white/5">
+              <span id="tab-text-spring">SPRING · 4–5月</span>
+            </button>
+            <button onclick="switchSeasonTab('summer')" id="btn-season-summer" 
+                    class="season-tab-btn px-4 py-2 text-xs font-mono tracking-wider transition-all rounded-none bg-white/[0.04] text-slate-300 hover:text-white hover:bg-white/10 border border-white/5">
+              <span id="tab-text-summer">SUMMER · 6–8月</span>
+            </button>
+            <button onclick="switchSeasonTab('autumn')" id="btn-season-autumn" 
+                    class="season-tab-btn px-4 py-2 text-xs font-mono tracking-wider transition-all rounded-none bg-white/[0.04] text-slate-300 hover:text-white hover:bg-white/10 border border-white/5">
+              <span id="tab-text-autumn">AUTUMN · 9–10月</span>
+            </button>
+            <button onclick="switchSeasonTab('winter')" id="btn-season-winter" 
+                    class="season-tab-btn active px-4 py-2 text-xs font-mono font-bold tracking-wider transition-all rounded-none bg-cyan-500/20 text-cyan-300 border border-cyan-400 shadow-[0_0_15px_rgba(34,211,238,0.2)]">
+              <span id="tab-text-winter">WINTER · 11–3月</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 四季左圖右文 2 欄高級畫報排版容器 (動態注入) -->
+      <div id="season-dynamic-content"></div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
   <!-- 3. CATEGORY FILTER PILLS (多維度分類膠囊列，支援無刷新過濾) -->
   <!-- ======================================================== -->
-  <section id="expedition-list-section" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <!-- ======================================================== -->
+  <!-- 2.8 無車族參團建議路線選單 (CAR-FREE GUIDED ITINERARIES) -->
+  <!-- 俐落直角 rounded-none ＋ 極夜深海藍半透明磨砂毛玻璃 -->
+  <!-- ======================================================== -->
+  <section id="car-free-itineraries-section" class="max-w-6xl mx-auto px-6 py-16 scroll-mt-20">
+    <div class="space-y-8">
+      
+      <!-- 區塊標題列 (上層英文精品襯線，下層中文精巧副標) -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-white/10">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">
+            CAR-FREE EXPEDITIONS • 當地全包小團
+          </span>
+          <h2 class="text-2xl sm:text-3xl leading-snug font-editorial font-normal text-white tracking-[0.03em]" data-i18n="carFreeHeading">
+            Car-Free Guided Itineraries
+          </h2>
+          <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans max-w-2xl leading-relaxed" data-i18n="carFreeSub">
+            無車族與冬季避險首選：全程含雷克雅維克飯店專車接送、嚴選景觀住宿與持證專業嚮導，無需面對暴風雪自駕風險。
+          </p>
+        </div>
+        <div class="text-xs font-mono text-cyan-300 shrink-0">
+          HOTEL PICKUP • CERTIFIED GUIDES • NO-DRIVE EASE
+        </div>
+      </div>
+
+      <!-- 3 大當地全包小團路線卡片 (3 欄俐落直角並排) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- 卡片 (a): 3D2N 南岸藍冰洞 -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-7 border border-white/10 hover:border-cyan-400/50 transition-all duration-300 h-full flex flex-col justify-between space-y-6 group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 text-[11px] font-mono font-bold text-cyan-300 bg-cyan-950/40 border border-cyan-500/30 rounded-none">
+                3D2N MINI-LOOP
+              </span>
+              <span class="text-xs font-mono text-slate-400">南岸經典小團</span>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">
+                South Coast &amp; Crystal Ice Cave
+              </h3>
+              <p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">
+                南岸瀑布、黑沙灘與瓦特納藍冰洞 3 日小團
+              </p>
+            </div>
+
+            <div class="space-y-2 text-xs text-slate-300/90 font-light leading-relaxed border-t border-white/10 pt-4">
+              <p class="font-mono text-[11px] text-cyan-400 uppercase tracking-wider">ROUTE HIGHLIGHTS</p>
+              <p>金圈三大奇觀（間歇泉、黃金瀑布）、塞里雅蘭瀑布、維克黑沙灘、瓦特納天然水晶藍冰洞與傑古沙龍冰河湖。</p>
+            </div>
+
+            <div class="space-y-1.5 text-[11px] font-mono text-slate-400 border-t border-white/10 pt-3">
+              <div class="text-slate-300">✓ 全程雷克雅維克市區飯店接送</div>
+              <div class="text-slate-300">✓ 2 晚南部景觀星級飯店含早餐</div>
+              <div class="text-slate-300">✓ 專業持證冰川嚮導＋冰爪頭盔全配</div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+            <a href="https://www.getyourguide.com/s/?q=South+Coast+Ice+Cave+3+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" 
+               target="_blank" rel="noopener noreferrer"
+               data-aff-type="activity"
+               data-aff-en="South Coast Ice Cave 3 Day Tour"
+               data-aff-zh="冰島 南岸 藍冰洞 3日"
+               data-aff-label-en="Book 3-Day South Coast & Ice Cave"
+               data-aff-label-zh="預訂南岸藍冰洞 3 日團"
+               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+              <span>預訂南岸藍冰洞 3 日團</span>
+            </a>
+            <span class="text-[10px] font-mono text-slate-400">小團成行</span>
+          </div>
+        </div>
+
+        <!-- 卡片 (b): 6D5N 冬季小巴環島 -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-7 border border-white/10 hover:border-cyan-400/50 transition-all duration-300 h-full flex flex-col justify-between space-y-6 group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 text-[11px] font-mono font-bold text-cyan-300 bg-cyan-950/40 border border-cyan-500/30 rounded-none">
+                6D5N RING ROAD
+              </span>
+              <span class="text-xs font-mono text-slate-400">19 人座暖氣小巴</span>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">
+                Winter Ring Road Minibus Expedition
+              </h3>
+              <p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">
+                19 人座極地小巴 1 號公路環島追光 6 日團
+              </p>
+            </div>
+
+            <div class="space-y-2 text-xs text-slate-300/90 font-light leading-relaxed border-t border-white/10 pt-4">
+              <p class="font-mono text-[11px] text-cyan-400 uppercase tracking-wider">ROUTE HIGHLIGHTS</p>
+              <p>完整巡弋一號環島公路：南部冰川瀑布、東部峭壁峽灣、米湖地熱溫泉、黛提瀑布、阿克雷里與北部熔岩奇景。</p>
+            </div>
+
+            <div class="space-y-1.5 text-[11px] font-mono text-slate-400 border-t border-white/10 pt-3">
+              <div class="text-slate-300">✓ 19 人座特裝極地暖氣觀光小巴</div>
+              <div class="text-slate-300">✓ 5 晚嚴選環島特色住宿含早餐</div>
+              <div class="text-slate-300">✓ 隨車極光獵人地磁雷達即時獵光</div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Ring+Road+6+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" 
+               target="_blank" rel="noopener noreferrer"
+               data-aff-type="activity"
+               data-aff-en="Iceland Ring Road 6 Day Tour"
+               data-aff-zh="冰島 6日 環島 小巴"
+               data-aff-label-en="Book 6-Day Ring Road Minibus Tour"
+               data-aff-label-zh="預訂 6 日環島小巴全包團"
+               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+              <span>預訂 6 日環島小巴全包團</span>
+            </a>
+            <span class="text-[10px] font-mono text-slate-400">冬季經典</span>
+          </div>
+        </div>
+
+        <!-- 卡片 (c): 8D7N 全島＋斯奈山深度 -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-7 border border-white/10 hover:border-cyan-400/50 transition-all duration-300 h-full flex flex-col justify-between space-y-6 group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 text-[11px] font-mono font-bold text-cyan-300 bg-cyan-950/40 border border-cyan-500/30 rounded-none">
+                8D7N FULL ISLAND
+              </span>
+              <span class="text-xs font-mono text-slate-400">全島深度無死角</span>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">
+                Complete Iceland &amp; Snæfellsnes
+              </h3>
+              <p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">
+                全島一號公路＋斯奈山半島 8 日深度探索團
+              </p>
+            </div>
+
+            <div class="space-y-2 text-xs text-slate-300/90 font-light leading-relaxed border-t border-white/10 pt-4">
+              <p class="font-mono text-[11px] text-cyan-400 uppercase tracking-wider">ROUTE HIGHLIGHTS</p>
+              <p>全島大環島加碼斯奈山「地心冒險」：草帽山、黑教堂、鑽石圈、藍冰洞、米湖溫泉與地熱山谷全面囊括。</p>
+            </div>
+
+            <div class="space-y-1.5 text-[11px] font-mono text-slate-400 border-t border-white/10 pt-3">
+              <div class="text-slate-300">✓ 雷克雅維克市區全程專車巡航</div>
+              <div class="text-slate-300">✓ 7 晚高評價極光景觀旅宿含早餐</div>
+              <div class="text-slate-300">✓ 冰川健行＋黑沙灘＋斯奈山多項門票全包</div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+8+Day+Around+Iceland+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" 
+               target="_blank" rel="noopener noreferrer"
+               data-aff-type="activity"
+               data-aff-en="Iceland 8 Day Around Iceland Tour"
+               data-aff-zh="冰島 8日 全島 斯奈山"
+               data-aff-label-en="Book 8-Day Island & Snæfellsnes Tour"
+               data-aff-label-zh="預訂 8 日全島深度探索團"
+               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+              <span>預訂 8 日全島深度探索團</span>
+            </a>
+            <span class="text-[10px] font-mono text-slate-400">旗艦深度</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <section id="expedition-list-section" class="max-w-6xl mx-auto px-6 py-16">
     
     <div class="text-center max-w-2xl mx-auto mb-8">
       <span class="text-xs font-mono uppercase tracking-widest text-cyan-400">INSTANT FILTERING</span>
@@ -318,37 +536,37 @@
       </p>
     </div>
 
-    <!-- 橫向置中排列的磨砂膠囊按鈕 (支援手機橫向滑動與桌機排版) -->
-    <div class="flex items-center justify-start md:justify-center gap-2.5 sm:gap-3.5 overflow-x-auto pb-4 no-scrollbar px-2">
+    <!-- 置中自動換行排版的磨砂膠囊按鈕 (直角 rounded-none 建築感排版，絕不裁切卡字) -->
+    <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
       
-      <button onclick="setCategoryFilter('all', this)" class="category-pill active shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-wide transition-all duration-300 bg-cyan-400 text-[#0E2439] shadow-lg shadow-cyan-500/20 border border-cyan-300">
-        <span data-i18n="pillAll">全部 All</span>
+      <button onclick="setCategoryFilter('all', this)" class="category-pill active px-4 py-2.5 rounded-none text-xs font-semibold tracking-wide transition-all duration-300 border border-cyan-400 bg-cyan-500/20 text-white shadow-lg shadow-cyan-500/15">
+        <span data-i18n="pillAll">全部探險</span>
       </button>
 
-      <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium tracking-wide transition-all duration-300 glass-frosted hover:bg-white/20 text-slate-200 border border-white/15">
-        <span data-i18n="pillCaves">晶透藍冰洞 Crystal Caves</span>
+      <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillCaves">晶透藍冰洞</span>
       </button>
 
-      <button onclick="setCategoryFilter('glacier-hike', this)" class="category-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium tracking-wide transition-all duration-300 glass-frosted hover:bg-white/20 text-slate-200 border border-white/15">
-        <span data-i18n="pillGlacier">冰川健行攀冰 Glacier & Ice Climbing</span>
+      <button onclick="setCategoryFilter('glacier-hike', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillGlacier">冰川健行攀冰</span>
       </button>
 
-      <button onclick="setCategoryFilter('silfra', this)" class="category-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium tracking-wide transition-all duration-300 glass-frosted hover:bg-white/20 text-slate-200 border border-white/15">
-        <span data-i18n="pillSilfra">大裂縫浮潛 Silfra Snorkeling</span>
+      <button onclick="setCategoryFilter('silfra', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillSilfra">大裂縫浮潛</span>
       </button>
 
-      <button onclick="setCategoryFilter('volcano', this)" class="category-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium tracking-wide transition-all duration-300 glass-frosted hover:bg-white/20 text-slate-200 border border-white/15">
-        <span data-i18n="pillVolcano">活火山直升機 Volcano Helicopter</span>
+      <button onclick="setCategoryFilter('volcano', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillVolcano">活火山直升機</span>
       </button>
 
-      <button onclick="setCategoryFilter('superjeep', this)" class="category-pill shrink-0 px-4 py-2 rounded-full text-xs font-medium tracking-wide transition-all duration-300 glass-frosted hover:bg-white/20 text-slate-200 border border-white/15">
-        <span data-i18n="pillSuperjeep">內陸高地越野 F-Road Superjeep</span>
+      <button onclick="setCategoryFilter('superjeep', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillSuperjeep">內陸高地越野</span>
       </button>
 
     </div>
 
     <!-- 篩選狀態即時回饋條 & 排序工具 -->
-    <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400 px-4 py-2.5 rounded-2xl bg-white/5 border border-white/10 max-w-4xl mx-auto">
+    <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400 px-4 py-2.5 rounded-none bg-white/[0.04] backdrop-blur-md border border-white/10 max-w-4xl mx-auto">
       <div class="flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
         <span><span data-i18n="currentFilterPrefix">當前篩選：</span><strong id="active-filter-label" class="text-white font-semibold">全部探險項目 (6 條精選行程已就緒)</strong></span>
@@ -376,7 +594,7 @@
   <!-- ======================================================== -->
   <!-- 3.5 極地裝備檢驗與安全規範區塊 (GEAR & SAFETY STANDARDS) -->
   <!-- ======================================================== -->
-  <section class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <section class="max-w-6xl mx-auto px-6 py-16">
     <div class="glass-dark rounded-3xl p-6 sm:p-8 border border-white/10">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
         <div>
@@ -387,7 +605,7 @@
         </div>
         <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-semibold hover:bg-amber-500/25 transition-colors self-start md:self-auto">
           <i data-lucide="shield-check" class="w-4 h-4"></i>
-          <span data-i18n="safetyLinkText">SafeTravel.is 官方安全登錄 ↗</span>
+          <span data-i18n="safetyLinkText">SafeTravel.is 官方安全登錄</span>
         </a>
       </div>
 
@@ -440,106 +658,244 @@
   <!-- ======================================================== -->
   <!-- 5. 全域頁尾 FOOTER & 手機端常駐工具列 -->
   <!-- ======================================================== -->
-  <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-14 pb-12 px-4 sm:px-6 lg:px-8 mt-12">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
-      <div class="md:col-span-1">
-        <span class="tracking-widest font-extrabold text-sm text-white uppercase">NEXT STOP: ICELAND</span>
-        <p class="mt-3 text-xs text-slate-400 leading-relaxed" data-i18n="footerMission">
-          專為探險者設計的現代北歐奢華冰島旅遊入口。提供即時路況警示、AIMG 認證冰川行程與自駕指南。
-        </p>
-        <div class="mt-4 text-[11px] text-cyan-400 font-mono">
-          Reykjavík • Skaftafell • Vík • Jökulsárlón
+    <footer class="border-t border-white/10 bg-[#05080f]/90 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8 mt-16">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 items-start">
+      
+      <!-- 1. 品牌專區 (大尺寸 Logo + 上英下中精簡介紹) -->
+      <div class="space-y-3.5">
+        <div class="flex items-center gap-4">
+          <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-14 h-14 sm:w-16 sm:h-16 object-contain rounded-none shrink-0">
+          <div>
+            <span class="tracking-[0.18em] font-extrabold text-sm sm:text-base text-white uppercase block leading-tight">NEXT STOP: ICELAND</span>
+            <span class="text-[10px] font-mono text-cyan-400 tracking-[0.2em] block uppercase mt-1">ARCTIC EXPEDITION</span>
+          </div>
+        </div>
+        <div class="space-y-1 pt-0.5">
+          <p class="text-white/90 font-editorial text-sm sm:text-base leading-snug tracking-wide">
+            The Definitive Arctic Expedition &amp; Self-Drive Guide.
+          </p>
+          <p class="text-white/65 text-xs leading-relaxed font-light">
+            冰島極地自駕路書、冰川探險與即時路況權威指南。
+          </p>
+        </div>
+        <div class="pt-0.5 text-cyan-300 tracking-wider text-[11px] font-mono">
+          Reykjavík • Akureyri • Vík • Höfn
         </div>
       </div>
 
-      <div>
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3" data-i18n="officialLinks">冰島官方權威連線</h4>
-        <ul class="space-y-2 text-xs text-slate-400">
-          <li><a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 flex items-center gap-1.5"><i data-lucide="shield" class="w-3.5 h-3.5 text-red-400"></i>SafeTravel.is (官方安全警示)</a></li>
-          <li><a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 flex items-center gap-1.5"><i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400"></i>Road.is (即時道路封閉狀態)</a></li>
-          <li><a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 flex items-center gap-1.5"><i data-lucide="cloud-snow" class="w-3.5 h-3.5 text-cyan-400"></i>Vedur.is (氣象局極光雲層預測)</a></li>
+      <!-- 2. 官方權威安全連線 -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">OFFICIAL CHANNELS</span>
+          <h4 class="text-sm font-semibold tracking-wider text-white" data-i18n="officialLinks">冰島官方權威連線</h4>
+        </div>
+        <ul class="space-y-2.5 text-xs text-slate-400 pt-0.5">
+          <li><a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="shield" class="w-3.5 h-3.5 text-red-400 shrink-0"></i><span>SafeTravel.is (官方安全警示)</span></a></li>
+          <li><a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i><span>Road.is (即時道路封閉狀態)</span></a></li>
+          <li><a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="cloud-snow" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i><span>Vedur.is (氣象局極光雲層預測)</span></a></li>
+          <li><a href="https://straeto.is/en" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2"><i data-lucide="bus" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i><span>Strætó.is (全島公車時刻表)</span></a></li>
         </ul>
       </div>
 
-      <div>
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3" data-i18n="emergencyTools">緊急求救與座標</h4>
-        <div class="space-y-2">
-          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors">
-            <span class="flex items-center gap-1.5"><i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i><span data-i18n="copyCoordsBtn">複製雷克雅維克經緯度</span></span>
-            <span id="copy-badge" class="text-[10px] text-cyan-400">GPS</span>
+      <!-- 3. 應急求救工具 -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">EMERGENCY &amp; SOS</span>
+          <h4 class="text-sm font-semibold tracking-wider text-white" data-i18n="emergencyTools">緊急求救與座標</h4>
+        </div>
+        <div class="space-y-2 pt-0.5">
+          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors cursor-pointer group">
+            <span class="flex items-center gap-1.5 truncate"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i><span id="footer-gps-coords" class="truncate font-mono">64.1466° N, 21.9426° W</span></span>
+            <span id="copy-badge" class="text-[10px] text-cyan-400 font-mono shrink-0" data-i18n="copyCoordsBtn">點擊複製</span>
           </button>
-          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+          <div class="flex items-center justify-between text-[10px] font-mono px-0.5">
+            <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
+            <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-4">重新定位</a>
+          </div>
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
             🚨 直撥 112 (冰島唯一緊急救援專線)
           </a>
         </div>
       </div>
 
-      <div>
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-3" data-i18n="affiliateTitle">聯盟夥伴與聲明</h4>
-        <p class="text-[11px] text-slate-500 leading-relaxed" data-i18n="affiliateDesc">
-          本站部分活動與門票經由 GetYourGuide（Partner ID: OP5GPUI）官方聯盟串接。透過此連結預訂，您無須支付額外費用，並能支持我們持續維護即時路況安全資訊。
+      <!-- 4. Brand Partnerships & Inquiries (Locked to Pure English) -->
+      <div class="space-y-3">
+        <div>
+          <span class="text-[10px] font-mono tracking-[0.2em] text-cyan-400 uppercase block mb-1">PARTNERSHIPS</span>
+          <h4 class="font-editorial text-xl sm:text-2xl font-normal text-white leading-tight">
+            Brand Partnerships &amp; Inquiries
+          </h4>
+        </div>
+        <p class="text-xs text-white/70 leading-relaxed font-sans font-light pt-0.5">
+          Welcoming collaborations with Icelandic tour operators, car rental agencies, and boutique hotels.
         </p>
+        <div class="pt-1">
+          <a href="mailto:himydream.studio0220@gmail.com?subject=Brand%20Partnership%20-%20Next%20Stop%20Iceland" 
+             class="inline-flex items-center text-xs font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
+            <span>Inquire for Partnerships</span>
+          </a>
+        </div>
       </div>
+
     </div>
 
-    <div class="mt-10 pt-6 border-t border-white/10 text-center text-xs text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <div class="max-w-7xl mx-auto mt-12 pt-6 border-t border-white/10 text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4">
       <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
-      <a href="index.html" class="text-cyan-400 hover:text-white transition-colors" data-i18n="backHomeLink">← 返回首頁總覽 (Back to Home)</a>
+      <span class="text-[11px] font-mono tracking-wider text-slate-600">NORDIC ARCTIC LUXURY EDITION</span>
     </div>
   </footer>
 
-  <!-- 手機端底部常駐懸浮工具列 (Bottom Thumb Bar for Mobile) -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-slate-950/95 backdrop-blur-xl border-t border-white/15 px-4 py-2 flex items-center justify-around">
-    <button onclick="openSosModal()" class="flex-1 py-3 mx-1 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
-      <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
-      <span data-i18n="mobileAlert">路況警報</span>
-    </button>
-    <a href="tel:112" class="flex-1 py-3 mx-1 rounded-2xl bg-red-600/30 border border-red-500/50 text-red-200 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
-      <i data-lucide="phone-call" class="w-4 h-4 text-red-400"></i>
-      <span>🆘 112</span>
-    </a>
-    <button onclick="copyCurrentGps()" class="flex-1 py-3 mx-1 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
-      <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
-      <span data-i18n="mobileGps">📍 座標複製</span>
-    </button>
-  </div>
-
   <!-- ======================================================== -->
-  <!-- SOS 模組 (延續首頁) -->
+  <!-- 冰島官方路況警報 & 緊急救援彈窗 (Storm Alert & SOS Modal) -->
   <!-- ======================================================== -->
-  <div id="sos-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
-    <div class="glass-dark rounded-3xl max-w-lg w-full p-6 border border-amber-500/40 relative shadow-2xl max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between pb-4 border-b border-white/10">
-        <div class="flex items-center gap-2 text-amber-400">
-          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
-          <span class="font-bold text-base">冰島官方路況警報 ＆ 緊急救援</span>
+  <div id="sos-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="handleSosBackdropClick(event)">
+    <div id="sos-modal-box" class="relative w-full max-w-2xl bg-[#090D14] border border-amber-500/40 shadow-2xl p-5 sm:p-7 rounded-none max-h-[92vh] overflow-y-auto space-y-5 my-auto" onclick="event.stopPropagation()">
+      
+      <!-- 彈窗頂部標題列（英文在上、中文小字在下） -->
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2.5">
+          <span class="p-2 rounded-none bg-amber-500/20 text-amber-400 border border-amber-500/40">
+            <i data-lucide="shield-alert" class="w-5 h-5"></i>
+          </span>
+          <div>
+            <h3 class="text-sm sm:text-base font-semibold text-white tracking-wide">ARCTIC SAFETY & BLIZZARD PROTOCOL</h3>
+            <p class="text-xs text-amber-300/90 mt-0.5 tracking-wider font-light">冰島官方路況警報 ＆ 緊急救援應急手冊</p>
+          </div>
         </div>
-        <button onclick="closeSosModal()" class="text-slate-400 hover:text-white p-1">
+        <button onclick="closeSosModal()" class="text-slate-400 hover:text-white p-1.5 transition-colors cursor-pointer" title="關閉">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <div class="mt-4 space-y-4 text-xs text-slate-300">
-        <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/20">
-          <h5 class="font-bold text-amber-300 text-sm mb-1">即時官方警報摘要</h5>
-          <p>• 南岸 1 號公路陣風達 40m/s，露營車嚴禁上路。</p>
-          <p>• 冰川湖至赫本路段局部黑冰，行車請降速至 50km/h。</p>
+      <!-- 4 大可切換 SOP 應急分頁籤 (Tabs) -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono">
+        <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">1. 風暴燈號</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">路況與燈號</span>
+        </button>
+        <button id="sos-tab-btn-2" type="button" onclick="switchSosTab(2)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">2. 車輛設定</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">暴風雪設定</span>
+        </button>
+        <button id="sos-tab-btn-3" type="button" onclick="switchSosTab(3)" class="p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer">
+          <span class="block font-bold">3. 保暖 SOP</span>
+          <span class="text-[10px] text-cyan-200 block truncate font-sans">受困車內防護</span>
+        </button>
+        <button id="sos-tab-btn-4" type="button" onclick="switchSosTab(4)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+          <span class="block font-bold">4. 脫困救援</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">陷車自救及求救</span>
+        </button>
+      </div>
+      <!-- TAB 3: 受困車內保暖 SOP -->
+      <div id="sos-tab-panel-3" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">CABIN WARMTH & SURVIVAL</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">受困車內保暖與一氧化碳防範 SOP</h4>
+          </div>
+          <span class="text-[10px] font-mono text-red-400 font-bold">LIFE SAFETY</span>
         </div>
-        <div class="p-3.5 rounded-2xl bg-red-600/10 border border-red-500/30">
-          <h5 class="font-bold text-red-300 text-sm mb-1">報案必備座標 (GPS)</h5>
-          <p class="font-mono text-white text-xs mb-2">64.1466° N, 21.9426° W (Reykjavík)</p>
-          <div class="flex gap-2">
-            <a href="tel:112" class="w-full py-2 rounded-xl bg-red-600 text-white font-bold text-center block">
-              撥打 112 (緊急專線)
+
+        <div class="space-y-2.5 text-xs">
+          <!-- 守則 1 -->
+          <div class="p-3.5 bg-red-950/40 border border-red-500/40 rounded-none space-y-1">
+            <strong class="text-red-300 font-bold flex items-center gap-1.5 text-xs">
+              <i data-lucide="alert-octagon" class="w-4 h-4 text-red-400 shrink-0"></i>
+              <span>第一鐵則：絕對留在車內，切勿擅自徒步離開車廂！</span>
+            </strong>
+            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
+              在極地暴風雪中，離車 5 公尺即可失去方向感。零下低溫與 30m/s 強風可在 15 分鐘內引發致命失溫休克。車體是您唯一的生命屏障。
+            </p>
+          </div>
+
+          <!-- 守則 2 -->
+          <div class="p-3.5 bg-amber-950/30 border border-amber-500/40 rounded-none space-y-1">
+            <strong class="text-amber-300 font-bold flex items-center gap-1.5 text-xs">
+              <i data-lucide="wind" class="w-4 h-4 text-amber-400 shrink-0"></i>
+              <span>防範一氧化碳中毒：每 20 分鐘清理排氣管積雪，側窗留細縫！</span>
+            </strong>
+            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
+              積雪若封堵排氣尾管，致命無味的一氧化碳氣體將迅速滲入座艙。發動暖氣時，必須定時下車挖通排氣管周邊積雪，並將背風面車窗搖下約 0.5 公分保持空氣流通。
+            </p>
+          </div>
+
+          <!-- 守則 3 -->
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none space-y-1">
+            <strong class="text-white font-medium block">燃油控管循環：暖車運轉 15 分鐘 ➔ 熄火保溫 30 分鐘</strong>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">
+              切勿持續不間斷運轉引擎以節省燃油。採循環供暖，並立即穿妥美麗諾羊毛底層、羽絨衣帽與急救鋁箔保溫毯，避免體溫散失。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: 陷車自救與 112 求救 -->
+      <div id="sos-tab-panel-4" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">UNSTUCK & EMERGENCY SOS</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">雪地陷車自救 SOP ＆ 112 報案通道</h4>
+          </div>
+          <span class="text-[10px] font-mono text-cyan-400">RESCUE 112</span>
+        </div>
+
+        <!-- 脫困步驟 -->
+        <div class="p-3.5 bg-cyan-950/30 border border-cyan-500/30 rounded-none space-y-2">
+          <span class="text-xs font-bold text-cyan-300 font-mono block">雪地打滑陷車自救 3 步驟</span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">1. 關閉 ESP</span>
+              <span class="text-[11px] text-slate-300">按下防滑循跡按鈕關閉 ESP，防止系統因感應空轉自動切斷動力。</span>
+            </div>
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">2. D/R 前後擺盪</span>
+              <span class="text-[11px] text-slate-300">排入 D 檔與 R 檔輕踩油門前後微動壓實雪面，切勿原地深踩狂轉。</span>
+            </div>
+            <div class="p-2 bg-black/40 border border-white/10 rounded-none">
+              <span class="font-bold text-cyan-400 block mb-0.5">3. 腳踏墊墊輪下</span>
+              <span class="text-[11px] text-slate-300">將車內橡膠腳踏墊塞在驅動輪胎下方前方，增加輪胎抓地咬合力。</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 112 求救與 GPS 座標一鍵複製 -->
+        <div class="space-y-2.5 pt-1">
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="text-left w-full sm:w-auto">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider block">CURRENT GPS FIX:</span>
+                <span id="modal-gps-status-badge" class="text-[10px] font-mono px-1.5 py-0.5 rounded-none bg-amber-500/20 text-amber-300 border border-amber-500/30">點擊授權即時 GPS</span>
+              </div>
+              <span id="modal-gps-coords" class="font-mono text-xs text-white block mt-0.5">64.1466° N, 21.9426° W (Reykjavík Hub)</span>
+              <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="inline-block text-[10px] text-cyan-400 hover:underline mt-0.5 font-mono">重新定位 ↺ (Refresh GPS)</a>
+            </div>
+            <button onclick="copyCurrentGps()" class="w-full sm:w-auto px-4 py-2 rounded-none bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/40 text-xs font-mono font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer">
+              <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span id="modal-gps-text">一鍵複製當前 GPS 座標</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <a href="tel:112" class="p-3 rounded-none bg-red-600 hover:bg-red-500 text-white text-xs font-mono font-bold tracking-wider flex items-center justify-center gap-2 shadow-lg transition-all">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>直撥 112 緊急救援（免費）</span>
+            </a>
+            <a href="sms:112" class="p-3 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-slate-200 text-xs font-mono font-bold flex items-center justify-center gap-2 transition-all">
+              <i data-lucide="message-square" class="w-4 h-4 text-cyan-400"></i>
+              <span>112 SMS 簡訊通報（微弱訊號適用）</span>
             </a>
           </div>
         </div>
       </div>
-      <div class="mt-6 pt-4 border-t border-white/10 text-center">
-        <button onclick="closeSosModal()" class="w-full py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-medium text-xs">
+
+      <!-- 底部關閉按鈕 -->
+      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+        <span class="font-mono text-[11px]">SAFE TRAVEL ICELAND PROTOCOL</span>
+        <button onclick="closeSosModal()" class="px-4 py-1.5 rounded-none bg-white/10 hover:bg-white/20 text-white font-medium transition-colors cursor-pointer">
           關閉視窗 (Close)
         </button>
       </div>
+
     </div>
   </div>
 
@@ -560,11 +916,11 @@
         alertTicker: 'SafeTravel.is 冰川探險警示：瓦特納東翼冰洞融水期嚴密監測中 ｜ 索爾黑馬步道積雪需配掛 10 齒以上冰爪 ｜ 出發前請核對 AIMG 執照',
         expeditions: '冰島探險',
         aurora: '追極光',
-        glacier: '冰川健行',
-        selfDrive: '自駕指南',
+        glacier: '冰川與溫泉',
+        selfDrive: '路線與自駕',
         dining: '全島餐廳',
         articles: '冰島紀錄文章',
-        blizzardBtn: '⚠️ 暴風雪警報',
+        blizzardBtn: '⚠️ 路況警報',
         filterActivity: 'Activity Type (體驗類別)',
         filterSeason: 'Season (出行季節)',
         filterDiff: 'Difficulty (難度級別)',
@@ -572,23 +928,34 @@
         guideBadge: '100% 冰島官方 AIMG 專業認證登山嚮導帶隊',
         filterHeading: '探險行程分類篩選',
         filterDesc: '點擊下方磨砂膠囊標籤，即時切換冰原探索領域與特殊裝備要求。',
-        pillAll: '全部 All',
-        pillCaves: '晶透藍冰洞 Crystal Caves',
-        pillGlacier: '冰川健行攀冰 Glacier & Ice Climbing',
-        pillSilfra: '大裂縫浮潛 Silfra Snorkeling',
-        pillVolcano: '活火山直升機 Volcano Helicopter',
-        pillSuperjeep: '內陸高地越野 F-Road Superjeep'
+        pillAll: '全部探險',
+        pillCaves: '晶透藍冰洞',
+        pillGlacier: '冰川健行攀冰',
+        pillSilfra: '大裂縫浮潛',
+        pillVolcano: '活火山直升機',
+        pillSuperjeep: '內陸高地越野',
+        seasonsHeading: 'Seasonal Expeditions & Timeless Wonders',
+        seasonsSub: '依照旅行月份掌握氣溫走勢、日照長短與路況特性。搭配官方認證當季限定體驗與極簡穿搭守則。',
+        tabSpring: '🌸 春 Spring (4-5月)',
+        tabSummer: '☀️ 夏 Summer (6-8月)',
+        tabAutumn: '🍂 秋 Autumn (9-10月)',
+        tabWinter: '❄️ 冬 Winter (11-3月)',
+        optSeaSpr: '春季限定 (4–5月 Spring)',
+        optSeaSum: '夏季熱門 (6–8月 Summer)',
+        optSeaAut: '秋季極光 (9–10月 Autumn)',
+        seasonFilterHint: '💡 點擊右方按鈕可直接同步篩選下方「可成團」之探險行程列表：',
+        syncFilterBtn: '同步過濾下方行程列表 (Filter below) ↓',
       },
       en: {
         alertLabel: '⚠️ Road Alert',
         alertTicker: 'SafeTravel.is Glacier Warning: Vatnajökull meltwater actively monitored | Solheimajökull trail requires 10-point crampons | Verify AIMG guide licence',
         expeditions: 'Expeditions',
         aurora: 'Aurora Hunting',
-        glacier: 'Glacier Hikes',
-        selfDrive: 'Self-Drive',
+        glacier: 'Glaciers & Spas',
+        selfDrive: 'Routes & Drive',
         dining: 'Dining & Food',
         articles: 'Field Articles',
-        blizzardBtn: '⚠️ Blizzard Alert',
+        blizzardBtn: '⚠️ Road Alert',
         filterActivity: 'Activity Type',
         filterSeason: 'Season',
         filterDiff: 'Difficulty',
@@ -601,7 +968,18 @@
         pillGlacier: 'Glacier & Ice Climbing',
         pillSilfra: 'Silfra Snorkeling',
         pillVolcano: 'Volcano Helicopter',
-        pillSuperjeep: 'F-Road Superjeep'
+        pillSuperjeep: 'Highland 4x4',
+        seasonsHeading: 'Four Seasons of Iceland',
+        seasonsSub: 'Plan by month to understand temperature trends, daylight hours, and road accessibility with curated seasonal expeditions and minimalist gear tips.',
+        tabSpring: '🌸 Spring (Apr-May)',
+        tabSummer: '☀️ Summer (Jun-Aug)',
+        tabAutumn: '🍂 Autumn (Sep-Oct)',
+        tabWinter: '❄️ Winter (Nov-Mar)',
+        optSeaSpr: 'Spring (Apr–May)',
+        optSeaSum: 'Summer (Jun–Aug)',
+        optSeaAut: 'Autumn (Sep–Oct)',
+        seasonFilterHint: '💡 Click to filter the expeditions list below by active season:',
+        syncFilterBtn: 'Filter expeditions below ↓',
       }
     };
 
@@ -614,7 +992,28 @@
 
       const filtered = allExpeditions.filter(item => {
         const matchCat = activeCategory === 'all' || item.category === activeCategory;
-        const matchSeason = seasonVal === 'all' || item.seasonType === seasonVal;
+        
+        let matchSeason = true;
+        if (seasonVal !== 'all') {
+          if (seasonVal === 'year-round') {
+            matchSeason = item.seasonType === 'year-round';
+          } else if (seasonVal === 'summer') {
+            // 夏季不含冬季限定藍冰洞與純夜間極光巴士
+            matchSeason = item.id !== 'vatna-blue-ice-cave' && item.id !== 'northern-lights-bus-cocoa';
+          } else if (seasonVal === 'winter') {
+            // 冬季全數可成團
+            matchSeason = true;
+          } else if (seasonVal === 'autumn') {
+            // 秋季冰洞尚未開放結凍
+            matchSeason = item.id !== 'vatna-blue-ice-cave';
+          } else if (seasonVal === 'spring') {
+            // 春季冰洞春融關閉
+            matchSeason = item.id !== 'vatna-blue-ice-cave';
+          } else {
+            matchSeason = item.seasonType === seasonVal;
+          }
+        }
+
         const matchDiff = diffVal === 'all' || item.difficultyLevel === diffVal;
         return matchCat && matchSeason && matchDiff;
       });
@@ -634,12 +1033,12 @@
         const difficulty = currentLang === 'en' ? item.difficultyEn : item.difficultyZh;
         const season = currentLang === 'en' ? item.seasonEn : item.seasonZh;
         const badge = currentLang === 'en' ? item.badgeEn : item.badgeZh;
-        const bookLabel = currentLang === 'en' ? 'Book Now ↗' : '立即預訂 ↗';
+        const bookLabel = currentLang === 'en' ? 'Book Now' : '立即預訂';
 
         return `
-          <div class="glass-dark rounded-3xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-500 flex flex-col justify-between group shadow-2xl">
+          <div class="glass-dark rounded-none overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-500 h-full flex flex-col justify-between group shadow-2xl">
             <div>
-              <div class="relative h-56 overflow-hidden">
+              <div class="relative w-full aspect-[16/10] overflow-hidden">
                 <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#0A101A] via-transparent to-black/30"></div>
                 <div class="absolute top-4 left-4">
@@ -659,9 +1058,9 @@
               </div>
               <div class="p-6">
                 <div class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider mb-1">${difficulty}</div>
-                <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug">${title}</h3>
+                <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">${title}</h3>
                 <p class="text-[11px] text-slate-400 font-mono mt-0.5">${subTitle}</p>
-                <p class="text-xs text-slate-300 mt-3 leading-relaxed">${highlights}</p>
+                <p class="text-xs text-slate-300 mt-3 leading-relaxed line-clamp-2">${highlights}</p>
               </div>
             </div>
             <div class="px-6 pb-6 pt-4 border-t border-white/10 flex items-center justify-between">
@@ -681,6 +1080,342 @@
       lucide.createIcons();
     }
 
+    
+    // ========================================================
+    // 冰島四季玩法與當季限定資料庫 (FOUR SEASONS DATA)
+    // ========================================================
+    const SEASONS_DATA = {
+      spring: {
+        id: 'spring',
+        seasonKey: 'spring',
+        tabZh: 'SPRING · 4–5月',
+        tabEn: 'SPRING · APR–MAY',
+        monthsZh: '4 月至 5 月 · 融雪歸暖',
+        monthsEn: 'APRIL – MAY · SPRING THAW',
+        titleEn: 'Spring: Awakening Waters & Puffin Migration',
+        titleZh: '春季初醒：融雪瀑布、草帽山海鸚與絲浮拉水下仙境',
+        image: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=85',
+        imageAlt: 'Iceland Spring Waterfall and Thawing Nature',
+        climate: {
+          tempZh: '0°C 至 7°C',
+          tempEn: '0°C to 7°C',
+          daylightZh: '約 13–18 小時日照',
+          daylightEn: '13–18 hrs Daylight'
+        },
+        experiences: [
+          {
+            titleZh: '索爾黑馬冰川健行與攀冰探秘',
+            titleEn: 'Sólheimajökull Glacier Hike & Ice Climbing',
+            descZh: '氣溫回升但冰體穩定堅硬，穿著專業冰爪探訪深藍冰隙與古老冰穴。',
+            descEn: 'Sturdy ancient blue ice before summer thaw, ideal for crevasse exploration and ice axe climbing.',
+            kwZh: '索爾黑馬 冰川健行',
+            kwEn: 'Solheimajokull Glacier Hike'
+          },
+          {
+            titleZh: '辛格韋德利絲浮拉裂隙乾衣浮潛',
+            titleEn: 'Silfra Fissure Snorkeling in Drysuit',
+            descZh: '天然地熱過濾水質全年恆溫 2–4°C，春日光芒下水下能見度破百米。',
+            descEn: 'Crystal-clear glacial meltwater between continental plates with visibility exceeding 100 meters.',
+            kwZh: '絲浮拉 裂谷 浮潛',
+            kwEn: 'Silfra Fissure Snorkeling'
+          },
+          {
+            titleZh: '斯奈山半島草帽山春融與賞海鸚',
+            titleEn: 'Snæfellsnes & Atlantic Puffin Watching',
+            descZh: '5 月起百萬隻北極海鸚返島懸崖築巢，黑教堂與草帽山瀑布融冰春意盎然。',
+            descEn: 'Over 8 million puffins return to coastal cliffs; dramatic spring greenery meets black sands.',
+            kwZh: '斯奈山 海鸚 賞鯨',
+            kwEn: 'Snaefellsnes Peninsula Tour'
+          }
+        ],
+        apparelNoteZh: '融雪潮濕且海風強勁，必備防水中高筒登山鞋與 GORE-TEX 防風雨衝鋒衣。內層以美麗諾羊毛排汗打底，嚴禁棉質牛仔褲以防吸濕失溫。',
+        apparelNoteEn: 'Rapid spring thaw requires waterproof mid-to-high ankle boots and a GORE-TEX rainshell. Layer with merino wool; strictly avoid denim jeans to prevent chilling dampness.'
+      },
+      summer: {
+        id: 'summer',
+        seasonKey: 'summer',
+        tabZh: 'SUMMER · 6–8月',
+        tabEn: 'SUMMER · JUN–AUG',
+        monthsZh: '6 月至 8 月 · 永晝盛夏',
+        monthsEn: 'JUNE – AUGUST · MIDNIGHT SUN',
+        titleEn: 'Summer: Midnight Sun & Highland Wilderness',
+        titleZh: '盛夏永晝：內陸高地全線解封、彩色火山與傑古沙龍快艇',
+        image: 'https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1200&q=85',
+        imageAlt: 'Iceland Summer Midnight Sun and Lush Mountains',
+        climate: {
+          tempZh: '10°C 至 15°C',
+          tempEn: '10°C to 15°C',
+          daylightZh: '約 20–24 小時（永晝午夜陽光）',
+          daylightEn: '20–24 hrs Midnight Sun'
+        },
+        experiences: [
+          {
+            titleZh: '蘭曼納勞卡高地超級吉普與野溪溫泉',
+            titleEn: 'Landmannalaugar Highland Superjeep Safari',
+            descZh: '夏季專屬！搭乘特裝高底盤四驅越野車深入流紋岩彩色火山徒步，在天然野溪中放鬆。',
+            descEn: 'Summer only! Cross rugged rivers into the painted rhyolite valleys and natural geothermal springs.',
+            kwZh: '蘭曼納勞卡 高地 越野',
+            kwEn: 'Landmannalaugar Superjeep'
+          },
+          {
+            titleZh: '傑古沙龍冰河湖快艇穿梭巡航',
+            titleEn: 'Jökulsárlón Glacier Lagoon Zodiac Boat',
+            descZh: '乘快艇穿梭於千噸萬年藍冰巨岩之間，近距離觀察冰上棲息的野生海豹群。',
+            descEn: 'Zodiac cruise among monumental ice sculptures breaking off Europe’s largest ice cap.',
+            kwZh: '傑古沙龍 冰河湖 快艇',
+            kwEn: 'Jokulsarlon Glacier Lagoon Boat Tour'
+          },
+          {
+            titleZh: '胡薩維克傳統木造船生態觀鯨巡航',
+            titleEn: 'Húsavík Traditional Whale Watching',
+            descZh: '歐洲觀鯨之都！盛夏座頭鯨、小鬚鯨與海豚出沒目擊成功率高達 98%。',
+            descEn: 'Europe’s whale capital; 98% summer sighting success rate under 24-hour midnight skies.',
+            kwZh: '胡薩維克 賞鯨',
+            kwEn: 'Husavik Whale Watching'
+          }
+        ],
+        apparelNoteZh: '大西洋陣風與驟雨仍隨時來襲，隨身攜帶輕量防風雨衝鋒衣。長達 20–24 小時日照強烈，UV400 太陽眼鏡與防曬護膚必不可少。',
+        apparelNoteEn: 'Sudden coastal showers can strike at any moment; carry a lightweight wind-and-waterproof shell. With 20–24 hours of intense sun, UV400 sunglasses and SPF protection are essential.'
+      },
+      autumn: {
+        id: 'autumn',
+        seasonKey: 'autumn',
+        tabZh: 'AUTUMN · 9–10月',
+        tabEn: 'AUTUMN · SEP–OCT',
+        monthsZh: '9 月至 10 月 · 金秋極夜',
+        monthsEn: 'SEPTEMBER – OCTOBER · POLAR TWILIGHT',
+        titleEn: 'Autumn: Golden Tundra & Arctic Aurora Skies',
+        titleZh: '秋日金黃：初雪極夜回歸、苔原金秋與斯卡夫塔山冰舌',
+        image: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=85',
+        imageAlt: 'Iceland Autumn Golden Tundra and Dancing Aurora',
+        climate: {
+          tempZh: '2°C 至 8°C',
+          tempEn: '2°C to 8°C',
+          daylightZh: '約 10–14 小時日照',
+          daylightEn: '10–14 hrs Daylight'
+        },
+        experiences: [
+          {
+            titleZh: '雷克雅維克夜間獵光巴士與熱可可',
+            titleEn: 'Reykjavik Northern Lights Chase with Cocoa',
+            descZh: '9 月起極夜回歸，秋分地磁活躍度達到年度高峰，金黃苔原前景交織跳躍極光。',
+            descEn: 'Dark skies return with equinox geomagnetic surges, offering golden tundra foreground aurora scenes.',
+            kwZh: '雷克雅維克 極光',
+            kwEn: 'Reykjavik Northern Lights Tour'
+          },
+          {
+            titleZh: '斯卡夫塔山瓦特納冰川純淨徒步',
+            titleEn: 'Skaftafell Vatnajökull Glacier Hike',
+            descZh: '初秋冰舌純淨無多餘浮雪遮蓋，冰隙紋理深邃壯麗，山谷金黃秋色相伴。',
+            descEn: 'Pristine glacier ice surface uncovered before heavy winter snows, flanked by autumnal valley hues.',
+            kwZh: '斯卡夫塔山 冰川健行',
+            kwEn: 'Skaftafell Vatnajokull Glacier Hike'
+          },
+          {
+            titleZh: '斯托克間歇泉與黃金瀑布秋日壯景',
+            titleEn: 'Golden Circle & Strokkur Geyser Expedition',
+            descZh: '避開盛夏人潮，地熱蒸汽在秋日冷冽空氣中更顯磅礴，夕陽染金瀑布激流。',
+            descEn: 'Cooler autumn air enhances steaming geothermics; golden afternoon rays illuminate Gulfoss.',
+            kwZh: '黃金圈 間歇泉',
+            kwEn: 'Golden Circle Classic Tour'
+          }
+        ],
+        apparelNoteZh: '氣溫漸降且清晨暗冰增多，請配備防滑保暖登山鞋與抓絨保暖層。夜間戶外追極光需攜帶羊毛毛帽、防風手套與長版保暖外套。',
+        apparelNoteEn: 'Crisp winds and morning frost demand sturdy trekking boots with warm fleece mid-layers. Nighttime aurora chasing requires thermal wool beanies, windproof gloves, and insulated parkas.'
+      },
+      winter: {
+        id: 'winter',
+        seasonKey: 'winter',
+        tabZh: 'WINTER · 11–3月',
+        tabEn: 'WINTER · NOV–MAR',
+        monthsZh: '11 月至翌年 3 月 · 極地雪國',
+        monthsEn: 'NOVEMBER – MARCH · ARCTIC WINTER',
+        titleEn: 'Winter: Crystal Ice Caves & Polar Night',
+        titleZh: '極夜雪國：瓦特納天然水晶藍冰洞、卡特拉黑冰與暴風雪探險',
+        image: 'https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=85',
+        imageAlt: 'Iceland Winter Crystal Blue Ice Cave',
+        climate: {
+          tempZh: '-5°C 至 2°C',
+          tempEn: '-5°C to 2°C',
+          daylightZh: '約 4–6 小時（深藍暮光）',
+          daylightEn: '4–6 hrs Twilight'
+        },
+        experiences: [
+          {
+            titleZh: '瓦特納天然水晶宮藍冰洞探秘',
+            titleEn: 'Vatnajökull Crystal Blue Ice Cave Tour',
+            descZh: '【冬季唯一限定】零下低溫凝結出的晶透純藍冰殿，每年隨冰川融凍重塑，世上獨一無二。',
+            descEn: 'Winter exclusive! Naturally formed glacial sapphire cathedral frozen solid under sub-zero conditions.',
+            kwZh: '水晶藍冰洞',
+            kwEn: 'Vatnajokull Crystal Blue Ice Cave'
+          },
+          {
+            titleZh: '卡特拉火山黑冰洞超級吉普探險',
+            titleEn: 'Katla Volcano Ice Cave by Superjeep',
+            descZh: '搭乘巨輪特裝吉普深入米達爾冰原，見證史詩火山灰與晶瑩冰層融合的黑金地質。',
+            descEn: 'Ride modified balloon-tire superjeeps to dramatic black-and-blue ash-layered volcanic ice walls.',
+            kwZh: '卡特拉 黑冰洞',
+            kwEn: 'Katla Ice Cave Super Jeep'
+          },
+          {
+            titleZh: '冬季多日南岸精華與極光小團',
+            titleEn: 'Iceland Winter South Coast & Aurora Expedition',
+            descZh: '免受冬季自駕暴風雪受困風險，由持證專業極地司機嚮導全程把關安全與極光獵捕。',
+            descEn: 'Hassle-free guided minibuses navigating winter roads safely with dedicated aurora spotters.',
+            kwZh: '冰島 冬季 多日遊',
+            kwEn: 'Iceland Winter Multi Day Tour'
+          }
+        ],
+        apparelNoteZh: '嚴禁穿著球鞋或吸水牛仔褲，極地冰川必備 B2 硬底高筒登山鞋（支援 12 齒冰爪）。落實三層洋蔥法：羊毛排汗內層、抓絨/羽絨中層與防暴風雪大衣。',
+        apparelNoteEn: 'Sneakers and cotton denim are strictly forbidden on glaciers; B2-rated rigid ankle boots are required for 12-point crampons. Adhere to the 3-layer rule: merino base, fleece/down mid-layer, and a blizzard-proof shell.'
+      }
+    };
+
+    let activeSeasonTab = 'winter';
+
+        function switchSeasonTab(seasonKey) {
+      activeSeasonTab = seasonKey;
+      
+      // 更新頁籤選中樣式 (俐落直角 rounded-none 建築感排版)
+      document.querySelectorAll('.season-tab-btn').forEach(btn => {
+        btn.classList.remove('active', 'bg-cyan-500/20', 'text-cyan-300', 'border-cyan-400', 'shadow-[0_0_15px_rgba(34,211,238,0.2)]', 'font-bold');
+        btn.classList.add('bg-white/[0.04]', 'text-slate-300', 'border-white/5');
+      });
+
+      const activeBtn = document.getElementById(`btn-season-${seasonKey}`);
+      if (activeBtn) {
+        activeBtn.classList.add('active', 'bg-cyan-500/20', 'text-cyan-300', 'border-cyan-400', 'shadow-[0_0_15px_rgba(34,211,238,0.2)]', 'font-bold');
+        activeBtn.classList.remove('bg-white/[0.04]', 'text-slate-300', 'border-white/5');
+      }
+
+      renderSeasonContent();
+    }
+
+    function renderSeasonContent() {
+      const container = document.getElementById('season-dynamic-content');
+      if (!container) return;
+
+      const data = SEASONS_DATA[activeSeasonTab] || SEASONS_DATA.winter;
+      const isEn = currentLang === 'en';
+
+      // 依語系更新頂部切換按鈕文字
+      ['spring', 'summer', 'autumn', 'winter'].forEach(key => {
+        const textEl = document.getElementById(`tab-text-${key}`);
+        if (textEl && SEASONS_DATA[key]) {
+          textEl.textContent = isEn ? SEASONS_DATA[key].tabEn : SEASONS_DATA[key].tabZh;
+        }
+      });
+
+      // 3 項精選當季限定體驗（高對比亮冰川青文字超連結，綁定 affiliate-router.js）
+      const experiencesHtml = data.experiences.map((exp, idx) => {
+        const title = isEn ? exp.titleEn : exp.titleZh;
+        const desc = isEn ? exp.descEn : exp.descZh;
+        const affUrl = (typeof getAffiliateUrl === 'function')
+          ? getAffiliateUrl('activity', exp.kwEn, exp.kwZh, { lang: isEn ? 'en' : 'zh' })
+          : `https://www.getyourguide.com/s/?q=${encodeURIComponent(exp.kwEn)}&partner_id=OP5GPUI`;
+
+        return `
+          <div class="space-y-1">
+            <div class="flex items-baseline gap-2">
+              <span class="text-xs font-mono font-bold text-cyan-400 shrink-0">#0${idx + 1}</span>
+              <a href="${affUrl}" target="_blank" rel="noopener noreferrer"
+                 class="text-sm sm:text-base font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+                <span>${title}</span>
+              </a>
+            </div>
+            <p class="text-xs text-slate-300/80 leading-relaxed font-light pl-6">
+              ${desc}
+            </p>
+          </div>
+        `;
+      }).join('');
+
+      container.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          
+          <!-- 左側 (5 欄)：高解析季節實景大圖 + 左下角半透明磨砂數據條 -->
+          <div class="lg:col-span-5 relative w-full aspect-[4/3] max-h-[340px] overflow-hidden bg-slate-950 border border-white/10 group rounded-none">
+            <img src="${data.image}" alt="${isEn ? data.titleEn : data.titleZh}"
+                 class="w-full h-full aspect-[4/3] max-h-[340px] object-cover object-center filter brightness-90 group-hover:scale-105 group-hover:brightness-100 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c] via-[#06101c]/25 to-transparent"></div>
+            
+            <!-- 圖片左下角疊加半透明磨砂數據條 (氣溫與日照) -->
+            <div class="absolute bottom-4 left-4 right-4 p-3.5 bg-black/65 backdrop-blur-md border border-white/10 flex items-center justify-between text-xs font-mono shadow-lg rounded-none">
+              <div class="flex items-center gap-1.5 text-cyan-300">
+                <i data-lucide="thermometer" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span>${isEn ? data.climate.tempEn : data.climate.tempZh}</span>
+              </div>
+              <div class="flex items-center gap-1.5 text-amber-300">
+                <i data-lucide="sun" class="w-3.5 h-3.5 text-amber-400"></i>
+                <span>${isEn ? data.climate.daylightEn : data.climate.daylightZh}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右側 (7 欄)：北歐雜誌畫報風排版 -->
+          <div class="lg:col-span-7 flex flex-col justify-between space-y-6">
+            
+            <!-- (a) 季節雙語標題 (上層英文襯線主標 .font-editorial，下層中文精巧副標) -->
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 text-[10px] font-mono font-bold uppercase tracking-widest text-cyan-300 bg-cyan-950/40 border border-cyan-500/30 rounded-none">
+                  SEASONAL EDITORIAL
+                </span>
+                <span class="text-xs font-mono text-slate-400">${isEn ? data.monthsEn : data.monthsZh}</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-editorial font-normal text-white leading-tight mt-2">
+                ${data.titleEn}
+              </h3>
+              <p class="text-xs sm:text-sm text-white/75 font-sans leading-normal">
+                ${data.titleZh}
+              </p>
+            </div>
+
+            <!-- (b) 當季限定體驗 (3 項精選高對比亮冰川青文字超連結) -->
+            <div class="space-y-4">
+              <div class="text-[11px] font-mono uppercase tracking-widest text-slate-400 flex items-center gap-2">
+                <i data-lucide="compass" class="w-3.5 h-3.5 text-cyan-400"></i>
+                <span>${isEn ? 'CURATED SEASON EXCLUSIVES' : '當季限定探險推薦'}</span>
+              </div>
+              <div class="space-y-3.5">
+                ${experiencesHtml}
+              </div>
+            </div>
+
+            <!-- (c) 極簡穿搭提示 (Apparel Note 2 句話重點，不設刺眼黃框) -->
+            <div class="pt-5 border-t border-white/10 flex items-start gap-3 text-xs">
+              <span class="px-2 py-0.5 rounded-none text-[10px] font-mono tracking-wider uppercase text-cyan-300 bg-cyan-950/40 border border-cyan-500/30 shrink-0 mt-0.5">
+                APPAREL NOTE
+              </span>
+              <p class="text-xs text-slate-300/90 leading-relaxed font-light font-sans">
+                ${isEn ? data.apparelNoteEn : data.apparelNoteZh}
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+      `;
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function applySeasonFilterToList() {
+      const select = document.getElementById('quick-season');
+      if (select) {
+        select.value = activeSeasonTab;
+        renderExpeditionCards();
+          renderSeasonContent();
+      }
+      const target = document.getElementById('expedition-list-section');
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+
     async function loadExpeditionsPageData() {
       try {
         const res = await fetch('./data/expeditions.json');
@@ -688,6 +1423,7 @@
           const data = await res.json();
           allExpeditions = Array.isArray(data) ? data : (data.expeditions || []);
           renderExpeditionCards();
+          renderSeasonContent();
         } else {
           console.error('Failed to load ./data/expeditions.json:', res.status);
         }
@@ -708,7 +1444,22 @@
           el.textContent = i18nDictionary[currentLang][key];
         }
       });
+
+      const labelMap = {
+        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (6 條精選行程已就緒)',
+        'ice-caves': currentLang === 'en' ? 'Crystal Ice Caves (Winter Exclusive)' : '晶透藍冰洞（冬季天然限定）',
+        'glacier-hike': currentLang === 'en' ? 'Glacier Hike & Ice Climbing (B2 Crampons)' : '冰川健行與垂直攀冰（含 B2 冰爪檢驗）',
+        'silfra': currentLang === 'en' ? 'Silfra Tectonic Fissure Snorkeling' : '辛格韋德利板塊裂縫乾式浮潛',
+        'volcano': currentLang === 'en' ? 'Active Volcanic Eruption Helicopter Overflight' : '活火山熔岩平原直升機俯瞰',
+        'superjeep': currentLang === 'en' ? 'Highland 4x4 Superjeep Off-Road Safari' : '內陸高地改裝巨輪 4x4 越野'
+      };
+      const activeLabelEl = document.getElementById('active-filter-label');
+      if (activeLabelEl) {
+        activeLabelEl.textContent = labelMap[activeCategory] || activeCategory;
+      }
+
       renderExpeditionCards();
+      renderSeasonContent();
     }
 
     function toggleMobileMenu() {
@@ -738,24 +1489,25 @@
     function setCategoryFilter(category, btnElement) {
       activeCategory = category;
       document.querySelectorAll('.category-pill').forEach(pill => {
-        pill.classList.remove('bg-cyan-400', 'text-[#0E2439]', 'shadow-lg', 'shadow-cyan-500/20', 'border-cyan-300', 'font-semibold');
-        pill.classList.add('glass-frosted', 'text-slate-200', 'border-white/15', 'font-medium');
+        pill.classList.remove('border-cyan-400', 'bg-cyan-500/20', 'text-white', 'font-semibold', 'shadow-lg', 'shadow-cyan-500/15');
+        pill.classList.add('bg-white/[0.04]', 'backdrop-blur-md', 'text-slate-200', 'border-white/15', 'font-medium');
       });
 
-      btnElement.classList.remove('glass-frosted', 'text-slate-200', 'border-white/15', 'font-medium');
-      btnElement.classList.add('bg-cyan-400', 'text-[#0E2439]', 'shadow-lg', 'shadow-cyan-500/20', 'border-cyan-300', 'font-semibold');
+      btnElement.classList.remove('bg-white/[0.04]', 'backdrop-blur-md', 'text-slate-200', 'border-white/15', 'font-medium');
+      btnElement.classList.add('border-cyan-400', 'bg-cyan-500/20', 'text-white', 'font-semibold', 'shadow-lg', 'shadow-cyan-500/15');
 
       const labelMap = {
-        'all': '全部探險項目 (6 條精選行程已就緒)',
-        'ice-caves': '晶透藍冰洞（冬季天然限定）',
-        'glacier-hike': '冰川健行與垂直攀冰（含 B2 冰爪檢驗）',
-        'silfra': '辛格韋德利板塊裂縫乾式浮潛',
-        'volcano': '活火山熔岩平原直升機俯瞰',
-        'superjeep': '內陸高地改裝巨輪 Superjeep 越野'
+        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (6 條精選行程已就緒)',
+        'ice-caves': currentLang === 'en' ? 'Crystal Ice Caves (Winter Exclusive)' : '晶透藍冰洞（冬季天然限定）',
+        'glacier-hike': currentLang === 'en' ? 'Glacier Hike & Ice Climbing (B2 Crampons)' : '冰川健行與垂直攀冰（含 B2 冰爪檢驗）',
+        'silfra': currentLang === 'en' ? 'Silfra Tectonic Fissure Snorkeling' : '辛格韋德利板塊裂縫乾式浮潛',
+        'volcano': currentLang === 'en' ? 'Active Volcanic Eruption Helicopter Overflight' : '活火山熔岩平原直升機俯瞰',
+        'superjeep': currentLang === 'en' ? 'Highland 4x4 Superjeep Off-Road Safari' : '內陸高地改裝巨輪 4x4 越野'
       };
       document.getElementById('active-filter-label').textContent = labelMap[category] || category;
       document.getElementById('quick-activity').value = category;
       renderExpeditionCards();
+      renderSeasonContent();
     }
 
     function applyQuickSearch() {
@@ -765,6 +1517,7 @@
         targetBtn.click();
       } else {
         renderExpeditionCards();
+          renderSeasonContent();
       }
     }
 
@@ -775,6 +1528,101 @@
       const allBtn = document.querySelector('.category-pill');
       if (allBtn) allBtn.click();
     }
+  
+    // ========================================================
+    // 冰島官方路況警報 & SOS 彈窗核心互動函式 (全站統一升級)
+    // ========================================================
+    let currentSosTab = 1;
+    function switchSosTab(idx) {
+      currentSosTab = idx;
+      for (let i = 1; i <= 4; i++) {
+        const btn = document.getElementById('sos-tab-btn-' + i);
+        const panel = document.getElementById('sos-tab-panel-' + i);
+        if (btn) {
+          if (i === idx) {
+            btn.className = "p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer";
+            const sub = btn.querySelector('span:last-child');
+            if (sub) sub.className = "text-[10px] text-cyan-200 block truncate font-sans";
+          } else {
+            btn.className = "p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer";
+            const sub = btn.querySelector('span:last-child');
+            if (sub) sub.className = "text-[10px] text-slate-400 block truncate font-sans";
+          }
+        }
+        if (panel) {
+          if (i === idx) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        }
+      }
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openSosModal() {
+      const modal = document.getElementById('sos-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      switchSosTab(currentSosTab || 1);
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closeSosModal() {
+      const modal = document.getElementById('sos-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function handleSosBackdropClick(e) {
+      if (e.target.id === 'sos-modal') {
+        closeSosModal();
+      }
+    }
+
+        function copyCurrentGps() {
+      if (typeof window.copyCurrentGps === 'function' && window.copyCurrentGps !== copyCurrentGps) {
+        window.copyCurrentGps();
+        return;
+      }
+      const coords = (window.arcticLiveState && window.arcticLiveState.gpsCoords) || "64.1466° N, 21.9426° W";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(coords).then(() => {
+          const btn = document.getElementById('modal-gps-text');
+          if (btn) btn.textContent = '✓ 已複製座標，可直接通報 112';
+          const badge = document.getElementById('copy-badge');
+          if (badge) badge.textContent = '✓ 已複製！';
+          setTimeout(() => {
+            if (btn) btn.textContent = '一鍵複製當前 GPS 座標';
+            if (badge) badge.textContent = '點擊複製';
+          }, 2500);
+        });
+      }
+    }
+
+    function showGpsFeedback(msg) {
+      const el = document.getElementById('modal-gps-text');
+      const badge = document.getElementById('copy-badge');
+      if (el) {
+        const orig = el.textContent;
+        el.textContent = '✓ ' + msg;
+        setTimeout(() => { el.textContent = orig; }, 2500);
+      }
+      if (badge) {
+        const orig = badge.textContent;
+        badge.textContent = 'COPIED';
+        setTimeout(() => { badge.textContent = orig; }, 2500);
+      }
+    }
+
   </script>
 </body>
 </html>

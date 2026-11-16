@@ -1,0 +1,306 @@
+{
+  "quickOrigins": [
+    {
+      "id": "tpe",
+      "code": "TPE",
+      "cityZh": "台北",
+      "cityEn": "Taipei",
+      "countryZh": "台灣",
+      "countryEn": "Taiwan",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=REK",
+      "recommendedGateways": [
+        "AMS",
+        "FRA",
+        "CDG",
+        "LHR"
+      ]
+    },
+    {
+      "id": "hkg",
+      "code": "HKG",
+      "cityZh": "香港",
+      "cityEn": "Hong Kong",
+      "countryZh": "香港",
+      "countryEn": "Hong Kong",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=HKG&acity=REK",
+      "recommendedGateways": [
+        "LHR",
+        "HEL",
+        "AMS",
+        "FRA"
+      ]
+    },
+    {
+      "id": "tyo",
+      "code": "TYO",
+      "cityZh": "東京",
+      "cityEn": "Tokyo",
+      "countryZh": "日本",
+      "countryEn": "Japan",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=TYO&acity=REK",
+      "recommendedGateways": [
+        "HEL",
+        "CPH",
+        "FRA",
+        "LHR"
+      ]
+    },
+    {
+      "id": "icn",
+      "code": "ICN",
+      "cityZh": "首爾",
+      "cityEn": "Seoul",
+      "countryZh": "韓國",
+      "countryEn": "South Korea",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=ICN&acity=REK",
+      "recommendedGateways": [
+        "HEL",
+        "FRA",
+        "CDG",
+        "AMS"
+      ]
+    },
+    {
+      "id": "sin",
+      "code": "SIN",
+      "cityZh": "新加坡",
+      "cityEn": "Singapore",
+      "countryZh": "新加坡",
+      "countryEn": "Singapore",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=SIN&acity=REK",
+      "recommendedGateways": [
+        "LHR",
+        "HEL",
+        "FRA",
+        "CPH"
+      ]
+    },
+    {
+      "id": "kul",
+      "code": "KUL",
+      "cityZh": "吉隆坡",
+      "cityEn": "Kuala Lumpur",
+      "countryZh": "馬來西亞",
+      "countryEn": "Malaysia",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=KUL&acity=REK",
+      "recommendedGateways": [
+        "LHR",
+        "AMS",
+        "CDG"
+      ]
+    },
+    {
+      "id": "lon",
+      "code": "LON",
+      "cityZh": "倫敦",
+      "cityEn": "London",
+      "countryZh": "英國",
+      "countryEn": "UK",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=LON&acity=REK",
+      "recommendedGateways": [
+        "Direct / 直飛 3h10m"
+      ]
+    },
+    {
+      "id": "nyc",
+      "code": "NYC",
+      "cityZh": "紐約",
+      "cityEn": "New York",
+      "countryZh": "美國",
+      "countryEn": "USA",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=NYC&acity=REK",
+      "recommendedGateways": [
+        "Direct / 直飛 5h40m"
+      ]
+    }
+  ],
+  "transitGateways": [
+    {
+      "id": "gateway-london",
+      "code": "LON",
+      "cityZh": "倫敦",
+      "cityEn": "London",
+      "airportCode": "LHR / LGW",
+      "flightDurationZh": "約 3 小時 10 分",
+      "flightDurationEn": "Approx. 3h 10m",
+      "minTransitTimeZh": "建議預留至少 3–4 小時（若跨機場轉機需 6 小時以上）",
+      "minTransitTimeEn": "Min. 3–4h recommended (6h+ if cross-airport transfer)",
+      "schengenNoticeZh": "英國非申根區！轉機冰島需於抵達冰島 KEF 時方進行申根入境查驗與蓋章。",
+      "schengenNoticeEn": "Non-Schengen transit. Passport control and Schengen entry stamps occur upon arrival at KEF, Iceland.",
+      "bestForOriginsZh": "香港、新加坡、吉隆坡、台北（經轉）",
+      "bestForOriginsEn": "Hong Kong, Singapore, Kuala Lumpur, Taipei (via connection)",
+      "airlinesZh": "英國航空 (BA)、冰島航空 (Icelandair)、易捷航空 (easyJet)",
+      "airlinesEn": "British Airways, Icelandair, easyJet",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=LON&acity=REK",
+      "highlightZh": "全歐洲飛冰島班次最密集樞紐，機票選擇最多，但切記留意同城不同機場（如 LHR 希斯洛 與 LGW 蓋威克）地面接駁巨額耗時風險。",
+      "highlightEn": "Highest flight frequency to Iceland with great deals, but be mindful of airport switches between Heathrow (LHR) and Gatwick (LGW)."
+    },
+    {
+      "id": "gateway-amsterdam",
+      "code": "AMS",
+      "cityZh": "阿姆斯特丹",
+      "cityEn": "Amsterdam",
+      "airportCode": "AMS (史基浦 Schiphol)",
+      "flightDurationZh": "約 3 小時 15 分",
+      "flightDurationEn": "Approx. 3h 15m",
+      "minTransitTimeZh": "建議預留 2–2.5 小時（旺季申根邊檢排隊長，建議 3 小時）",
+      "minTransitTimeEn": "2–2.5h recommended (allow 3h during peak seasons for passport control)",
+      "schengenNoticeZh": "申根第一入境國！抵達史基浦機場時即辦理申根入境蓋章，轉機飛冰島視同境內國內線免再查驗。",
+      "schengenNoticeEn": "First Schengen port of entry. Pass border control at AMS; onwards flight to KEF operates like a domestic Schengen leg.",
+      "bestForOriginsZh": "台北（華航 / 長榮 / 荷航直飛首選）、香港、新加坡",
+      "bestForOriginsEn": "Taipei (direct flights via CI / BR / KLM), Hong Kong, Singapore",
+      "airlinesZh": "冰島航空 (Icelandair)、荷蘭皇家航空 (KLM)、泛航航空 (Transavia)",
+      "airlinesEn": "Icelandair, KLM, Transavia",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=AMS&acity=REK",
+      "highlightZh": "台灣出發最熱門單次轉機樞紐，單一航廈動線流暢，長途直飛銜接冰島航空行李直掛成功率極高。",
+      "highlightEn": "Top one-stop transit choice from Taiwan with direct long-haul flights into a single-terminal streamlined layout."
+    },
+    {
+      "id": "gateway-frankfurt",
+      "code": "FRA",
+      "cityZh": "法蘭克福",
+      "cityEn": "Frankfurt",
+      "airportCode": "FRA (法蘭克福機場)",
+      "flightDurationZh": "約 3 小時 35 分",
+      "flightDurationEn": "Approx. 3h 35m",
+      "minTransitTimeZh": "建議預留 2 小時（德系地勤聯程效率最高）",
+      "minTransitTimeEn": "2h recommended (highly efficient German star-alliance ground ops)",
+      "schengenNoticeZh": "申根第一入境國！在法蘭克福辦理護照蓋章與海關檢查，後段飛冰島免再受審。",
+      "schengenNoticeEn": "First Schengen port of entry. Complete immigration at FRA; flight to KEF has no additional border checks.",
+      "bestForOriginsZh": "台北（華航直飛）、東京、首爾、新加坡",
+      "bestForOriginsEn": "Taipei (direct flights via China Airlines), Tokyo, Seoul, Singapore",
+      "airlinesZh": "漢莎航空 (Lufthansa)、冰島航空 (Icelandair)",
+      "airlinesEn": "Lufthansa, Icelandair",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=FRA&acity=REK",
+      "highlightZh": "星空聯盟（Star Alliance）聯程票黃金搭檔，漢莎與冰島航空行李直掛與遇延誤改簽保障最完善。",
+      "highlightEn": "Premier Star Alliance connection point. Lufthansa and Icelandair interline provides optimal baggage check-through and rebooking."
+    },
+    {
+      "id": "gateway-copenhagen",
+      "code": "CPH",
+      "cityZh": "哥本哈根",
+      "cityEn": "Copenhagen",
+      "airportCode": "CPH (凱斯楚普 Kastrup)",
+      "flightDurationZh": "約 3 小時 15 分",
+      "flightDurationEn": "Approx. 3h 15m",
+      "minTransitTimeZh": "建議預留 1.5–2 小時（機場體積精緻、轉機動線極快）",
+      "minTransitTimeEn": "1.5–2h recommended (compact and fast transit walkways)",
+      "schengenNoticeZh": "申根第一入境國！在哥本哈根蓋章入境，體驗北歐極簡高效率清關。",
+      "schengenNoticeEn": "First Schengen entry. Pass Danish border control with ultra-fast Scandinavian efficiency.",
+      "bestForOriginsZh": "東京（北歐航空 SAS 直飛）、曼谷、新加坡、香港",
+      "bestForOriginsEn": "Tokyo (direct SAS flights), Bangkok, Singapore, Hong Kong",
+      "airlinesZh": "北歐航空 (SAS)、冰島航空 (Icelandair)、挪威穿梭航空 (Norwegian)",
+      "airlinesEn": "SAS, Icelandair, Norwegian",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=CPH&acity=REK",
+      "highlightZh": "北歐雙國雙城順遊完美中繼站，機場直通地鐵 15 分鐘進市區，非常適合安排半日快閃丹麥童話小鎮。",
+      "highlightEn": "Ideal for multi-destination Nordic travel. Metro connects CPH directly to downtown Copenhagen in 15 minutes."
+    },
+    {
+      "id": "gateway-paris",
+      "code": "CDG",
+      "cityZh": "巴黎",
+      "cityEn": "Paris",
+      "airportCode": "CDG (戴高樂 Charles de Gaulle)",
+      "flightDurationZh": "約 3 小時 35 分",
+      "flightDurationEn": "Approx. 3h 35m",
+      "minTransitTimeZh": "建議預留 2.5–3.5 小時（航廈間需搭乘輕軌穿梭車 CDGVAL，切勿壓線）",
+      "minTransitTimeEn": "2.5–3.5h recommended (Terminal transfers require CDGVAL shuttle train)",
+      "schengenNoticeZh": "申根第一入境國！在戴高樂機場排隊入境蓋章，早班機抵達排隊人潮較多。",
+      "schengenNoticeEn": "First Schengen entry. Passport control at CDG; queues can be longer during early morning long-haul arrivals.",
+      "bestForOriginsZh": "台北（長榮直飛）、香港、首爾、東京",
+      "bestForOriginsEn": "Taipei (direct flights via EVA Air), Hong Kong, Seoul, Tokyo",
+      "airlinesZh": "冰島航空 (Icelandair)、法國航空 (Air France)、PLAY Airlines",
+      "airlinesEn": "Icelandair, Air France, PLAY Airlines",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=PAR&acity=REK",
+      "highlightZh": "長榮航空直飛巴黎班次穩定，可安排花都法式浪漫順遊，但戴高樂機場腹地巨大，轉機請務必拉長安全餘裕。",
+      "highlightEn": "Consistent direct long-haul flights from Asia with chance to explore Paris, but allow ample buffer for terminal transit."
+    },
+    {
+      "id": "gateway-helsinki",
+      "code": "HEL",
+      "cityZh": "赫爾辛基",
+      "cityEn": "Helsinki",
+      "airportCode": "HEL (萬塔 Vantaa)",
+      "flightDurationZh": "約 3 小時 45 分",
+      "flightDurationEn": "Approx. 3h 45m",
+      "minTransitTimeZh": "建議預留 1.5 小時即可（全球轉機效率最高的機場之一）",
+      "minTransitTimeEn": "1.5h is often sufficient (one of the world's most streamlined transfer hubs)",
+      "schengenNoticeZh": "申根第一入境國！芬蘭邊防設有先進自助通關閘門，通關極度迅速。",
+      "schengenNoticeEn": "First Schengen entry. Features advanced automated e-gates for swift Finnish border clearance.",
+      "bestForOriginsZh": "東京、大阪、首爾、香港、新加坡（亞洲飛歐洲最短大圓航線）",
+      "bestForOriginsEn": "Tokyo, Osaka, Seoul, Hong Kong, Singapore (shortest Great Circle route between Asia and Europe)",
+      "airlinesZh": "芬蘭航空 (Finnair)、冰島航空 (Icelandair)",
+      "airlinesEn": "Finnair, Icelandair",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=HEL&acity=REK",
+      "highlightZh": "地理位置優勢最明顯的極圈大圓航線樞紐，寰宇一家（Oneworld）忠誠飛行常客首選，轉機時間全歐最短最舒適。",
+      "highlightEn": "Shortest Great Circle flight path between East Asia and Europe; premier hub for Oneworld travelers."
+    }
+  ],
+  "icelandAirlines": [
+    {
+      "id": "icelandair",
+      "nameZh": "Icelandair 冰島航空",
+      "nameEn": "Icelandair",
+      "carrierTypeZh": "傳統全服務旗艦航空 (Full-Service Network Carrier)",
+      "carrierTypeEn": "Full-Service Flag Carrier",
+      "stopoverPolicyZh": "獨家 Stopover 政策：跨大西洋或歐美航段，可免費中停冰島最多 7 天且機票不加價！",
+      "stopoverPolicyEn": "Free Icelandair Stopover: Stay up to 7 nights in Iceland on transatlantic routes at no additional airfare.",
+      "baggagePolicyZh": "標準機票含手提與 23kg 托運行李，座位間距寬敞附個人觸控娛樂螢幕與 USB 充電孔。",
+      "baggagePolicyEn": "Standard fares include carry-on and 23kg checked bag, generous seat pitch with personal in-flight entertainment.",
+      "weatherProtectionZh": "面對冰島冬季暴風雪經驗最豐富，若遇 KEF 大雪封場提供完善聯程免費改簽、餐券與過夜住宿安排。",
+      "weatherProtectionEn": "Superior winter weather resilience: Comprehensive rerouting, accommodation, and rebooking during Arctic blizzard delays.",
+      "verdictZh": "推薦給第一次訪冰、行李多、攜帶長輩小孩或冬季前往的旅客首選。",
+      "verdictEn": "Best for first-time visitors, families with seniors/kids, heavy luggage, and winter travel peace of mind."
+    },
+    {
+      "id": "play-airlines",
+      "nameZh": "PLAY Airlines 冰島航空（廉航）",
+      "nameEn": "PLAY Airlines",
+      "carrierTypeZh": "超低成本航空 (Ultra Low-Cost Carrier / LCC)",
+      "carrierTypeEn": "Ultra Low-Cost Carrier (ULCC)",
+      "stopoverPolicyZh": "提供平價歐洲–北美中停跳板，但需自行組合分段或選購聯程套裝。",
+      "stopoverPolicyEn": "Affordable transatlantic connector between Europe and North America with customizable point-to-point legs.",
+      "baggagePolicyZh": "基本票價僅含一件隨身小包（需置於前方座椅下），登機箱、托運行李與選位均需額外計費（約 €40–€80/件）。",
+      "baggagePolicyEn": "Basic fare includes only one personal under-seat item; carry-on cabin bag, checked luggage, and seat selection incur fees.",
+      "weatherProtectionZh": "機隊規模較小（A320/A321neo），若遇暴風雪取消後備調度彈性較受限，需嚴格依賴旅遊不便險。",
+      "weatherProtectionEn": "Lean fleet operational model; blizzard disruptions offer fewer immediate swap slots, making comprehensive travel insurance essential.",
+      "verdictZh": "適合背包輕裝族、夏季快閃、或擅長自訂機票且追求極致預算省錢的年輕探險者。",
+      "verdictEn": "Ideal for backpackers traveling light, summer weekend flash travelers, and budget-conscious solo adventurers."
+    }
+  ],
+  "flightBookingTips": [
+    {
+      "id": "through-ticket-vs-self-transfer",
+      "titleZh": "一本票聯程（Through-Ticket） vs 分開購票：暴風雪季保命關鍵",
+      "titleEn": "Through-Ticket vs. Self-Transfer: Vital Winter Blizzard Defense",
+      "badgeZh": "風險最高地雷",
+      "badgeEn": "Highest Risk Warning",
+      "contentZh": "亞洲飛冰島強烈建議購買『同一航空公司聯程一本票（如長榮/華航＋冰島航空）』。若分開兩張票購買，前段長途航班延誤導致錯過飛冰島航班，後段航空公司有權直接作廢機票且不負任何賠償責任！特別在 10 月至 4 月暴風雪季節，一本票可享有免費改簽下一班與提供食宿的法律保障。",
+      "contentEn": "Always book a single through-ticket itinerary with interline agreements. If self-transferring on separate tickets, missing the Iceland leg due to long-haul delays forfeits your flight without compensation. Winter blizzards (Oct–Apr) necessitate through-ticket protection for free rebooking and hotel accommodations.",
+      "actionTipZh": "訂票時認明『行李直掛至雷克雅維克（KEF）』且『同一機票訂位代號（PNR）』。",
+      "actionTipEn": "Verify a single PNR booking code and confirm that luggage is checked straight through to Keflavík (KEF)."
+    },
+    {
+      "id": "schengen-buffer-and-customs",
+      "titleZh": "申根入境第一站必須蓋章：預留 2.5–3 小時轉機緩衝",
+      "titleEn": "First Schengen Arrival Border Buffer: Allow At Least 2.5–3 Hours",
+      "badgeZh": "時間控管必讀",
+      "badgeEn": "Time Management",
+      "contentZh": "冰島為申根公約國。若從非申根區（台灣/香港/英國/亞洲）出發經歐洲轉機（如阿姆斯特丹、法蘭克福、巴黎），在『歐洲第一個轉機機場』就會進行申根入境證照查驗（排隊蓋護照章與檢查電子通關），之後飛往冰島則算『境內航線』抵達 KEF 免再蓋章。清晨亞洲航班集中抵達歐洲時，邊防排隊常需 40–80 分鐘，轉機時間切勿低於 2 小時！",
+      "contentEn": "Iceland is within the Schengen Area. When transiting via AMS, FRA, CDG, or CPH from Asia, passport control and immigration stamps happen at your FIRST European airport. Morning long-haul arrivals often create 40–80 min border queues. Ensure your transfer buffer exceeds 2 to 2.5 hours.",
+      "actionTipZh": "出發前備齊英文行程單、回程機票與冰島住宿證明，隨身攜帶以利第一轉機點海關抽檢。",
+      "actionTipEn": "Keep return flight proof, hotel vouchers, and English itinerary handy in your carry-on for first port border inspections."
+    },
+    {
+      "id": "cross-airport-transfer-trap",
+      "titleZh": "同城不同機場（Cross-Airport）地雷：千萬別選 LHR 轉 LGW！",
+      "titleEn": "Beware Cross-Airport Connections: Avoid LHR to LGW Pitfalls",
+      "badgeZh": "購票易疏忽",
+      "badgeEn": "Common Booking Error",
+      "contentZh": "比價機票時常看到超便宜的倫敦轉機組合，但務必看清機場代碼！若前段飛抵希斯洛（LHR），後段卻要從蓋威克（LGW）或史坦斯特（STN）起飛，旅客必須自行提領所有行李、入境英國、搭乘昂貴的跨機場大巴或火車穿過倫敦市區，車程至少 2–3 小時加上塞車風險，極易失接！除非預計在倫敦停留 1–2 天，否則強烈避開跨機場轉機。",
+      "contentEn": "Budget fares often mix London Heathrow (LHR) with Gatwick (LGW) or Stansted (STN). Cross-airport transfers require UK immigration clearance, luggage collection, and navigating across London traffic via costly airport coaches. Unless spending a couple of days in London, never book cross-airport connections on the same day.",
+      "actionTipZh": "搜尋機票時勾選『同機場轉機（Same Airport Transfer）』過濾掉跨機場跳轉票。",
+      "actionTipEn": "Filter flight searches with 'Same Airport Transfer' to exclude treacherous multi-airport combinations."
+    }
+  ]
+}

@@ -25,7 +25,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "冬季人氣 No.1",
     badgeEn: "Winter Best Seller",
-    partnerUrl: "https://www.getyourguide.com/iceland-l32/crystal-blue-ice-cave-tour-vatnajokull-t12345/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher"
   },
   {
     id: "skaftafell-glacier-climbing",
@@ -48,7 +48,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "頂級體能挑戰",
     badgeEn: "Top Adventure",
-    partnerUrl: "https://www.getyourguide.com/skaftafell-l3243/skaftafell-glacier-hike-ice-climbing-t23456/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher"
   },
   {
     id: "silfra-snorkeling-drysuit",
@@ -71,7 +71,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "國家地理雜誌推薦",
     badgeEn: "National Geographic Pick",
-    partnerUrl: "https://www.getyourguide.com/thingvellir-national-park-l1498/silfra-snorkeling-experience-t34567/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Silfra+Fissure+Snorkeling&partner_id=OP5GPUI&utm_medium=online_publisher"
   },
   {
     id: "volcano-helicopter-tour",
@@ -94,7 +94,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "奢華鳥瞰首選",
     badgeEn: "Luxury VIP Choice",
-    partnerUrl: "https://www.getyourguide.com/reykjavik-l30/reykjavik-volcano-helicopter-flight-t45678/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Reykjavik+Helicopter+Tour&partner_id=OP5GPUI&utm_medium=online_publisher"
   },
   {
     id: "northern-lights-bus-cocoa",
@@ -117,7 +117,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "初訪極光必備",
     badgeEn: "Aurora Classic",
-    partnerUrl: "https://www.getyourguide.com/reykjavik-l30/northern-lights-hunt-with-hot-chocolate-t56789/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher"
   },
   {
     id: "katla-ice-cave-superjeep",
@@ -140,7 +140,7 @@ const EXPEDITIONS_DATA = [
     imageUrl: "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80",
     badgeZh: "冰與火極致代表",
     badgeEn: "Fire & Ice Signature",
-    partnerUrl: "https://www.getyourguide.com/vik-l3244/katla-ice-cave-tour-by-superjeep-from-vik-t67890/?partner_id=OP5GPUI&utm_medium=online_publisher"
+    partnerUrl: "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher"
   }
 ];
 

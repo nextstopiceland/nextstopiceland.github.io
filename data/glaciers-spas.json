@@ -1,0 +1,389 @@
+{
+  "glacierTours": [
+    {
+      "id": "skaftafell-glacier-hike-3h",
+      "titleZh": "斯卡夫塔山初階冰川健行（3 小時藍冰體驗）",
+      "titleEn": "Skaftafell Glacier Hike (3-Hour Classic Blue Ice)",
+      "regionZh": "東南部瓦特納冰川國家公園",
+      "regionEn": "Southeast Vatnajökull National Park",
+      "difficulty": "Level 1 / Easy",
+      "durationZh": "約 3 小時（冰上時間約 1.5 小時）",
+      "durationEn": "3 hours (1.5 hours on ice)",
+      "seasonZh": "全年開放（夏季湛藍、冬季晶瑩）",
+      "seasonEn": "All Year (Crisp summer ice / Deep winter frost)",
+      "priceEur": 95,
+      "coordinates": {
+        "lat": 64.0163,
+        "lng": -16.9664
+      },
+      "highlightsZh": "初學者與家庭首選！親身踏上歐陸最大瓦特納冰原分支，穿梭冰脊、冰洞口與藍冰裂隙，由 AIMG 認證嚮導解說冰川消融史。",
+      "highlightsEn": "Ideal for beginners and families. Walk atop Europe's largest ice cap outlet, traversing ice ridges, deep crevasses, and glacial moulins led by certified AIMG guides.",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "solheimajokull-ice-climbing-5h",
+      "titleZh": "索爾黑馬中階冰川漫步與攀冰體驗（5 小時深度探索）",
+      "titleEn": "Sólheimajökull Glacier Walk & Ice Climbing (5-Hour Advanced)",
+      "regionZh": "南岸維克近郊",
+      "regionEn": "South Coast near Vík",
+      "difficulty": "Level 2 / Moderate",
+      "durationZh": "約 4.5 - 5 小時（含初級攀冰技術教學）",
+      "durationEn": "4.5 - 5 hours (Includes technical ice climbing clinic)",
+      "seasonZh": "全年開放",
+      "seasonEn": "All Year Round",
+      "priceEur": 145,
+      "coordinates": {
+        "lat": 63.5304,
+        "lng": -19.3638
+      },
+      "highlightsZh": "結合火山黑灰層與晶藍冰壁的獨特地貌！手持技術雙冰斧、腳踩高規格冰爪，在垂直冰牆上挑戰攀爬，冒險感十足。",
+      "highlightsEn": "Where volcanic tephra meets crystalline blue ice. Learn two-axe ice climbing on a vertical glacial wall with full safety harness and belay systems.",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "vatnajokull-crystal-blue-ice-cave",
+      "titleZh": "瓦特納天然水晶藍冰洞（冬季限定頂級探險）",
+      "titleEn": "Vatnajökull Crystal Blue Ice Cave Expedition",
+      "regionZh": "傑古沙龍冰河湖出發",
+      "regionEn": "Departs from Jökulsárlón Glacier Lagoon",
+      "difficulty": "Level 1-2 / Easy to Moderate",
+      "durationZh": "約 3 - 4 小時（含巨輪越野車接駁）",
+      "durationEn": "3 - 4 hours (Includes Superjeep transport)",
+      "seasonZh": "11 月至翌年 3 月（冬季限定天然奇景）",
+      "seasonEn": "November to March (Strictly Winter Exclusive)",
+      "priceEur": 165,
+      "coordinates": {
+        "lat": 64.0484,
+        "lng": -16.1798
+      },
+      "highlightsZh": "每年由冰川融水天然雕琢、冬季凝固重生的全天然水晶藍冰洞。乘坐特製大腳越野車深入冰川腹地，光影折射如同身處藍寶石宮殿。",
+      "highlightsEn": "Naturally carved by summertime subglacial rivers and frozen solid in winter. Ride a modified Superjeep into the ice cap interior for otherworldly sapphire-blue light.",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "katla-volcano-ice-cave-superjeep",
+      "titleZh": "卡特拉火山黑冰洞越野探險（全年開放秘境）",
+      "titleEn": "Katla Volcano Ice Cave & Superjeep Safari",
+      "regionZh": "南岸維克小鎮出發（科特盧冰川）",
+      "regionEn": "Departs Vík (Kötlujökull Glacier)",
+      "difficulty": "Level 1 / Easy",
+      "durationZh": "約 3 小時（含黑沙荒原越野涉水）",
+      "durationEn": "3 hours (Includes rugged black desert crossing)",
+      "seasonZh": "全年開放（夏季亦能造訪之冰洞奇觀）",
+      "seasonEn": "All Year (Accessible in summer months)",
+      "priceEur": 185,
+      "coordinates": {
+        "lat": 63.4178,
+        "lng": -19.0063
+      },
+      "highlightsZh": "隱匿於活躍的卡特拉活火山之下！黑白藍交織的火山灰熔岩冰洞，夏季不融化且不受汛期限制，沿途穿越《星際效應》般的黑砂原野。",
+      "highlightsEn": "Formed underneath the formidable Katla Volcano. Contrasting layers of dark volcanic tephra and electric blue ice accessible year-round through glacial moraines.",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "gearChecklist": [
+    {
+      "category": "included",
+      "categoryZh": "嚮導免費提供（集合點現場調校發放）",
+      "categoryEn": "Guide Provided On-Site (Included in Tour)",
+      "items": [
+        {
+          "nameZh": "專業登山冰爪 (Technical Crampons)",
+          "nameEn": "Technical Crampons (10 to 12 Points)",
+          "descZh": "高強度合金鋼冰爪，由嚮導根據旅客登山鞋尺寸現場精確束緊調校，提供極佳碎冰咬合力。",
+          "descEn": "High-grade steel crampons adjusted by guides directly onto your mountain boots for firm ice traction."
+        },
+        {
+          "nameZh": "安全防護頭盔 (Certified Climbing Helmet)",
+          "nameEn": "Certified Safety Helmet",
+          "descZh": "通過 CE/UIAA 安全認證，抵禦冰原風化碎石與冰洞頂部落冰風險，可相容保暖毛帽。",
+          "descEn": "CE/UIAA-rated protection against overhead ice fragments and falling stones inside glacial moulin caves."
+        },
+        {
+          "nameZh": "輕量技術冰斧 (Lightweight Technical Ice Axe)",
+          "nameEn": "Lightweight Technical Ice Axe",
+          "descZh": "徒步時作為輔助支撐點；攀冰行程則配備專業曲柄攻擊斧，確保安全行進。",
+          "descEn": "Used as an active balancing cane during walks and technical ice progression on steep seracs."
+        },
+        {
+          "nameZh": "安全吊帶與扣環 (Harness & Carabiners)",
+          "nameEn": "Safety Harness & Locking Carabiners",
+          "descZh": "攀冰或深谷裂隙探險時必備，連線繩隊確保即使踏空失足亦能牢固制動受保護。",
+          "descEn": "Mandatory harness linkage system for ice climbing and technical crevasse crossings."
+        }
+      ]
+    },
+    {
+      "category": "mandatory",
+      "categoryZh": "旅客必須自備（出發前嚴格裝備檢驗）",
+      "categoryEn": "Mandatory Guest Apparel (Strict Check at Base)",
+      "items": [
+        {
+          "nameZh": "B2/B3 高筒硬底登山鞋 (Rigid Ankle-Support Mountain Boots)",
+          "nameEn": "B2/B3 Stiff-Soled Ankle-High Hiking Boots",
+          "descZh": "嚴禁運動鞋、軟底球鞋、雪靴或雨鞋！鞋底必須極為堅硬抗扭曲且能包覆腳踝，否則無法穩固扣牢冰爪。未達標者現場需付費租借專用靴。",
+          "descEn": "Strictly NO sneakers, soft trainers, or UGG boots! Boots must possess stiff soles and rigid ankle collars to hold steel crampons securely."
+        },
+        {
+          "nameZh": "底層：美麗諾羊毛排汗衣褲 (Merino Wool Base Layer)",
+          "nameEn": "Base Layer: 100% Merino Wool Thermal Top & Bottom",
+          "descZh": "嚴禁純棉與牛仔褲！純棉吸汗吸水後在低溫強風下無法排乾，會引發致命失溫（Hypothermia）。羊毛能在潮濕下持續蓄熱。",
+          "descEn": "STRICTLY NO JEANS OR COTTON. Cotton absorbs sweat, stays wet, and triggers rapid hypothermia under arctic wind chills."
+        },
+        {
+          "nameZh": "中層：抓絨衣或輕量羽絨 (Fleece Jacket or Lightweight Down)",
+          "nameEn": "Mid Layer: Thermal Fleece Jacket or Compressible Down",
+          "descZh": "鎖住核心體溫的空氣隔熱層，健行發熱時可拉開拉鍊調節，休息停步時迅速保溫。",
+          "descEn": "Traps core body heat while allowing moisture vapor to escape during continuous glacier treks."
+        },
+        {
+          "nameZh": "外層：Gore-Tex 防風防水衝鋒衣褲 (Hardshell Waterproof Jacket & Pants)",
+          "nameEn": "Outer Layer: Gore-Tex Windproof & Waterproof Hardshell",
+          "descZh": "冰原無遮蔽物，瞬間陣風可達 20m/s，且冰洞常有融水滴落。外層必須具備全防水壓膠與防刮防風等級。",
+          "descEn": "Full windproof and rainproof shell with taped seams to shield against relentless arctic squalls and dripping cave ceilings."
+        }
+      ]
+    }
+  ],
+  "luxuryLagoons": [
+    {
+      "id": "blue-lagoon",
+      "nameZh": "藍湖溫泉 Blue Lagoon（經典矽泥仙境）",
+      "nameEn": "The Blue Lagoon (Silica Geothermal Mineral Spa)",
+      "regionZh": "西南雷克雅內斯半島（近機場 20 分鐘）",
+      "regionEn": "Reykjanes Peninsula (20 mins from KEF Airport)",
+      "priceRange": "€95 - €145 (Comfort / Premium)",
+      "landscapeZh": "宛如外星球般的黑玄武岩熔岩地貌包圍著奶藍色富含礦物矽泥（Silica）與硫磺的天然地熱池，水溫維持在舒緩的 37-40°C。",
+      "landscapeEn": "Surrounded by black moss-clad lava fields, legendary milky-blue geothermal waters rich in mineral silica and algae kept at 37-40°C.",
+      "auroraIndexZh": "★★★☆☆（受市區遠處地平光害微影響，但深冬夜泡巧遇極光倒映奶藍水面極為夢幻）",
+      "auroraIndexEn": "★★★☆☆ (Moderate light pollution from resort hubs; magical reflections on milky waters on clear dark nights)",
+      "bookingAdvanceZh": "必須提前 3 - 6 週官網預約指定時段（現場幾乎不收臨時散客）",
+      "bookingAdvanceEn": "Book 3 - 6 weeks in advance online; strict timeslot entry, walk-ins rarely permitted.",
+      "coordinates": {
+        "lat": 63.8804,
+        "lng": -22.4495
+      },
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "sky-lagoon",
+      "nameZh": "天空之湖 Sky Lagoon（無邊際海景＋七步儀式・夜泡首選）",
+      "nameEn": "Sky Lagoon (Oceanfront Infinity Pool & 7-Step Ritual)",
+      "regionZh": "首都雷克雅維克近郊（車程僅 15 分鐘）",
+      "regionEn": "Greater Reykjavík (15 mins from City Centre)",
+      "priceRange": "€75 - €115 (Pure / Sky Pass)",
+      "landscapeZh": "70 米長無邊際地熱溫泉池無縫延伸至大西洋海平線！重現冰島傳統草皮屋頂建築，附設著名冷熱交替『七步極地舒活儀式（The 7-Step Ritual）』。",
+      "landscapeEn": "A 70-meter dramatic oceanfront infinity edge merging into the North Atlantic, historic turf-house sauna, and the revitalizing 7-Step Ritual.",
+      "auroraIndexZh": "★★★★☆（面向北方深海無遮蔽，首都出發夜間極光大爆發時第一排海景觀測席）",
+      "auroraIndexEn": "★★★★☆ (Unobstructed northern sea horizon; premier night aurora soak within minutes from downtown)",
+      "bookingAdvanceZh": "建議提前 2 - 4 週預約黃昏夕陽或 20:00 後極光夜泡時段",
+      "bookingAdvanceEn": "Book 2 - 4 weeks ahead, especially for sunset slots and 20:00+ aurora night dip sessions.",
+      "coordinates": {
+        "lat": 64.1147,
+        "lng": -21.9472
+      },
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Sky+Lagoon+Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "laugarvatn-fontana",
+      "nameZh": "Fontana 湖畔地熱溫泉（黃金圈零光害・地熱黑麥麵包）",
+      "nameEn": "Laugarvatn Fontana (Lakeside Baths & Geothermal Bakery)",
+      "regionZh": "黃金圈 Laugarvatn 湖畔",
+      "regionEn": "Golden Circle on Lake Laugarvatn",
+      "priceRange": "€35 - €55",
+      "landscapeZh": "直接座落於地熱蒸氣騰騰的 Laugarvatn 湖畔，設有天然蒸氣室、多溫層地熱水池，並可隨時跳入冰涼湖水中體驗冰火交融，每日出爐埋於地下的地熱黑麥麵包。",
+      "landscapeEn": "Built directly over steaming geothermal vents on Lake Laugarvatn with natural steam rooms, hot mineral pools, and underground rye bread baking.",
+      "auroraIndexZh": "★★★★★（遠離大城市聚落，深沉無光害湖泊倒映滿天星斗與舞動綠光，極光套票名所）",
+      "auroraIndexEn": "★★★★★ (Zero urban light glow; reflective dark lake surface perfect for stargazing and aurora night tours)",
+      "bookingAdvanceZh": "建議提前 1 - 2 週預約（可搭配黃金圈一日遊含極光夜泡套票）",
+      "bookingAdvanceEn": "Book 1 - 2 weeks in advance; highly popular in combined Golden Circle & Northern Lights day tours.",
+      "coordinates": {
+        "lat": 64.2181,
+        "lng": -20.7303
+      },
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "myvatn-nature-baths",
+      "nameZh": "米湖天然溫泉 Mývatn Nature Baths（北部極光帶正核心）",
+      "nameEn": "Mývatn Nature Baths (Northern Iceland Blue Haven)",
+      "regionZh": "北部米湖地熱區",
+      "regionEn": "Lake Mývatn Volcanic District, North",
+      "priceRange": "€45 - €65",
+      "landscapeZh": "被譽為『北部小藍湖』，富含硫磺與活性矽礦物質，周圍環繞火山口與玄武岩荒涼奇境。水質滑潤，能舒緩長途自駕的肌肉疲憊。",
+      "landscapeEn": "Known as the Blue Lagoon of the North. Alkaline, silica-rich mineral waters nestled in a lunar volcanic landscape overlooking Lake Mývatn crater rims.",
+      "auroraIndexZh": "★★★★★（地處高緯度極光橢圓帶核心，冬季夜泡抬頭即是漫天極光風暴，震撼無比）",
+      "auroraIndexEn": "★★★★★ (Directly situated beneath the auroral oval with pitch-black skies; legendary winter night aurora baths)",
+      "bookingAdvanceZh": "旺季（7-8月及冬季極光月）建議提前 1 - 2 週預訂下午與晚間時段",
+      "bookingAdvanceEn": "Advance booking recommended 1 - 2 weeks ahead during winter auroral peak and summer high season.",
+      "coordinates": {
+        "lat": 65.6308,
+        "lng": -16.8478
+      },
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Myvatn+Nature+Baths&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "auroraHotTubStays": [
+    {
+      "id": "panorama-glass-lodge",
+      "nameZh": "Panorama Glass Lodge 奢華全景玻璃屋",
+      "nameEn": "Panorama Glass Lodge Iceland",
+      "regionZh": "南岸海拉 (Hella) 荒野河谷",
+      "regionEn": "Hella Wilderness, South Coast",
+      "highlightZh": "北歐極簡木質玻璃屋，三面與屋頂皆為落地純透玻璃，臥室床鋪直面火山地景；私人露台配備全天候地熱戶外熱水浴池（Hot Tub），在 39°C 溫泉中躺看極光舞動。",
+      "highlightEn": "Custom Nordic glass cabin featuring glass walls and ceiling above the custom bed. Each lodge includes an exclusive private outdoor geothermal hot tub overlooking active volcanoes.",
+      "priceRangeEur": "€550 - €850 / night",
+      "coordinates": {
+        "lat": 63.8344,
+        "lng": -20.3986
+      },
+      "bookingUrl": "https://panoramaglasslodge.com/?ref=nextstopiceland",
+      "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "the-retreat-at-blue-lagoon",
+      "nameZh": "The Retreat at Blue Lagoon 頂級隱世溫泉酒店",
+      "nameEn": "The Retreat Hotel at Blue Lagoon",
+      "regionZh": "西南格林達維克熔岩原",
+      "regionEn": "Grindavík Lava Field, Southwest",
+      "highlightZh": "冰島唯一的超五星頂級奢華溫泉酒店！套房設有無縫直通私人專屬潟湖溫泉（Retreat Lagoon）的步入式水道，尊享私密水療、地下熔岩洞穴餐廳與極致靜謐。",
+      "highlightEn": "Iceland's premier 5-star luxury sanctuary. Exclusive suites feature walk-in direct access to private geothermal waterways surrounded by 800-year-old mossy lava canyons.",
+      "priceRangeEur": "€1,200 - €2,400 / night",
+      "coordinates": {
+        "lat": 63.8804,
+        "lng": -22.4495
+      },
+      "bookingUrl": "https://www.bluelagoon.com/accommodation/retreat-hotel?ref=nextstopiceland",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "torfhus-retreat",
+      "nameZh": "Torfhús Retreat 傳統草皮頂別墅溫泉宿",
+      "nameEn": "Torfhús Retreat Golden Circle",
+      "regionZh": "黃金圈塞爾福斯深處",
+      "regionEn": "Selfoss Hinterland, Golden Circle",
+      "highlightZh": "向冰島古老維京草皮屋（Turf House）致敬的奢華生態度假村。每座獨立別墅外均砌有玄武岩板岩私人露天溫泉池，周遭野放純種冰島馬，夜晚無任何光害干擾。",
+      "highlightEn": "Eco-luxury retreat crafted from reclaimed local wood, volcanic stone and turf roofs. Each private cottage boasts its own outdoor basalt-stone hot pool fed by pure geothermal springs.",
+      "priceRangeEur": "€600 - €950 / night",
+      "coordinates": {
+        "lat": 64.1205,
+        "lng": -20.6102
+      },
+      "bookingUrl": "https://www.torfhus.is/?ref=nextstopiceland",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "bubble-hotel-5-million-star",
+      "nameZh": "Bubble Hotel 5 Million Star 五星級泡泡屋",
+      "nameEn": "The 5 Million Star Hotel (Bubble Lodge)",
+      "regionZh": "黃金圈秘密森林與南岸森林",
+      "regionEn": "Golden Circle & South Coast Forest",
+      "highlightZh": "置身於白雪森林深處的完全透明充氣球體！躺在羽絨被中仰望整座銀河與 500 萬顆繁星，共用野奢戶外木桶熱水浴池與森木桑拿房，一生必住一次的極光奇境。",
+      "highlightEn": "A fully transparent sphere immersed in quiet pine woods. Sleep directly beneath dancing aurora borealis with rustic shared wood-fired hot tubs and alpine sauna amenities.",
+      "priceRangeEur": "€350 - €550 / night",
+      "coordinates": {
+        "lat": 64.1802,
+        "lng": -20.4501
+      },
+      "bookingUrl": "https://www.buubble.com/?ref=nextstopiceland",
+      "image": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "wildSpringsAndEtiquette": {
+    "wildSprings": [
+      {
+        "id": "reykjadalur-thermal-river",
+        "nameZh": "Reykjadalur 溫泉河野溪谷",
+        "nameEn": "Reykjadalur Thermal River Valley",
+        "locationZh": "溫泉小鎮 Hveragerði 後山（距雷克雅維克 45 分鐘）",
+        "locationEn": "Hveragerði Hinterland (45 mins from Reykjavík)",
+        "hikingTimeZh": "單程健行約 3.5 公里（約 45 - 60 分鐘上坡）",
+        "hikingTimeEn": "3.5 km hike each way (approx. 45 - 60 mins uphill)",
+        "coordinates": {
+          "lat": 64.0489,
+          "lng": -21.2141
+        },
+        "descriptionZh": "冰島最具代表性的天然熱河！整條溪流溫度從上游滾燙至下游漸溫，可沿著木棧道自由挑選最舒適的水深與水溫浸泡。",
+        "descriptionEn": "A genuine geothermal stream where cold river water mixes with boiling thermal runoff. Find your ideal soaking spot along wooden decks.",
+        "amenityNoticeZh": "現場僅有簡易無頂木隔板遮擋，無封閉更衣室與洗手間；冬季健行山徑多結冰，務必穿著冰爪鞋套並攜帶防水袋。",
+        "amenityNoticeEn": "Only basic wooden divider screens on site; no enclosed changing rooms or toilets. Trail is icy in winter—crampons required."
+      },
+      {
+        "id": "hrunalaug-historic-spring",
+        "nameZh": "Hrunalaug 秘境百年石砌溫泉",
+        "nameEn": "Hrunalaug Historic Natural Spring",
+        "locationZh": "黃金圈 Flúðir 鎮近郊私人牧場",
+        "locationEn": "Near Flúðir, Golden Circle (Private farmland)",
+        "hikingTimeZh": "步道平緩步行約 5 分鐘",
+        "hikingTimeEn": "Easy 5-minute stroll from parking lot",
+        "coordinates": {
+          "lat": 64.1332,
+          "lng": -20.2561
+        },
+        "descriptionZh": "座落於綠意草丘中的迷你古老石砌溫泉池，水溫約 38-40°C，一旁有古老草皮更衣小木屋，極富詩意與復古氛圍。",
+        "descriptionEn": "A century-old stone-built rustic pool nestled in a verdant valley, featuring an authentic tiny turf-covered shelter.",
+        "amenityNoticeZh": "屬私人土地維護，需投現或刷卡支付清潔維護費（約 2,500 ISK）；池體小巧，嚴格限制同場人數以保靜謐。",
+        "amenityNoticeEn": "Located on private land; admission fee (~2,500 ISK) charged for maintenance. Capacity is strictly limited to prevent overcrowding."
+      },
+      {
+        "id": "hvammsvik-hot-springs",
+        "nameZh": "Hvammsvík 峽灣海景野奢潮汐溫泉",
+        "nameEn": "Hvammsvík Nature Hot Springs & Fjord Ocean",
+        "locationZh": "鯨魚峽灣 Hvalfjörður（距首都約 45 分鐘）",
+        "locationEn": "Hvalfjörður Fjord (45 mins from Reykjavík)",
+        "hikingTimeZh": "下車即達（高級設施齊全）",
+        "hikingTimeEn": "Immediate access from clubhouse (Full luxury facility)",
+        "coordinates": {
+          "lat": 64.3592,
+          "lng": -21.5644
+        },
+        "descriptionZh": "8 個不同水溫的天然地熱池散落在黑色海灘上，水溫因潮汐漲落而動態交融。可隨時在熱泉與大西洋海水泳池間切換。",
+        "descriptionEn": "Eight natural geothermal pools of varying temperatures directly on a black sand beach, fluctuating with North Atlantic tides.",
+        "amenityNoticeZh": "配備現代精品淋浴間、桑拿房與景觀酒吧；必須提前在官網預約場次，可租借毛巾與防滑鞋。",
+        "amenityNoticeEn": "Full high-end indoor changing amenities, showers, steam saunas and bar. Mandatory advance online reservation."
+      }
+    ],
+    "spaEtiquette": [
+      {
+        "id": "etiquette-naked-shower",
+        "ruleNumber": "01",
+        "titleZh": "嚴格全裸淋浴規定（下水前不可穿泳衣）",
+        "titleEn": "Strict Naked Shower Mandate (Before Swimwear)",
+        "descZh": "冰島地熱溫泉幾乎不添加氯氣等化學殺菌劑，純潔水質全賴每位旅客自律！進入更衣室後，必須脫光所有衣物，在公共淋浴間使用沐浴乳徹底清洗重點部位（頭部、腋下、鼠蹊部與腳底），洗淨後才能套上泳衣步入溫泉。穿著泳衣沖澡會被駐場管理員當場糾正指正。",
+        "descEn": "Icelandic geothermal waters are chlorine-free and pristine. By strict public hygiene law, you MUST shower completely naked with soap (focusing on head, underarms, groin, and feet) before putting on your swimsuit and entering the pools."
+      },
+      {
+        "id": "etiquette-silica-hair-care",
+        "ruleNumber": "02",
+        "titleZh": "矽泥護髮與白色淺色泳衣保護秘訣",
+        "titleEn": "Silica Hair Defense & Light-Colored Swimwear Care",
+        "descZh": "藍湖等溫泉水富含高濃度二氧化矽（Silica）。矽泥雖能深層淨化肌膚，但若浸泡頭髮會使毛鱗片張開僵硬長達數天！下水前請在淋浴間將大量潤髮乳（Conditioner，各溫泉皆免費提供）塗滿頭髮且『不要沖掉』並盤起頭髮。此外，礦物質可能使昂貴的白色或淺色泳衣變色泛黃，建議穿著深色或舊泳衣。",
+        "descEn": "High silica concentrations are divine for skin but cause stiff, unmanageable hair for days if submerged. Slather generous amounts of free hair conditioner without rinsing and tie hair up high. Mineral waters can also tint light or white swimsuits—opt for dark colors."
+      },
+      {
+        "id": "etiquette-night-aurora-headwear",
+        "ruleNumber": "03",
+        "titleZh": "極地夜泡頭部保暖防結冰與鏡頭防霧",
+        "titleEn": "Sub-Zero Aurora Soak: Beanie Protection & Lens De-Fogging",
+        "descZh": "冬季夜間室外氣溫常降至 -5°C 至 -15°C，泡在 39°C 熱水中若濕髮暴露於寒風，頭髮會在 30 秒內結成冰條，引發血管收縮劇烈頭痛！夜間泡湯請務必佩戴乾爽毛帽（Beanie）。攜帶手機拍攝極光請務必使用防水密封袋掛於頸部，並隨身攜帶乾拭鏡布，防止熱水蒸氣凝結在低溫手機鏡頭上導致模糊。",
+        "descEn": "Winter air temperatures plunge below -10°C while water is 39°C. Wet hair will freeze solid within 30 seconds, causing severe cold headaches. Always wear a warm dry beanie while soaking at night. Seal phones in waterproof pouches and bring a dry lens wipe against steam condensation."
+      },
+      {
+        "id": "etiquette-black-ice-departure",
+        "ruleNumber": "04",
+        "titleZh": "午夜黑冰防滑與自駕回程安全提醒",
+        "titleEn": "Midnight Black Ice Caution & Safe Post-Soak Transit",
+        "descZh": "享受完極光夜泡身心極度放鬆，容易降低警覺。午夜出溫泉館時，停車場路面與聯外公路因水氣與低溫往往已凝結成透明『暗冰（Black Ice）』，滑倒骨折與車輛打滑風險最高！請穿上雪靴小心行走，回程車速至少降低 30%；強烈建議優先預訂溫泉官方接駁巴士，或直接入住溫泉周邊的極光玻璃屋木屋避開夜駕。",
+        "descEn": "Post-soak relaxation dulls reflexes. Parking lots and highways freeze into transparent Black Ice past midnight. Walk gingerly, reduce driving speeds by at least 30%, or book lagoons offering shuttle transfers or stay at nearby aurora lodges to eliminate midnight drives."
+      }
+    ]
+  }
+}

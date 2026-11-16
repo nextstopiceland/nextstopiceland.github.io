@@ -2,73 +2,97 @@
   "topThings": [
     {
       "id": "ice-cave-tours",
-      "titleLines": ["Ice Cave", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=400&q=80",
+      "titleLines": [
+        "Ice Cave",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=600&q=80",
       "alt": "Ice Cave Tours",
-      "url": "https://www.getyourguide.com/iceland-l32/ice-cave-tours-tc172/?partner_id=OP5GPUI",
+      "url": "https://www.getyourguide.com/s/?q=Iceland+Crystal+Blue+Ice+Cave+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "cyan"
     },
     {
       "id": "self-drive-tours",
-      "titleLines": ["Self-Drive", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=400&q=80",
-      "alt": "Self-Drive Tours",
-      "url": "#self-drive",
-      "isExternal": false,
+      "titleLines": [
+        "Self-Drive",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1506494491502-7563f654329e?auto=format&fit=crop&w=600&q=80",
+      "alt": "Iceland Winter Self-Drive Snowy Road",
+      "url": "https://www.getyourguide.com/s/?q=Iceland+Self+Drive+Package&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "isExternal": true,
       "accentColor": "cyan"
     },
     {
       "id": "winter-tours-packages",
-      "titleLines": ["Winter Tours", "& Packages"],
-      "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=400&q=80",
+      "titleLines": [
+        "Winter Tours",
+        "& Packages"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
       "alt": "Winter Tours & Packages",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI",
+      "url": "https://www.getyourguide.com/s/?q=Iceland+Winter+Multi+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "cyan"
     },
     {
       "id": "northern-lights-tours",
-      "titleLines": ["Northern", "Lights Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=400&q=80",
+      "titleLines": [
+        "Northern",
+        "Lights Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=600&q=80",
       "alt": "Northern Lights Tours",
-      "url": "#aurora",
-      "isExternal": false,
+      "url": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "isExternal": true,
       "accentColor": "emerald"
     },
     {
       "id": "glacier-lagoon-tours",
-      "titleLines": ["Glacier Lagoon", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=400&q=80",
+      "titleLines": [
+        "Glacier Lagoon",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=600&q=80",
       "alt": "Glacier Lagoon Tours",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI",
+      "url": "https://www.getyourguide.com/s/?q=Jokulsarlon+Glacier+Lagoon+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "cyan"
     },
     {
       "id": "blue-lagoon-tours",
-      "titleLines": ["Blue Lagoon", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=400&q=80",
-      "alt": "Blue Lagoon Tours",
-      "url": "https://www.getyourguide.com/blue-lagoon-iceland-l3930/?partner_id=OP5GPUI",
+      "titleLines": [
+        "Blue Lagoon",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=600&q=80",
+      "alt": "Blue Lagoon Geothermal Spa",
+      "url": "https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland+Transfer+Ticket&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "teal"
     },
     {
       "id": "ring-road-tours",
-      "titleLines": ["Ring Road", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=400&q=80",
+      "titleLines": [
+        "Ring Road",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=600&q=80",
       "alt": "Ring Road Tours",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI",
+      "url": "https://www.getyourguide.com/s/?q=Iceland+Ring+Road+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "cyan"
     },
     {
       "id": "golden-circle-tours",
-      "titleLines": ["Golden Circle", "Tours"],
-      "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=400&q=80",
-      "alt": "Golden Circle Tours",
-      "url": "https://www.getyourguide.com/golden-circle-iceland-l3931/?partner_id=OP5GPUI",
+      "titleLines": [
+        "Golden Circle",
+        "Tours"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1642760421906-a748c1a45907?auto=format&fit=crop&w=600&q=80",
+      "alt": "Golden Circle Gullfoss Waterfall & Geysir",
+      "url": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "isExternal": true,
       "accentColor": "cyan"
     }
@@ -76,82 +100,245 @@
   "destinations": [
     {
       "id": "ski-resorts-glacier-hikes",
-      "title": "Ski Resorts & Glacier Hikes",
-      "subtitle": "Skaftafell, Sólheimajökull, Vatnajökull",
-      "priceText": "From €95 / person",
-      "badge": "Icefield",
+      "localUrl": "glaciers-spas.html#glaciers-section",
+      "titleEn": "Ski Resorts & Glacier Hikes",
+      "titleZh": "冰川健行與冰原探險",
+      "badgeEn": "Icefield",
+      "badgeZh": "萬年冰原",
       "badgeStyle": "default",
       "accentColor": "cyan",
       "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
       "alt": "Glacier Hikes",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI"
+      "priceTextEn": "From €95 / person",
+      "priceTextZh": "每人 €95 起",
+      "descEn": "Explore towering glacial tongues at Skaftafell, traverse the rugged crevasse terrain of Sólheimajökull, or base your road trip at the coastal hub of Vík.",
+      "descZh": "踏上萬年冰舌探索斯卡夫塔山冰川健行，穿越索爾黑馬冰川裂隙與黑冰，南岸自駕首選住宿據點推薦海拉與維克。",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "斯卡夫塔山冰川健行",
+          "en": "Skaftafell",
+          "kwZh": "斯卡夫塔山 冰川健行",
+          "kwEn": "Skaftafell Vatnajokull Glacier Hike"
+        },
+        {
+          "type": "activity",
+          "zh": "索爾黑馬冰川",
+          "en": "Sólheimajökull",
+          "kwZh": "索爾黑馬 冰川健行",
+          "kwEn": "Solheimajokull Glacier Hike"
+        },
+        {
+          "type": "hotel",
+          "zh": "海拉",
+          "en": "Hella",
+          "kwZh": "海拉",
+          "kwEn": "Hella"
+        },
+        {
+          "type": "hotel",
+          "zh": "維克",
+          "en": "Vík",
+          "kwZh": "維克",
+          "kwEn": "Vik"
+        }
+      ]
     },
     {
       "id": "aurora-adventures",
-      "title": "Aurora & Adventures",
-      "subtitle": "Northern Lights Chase, Superjeep Safari, Ice Caves",
-      "priceText": "From €120 / person",
-      "badge": "KP 5.0 High",
+      "localUrl": "aurora.html#aurora-hotspots",
+      "titleEn": "Aurora & Superjeep Safaris",
+      "titleZh": "極光追逐與超級吉普探險",
+      "badgeEn": "KP 5.0 High",
+      "badgeZh": "KP 5.0 強烈極光",
       "badgeStyle": "emerald",
       "accentColor": "emerald",
       "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
       "alt": "Aurora Hunting",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI"
+      "priceTextEn": "From €120 / person",
+      "priceTextZh": "每人 €120 起",
+      "descEn": "Depart for nightly northern lights chases across dark skies, venture into the glowing Crystal Blue Ice Cave, and relax in design hotels at Reykjavík.",
+      "descZh": "參加無光害夜間雷克雅維克極光巡獵，搭乘改裝四驅車深入瓦特納水晶藍冰洞，夜晚入住首都雷克雅維克星級景觀飯店。",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "雷克雅維克極光巡獵",
+          "en": "northern lights chases",
+          "kwZh": "雷克雅維克 極光",
+          "kwEn": "Reykjavik Northern Lights Tour"
+        },
+        {
+          "type": "activity",
+          "zh": "水晶藍冰洞",
+          "en": "Crystal Blue Ice Cave",
+          "kwZh": "水晶藍冰洞",
+          "kwEn": "Vatnajokull Crystal Blue Ice Cave"
+        },
+        {
+          "type": "hotel",
+          "zh": "雷克雅維克",
+          "en": "Reykjavík",
+          "kwZh": "雷克雅維克",
+          "kwEn": "Reykjavik"
+        }
+      ]
     },
     {
       "id": "arctic-glacier-cruises",
-      "title": "Arctic & Glacier Cruises",
-      "subtitle": "Glacial Lagoon, Zodiac Boat, Silfra Fissure",
-      "priceText": "From €115 / person",
-      "badge": "Zodiac Cruise",
+      "localUrl": "expeditions.html",
+      "titleEn": "Glacier Cruises & Snorkeling",
+      "titleZh": "冰河湖快艇與裂隙浮潛",
+      "badgeEn": "Zodiac Cruise",
+      "badgeZh": "快艇巡遊",
       "badgeStyle": "default",
       "accentColor": "blue",
       "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
       "alt": "Glacier Lagoon",
-      "url": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI"
+      "priceTextEn": "From €115 / person",
+      "priceTextZh": "每人 €115 起",
+      "descEn": "Glide among floating icebergs with Jökulsárlón boat tours, snorkel tectonic plates at Silfra Fissure, and book seafood dining at Höfn.",
+      "descZh": "搭乘傑古沙龍冰河湖快艇穿梭萬年藍冰，挑戰板塊裂隙絲浮拉浮潛，自駕東南部推薦下榻龍蝦之都赫本。",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "傑古沙龍冰河湖快艇",
+          "en": "Jökulsárlón boat tours",
+          "kwZh": "傑古沙龍 冰河湖 快艇",
+          "kwEn": "Jokulsarlon Glacier Lagoon Boat Tour"
+        },
+        {
+          "type": "activity",
+          "zh": "絲浮拉浮潛",
+          "en": "Silfra Fissure",
+          "kwZh": "絲浮拉 裂隙 浮潛",
+          "kwEn": "Silfra Fissure Snorkeling"
+        },
+        {
+          "type": "hotel",
+          "zh": "赫本",
+          "en": "Höfn",
+          "kwZh": "赫本",
+          "kwEn": "Hofn"
+        }
+      ]
     }
   ],
   "experiences": [
     {
       "id": "glacier-ice-climbing",
-      "title": "Glacier & Ice Climbing",
-      "subtitle": "Elite guides, crampons & crevasse explore",
+      "localUrl": "glaciers-spas.html#glacier-tours-section",
+      "titleEn": "Glacier & Ice Climbing",
+      "titleZh": "冰川健行與垂直攀冰",
+      "subtitleEn": "Elite guides, crampons & crevasse explore at Sólheimajökull.",
+      "subtitleZh": "配戴專業冰爪與冰斧，挑戰索爾黑馬冰川攀冰，住宿推薦海拉。",
+      "badgeEn": "Certified Guides",
+      "badgeZh": "官方證照",
+      "accentColor": "cyan",
       "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80",
       "alt": "Ice Climbing",
-      "accentColor": "cyan",
-      "cardStyle": "frosted-cta",
-      "ctaText": "Plan Your Trip",
-      "ctaUrl": "https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI"
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "索爾黑馬冰川攀冰",
+          "en": "Sólheimajökull",
+          "kwZh": "索爾黑馬 冰川攀冰",
+          "kwEn": "Solheimajokull Glacier Hike"
+        },
+        {
+          "type": "hotel",
+          "zh": "海拉",
+          "en": "Hella",
+          "kwZh": "海拉",
+          "kwEn": "Hella"
+        }
+      ]
     },
     {
       "id": "aurora-expeditions",
-      "title": "Aurora Expeditions",
-      "subtitle": "Cosy cabins & aurora superjeep chases.",
-      "badge": "Nightly Hunting",
+      "localUrl": "aurora.html#aurora-radar-section",
+      "titleEn": "Aurora Expeditions",
+      "titleZh": "極地夜獵與極光巡禮",
+      "subtitleEn": "Superjeep wilderness chase departing from Reykjavík hotels.",
+      "subtitleZh": "搭乘重裝超級吉普遠離光害夜尋極光，出發點雷克雅維克。",
+      "badgeEn": "Nightly Hunting",
+      "badgeZh": "夜間追光",
+      "accentColor": "emerald",
       "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=80",
       "alt": "Aurora Cabin",
-      "accentColor": "emerald",
-      "cardStyle": "standard"
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "夜尋極光",
+          "en": "Superjeep wilderness chase",
+          "kwZh": "雷克雅維克 極光",
+          "kwEn": "Reykjavik Northern Lights Tour"
+        },
+        {
+          "type": "hotel",
+          "zh": "雷克雅維克",
+          "en": "Reykjavík",
+          "kwZh": "雷克雅維克",
+          "kwEn": "Reykjavik"
+        }
+      ]
     },
     {
       "id": "wellness-spa",
-      "title": "Wellness & Spa",
-      "subtitle": "Sky Lagoon infinity pool & Blue Lagoon silica baths.",
-      "badge": "7-Step Ritual",
-      "imageUrl": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80",
-      "alt": "Sky Lagoon Spa",
+      "localUrl": "glaciers-spas.html#luxury-lagoons",
+      "titleEn": "Wellness & Geothermal Spas",
+      "titleZh": "頂級地熱溫泉水療體驗",
+      "subtitleEn": "Sky Lagoon ocean infinity pool & Blue Lagoon silica mineral waters.",
+      "subtitleZh": "沈浸天空之湖無邊際海景與藍湖溫泉經典白矽泥滋養。",
+      "badgeEn": "7-Step Ritual",
+      "badgeZh": "七步儀式",
       "accentColor": "teal",
-      "cardStyle": "standard"
+      "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=800&q=80",
+      "alt": "Geothermal Spa",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "天空之湖",
+          "en": "Sky Lagoon",
+          "kwZh": "天空之湖 溫泉",
+          "kwEn": "Sky Lagoon Iceland"
+        },
+        {
+          "type": "activity",
+          "zh": "藍湖溫泉",
+          "en": "Blue Lagoon",
+          "kwZh": "藍湖 溫泉",
+          "kwEn": "Blue Lagoon Iceland"
+        }
+      ]
     },
     {
       "id": "arctic-ocean-f-roads",
-      "title": "Arctic Ocean & F-Roads",
-      "subtitle": "Highland river crossings & remote black beaches.",
-      "badge": "Modified 4x4",
+      "localUrl": "routes-drive.html#vehicle-guide",
+      "titleEn": "Highland F-Roads & 4x4",
+      "titleZh": "內陸高地越野與 F-Road 自駕",
+      "subtitleEn": "Rent a 4x4 campervan or SUV and road-trip through Akureyri.",
+      "subtitleZh": "預訂冰島四驅 SUV自駕探索野性高地，北部重鎮首選阿克雷里。",
+      "badgeEn": "Modified 4x4",
+      "badgeZh": "四驅高地",
+      "accentColor": "amber",
       "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
       "alt": "Superjeep Arctic",
-      "accentColor": "amber",
-      "cardStyle": "standard"
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "冰島四驅 SUV自駕",
+          "en": "4x4 campervan or SUV",
+          "kwZh": "冰島 自駕 租車",
+          "kwEn": "Iceland Self Drive Package"
+        },
+        {
+          "type": "hotel",
+          "zh": "阿克雷里",
+          "en": "Akureyri",
+          "kwZh": "阿克雷里",
+          "kwEn": "Akureyri"
+        }
+      ]
     }
   ],
   "expeditions": [
@@ -176,12 +363,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "冬季人氣 No.1",
       "badgeEn": "Winter Best Seller",
-      "bookingUrl": "https://www.getyourguide.com/iceland-l32/crystal-blue-ice-cave-tour-vatnajokull-t12345/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/iceland-l32/crystal-blue-ice-cave-tour-vatnajokull-t12345/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "傑古沙龍冰河湖主停車場（Jökulsárlón Main Parking）",
       "meetingPointEn": "Jökulsárlón Glacier Lagoon Main Parking",
-      "gearIncludedZh": ["AIMG 認證高山冰川嚮導", "專業 B2 鋼製 12 齒冰爪", "UIAA 認證攀岩防撞頭盔", "改裝 Superjeep 冰原接駁"],
-      "gearIncludedEn": ["Certified AIMG Glacier Guide", "12-Point Steel Crampons", "UIAA Safety Helmet", "Modified Superjeep Transfer"],
+      "gearIncludedZh": [
+        "AIMG 認證高山冰川嚮導",
+        "專業 B2 鋼製 12 齒冰爪",
+        "UIAA 認證攀岩防撞頭盔",
+        "改裝 Superjeep 冰原接駁"
+      ],
+      "gearIncludedEn": [
+        "Certified AIMG Glacier Guide",
+        "12-Point Steel Crampons",
+        "UIAA Safety Helmet",
+        "Modified Superjeep Transfer"
+      ],
       "requirementsZh": "年齡滿 8 歲以上；務必穿著過腳踝之硬底防水登山靴（現場亦可租借）。",
       "requirementsEn": "Minimum age 8 years; stiff-soled ankle-high hiking boots strictly required (rental available)."
     },
@@ -206,12 +403,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "頂級體能挑戰",
       "badgeEn": "Top Adventure",
-      "bookingUrl": "https://www.getyourguide.com/skaftafell-l3243/skaftafell-glacier-hike-ice-climbing-t23456/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/skaftafell-l3243/skaftafell-glacier-hike-ice-climbing-t23456/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "斯卡夫塔山遊客中心戶外基地（Skaftafell Terminal）",
       "meetingPointEn": "Skaftafell Visitor Center Outdoor Base",
-      "gearIncludedZh": ["雙技術冰斧 (Technical Ice Axes)", "攀冰專用安全吊帶與頭盔", "全套 B2 級攀冰冰爪", "小團制嚮導繩索確保"],
-      "gearIncludedEn": ["Dual Technical Ice Axes", "Climbing Harness & Helmet", "B2 Ice Climbing Crampons", "Small-Group Top-Rope Belay"],
+      "gearIncludedZh": [
+        "雙技術冰斧 (Technical Ice Axes)",
+        "攀冰專用安全吊帶與頭盔",
+        "全套 B2 級攀冰冰爪",
+        "小團制嚮導繩索確保"
+      ],
+      "gearIncludedEn": [
+        "Dual Technical Ice Axes",
+        "Climbing Harness & Helmet",
+        "B2 Ice Climbing Crampons",
+        "Small-Group Top-Rope Belay"
+      ],
       "requirementsZh": "年齡滿 14 歲以上；具備基本體能，無須過往攀冰經驗。",
       "requirementsEn": "Minimum age 14 years; moderate physical fitness required, no prior climbing experience needed."
     },
@@ -236,12 +443,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "國家地理雜誌推薦",
       "badgeEn": "National Geographic Pick",
-      "bookingUrl": "https://www.getyourguide.com/thingvellir-national-park-l1498/silfra-snorkeling-experience-t34567/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/thingvellir-national-park-l1498/silfra-snorkeling-experience-t34567/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Silfra+Fissure+Snorkeling&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Silfra+Fissure+Snorkeling&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "辛格韋德利國家公園 P5 停車場（Silfra Meeting Point）",
       "meetingPointEn": "Thingvellir National Park P5 Parking / Silfra Base",
-      "gearIncludedZh": ["PADI 認證潛水長帶隊", "頂級乾式防寒衣 (Drysuit) 與保暖內膽", "防寒氯丁橡膠頭套與手套", "免費水下 GoPro 高清攝影紀念照"],
-      "gearIncludedEn": ["PADI Certified Divemaster", " Waterproof Drysuit & Thermal Undergarment", "Neoprene Hood & Gloves", "Complimentary Underwater GoPro Photos"],
+      "gearIncludedZh": [
+        "PADI 認證潛水長帶隊",
+        "頂級乾式防寒衣 (Drysuit) 與保暖內膽",
+        "防寒氯丁橡膠頭套與手套",
+        "免費水下 GoPro 高清攝影紀念照"
+      ],
+      "gearIncludedEn": [
+        "PADI Certified Divemaster",
+        " Waterproof Drysuit & Thermal Undergarment",
+        "Neoprene Hood & Gloves",
+        "Complimentary Underwater GoPro Photos"
+      ],
       "requirementsZh": "身高 150–200cm、體重 45–120kg；必須具備基本游泳能力且無法配戴框架眼鏡（建議隱形眼鏡）。",
       "requirementsEn": "Height 150-200cm, Weight 45-120kg; must be able to swim independently."
     },
@@ -266,12 +483,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "奢華鳥瞰首選",
       "badgeEn": "Luxury VIP Choice",
-      "bookingUrl": "https://www.getyourguide.com/reykjavik-l30/reykjavik-volcano-helicopter-flight-t45678/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/reykjavik-l30/reykjavik-volcano-helicopter-flight-t45678/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Helicopter+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Helicopter+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "雷克雅未克國內機場直升機專屬停機坪（Reykjavík Domestic Airport）",
       "meetingPointEn": "Reykjavík Domestic Airport Heliport (BIRK)",
-      "gearIncludedZh": ["資深極地飛行員全程英語導覽", "降噪航空耳機與靠窗視野保證", "地熱高原 15 分鐘停機漫步", "惡劣氣候免費改期或全額退費保障"],
-      "gearIncludedEn": ["Veteran Arctic Helicopter Pilot", "Noise-Cancelling Aviation Headset", "15-Min Geothermal Summit Landing", "Weather Reschedule or Full Refund Guarantee"],
+      "gearIncludedZh": [
+        "資深極地飛行員全程英語導覽",
+        "降噪航空耳機與靠窗視野保證",
+        "地熱高原 15 分鐘停機漫步",
+        "惡劣氣候免費改期或全額退費保障"
+      ],
+      "gearIncludedEn": [
+        "Veteran Arctic Helicopter Pilot",
+        "Noise-Cancelling Aviation Headset",
+        "15-Min Geothermal Summit Landing",
+        "Weather Reschedule or Full Refund Guarantee"
+      ],
       "requirementsZh": "無年齡與體能限制；單一乘客體重若超過 120kg 需事先告知以利配重平衡。",
       "requirementsEn": "All ages welcome; passengers over 120kg must notify in advance for weight & balance."
     },
@@ -296,12 +523,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "初訪極光必備",
       "badgeEn": "Aurora Classic",
-      "bookingUrl": "https://www.getyourguide.com/reykjavik-l30/northern-lights-hunt-with-hot-chocolate-t56789/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/reykjavik-l30/northern-lights-hunt-with-hot-chocolate-t56789/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "雷克雅未克市區指定巴士站牌（Tour Bus Stop #1 - #14 接駁）",
       "meetingPointEn": "Reykjavík Downtown Tour Bus Stops (#1 - #14 Pickup)",
-      "gearIncludedZh": ["Vedur 雲圖即時判讀獵光領隊", "熱可可與傳統冰島小點心", "夜間微光人像與極光協助拍攝", "未見極光免費無限次重訂保障"],
-      "gearIncludedEn": ["Live Cloud-Map Aurora Guide", "Hot Chocolate & Icelandic Pastries", "Night Aurora Portrait Assistance", "Free Unlimited Retry if No Lights Seen"],
+      "gearIncludedZh": [
+        "Vedur 雲圖即時判讀獵光領隊",
+        "熱可可與傳統冰島小點心",
+        "夜間微光人像與極光協助拍攝",
+        "未見極光免費無限次重訂保障"
+      ],
+      "gearIncludedEn": [
+        "Live Cloud-Map Aurora Guide",
+        "Hot Chocolate & Icelandic Pastries",
+        "Night Aurora Portrait Assistance",
+        "Free Unlimited Retry if No Lights Seen"
+      ],
       "requirementsZh": "夜間郊區體感溫度常低於 -10°C，請務必穿戴防風羽絨衣、毛帽、保暖手套與厚羊毛襪。",
       "requirementsEn": "Sub-zero arctic night conditions; thermal layers, windproof parka, beanie, and gloves recommended."
     },
@@ -326,12 +563,22 @@
       "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80",
       "badgeZh": "冰與火極致代表",
       "badgeEn": "Fire & Ice Signature",
-      "bookingUrl": "https://www.getyourguide.com/vik-l3244/katla-ice-cave-tour-by-superjeep-from-vik-t67890/?partner_id=OP5GPUI&utm_medium=online_publisher",
-      "partnerUrl": "https://www.getyourguide.com/vik-l3244/katla-ice-cave-tour-by-superjeep-from-vik-t67890/?partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "partnerUrl": "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher",
       "meetingPointZh": "維克小鎮 Icewear 商場後方探險基地（Víkurgerði 1, Vík）",
       "meetingPointEn": "Vík Adventure Base (Behind Icewear Mall, Vík)",
-      "gearIncludedZh": ["46 吋巨輪改裝 Superjeep 越野接駁", "冰爪與安全頭盔全套配備", "科特拉冰川火山地質導覽", "車載免費高速 Wi-Fi"],
-      "gearIncludedEn": ["46-Inch Tire Modified Superjeep", "Crampons & Safety Helmet", "Katla Subglacial Volcano Briefing", "Free Onboard Wi-Fi"],
+      "gearIncludedZh": [
+        "46 吋巨輪改裝 Superjeep 越野接駁",
+        "冰爪與安全頭盔全套配備",
+        "科特拉冰川火山地質導覽",
+        "車載免費高速 Wi-Fi"
+      ],
+      "gearIncludedEn": [
+        "46-Inch Tire Modified Superjeep",
+        "Crampons & Safety Helmet",
+        "Katla Subglacial Volcano Briefing",
+        "Free Onboard Wi-Fi"
+      ],
       "requirementsZh": "年齡滿 6 歲以上；需步行約 15–20 分鐘碎石冰磧步道進入冰洞入口。",
       "requirementsEn": "Minimum age 6 years; involves a 15-20 minute walk across glacial moraine gravel."
     }
