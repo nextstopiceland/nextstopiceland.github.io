@@ -622,7 +622,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：法蘭克福飛冰島特惠機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Frankfurt KEF Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-fra-transit.html",
+      "readMoreUrl": "article-fra-transit.html"
     },
     {
       "id": "vol-10-copenhagen-airport-(cph)-quick",
