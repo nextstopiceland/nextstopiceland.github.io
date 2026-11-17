@@ -560,7 +560,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹機場過夜飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: AMS Transit Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-ams-transit.html",
+      "readMoreUrl": "article-ams-transit.html"
     },
     {
       "id": "vol-09-frankfurt-airport-(fra)-termin",
