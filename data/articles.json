@@ -332,19 +332,19 @@
       "readTimeEn": "7 MIN READ",
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Unlock up to 7 days in Iceland at no extra airfare when flying transatlantic between Europe and North America via Icelandair Stopover.",
-      "summaryZh": "拆解從亞洲經歐洲飛北美時，如何利用中停規則免費多玩冰島 1 至 7 天而不增加機票成本。",
+      "summaryEn": "How to add a free 1–7 day Iceland stopover on transatlantic flights between Europe and North America, including European hub airports, lounges, and transfers.",
+      "summaryZh": "拆解從亞洲經歐洲飛北美時，如何在冰島航空官網勾選 Stopover 免費多玩冰島 1 至 7 天而不增加機票成本，含歐洲轉機樞紐機場、貴賓室與接送網卡整理。",
       "summary": "拆解從亞洲經歐洲飛北美時，如何利用中停規則免費多玩冰島 1 至 7 天而不增加機票成本。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "在冰島航空官網或訂票平台選擇『多目的地 / Multi-City』，即可設定在雷克雅維克（KEF）停留 1 至 7 天，票價通常與直飛相等或僅有些微機場稅差額。",
-        "從亞洲出發可先飛歐洲主要樞紐（倫敦、阿姆斯特丹、巴黎、法蘭克福），再接冰島航空跨大西洋飛往紐約、波士頓、西雅圖等北美大城。",
-        "停留期間行李通常直掛或於冰島領取重新托運；轉機時間建議保留至少 3 小時以因應申根區入出境查驗。"
+        "訂票須在冰島航空官網多段行程直接勾選 Stopover in Iceland（一般票 1–7 天、Flex 票 21 天）。",
+        "亞洲旅客須經倫敦、阿姆斯特丹、哥本哈根或法蘭克福等歐洲航點銜接，且全程須在同一張聯程票內。",
+        "大件托運行李直掛最終目的地免提領，歐洲轉機與停留須事先確認申根簽證資格。"
       ],
       "keyTakeawaysEn": [
-        "Use the 'Stopover / Multi-City' option on Icelandair to stay 1-7 days in Reykjavik without paying additional airfare beyond minor local airport fees.",
-        "Ideal for travelers routing from Asia through European hubs (London, Amsterdam, Paris) onwards to North American gateways like New York or Boston.",
-        "Plan a minimum 3-hour buffer for Schengen border control and baggage handling if breaking your journey."
+        "Select Stopover in Iceland directly on Icelandair official site during initial booking (1–7 days standard).",
+        "Asian travelers connect via European hubs (LHR, AMS, CPH, FRA) on a single through-ticket.",
+        "Checked baggage goes through to final destination; verify Schengen visa requirements for European transit."
       ],
       "inlineAffiliate": {
         "type": "flight",
@@ -374,7 +374,9 @@
           "bodyZh": "凱夫拉維克國際機場（KEF）為申根區樞紐，往返非申根國（如英國、美國）需通過護照查驗。建議提前查閱最佳轉機組合與即時促銷航線：查詢冰島轉機航班，並預先規劃機場接駁與行李寄放動線。",
           "bodyEn": "KEF functions as a compact, efficient hub between Schengen Europe and North America. Discover the latest seasonal flight schedules and connection alternatives: Explore Iceland Flight Routes."
         }
-      ]
+      ],
+      "url": "article-stopover.html",
+      "readMoreUrl": "article-stopover.html"
     },
     {
       "id": "vol-06-travel-insurance-with-search-a",
