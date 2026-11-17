@@ -1394,6 +1394,26 @@
       if (glacierData && glacierData.glacierRegions) {
         renderGlacierRegions(glacierData.glacierRegions);
         const reg = glacierData.glacierRegions[idx];
+        const levelMap = ['beginner', 'beginner', 'beginner', 'intermediate', 'advanced', 'intermediate', 'advanced', 'beginner'];
+        const levelLabels = {
+          beginner: '🟢 初學者友善',
+          intermediate: '🔵 中級進階',
+          advanced: '🟠 高級挑戰'
+        };
+        const levelClasses = {
+          beginner: 'inline-flex items-center px-2.5 py-1 text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40',
+          intermediate: 'inline-flex items-center px-2.5 py-1 text-[11px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40',
+          advanced: 'inline-flex items-center px-2.5 py-1 text-[11px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40'
+        };
+        const targetLevel = levelMap[idx] || 'all';
+        const levelBadgeEl = document.getElementById('reg-level-badge');
+        if (levelBadgeEl) {
+          levelBadgeEl.textContent = levelLabels[targetLevel] || '';
+          levelBadgeEl.className = levelClasses[targetLevel] || '';
+        }
+        if (typeof filterGlacierTours === 'function' && shouldFly) {
+          filterGlacierTours(targetLevel);
+        }
         if (reg && reg.representativeGps && glacierRegionsMap) {
           const parts = reg.representativeGps.split(',').map(s => parseFloat(s.trim()));
           if (parts.length === 2 && !isNaN(parts[0]) && !isNaN(parts[1])) {
