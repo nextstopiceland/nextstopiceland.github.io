@@ -916,6 +916,68 @@
   </div>
 
   <!-- ======================================================== -->
+  <!-- 9.5 隱私權政策與網站團隊免責保護彈窗 (Privacy & Legal Protection Modal) -->
+  <!-- ======================================================== -->
+  <div id="privacy-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="if(event.target.id==='privacy-modal')closePrivacyModal()">
+    <div class="relative w-full max-w-2xl bg-[#090D14] border border-cyan-500/40 shadow-2xl p-5 sm:p-7 rounded-none max-h-[90vh] overflow-y-auto space-y-5 my-auto" onclick="event.stopPropagation()">
+      <!-- 頂部標題列 -->
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2.5">
+          <span class="p-2 rounded-none bg-cyan-500/20 text-cyan-400 border border-cyan-500/40">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </span>
+          <div>
+            <h3 class="text-sm sm:text-base font-semibold text-white tracking-wide">PRIVACY POLICY &amp; LIABILITY PROTECTION</h3>
+            <p class="text-xs text-cyan-300/90 mt-0.5 tracking-wider font-light">隱私權保護政策、聯盟揭露與網站團隊免責條款</p>
+          </div>
+        </div>
+        <button onclick="closePrivacyModal()" class="text-slate-400 hover:text-white p-1.5 transition-colors cursor-pointer" title="關閉">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- 條款內文 -->
+      <div class="space-y-4 text-xs text-slate-300 font-light leading-relaxed">
+        <div class="p-3.5 bg-white/[0.03] border border-white/10 space-y-1.5">
+          <strong class="text-white font-medium block font-mono">1. 個人資料與隱私權保護 (Zero Personal Data Storage &amp; Local GPS)</strong>
+          <p>
+            本網站（NEXT STOP: ICELAND）為純前端靜態旅遊指南與離線 PWA 工具，不設會員註冊系統，亦不會於伺服器端主動蒐集、儲存或轉售您的姓名、護照、信用卡號等個人敏感資料。頁面中之「GPS 座標複製」功能僅在您主動點擊授權時，於您的瀏覽器本機端讀取經緯度供您緊急報案使用，座標數據絕不會上傳至本網站團隊或任何第三方伺服器。
+          </p>
+        </div>
+
+        <div class="p-3.5 bg-amber-950/20 border border-amber-500/30 space-y-1.5">
+          <strong class="text-amber-300 font-medium block font-mono">2. 極地安全與個人自負風險免責聲明 (Arctic Risk &amp; Liability Waiver)</strong>
+          <p>
+            冰島全境氣候、火山活動、冰川結構與公路路況（特別是冬季暴風雪、暗冰及 F-Road 山路）瞬息萬變。本網站所載之路書、車型建議、野溪溫泉座標、氣象指數與求生 SOP 均僅供一般旅遊規劃參考，不構成即時安全保證或專業法律建議。使用者於出發前及旅途中務必自行核對冰島官方機構（Vedur.is 氣象局、Road.is / Umferdin.is 公路局、SafeTravel.is 搜救協會）之最新公告。因採納本站資訊、天候突變、交通意外、車輛損壞或戶外探險所生之任何財物損失、行程延誤或人身傷亡，均由使用者個人全權承擔風險，本網站創辦人、作者及製作團隊概不負任何直接、間接或連帶賠償責任。
+          </p>
+        </div>
+
+        <div class="p-3.5 bg-white/[0.03] border border-white/10 space-y-1.5">
+          <strong class="text-white font-medium block font-mono">3. 第三方平台預訂與聯盟行銷揭露 (Third-Party Bookings &amp; Affiliate Disclosure)</strong>
+          <p>
+            為維持網站營運與路況資料更新，本站部分連結串接第三方旅遊預訂平台（包含但不限於 GetYourGuide、Booking.com、Trip.com、Klook、DiscoverCars 及 RentalCover）。當您點擊連結跳轉至外部網站時，將適用該第三方網站之隱私權政策與 Cookie 規範。所有行程票券、住宿、租車及保險之買賣契約均直接存在於「您與該第三方供應商」之間；任何退改簽、履約瑕疵、保險理賠或消費糾紛，概與本網站及網站團隊無涉。
+          </p>
+        </div>
+
+        <div class="p-3.5 bg-white/[0.03] border border-white/10 space-y-1.5">
+          <strong class="text-white font-medium block font-mono">4. 智慧財產權與條款修訂 (Intellectual Property &amp; Updates)</strong>
+          <p>
+            本網站之版面設計、編輯選文、結構化路線整理與程式碼均受著作權保護，未經授權禁止商業爬取或轉載。本團隊保留隨時修改本隱私權與免責聲明之權利；您持續瀏覽或使用本網站即代表完全同意上述免責保護條款。
+          </p>
+        </div>
+      </div>
+
+      <!-- 底部關閉按鈕 -->
+      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+        <span class="font-mono text-[11px]">© 2026 NEXT STOP: ICELAND EDITORIAL TEAM</span>
+        <button onclick="closePrivacyModal()" class="px-4 py-1.5 rounded-none bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/40 font-medium transition-colors cursor-pointer">
+          我已了解並同意 (I Understand)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
   <!-- 10. JAVASCRIPT: 雙語字典、非同步資料載入 (fetch)、切換邏輯與互動行為 -->
   <!-- ======================================================== -->
   <script>
@@ -958,7 +1020,11 @@
         articlesSub: '精選旅人實錄',
         articlesViewAll: '瀏覽全部 50 篇冰島紀錄文章',
         officialLinks: '冰島官方權威連線',
-        emergencyTools: '緊急求救與座標'
+        emergencyTools: '緊急求救與座標',
+        legalBarTitle: '隱私權政策與網站團隊免責保護聲明 (Privacy Policy & Liability Protection)',
+        legalBarSummary: '本網站僅提供冰島旅遊資訊整合，不儲存任何個人隱私或付款資料。極地氣候與路況瞬息萬變，所有自駕與戶外活動風險由使用者自行承擔；第三方預訂契約（GetYourGuide、Booking.com、Trip.com、DiscoverCars 等）均由各該平台直接負責，本網站創辦人與製作團隊不負任何連帶法律與賠償責任。',
+        legalBtnText: '詳閱完整條款',
+        footerPrivacyLink: '隱私權與免責條款 (Privacy & Terms)'
       },
       en: {
         alertLabel: '⚠️ Road Alert',
@@ -989,7 +1055,11 @@
         articlesSub: 'Curated explorer dispatches',
         articlesViewAll: 'Explore All 50 Field Articles',
         officialLinks: 'Official Safety Links',
-        emergencyTools: 'Emergency Tools & SOS'
+        emergencyTools: 'Emergency Tools & SOS',
+        legalBarTitle: 'Privacy Policy & Editorial Team Liability Protection',
+        legalBarSummary: 'This portal provides curated Iceland travel information and stores zero personal or payment data. Arctic weather and road conditions change rapidly—all driving and outdoor activities are undertaken strictly at your own risk. Third-party bookings (GetYourGuide, Booking.com, Trip.com, DiscoverCars, etc.) are governed solely by their respective providers; the website founder and editorial team assume no liability.',
+        legalBtnText: 'Read Full Policy',
+        footerPrivacyLink: 'Privacy & Liability Terms'
       }
     };
 
@@ -1562,6 +1632,25 @@
       if (e.target.id === 'sos-modal') {
         closeSosModal();
       }
+    }
+
+    function openPrivacyModal() {
+      const modal = document.getElementById('privacy-modal');
+      if (!modal) return;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function closePrivacyModal() {
+      const modal = document.getElementById('privacy-modal');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
     }
 
         function copyCurrentGps() {
