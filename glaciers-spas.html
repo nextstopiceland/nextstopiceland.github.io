@@ -283,9 +283,9 @@
       </div>
 
       <!-- 氣象觀測與暴風雪出團判定橫幅 + 出發前體能鍛鍊準備指南 (折疊式最佳觀賞排版) -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 mb-6">
         <!-- 左：氣象觀測暴風雪出團判定基準 -->
-        <div class="lg:col-span-7 p-4 sm:p-5 bg-amber-950/25 border border-amber-500/40 rounded-2xl space-y-2.5">
+        <div class="lg:col-span-7 p-6 sm:p-7 bg-amber-950/25 border border-amber-500/40 rounded-2xl space-y-4 leading-[1.9]">
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2 text-amber-300 text-xs sm:text-sm font-bold">
               <i data-lucide="cloud-lightning" class="w-4 h-4 text-amber-400 shrink-0"></i>
@@ -296,7 +296,7 @@
           <p class="text-xs text-slate-200/90 leading-relaxed font-light">
             冰川表面風速常比平地高出 <strong class="text-amber-300">30%–50%</strong>。出發前 12 小時請務必核對 <a href="https://en.vedur.is" target="_blank" rel="noopener" class="text-cyan-300 underline underline-offset-2 hover:text-white">Vedur.is 氣象風速</a> 與 <a href="https://www.road.is" target="_blank" rel="noopener" class="text-cyan-300 underline underline-offset-2 hover:text-white">Road.is 封路燈號</a>：
           </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1 text-[11px] font-mono">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-[11px] font-mono leading-[1.8]">
             <div class="p-2 bg-black/40 border border-emerald-500/30 text-emerald-300">
               <strong class="block">🟢 陣風 &lt;18 m/s</strong>
               <span class="text-slate-300 font-sans">全線冰川團正常出發，請提早 20 分鐘抵達集合點穿裝。</span>
@@ -313,7 +313,7 @@
         </div>
 
         <!-- 右：出發前怎麼鍛鍊身體準備 (3 階段體能訓練指南) -->
-        <div class="lg:col-span-5 p-4 sm:p-5 bg-cyan-950/25 border border-cyan-500/35 rounded-2xl space-y-2.5 flex flex-col justify-between">
+        <div class="lg:col-span-5 p-6 sm:p-7 bg-cyan-950/25 border border-cyan-500/35 rounded-2xl space-y-4 leading-[1.9].5 flex flex-col justify-between">
           <div class="space-y-2">
             <div class="flex items-center justify-between gap-2">
               <div class="flex items-center gap-2 text-cyan-300 text-xs sm:text-sm font-bold">
@@ -356,7 +356,7 @@
         <!-- 右側：八大冰川板塊卡片（支援分頁切換最佳觀賞，並與左側地圖雙向互動） -->
         <div class="lg:col-span-7 space-y-4">
           <!-- 8 大冰川快速切換膠囊列 -->
-          <div id="glacier-region-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+          <div id="glacier-region-tabs" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-2">
             <button type="button" onclick="switchGlacierRegionTab(0)" id="reg-tab-0" class="py-2 px-2.5 text-xs font-mono font-bold border-2 border-cyan-400 bg-cyan-500/25 text-white transition-all cursor-pointer text-center truncate">01. 索爾黑馬/卡特拉</button>
             <button type="button" onclick="switchGlacierRegionTab(1)" id="reg-tab-1" class="py-2 px-2.5 text-xs font-mono border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all cursor-pointer text-center truncate">02. 瓦特納 Skaftafell</button>
             <button type="button" onclick="switchGlacierRegionTab(2)" id="reg-tab-2" class="py-2 px-2.5 text-xs font-mono border border-white/15 bg-white/5 text-slate-300 hover:text-white transition-all cursor-pointer text-center truncate">03. 朗格冰川隧道</button>
@@ -951,7 +951,7 @@
       </div>
 
       <!-- 4 大可切換 SOP 應急分頁籤 (Tabs) -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-2 text-xs font-mono">
         <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
           <span class="block font-bold">1. 風暴燈號</span>
           <span class="text-[10px] text-slate-400 block truncate font-sans">路況與燈號</span>
