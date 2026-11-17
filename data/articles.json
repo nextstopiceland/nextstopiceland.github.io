@@ -746,7 +746,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：巴黎戴高樂轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Paris CDG Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-cdg-transit.html",
+      "readMoreUrl": "article-cdg-transit.html"
     },
     {
       "id": "vol-12-helsinki-vantaa-(hel)-shortest",
