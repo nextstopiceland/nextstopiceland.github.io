@@ -498,7 +498,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：倫敦機票查價與轉機，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: London Flights & Transit. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-london-transit.html",
+      "readMoreUrl": "article-london-transit.html"
     },
     {
       "id": "vol-08-amsterdam-schiphol-(ams)-layov",
