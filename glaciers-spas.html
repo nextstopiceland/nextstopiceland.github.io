@@ -374,30 +374,6 @@
 
     <!-- 容器 4: 精選推薦行程預訂 (#glacier-tours-grid 8 大冰川健行與冰洞分級行程) -->
     <section id="glacier-tours-section" class="scroll-mt-24 space-y-6">
-      <div class="flex flex-col md:flex-row md:items-end justify-between pb-4 border-b border-white/10 gap-4">
-        <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">04 / 8 Certified Glacier Hikes &amp; Ice Caves</span>
-          <h2 class="text-xl md:text-2xl font-medium text-white" data-i18n="toursHeading">8 大冰川健行與冰洞分級行程</h2>
-          <p class="text-xs sm:text-sm text-slate-400 mt-1" data-i18n="toursSubHeading">清楚標示「初學者／中級／高級難度」、「小團／標準團編制」、「健行時數」與「集合基地 GPS」。</p>
-        </div>
-
-        <!-- 難度快速篩選按鈕列 -->
-        <div class="flex flex-wrap items-center gap-2 shrink-0" id="glacier-tour-filter-bar">
-          <button type="button" onclick="filterGlacierTours('all')" id="gtour-filter-all" class="px-3.5 py-1.5 text-xs font-mono font-bold bg-cyan-500/25 text-white border-2 border-cyan-400 transition-all cursor-pointer">
-            全部行程 (8)
-          </button>
-          <button type="button" onclick="filterGlacierTours('beginner')" id="gtour-filter-beginner" class="px-3.5 py-1.5 text-xs font-mono bg-white/5 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all cursor-pointer">
-            🟢 初學者友善 (4)
-          </button>
-          <button type="button" onclick="filterGlacierTours('intermediate')" id="gtour-filter-intermediate" class="px-3.5 py-1.5 text-xs font-mono bg-white/5 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500/20 transition-all cursor-pointer">
-            🔵 中級進階 (2)
-          </button>
-          <button type="button" onclick="filterGlacierTours('advanced')" id="gtour-filter-advanced" class="px-3.5 py-1.5 text-xs font-mono bg-white/5 text-amber-300 border border-amber-500/30 hover:bg-amber-500/20 transition-all cursor-pointer">
-            🟠 高級挑戰 (2)
-          </button>
-        </div>
-      </div>
-
       <!-- 動態容器 4 (8 張行程卡片) -->
       <div id="glacier-tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
@@ -1511,6 +1487,22 @@
                 Google Maps ↗
               </a>
             </div>
+          </div>
+
+          <!-- 8 大冰山分級篩選按鈕（位於地圖定位與 Google Maps 之下） -->
+          <div class="flex flex-wrap items-center gap-2 pt-1">
+            <button type="button" onclick="filterGlacierTours('all')" id="gtour-filter-all" class="px-3 py-1 text-[11px] font-mono font-bold bg-cyan-500/25 text-white border border-cyan-400 transition-all cursor-pointer">
+              全部行程 (8)
+            </button>
+            <button type="button" onclick="filterGlacierTours('beginner')" id="gtour-filter-beginner" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all cursor-pointer">
+              🟢 初學者友善 (4)
+            </button>
+            <button type="button" onclick="filterGlacierTours('intermediate')" id="gtour-filter-intermediate" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500/20 transition-all cursor-pointer">
+              🔵 中級進階 (2)
+            </button>
+            <button type="button" onclick="filterGlacierTours('advanced')" id="gtour-filter-advanced" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-amber-300 border border-amber-500/30 hover:bg-amber-500/20 transition-all cursor-pointer">
+              🟠 高級挑戰 (2)
+            </button>
           </div>
 
           <!-- 4 格核心資訊：車程距離 / 適合季節 / 冰川健行時間 / 集合點基地 -->
