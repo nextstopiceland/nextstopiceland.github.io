@@ -443,6 +443,93 @@
       "bookLabelZh": "預訂海上極光巡遊船票",
       "bookLabelEn": "Book Aurora Ocean Cruise",
       "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tour-aurora-golden-circle-fontana",
+      "titleZh": "黃金圈地熱溫泉與夜間極光雙重奏",
+      "titleEn": "Golden Circle, Fontana Baths & Aurora Combo",
+      "subTitleZh": "白天探索三大奇景與湖畔地熱溫泉，入夜直奔荒野追極光",
+      "subTitleEn": "Daytime Golden Circle & Geothermal Baths + Night Aurora Hunt",
+      "badgeZh": "溫泉極光・一日雙享",
+      "badgeEn": "Spa & Aurora Combo",
+      "rating": "4.9",
+      "reviewsCount": "1,620+",
+      "priceEuro": 145,
+      "location": "Golden Circle & Fontana",
+      "seasonZh": "9月 – 4月限定",
+      "seasonEn": "Sep – Apr Only",
+      "highlightsZh": "一次囊括辛格韋德利裂谷、間歇泉與黃金瀑布，傍晚於 Laugarvatn Fontana 享受天然地熱蒸汽浴與自助晚餐，入夜深入金圈零光害秘境仰望極光。",
+      "highlightsEn": "Combine the iconic Golden Circle route with an evening soak at Laugarvatn Fontana geothermal baths, followed by a dark-sky northern lights hunt.",
+      "featuresZh": [
+        "Fontana 湖畔地熱溫泉浸泡 ＆ 品嚐黑沙地熱烘烤裸麥麵包",
+        "金圈零光害荒原夜間追光 ＆ 雷克雅維克飯店全程接送"
+      ],
+      "featuresEn": [
+        "Laugarvatn Fontana geothermal bath soak & rye bread tasting",
+        "Dark-sky Golden Circle aurora hunt & Reykjavík hotel pickup"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Fontana+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂溫泉與極光一日雙享團",
+      "bookLabelEn": "Book Golden Circle & Aurora Spa Tour",
+      "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tour-aurora-south-coast-ice-cave-2d",
+      "titleZh": "南岸傑古沙龍冰河湖與水晶藍冰洞 2 日極光團",
+      "titleEn": "2-Day South Coast, Ice Cave & Lagoon Aurora Tour",
+      "subTitleZh": "夜宿瓦特納冰川零光害小鎮，捕捉冰河湖浮冰極光倒影",
+      "subTitleEn": "Overnight in Dark-Sky Vatnajökull with Glacier Lagoon Reflections",
+      "badgeZh": "藍冰洞＋冰河湖追光",
+      "badgeEn": "2-Day Ice Cave & Aurora",
+      "rating": "4.9",
+      "reviewsCount": "1,890+",
+      "priceEuro": 365,
+      "location": "Jökulsárlón & Vík",
+      "seasonZh": "10月 – 4月限定",
+      "seasonEn": "Oct – Apr Only",
+      "highlightsZh": "深入南岸雙瀑布、維克黑沙灘與傑古沙龍冰河湖，搭乘超級吉普探訪冬季限定天然水晶藍冰洞；夜宿無光害冰川鄉村飯店，推門即賞極光。",
+      "highlightsEn": "Explore South Coast waterfalls, Reynisfjara black beach, Jökulsárlón icebergs, and a natural crystal blue ice cave with an overnight aurora stay.",
+      "featuresZh": [
+        "含瓦特納冰川天然藍冰洞門票 ＆ 專業持證冰川嚮導",
+        "夜宿 Bortle 1 級零光害冰川鄉村飯店（含早餐與專車接送）"
+      ],
+      "featuresEn": [
+        "Includes natural crystal blue ice cave expedition & gear",
+        "Bortle Class 1 dark-sky country hotel stay with breakfast"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+2+Day+South+Coast+Blue+Ice+Cave+Northern+Lights&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂南岸藍冰洞 2 日極光團",
+      "bookLabelEn": "Book 2-Day Ice Cave & Aurora Tour",
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tour-aurora-snaefellsnes-kirkjufell",
+      "titleZh": "斯奈山半島教會山與黑教堂極光攝影專線",
+      "titleEn": "Snæfellsnes & Kirkjufell Aurora Photography Expedition",
+      "subTitleZh": "鎖定冰島最經典「草帽山瀑布＋布迪爾黑教堂」極光前景",
+      "subTitleEn": "Capture Iconic Kirkjufell & Búðir Black Church Under the Lights",
+      "badgeZh": "攝影師聖地・絕美前景",
+      "badgeEn": "Iconic Foregrounds",
+      "rating": "4.9",
+      "reviewsCount": "840+",
+      "priceEuro": 165,
+      "location": "Snæfellsnes Peninsula",
+      "seasonZh": "9月 – 4月限定",
+      "seasonEn": "Sep – Apr Only",
+      "highlightsZh": "專為極光風景迷設計！前往「冰島縮影」斯奈山半島，在阿爾納斯塔皮海蝕崖、布迪爾黑教堂與教會山瀑布架設腳架，拍攝世界級明信片極光大作。",
+      "highlightsEn": "Journey to West Iceland to frame the northern lights over Kirkjufell mountain waterfalls and the pitch-black Búðakirkja timber chapel.",
+      "featuresZh": [
+        "一次集齊教會山瀑布與布迪爾黑教堂兩大零光害聖地",
+        "提供穩固三腳架借用、夜間保暖熱湯與專業長曝構圖指導"
+      ],
+      "featuresEn": [
+        "Covers both Kirkjufell waterfall and Búðir Black Church",
+        "Includes tripod loan, hot Icelandic soup & framing guidance"
+      ],
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Snaefellsnes+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "bookLabelZh": "預訂斯奈山教會山極光專線",
+      "bookLabelEn": "Book Snæfellsnes Aurora Tour",
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80"
     }
   ]
 }
