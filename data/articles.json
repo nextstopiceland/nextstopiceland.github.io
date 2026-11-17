@@ -132,7 +132,7 @@
       "id": "vol-02-seasonal-packing-checklist-and",
       "volNumber": "Vol. 02",
       "volume": "VOL. 02",
-      "titleEn": "Vol. 02 | Seasonal Packing Checklist & Baggage Weight Protocols",
+      "titleEn": "Seasonal Packing Checklist & Baggage Weight Protocols",
       "titleZh": "四季行李清單與航空行李限重守則：廉航與傳統航空手提托運防超重",
       "title": "四季行李清單與航空行李限重守則：廉航與傳統航空手提托運防超重",
       "seriesId": "series-1",
@@ -146,19 +146,19 @@
       "readTimeEn": "5 MIN READ",
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation.",
-      "summaryZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+      "summaryEn": "15-day multi-country packing guide: PLAY/easyJet baggage limits, vacuum bag rules, layered Arctic style, 23kg allocation, and self-drive survival gear.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
       "summary": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。",
-        "最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。",
-        "隨身行李嚴禁攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。"
+        "全程以歐陸廉航（PLAY / easyJet）手提尺寸為上限，23kg 托運保守抓 21kg 留緩衝。",
+        "真空壓縮只用於發熱衣與厚襪，Gore-Tex 防水衝鋒衣嚴禁長時間抽真空。",
+        "兼顧拍照穿搭（穿完回收）與戶外安全，並備齊哺乳器具、成人紙尿褲與自駕悶燒鍋。"
       ],
       "keyTakeawaysEn": [
-        "European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.",
-        "Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.",
-        "Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
+        "Use budget airline (PLAY/easyJet) carry-on limits as your baseline; cap 23kg checked bags at 21kg.",
+        "Vacuum-seal thermal base layers only; never vacuum-compress Gore-Tex waterproof shells.",
+        "Balance photo-ready outfits with Arctic safety, nursing gear, and self-drive thermos/food jars."
       ],
       "inlineAffiliate": {
         "type": "flight",
@@ -186,7 +186,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹轉機航線，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Amsterdam Transit Hub. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-packing.html",
+      "readMoreUrl": "article-packing.html"
     },
     {
       "id": "vol-03-currency,-card-pin-and-cashles",
