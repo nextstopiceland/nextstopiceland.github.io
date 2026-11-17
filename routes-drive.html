@@ -1958,13 +1958,46 @@
                   const regionKey = regionList[idx] || 'reykjavik';
                   const dayHotels = HOTEL_REGIONS[regionKey] || HOTEL_REGIONS['reykjavik'];
 
+                  // 1. 飯店連結（琥珀金 text-amber-300 區分）
                   const hotelLinksHtml = dayHotels.map(h => {
                     const hName = isEn ? h.en : h.zh;
                     const hUrl = (typeof getTripHotelUrl === 'function')
                       ? getTripHotelUrl(h.en)
-                      : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(h.en)}`;
-                    return `<a href="${hUrl}" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">${hName}</a>`;
+                      : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}`;
+                    return `<a href="${hUrl}" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
                   }).join('<span class="text-white/20 select-none">｜</span>');
+
+                  // 2. 當日景點對照歐洲行程分潤（GetYourGuide，翡翠綠 text-emerald-300 區分）
+                  const attractionDb = [
+                    { kws: ['凱夫拉維克', '機場', 'kef'], zh: '凱夫拉維克機場專車接駁', en: 'KEF Airport Transfer', q: 'Keflavik Airport Flybus Transfer' },
+                    { kws: ['雷克雅維克', '舊港', '極光', 'reykjavik', 'aurora'], zh: '雷克雅維克極光追獵團', en: 'Reykjavík Northern Lights Tour', q: 'Reykjavik Northern Lights Tour' },
+                    { kws: ['黃金圈', '金圈', '辛格韋德利', '間歇泉', '居德', 'golden circle', 'gullfoss', 'geysir'], zh: '黃金圈經典一日遊', en: 'Golden Circle Classic Tour', q: 'Iceland Golden Circle Tour' },
+                    { kws: ['塞里雅蘭', '斯科加', '南岸', '瀑布', '維克', '黑沙灘', 'seljalandsfoss', 'skógafoss', 'vik'], zh: '南岸瀑布與黑沙灘探險', en: 'South Coast Waterfalls & Black Beach', q: 'Iceland South Coast Day Tour' },
+                    { kws: ['索爾黑馬', 'sólheimajökull', 'solheimajokull'], zh: '索爾黑馬冰川健行', en: 'Sólheimajökull Glacier Hike', q: 'Solheimajokull Glacier Hike' },
+                    { kws: ['卡特拉', 'katla'], zh: '卡特拉火山黑冰洞探險', en: 'Katla Ice Cave Superjeep', q: 'Katla Ice Cave Super Jeep' },
+                    { kws: ['瓦特納', '斯卡夫塔山', '藍冰洞', 'vatnajökull', 'skaftafell', 'ice cave'], zh: '瓦特納水晶藍冰洞與冰川健行', en: 'Vatnajökull Blue Ice Cave & Hike', q: 'Vatnajokull Crystal Blue Ice Cave' },
+                    { kws: ['傑古沙龍', '冰河湖', '鑽石沙灘', 'jökulsárlón', 'jokulsarlon'], zh: '傑古沙龍冰河湖快艇巡航', en: 'Jökulsárlón Glacier Lagoon Boat', q: 'Jokulsarlon Glacier Lagoon Boat Tour' },
+                    { kws: ['藍湖', 'blue lagoon'], zh: '藍湖地熱溫泉門票與接駁', en: 'Blue Lagoon Admission & Transfer', q: 'Blue Lagoon Iceland' },
+                    { kws: ['sky lagoon', '天空之湖'], zh: '天空之湖 Sky Lagoon 門票', en: 'Sky Lagoon 7-Step Ritual', q: 'Sky Lagoon Iceland' },
+                    { kws: ['米湖', 'mývatn', 'myvatn'], zh: '米湖天然地熱溫泉', en: 'Mývatn Nature Baths', q: 'Myvatn Nature Baths' },
+                    { kws: ['胡薩維克', '賞鯨', 'húsavík', 'husavik'], zh: '胡薩維克賞鯨體驗', en: 'Húsavík Whale Watching', q: 'Husavik Whale Watching' },
+                    { kws: ['斯奈山', '草帽山', '教會山', 'snæfellsnes', 'snaefellsnes'], zh: '斯奈山半島一日遊', en: 'Snæfellsnes Peninsula Tour', q: 'Snaefellsnes Peninsula Tour' },
+                    { kws: ['朗格冰川', '冰川隧道', '雪上摩托車', 'langjökull', 'langjokull'], zh: '朗格冰川隧道與雪上摩托車', en: 'Langjökull Ice Tunnel & Snowmobile', q: 'Langjokull Ice Tunnel' }
+                  ];
+                  const lowerDay = dayContent.toLowerCase();
+                  const matchedAttractions = attractionDb.filter(a => a.kws.some(k => lowerDay.includes(k)));
+                  if (matchedAttractions.length === 0) {
+                    matchedAttractions.push({ zh: '冰島精選當地行程', en: 'Iceland Curated Day Tours', q: 'Iceland Day Tours' });
+                  }
+                  const attractionLinksHtml = matchedAttractions.map(a => {
+                    const aName = isEn ? a.en : a.zh;
+                    const aUrl = `https://www.getyourguide.com/${isEn ? 's/' : 'zh-tw/s/'}?q=${encodeURIComponent(a.q)}&partner_id=OP5GPUI&utm_medium=online_publisher`;
+                    return `<a href="${aUrl}" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white underline underline-offset-4 decoration-emerald-400/50 hover:decoration-white transition-colors">${aName}</a>`;
+                  }).join('<span class="text-white/20 select-none">｜</span>');
+
+                  // 3. Google Maps 路線跳轉連結
+                  const gmapsQuery = encodeURIComponent(dayContent.replace(/[→、，。()（）]/g, ' ') + ' Iceland');
+                  const gmapsUrl = `https://www.google.com/maps/search/?api=1&query=${gmapsQuery}`;
 
                   return `
                     <div class="p-4 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyan-400/40 transition-all text-xs text-slate-200">
@@ -1972,14 +2005,26 @@
                         <span class="px-2.5 py-1 rounded-none font-mono font-bold bg-[#0E2439] text-cyan-300 border border-cyan-400/30 shrink-0">
                           ${dayTag}
                         </span>
-                        <p class="leading-relaxed font-light mt-0.5">${dayContent}</p>
+                        <a href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" title="${isEn ? 'Open in Google Maps' : '點擊跳轉 Google Maps 查看路線'}" class="leading-relaxed font-light mt-0.5 text-slate-200 hover:text-cyan-300 underline decoration-white/20 hover:decoration-cyan-400/60 underline-offset-4 transition-colors">
+                          ${dayContent}
+                        </a>
                       </div>
-                      <div class="border-t border-white/10 pt-2.5 mt-2.5 flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-2">
-                        <span class="text-[11px] font-mono text-slate-400 shrink-0">
-                          ${isEn ? 'Recommended Luxury Stays (Trip.com):' : '當晚精選高級住宿（Trip.com）：'}
-                        </span>
-                        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
-                          ${hotelLinksHtml}
+                      <div class="border-t border-white/10 pt-2.5 mt-2.5 space-y-1.5">
+                        <div class="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-2">
+                          <span class="text-[11px] font-mono text-emerald-400/90 shrink-0">
+                            ${isEn ? 'Day Attractions & Tours:' : '當日景點行程：'}
+                          </span>
+                          <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                            ${attractionLinksHtml}
+                          </div>
+                        </div>
+                        <div class="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-2">
+                          <span class="text-[11px] font-mono text-amber-400/90 shrink-0">
+                            ${isEn ? 'Recommended Luxury Stays:' : '當晚精選高級住宿：'}
+                          </span>
+                          <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                            ${hotelLinksHtml}
+                          </div>
                         </div>
                       </div>
                     </div>
