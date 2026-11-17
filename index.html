@@ -396,17 +396,27 @@
         </p>
       </div>
 
-      <!-- 磨砂搜尋膠囊 (Search Pill) -->
-      <div class="relative w-full md:w-80">
-        <div class="glass-frosted rounded-full px-4 py-2 flex items-center gap-2 text-sm border border-white/20">
-          <i data-lucide="search" class="w-4 h-4 text-slate-400"></i>
-          <input type="text" placeholder="Search glaciers, fjords..." class="bg-transparent text-white placeholder-slate-400 text-xs focus:outline-none w-full">
+      <!-- 磨砂搜尋膠囊 (Search Pill) + 左右切換箭頭 -->
+      <div class="flex items-center gap-3 w-full md:w-auto">
+        <div class="relative flex-1 md:w-72">
+          <div class="glass-frosted rounded-full px-4 py-2 flex items-center gap-2 text-sm border border-white/20">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400"></i>
+            <input type="text" placeholder="Search glaciers, fjords..." class="bg-transparent text-white placeholder-slate-400 text-xs focus:outline-none w-full">
+          </div>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="dest-prev-btn" type="button" aria-label="Previous destinations" onclick="document.getElementById('destinations-grid').scrollBy({left: -420, behavior: 'smooth'})" class="w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-cyan-500/20 hover:border-cyan-400/60 text-white flex items-center justify-center transition-colors">
+            <i data-lucide="chevron-left" class="w-4 h-4"></i>
+          </button>
+          <button id="dest-next-btn" type="button" aria-label="Next destinations" onclick="document.getElementById('destinations-grid').scrollBy({left: 420, behavior: 'smooth'})" class="w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-cyan-500/20 hover:border-cyan-400/60 text-white flex items-center justify-center transition-colors">
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
         </div>
       </div>
     </div>
 
-    <!-- 3 張垂直大卡片 (Aspect Ratio 約 3:4，由 fetch('./data/expeditions.json') 動態渲染) -->
-    <div id="destinations-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"></div>
+    <!-- 9 張垂直大卡片水平輪播 (Aspect Ratio 約 3:4，支援左右箭頭滑動) -->
+    <div id="destinations-grid" class="flex gap-6 lg:gap-8 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2" style="scrollbar-width: none; -ms-overflow-style: none;"></div>
 
     <!-- 底部導流連結: 極簡底線文字連結 -->
     <div class="mt-8 flex justify-end">
@@ -1133,8 +1143,17 @@
       };
 
       const isEn = currentLang === 'en';
+      const extraDestinations = [
+        { titleZh: '藍冰洞與瓦特納冰原', titleEn: 'Crystal Ice Caves & Vatnajökull', badgeZh: '冬季限定', badgeEn: 'WINTER ONLY', priceTextZh: '每人 €165 起', priceTextEn: 'From €165', accentColor: 'cyan', imageUrl: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=900&q=80', alt: 'Crystal Ice Caves', localUrl: 'glaciers-spas.html', inlineKeywords: [{ en: 'Ice Cave Tour', zh: '藍冰洞探險', type: 'activity', kwEn: 'Vatnajokull Ice Cave', kwZh: '瓦特納藍冰洞' }] },
+        { titleZh: '黃金圈地熱與間歇泉', titleEn: 'Golden Circle & Geysir', badgeZh: '經典必訪', badgeEn: 'CLASSIC', priceTextZh: '每人 €75 起', priceTextEn: 'From €75', accentColor: 'emerald', badgeStyle: 'emerald', imageUrl: 'https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=80', alt: 'Golden Circle', localUrl: 'expeditions.html', inlineKeywords: [{ en: 'Golden Circle', zh: '黃金圈一日遊', type: 'activity', kwEn: 'Golden Circle Iceland', kwZh: '冰島黃金圈' }] },
+        { titleZh: '維克黑沙灘與玄武岩', titleEn: 'Reynisfjara Black Sand Beach', badgeZh: '南岸奇景', badgeEn: 'SOUTH COAST', priceTextZh: '每人 €89 起', priceTextEn: 'From €89', accentColor: 'blue', imageUrl: 'https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=80', alt: 'Black Sand Beach', localUrl: 'routes-drive.html', inlineKeywords: [{ en: 'South Coast', zh: '南岸黑沙灘', type: 'activity', kwEn: 'South Coast Iceland', kwZh: '冰島南岸' }] },
+        { titleZh: '藍湖與天空之湖溫泉', titleEn: 'Blue Lagoon & Sky Lagoon', badgeZh: '極地溫泉', badgeEn: 'GEOTHERMAL', priceTextZh: '每人 €85 起', priceTextEn: 'From €85', accentColor: 'cyan', imageUrl: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80', alt: 'Blue Lagoon', localUrl: 'glaciers-spas.html', inlineKeywords: [{ en: 'Blue Lagoon', zh: '藍湖溫泉門票', type: 'spa', kwEn: 'Blue Lagoon Iceland', kwZh: '冰島藍湖溫泉' }] },
+        { titleZh: '斯奈山半島與教會山', titleEn: 'Snæfellsnes & Kirkjufell', badgeZh: '冰島縮影', badgeEn: 'PENINSULA', priceTextZh: '每人 €110 起', priceTextEn: 'From €110', accentColor: 'emerald', badgeStyle: 'emerald', imageUrl: 'https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80', alt: 'Kirkjufell', localUrl: 'routes-drive.html', inlineKeywords: [{ en: 'Snaefellsnes', zh: '斯奈山半島', type: 'activity', kwEn: 'Snaefellsnes Peninsula', kwZh: '斯奈山半島' }] },
+        { titleZh: '胡薩維克賞鯨與米湖', titleEn: 'Húsavík Whale Watching & Mývatn', badgeZh: '北部鑽石圈', badgeEn: 'NORTH ICELAND', priceTextZh: '每人 €95 起', priceTextEn: 'From €95', accentColor: 'blue', imageUrl: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80', alt: 'Husavik Whale Watching', localUrl: 'aurora.html', inlineKeywords: [{ en: 'Whale Watching', zh: '胡薩維克賞鯨', type: 'activity', kwEn: 'Husavik Whale Watching', kwZh: '胡薩維克賞鯨' }] }
+      ];
+      const allDestinations = destinations.length >= 9 ? destinations.slice(0, 9) : [...destinations, ...extraDestinations].slice(0, 9);
 
-      container.innerHTML = destinations.map(item => {
+      container.innerHTML = allDestinations.map(item => {
         const theme = colorClasses[item.accentColor] || colorClasses.cyan;
         const title = isEn ? (item.titleEn || item.title) : (item.titleZh || item.title);
         const badge = isEn ? (item.badgeEn || item.badge) : (item.badgeZh || item.badge);
@@ -1152,7 +1171,7 @@
         }).join(' • ');
 
         return `
-      <div class="group relative rounded-3xl overflow-hidden aspect-[3/4] bg-slate-900 border border-white/10 ${theme.borderHover} transition-all duration-500 shadow-2xl flex flex-col justify-between p-6">
+      <div class="group relative flex-shrink-0 w-[82%] sm:w-[46%] lg:w-[calc(33.333%-1.35rem)] snap-start rounded-3xl overflow-hidden aspect-[3/4] bg-slate-900 border border-white/10 ${theme.borderHover} transition-all duration-500 shadow-2xl flex flex-col justify-between p-6">
         <img src="${item.imageUrl}" 
              alt="${item.alt}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 pointer-events-none">
         <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
