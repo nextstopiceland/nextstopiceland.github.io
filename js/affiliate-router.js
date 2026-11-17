@@ -103,34 +103,14 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 1. 【住宿、極光木屋與自炊公寓 (hotel / stay / cabin / cottage)】
-  // 統一導向 Booking.com 冰島對應城鎮與旅宿搜尋頁（預留 Booking Partner Affiliate ID 變數）
+  // 統一導向 Hotels.com 專屬分潤短鏈
   if (['hotel', 'stay', 'cabin', 'cottage', 'accommodation'].includes(t)) {
-    const hotelLocation = kwEn ? `${kwEn}, Iceland` : (kwZh ? `${kwZh}, 冰島` : 'Iceland');
-    let bookingUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(hotelLocation).replace(/%20/g, '+')}`;
-    if (AFFILIATE_CONFIG.bookingAid) {
-      const aidParam = AFFILIATE_CONFIG.bookingAid.includes('=')
-        ? AFFILIATE_CONFIG.bookingAid
-        : `aid=${AFFILIATE_CONFIG.bookingAid}`;
-      bookingUrl = appendQueryParams(bookingUrl, aidParam);
-    }
-    return bookingUrl;
+    return 'https://hotels.tpk.lu/uK6ia0Jf';
   }
 
   // 2. 【露營車自駕與比價 (campervan / motorhome)】
-  // 統一導向 DiscoverCars 冰島露營車專屬比價頁（預留 campervanAffParams / discoverCarsAffId 變數）
   if (['campervan', 'motorhome'].includes(t)) {
-    let camperUrl = 'https://www.discovercars.com/iceland/campervan';
-    if (options.drive === '4wd' || (kwEn && kwEn.toLowerCase().includes('4x4')) || (kwZh && kwZh.includes('4x4'))) {
-      camperUrl = 'https://www.discovercars.com/iceland/campervan?drive=4wd';
-    } else if (options.vehicleType === 'campervan' || (kwEn && kwEn.toLowerCase().includes('2wd')) || (kwZh && kwZh.includes('2wd'))) {
-      camperUrl = 'https://www.discovercars.com/iceland/campervan?vehicleType=campervan';
-    }
-    const affParam = AFFILIATE_CONFIG.campervanAffParams || AFFILIATE_CONFIG.discoverCarsAffId;
-    if (affParam) {
-      const p = affParam.includes('=') ? affParam : `a_aid=${affParam}`;
-      camperUrl = appendQueryParams(camperUrl, p);
-    }
-    return camperUrl;
+    return 'https://discovercars.tpk.lu/sUldB222';
   }
 
   // 3.5. 【車險與零自負額全險 (insurance / car-insurance / rentalcover)】
@@ -165,36 +145,39 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 3. 【自駕租車與 4x4 越野車 (car / rental / 4x4 / drive)】
-  // 統一導向 DiscoverCars 冰島雷克雅維克 / KEF 機場比價頁（預留 DiscoverCars Affiliate ID 變數）
   if (['car', 'campervan', 'rental', '4x4', 'drive'].includes(t)) {
-    let carUrl = 'https://www.discovercars.com/iceland/reykjavik';
-    if (AFFILIATE_CONFIG.discoverCarsAffId) {
-      const affParam = AFFILIATE_CONFIG.discoverCarsAffId.includes('=')
-        ? AFFILIATE_CONFIG.discoverCarsAffId
-        : `a_aid=${AFFILIATE_CONFIG.discoverCarsAffId}`;
-      carUrl = appendQueryParams(carUrl, affParam);
-    }
-    return carUrl;
+    return 'https://discovercars.tpk.lu/sUldB222';
   }
 
-  // 3. 【機票與中停航線 (flight / airline / airfare)】
-  // 統一導向 Skyscanner 或 Google Flights 雷克雅維克（KEF）航線比價
+  // 3.1 【機票與中停航線 (flight / airline / airfare)】
+  // 統一導向 Expedia 專屬分潤短鏈（替代 Skyscanner）
   if (['flight', 'airline', 'airfare'].includes(t)) {
-    if (options.engine === 'google') {
-      let gUrl = 'https://www.google.com/travel/flights?q=flights+to+KEF';
-      if (AFFILIATE_CONFIG.googleFlightsParams) {
-        gUrl = appendQueryParams(gUrl, AFFILIATE_CONFIG.googleFlightsParams);
-      }
-      return gUrl;
-    }
-    let skyscannerUrl = 'https://www.skyscanner.com/transport/flights/to/kef/';
-    if (kwEn && kwEn.length === 3 && /^[A-Za-z]{3}$/.test(kwEn)) {
-      skyscannerUrl = `https://www.skyscanner.com/transport/flights/${encodeURIComponent(kwEn.toLowerCase())}/kef/`;
-    }
-    if (AFFILIATE_CONFIG.skyscannerParams) {
-      skyscannerUrl = appendQueryParams(skyscannerUrl, AFFILIATE_CONFIG.skyscannerParams);
-    }
-    return skyscannerUrl;
+    return 'https://expedia.tpk.lu/64QomGwo';
+  }
+
+  // 3.2 【歐美包車 / 多日團 (charter / private-tour / viator)】
+  if (['charter', 'private-tour', 'viator'].includes(t)) {
+    return 'https://viator.tpk.lu/j9gLhFjQ';
+  }
+
+  // 3.3 【國際 eSIM 網卡 (esim / sim)】
+  if (['esim', 'sim'].includes(t)) {
+    return 'https://yesim.tpk.lu/uMFlbh7Z';
+  }
+
+  // 3.4 【點對點交通 / 渡輪 (transit / ferry / 12go)】
+  if (['transit', 'ferry', '12go'].includes(t)) {
+    return 'https://12go.tpk.lu/HJqlAUCV';
+  }
+
+  // 3.5 【全球評價比價 (review / tripadvisor)】
+  if (['review', 'tripadvisor'].includes(t)) {
+    return 'https://tripadvisor.tpk.lu/EaPQmZiF';
+  }
+
+  // 3.6 【亞洲體驗 / 票券 (kkday)】
+  if (['kkday'].includes(t)) {
+    return 'https://kkday.tpk.lu/SZ7kd8Gl';
   }
 
   // 4. 【體驗與探險行程 (activity / tour / spa / aurora / glacier / expedition - 預設)】
