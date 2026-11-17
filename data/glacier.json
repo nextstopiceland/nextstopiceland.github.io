@@ -591,7 +591,19 @@
       "representativeGps": "63.5303, -19.3694",
       "representativeLocationZh": "索爾黑馬冰川基地 / 維克小鎮卡特拉地質公園",
       "representativeLocationEn": "Sólheimajökull Base / Katla Geopark, Vík",
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
+      "hikeTimeZh": "全程約 3 – 4.5 小時（冰上實走 1.5–2.5h）；每日 09:30 / 12:30 / 14:30 梯次",
+      "hikeTimeEn": "3 – 4.5 Hours total (1.5–2.5h on ice); Daily departures at 09:30 / 12:30 / 14:30",
+      "meetingPointDetailZh": "索爾黑馬停車場基地 (63.5303, -19.3694) ／ 維克 Icewear 廣場 (63.4186, -19.0061)",
+      "meetingPointDetailEn": "Sólheimajökull Base Parking (63.5303, -19.3694) / Vík Icewear Hub (63.4186, -19.0061)",
+      "blizzardAlertZh": "南岸下沉暴風常突破 25m/s！出發前必查 Vedur.is 與 Road.is；遇橘紅燈暴風雪警報，嚮導將提前透過 Email/簡訊通知取消並全額退費或改期。",
+      "blizzardAlertEn": "Katabatic winds frequently exceed 25m/s. Check Vedur.is & Road.is before departure; orange/red storm alerts trigger full refund or rescheduling.",
+      "tourAnchorTextZh": "跳轉查看索爾黑馬黑冰健行與卡特拉冰洞行程 ↓",
+      "tourAnchorTextEn": "Jump to Sólheimajökull & Katla Ice Cave Tours ↓",
+      "tourFilterLevel": "all",
+      "gygDirectUrl": "https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "gygDirectLabelZh": "直連 GetYourGuide 預訂南岸冰川團",
+      "gygDirectLabelEn": "Book South Coast Glacier Tours on GetYourGuide"
     },
     {
       "id": "southeast-giant-ice-cap",
@@ -618,7 +630,19 @@
       "representativeGps": "64.0163, -16.9667",
       "representativeLocationZh": "斯卡夫塔山 (Skaftafell) / 傑古沙龍冰河湖 (Jökulsárlón)",
       "representativeLocationEn": "Skaftafell Terminal / Jökulsárlón Glacier Lagoon",
-      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80",
+      "hikeTimeZh": "初階健行 3–3.5 小時 ／ 深度健行 5 小時 ／ 藍冰洞 2.5–3 小時（09:00–14:00 多梯次）",
+      "hikeTimeEn": "Beginner Hike 3–3.5h / Deep Trek 5h / Blue Ice Cave 2.5–3h (09:00–14:00 slots)",
+      "meetingPointDetailZh": "斯卡夫塔山遊客中心基地 (64.0163, -16.9667) ／ 傑古沙龍冰河湖主停車場 (64.0484, -16.1794)",
+      "meetingPointDetailEn": "Skaftafell Terminal Base (64.0163, -16.9667) / Jökulsárlón Main Parking (64.0484, -16.1794)",
+      "blizzardAlertZh": "瓦特納冰原側風強勁且豪雨易致冰洞積水！若遇暴風雪封路（Road.is 紅線）或融水超標，AIMG 首席安全官將宣布停航並無條件退改。",
+      "blizzardAlertEn": "Strong gales or heavy rain flooding may close caves. AIMG safety officers inspect daily; road closures or storm alerts guarantee free cancellation.",
+      "tourAnchorTextZh": "跳轉查看瓦特納冰川健行與水晶藍冰洞行程 ↓",
+      "tourAnchorTextEn": "Jump to Vatnajökull Hike & Crystal Ice Cave Tours ↓",
+      "tourFilterLevel": "all",
+      "gygDirectUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Glacier+Hike+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "gygDirectLabelZh": "直連 GetYourGuide 預訂瓦特納與藍冰洞",
+      "gygDirectLabelEn": "Book Vatnajökull & Blue Ice Cave on GetYourGuide"
     },
     {
       "id": "highland-interior-ice-cap",
@@ -645,7 +669,19 @@
       "representativeGps": "64.6644, -20.5786",
       "representativeLocationZh": "胡薩費爾活動中心 (Húsafell) / 居德瀑布冰川基地 (Gullfoss)",
       "representativeLocationEn": "Húsafell Activity Hub / Gullfoss Glacier Base",
-      "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
+      "hikeTimeZh": "人造冰川隧道約 3.5–4 小時 ／ 雪上摩托車＋天然冰洞約 3.5–4 小時（10:00 / 13:00 梯次）",
+      "hikeTimeEn": "Ice Tunnel 3.5–4h / Snowmobile & Ice Cave 3.5–4h (10:00 / 13:00 departures)",
+      "meetingPointDetailZh": "胡薩費爾活動中心 (64.6644, -20.5786) ／ 黃金圈居德瀑布上方基地 (64.3271, -20.1199)",
+      "meetingPointDetailEn": "Húsafell Activity Center (64.6644, -20.5786) / Gullfoss Upper Café Base (64.3271, -20.1199)",
+      "blizzardAlertZh": "高地 F-Road 冬季嚴禁自駕前往冰原底部！務必於 Húsafell 或居德瀑布集合搭乘官方 8x8 巨卡接駁；遇高地白矇天暴風雪請密切確認發車簡訊。",
+      "blizzardAlertEn": "Do NOT self-drive highland F-roads in winter! Meet at Húsafell or Gullfoss for 8x8 monster truck transfer; monitor SMS for whiteout updates.",
+      "tourAnchorTextZh": "跳轉查看朗格冰川隧道與雪上摩托車行程 ↓",
+      "tourAnchorTextEn": "Jump to Langjökull Tunnel & Snowmobile Tours ↓",
+      "tourFilterLevel": "all",
+      "gygDirectUrl": "https://www.getyourguide.com/s/?q=Langjokull+Ice+Tunnel+Snowmobile&partner_id=OP5GPUI&utm_medium=online_publisher",
+      "gygDirectLabelZh": "直連 GetYourGuide 預訂朗格冰川行程",
+      "gygDirectLabelEn": "Book Langjökull Tours on GetYourGuide"
     }
   ],
   "itineraries": [
