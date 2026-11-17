@@ -194,7 +194,7 @@
       "id": "vol-03-currency,-card-pin-and-cashles",
       "volNumber": "Vol. 03",
       "volume": "VOL. 03",
-      "titleEn": "Vol. 03 | Currency, Card PIN & Cashless Arctic Survival",
+      "titleEn": "Currency, Card PIN & Cashless Arctic Survival",
       "titleZh": "全島無現金支付與信用卡 4 位數 PIN 碼：海外手續費減免與加油站扣款陷阱",
       "title": "全島無現金支付與信用卡 4 位數 PIN 碼：海外手續費減免與加油站扣款陷阱",
       "seriesId": "series-1",
@@ -208,19 +208,19 @@
       "readTimeEn": "5 MIN READ",
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Iceland is virtually 100% cashless. Learn how to set up card 4-digit PINs with your bank before departure and avoid high pre-authorization holds at self-service fuel pumps.",
-      "summaryZh": "冰島是全球無現金社會的先驅，從路邊公廁到偏遠無人加油機 100% 刷卡。然而亞洲發行信用卡在無人加油站必須輸入 4 位數預借現金 PIN 碼，選錯『Fill Up』更可能導致數萬台幣保證金凍結數週。",
+      "summaryEn": "Cashless survival guide across Iceland & Scandinavia: 4-digit Cash Advance PIN at unmanned fuel stations, avoiding Fill Up pre-auth holds, rejecting DCC, and backup cards.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典多國順遊實戰：無人自助加油站 4 位數預借現金 PIN 碼、避開 Fill Up 滿油高額預授權凍結、拒絕 DCC 動態貨幣轉換與兩家銀行晶片卡備援。",
       "summary": "冰島是全球無現金社會的先驅，從路邊公廁到偏遠無人加油機 100% 刷卡。然而亞洲發行信用卡在無人加油站必須輸入 4 位數預借現金 PIN 碼，選錯『Fill Up』更可能導致數萬台幣保證金凍結數週。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "行前務必致電發卡銀行開通『4 位數預借現金密碼（PIN Code）』，無人加油機認證必備。",
-        "無人加油站按鈕請選具體金額（如 5,000 ISK 或 10,000 ISK），切勿選『Fill Up / 滿油』以防凍結 25,000 ISK 額度長達一個月。",
-        "冰島克朗（ISK）現金完全無需兌換，一毛錢現金不帶也能暢行環島。"
+        "無人自助加油站須輸入 4 位數「預借現金密碼（Cash Advance PIN）」，非線上 3D 驗證密碼。",
+        "自助加油一律選「固定金額」避開 Fill Up 滿油模式，防止數萬元額度遭凍結 7–21 個工作天。",
+        "刷卡一律選當地幣別（ISK/EUR/SEK/DKK）拒絕 DCC 動態貨幣轉換，並準備兩家不同銀行晶片卡。"
       ],
       "keyTakeawaysEn": [
-        "Call your bank before departure to set up a 4-digit Cash Advance PIN for automated pumps.",
-        "Select a fixed fuel amount (e.g. 5,000 or 10,000 ISK) instead of 'Fill Up' to prevent temporary credit holds of 25,000 ISK.",
-        "Physical cash is completely unnecessary anywhere in Iceland."
+        "Unmanned fuel pumps require a 4-digit Cash Advance PIN, not your online 3D-Secure password.",
+        "Always choose Pre-set amount instead of Fill Up to avoid 7–21 day high pre-authorization holds.",
+        "Reject DCC and pay in local currency (ISK/EUR/SEK/DKK) with two backup chip cards from different banks."
       ],
       "inlineAffiliate": {
         "type": "activity",
@@ -248,7 +248,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克城市通行證，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Reykjavik City Pass. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-currency.html",
+      "readMoreUrl": "article-currency.html"
     },
     {
       "id": "vol-04-sim-card,-esim-and-remote-high",
