@@ -684,7 +684,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：哥本哈根轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Copenhagen Flights. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-cph-transit.html",
+      "readMoreUrl": "article-cph-transit.html"
     },
     {
       "id": "vol-11-paris-charles-de-gaulle-(cdg)-",
