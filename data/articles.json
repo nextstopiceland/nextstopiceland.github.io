@@ -256,7 +256,7 @@
       "id": "vol-04-sim-card,-esim-and-remote-high",
       "volNumber": "Vol. 04",
       "volume": "VOL. 04",
-      "titleEn": "Vol. 04 | SIM Card, eSIM & Remote Highlands Signal Coverage",
+      "titleEn": "SIM Card, eSIM & Remote Highlands Signal Coverage",
       "titleZh": "冰島電信 SIM 卡與 eSIM 實測：Síminn 與 Vodafone 荒野訊號覆蓋對決",
       "title": "冰島電信 SIM 卡與 eSIM 實測：Síminn 與 Vodafone 荒野訊號覆蓋對決",
       "seriesId": "series-1",
@@ -270,19 +270,19 @@
       "readTimeEn": "6 MIN READ",
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Reliable mobile signal is a lifeline on Arctic highways. We field-test Síminn vs. Vodafone across remote Eastfjords and Highlands, recommending fail-safe dual-eSIM setups.",
-      "summaryZh": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
+      "summaryEn": "Field test of Síminn vs Vodafone across the East Fjords, Lake Mývatn, and Highlands, plus dual-SIM/eSIM backup and voice call cards.",
+      "summaryZh": "實測 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號表現，分享雙手機雙電信加上通話卡的備援策略，以及暴風雪斷網時的行前離線地圖準備。",
       "summary": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "Síminn 在偏遠環島路段、峽灣與高地擁有全冰島最廣的基站覆蓋率，是自駕旅人首選。",
-        "出發前安裝免換實體卡之 eSIM，並確保手機能手動選擇合作漫遊電信商（手動指定 Síminn）。",
-        "在出發前務必使用 Google Maps 下載『冰島全島離線地圖』，即便在無訊號深谷也能正常導航。"
+        "環島 1 號公路兩家訊號都穩（Vodafone 網速較快）；高地、東部峽灣、米湖支線優先選 Síminn。",
+        "雙手機搭配不同電信的實體 SIM（含通話額度可聯繫房東或報警）＋ 另一間電信 eSIM 做備援。",
+        "網路只能當輔助，行前務必先下載離線地圖，避免高地無訊號或暴風雪斷網迷路。"
       ],
       "keyTakeawaysEn": [
-        "Síminn offers the widest Arctic signal coverage across remote fjords and highland valleys.",
-        "Install a digital eSIM before departure and configure manual network selection to lock onto Síminn.",
-        "Pre-download full offline maps on Google Maps or Maps.me prior to leaving WiFi coverage."
+        "Both work well on Route 1 (Vodafone is faster); Síminn has better coverage in East Fjords & Highlands.",
+        "Carry two phones with different carriers: physical SIM (with voice calls) + backup eSIM.",
+        "Always download offline maps beforehand; never rely solely on mobile data in remote areas."
       ],
       "inlineAffiliate": {
         "type": "activity",
@@ -310,7 +310,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：冰島極速上網 eSIM，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Iceland Digital eSIM. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-sim.html",
+      "readMoreUrl": "article-sim.html"
     },
     {
       "id": "vol-05-stopover-in-london-and-amsterd",
