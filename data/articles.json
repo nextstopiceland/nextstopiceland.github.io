@@ -436,7 +436,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：極地戶外活動保險指南，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Adventure Travel Insurance. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-sar.html",
+      "readMoreUrl": "article-sar.html"
     },
     {
       "id": "vol-07-london-heathrow-(lhr)-and-gatw",
