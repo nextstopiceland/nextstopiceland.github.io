@@ -1059,6 +1059,10 @@
       if (!articlesData || !articlesData.fieldArticles) return;
       const art = articlesData.fieldArticles.find(a => a.id === articleId) || articlesData.fieldArticles[0];
       if (!art) return;
+      if (art.url) {
+        window.location.href = art.url;
+        return;
+      }
 
       activeArticleId = art.id;
       const isEn = currentLang === 'en';
