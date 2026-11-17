@@ -70,8 +70,8 @@
       "id": "vol-01-schengen-visa-and-multi-countr",
       "volNumber": "Vol. 01",
       "volume": "VOL. 01",
-      "titleEn": "Vol. 01 | Schengen Visa & Multi-Country Routing Masterclass",
-      "titleZh": "申根簽證申請實戰：申根天數計算、主辦國判定與多國順遊入境策略",
+      "titleEn": "Schengen & Iceland Entry: Visa, Border Control & Field Logistics",
+      "titleZh": "申根冰島多國順遊｜簽證與入境實戰：冰島申根簽、邊檢問答、行程證明準備",
       "title": "申根簽證申請實戰：申根天數計算、主辦國判定與多國順遊入境策略",
       "seriesId": "series-1",
       "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
@@ -84,8 +84,8 @@
       "readTimeEn": "6 MIN READ",
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Master Schengen border regulations, rolling 90/180-day stay calculations, passport validity rules, and primary destination determination when pairing Iceland with the UK or continental European hubs.",
-      "summaryZh": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
+      "summaryEn": "Practical field guide for a 15-day multi-country trip (NL, DK, IS, SE): applying through Iceland, Amsterdam border Q&A, outdoor rescue insurance, and carry-on backups.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊實戰筆記：向停留最久的冰島遞件申根簽、荷蘭第一入境點邊檢問答、含冰川救援的保險規格與隨身紙本備案。",
       "summary": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
@@ -124,7 +124,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：倫敦轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: London Flight Gateway. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-template.html",
+      "readMoreUrl": "article-template.html"
     },
     {
       "id": "vol-02-seasonal-packing-checklist-and",
