@@ -105,93 +105,68 @@
     }
 
     /* ======================================================== */
-    /* 純前端極光流轉與跳動動畫 (Pure Frontend Aurora Borealis)  */
+    /* 純前端絲滑極光流體波浪動畫 (Smooth Organic Aurora Waves) */
     /* ======================================================== */
     .aurora-sky-base {
-      background: radial-gradient(ellipse 130% 90% at 50% 0%, #091d2e 0%, #040b14 55%, #05070B 100%);
+      background: radial-gradient(ellipse 140% 95% at 50% -10%, #071929 0%, #030912 58%, #05070B 100%);
     }
     @keyframes auroraDance1 {
       0%, 100% {
-        transform: translate3d(-8%, -4%, 0) rotate(-6deg) scale(1.05, 0.95);
-        opacity: 0.65;
+        transform: translate3d(-8%, -4%, 0) rotate(-6deg) scale(1.08, 0.94);
+        opacity: 0.6;
       }
       33% {
-        transform: translate3d(6%, 4%, 0) rotate(3deg) scale(1.18, 1.08);
-        opacity: 0.92;
+        transform: translate3d(6%, 4%, 0) rotate(3deg) scale(1.18, 1.06);
+        opacity: 0.85;
       }
       66% {
-        transform: translate3d(-4%, 7%, 0) rotate(-2deg) scale(0.95, 1.2);
-        opacity: 0.55;
+        transform: translate3d(-4%, 6%, 0) rotate(-2deg) scale(0.96, 1.16);
+        opacity: 0.5;
       }
     }
     @keyframes auroraDance2 {
       0%, 100% {
         transform: translate3d(7%, 3%, 0) rotate(4deg) scale(1, 1.05);
-        opacity: 0.55;
+        opacity: 0.5;
       }
       40% {
-        transform: translate3d(-9%, -4%, 0) rotate(-4deg) scale(1.22, 0.92);
-        opacity: 0.85;
+        transform: translate3d(-9%, -3%, 0) rotate(-4deg) scale(1.2, 0.92);
+        opacity: 0.8;
       }
       75% {
-        transform: translate3d(3%, -6%, 0) rotate(2deg) scale(0.94, 1.15);
-        opacity: 0.6;
+        transform: translate3d(3%, -5%, 0) rotate(2deg) scale(0.95, 1.12);
+        opacity: 0.55;
       }
     }
     @keyframes auroraDance3 {
       0%, 100% {
-        transform: translate3d(0%, -5%, 0) rotate(-2deg) scale(1.1, 0.9);
+        transform: translate3d(0%, -4%, 0) rotate(-2deg) scale(1.1, 0.9);
         opacity: 0.35;
       }
       50% {
-        transform: translate3d(-5%, 5%, 0) rotate(5deg) scale(0.92, 1.18);
-        opacity: 0.7;
-      }
-    }
-    @keyframes auroraShimmer {
-      0%, 100% {
-        transform: skewX(-16deg) translateX(-8%) scaleY(0.92);
-        opacity: 0.38;
-      }
-      50% {
-        transform: skewX(12deg) translateX(8%) scaleY(1.15);
-        opacity: 0.78;
+        transform: translate3d(-5%, 5%, 0) rotate(5deg) scale(0.92, 1.15);
+        opacity: 0.65;
       }
     }
     .aurora-ribbon-1 {
-      background: radial-gradient(ellipse 90% 42% at 45% 32%, rgba(52, 211, 153, 0.58) 0%, rgba(16, 185, 129, 0.32) 42%, transparent 72%);
-      filter: blur(48px);
+      background: radial-gradient(ellipse 90% 42% at 45% 32%, rgba(52, 211, 153, 0.48) 0%, rgba(16, 185, 129, 0.24) 45%, transparent 75%);
+      filter: blur(65px);
       mix-blend-mode: screen;
-      animation: auroraDance1 14s ease-in-out infinite;
+      animation: auroraDance1 15s ease-in-out infinite;
       will-change: transform, opacity;
     }
     .aurora-ribbon-2 {
-      background: radial-gradient(ellipse 80% 38% at 58% 26%, rgba(45, 212, 191, 0.5) 0%, rgba(56, 189, 248, 0.35) 45%, transparent 75%);
-      filter: blur(55px);
+      background: radial-gradient(ellipse 80% 38% at 58% 28%, rgba(45, 212, 191, 0.42) 0%, rgba(56, 189, 248, 0.28) 48%, transparent 78%);
+      filter: blur(72px);
       mix-blend-mode: screen;
-      animation: auroraDance2 19s ease-in-out infinite;
+      animation: auroraDance2 20s ease-in-out infinite;
       will-change: transform, opacity;
     }
     .aurora-ribbon-3 {
-      background: radial-gradient(ellipse 70% 32% at 50% 20%, rgba(167, 139, 250, 0.34) 0%, rgba(56, 189, 248, 0.22) 45%, transparent 72%);
-      filter: blur(60px);
+      background: radial-gradient(ellipse 75% 34% at 50% 22%, rgba(167, 139, 250, 0.3) 0%, rgba(56, 189, 248, 0.18) 50%, transparent 76%);
+      filter: blur(80px);
       mix-blend-mode: screen;
-      animation: auroraDance3 23s ease-in-out infinite;
-      will-change: transform, opacity;
-    }
-    .aurora-curtain-shimmer {
-      background: repeating-linear-gradient(
-        102deg,
-        transparent 0%,
-        rgba(52, 211, 153, 0.04) 3%,
-        rgba(110, 231, 183, 0.28) 6%,
-        rgba(56, 189, 248, 0.18) 9%,
-        transparent 14%,
-        transparent 22%
-      );
-      filter: blur(16px);
-      mix-blend-mode: color-dodge;
-      animation: auroraShimmer 9s ease-in-out infinite;
+      animation: auroraDance3 24s ease-in-out infinite;
       will-change: transform, opacity;
     }
   </style>
@@ -294,17 +269,16 @@
   <!-- 2. HERO 首屏全幅大 BANNER & FROSTED BOOKING CARD -->
   <!-- ======================================================== -->
   <section class="relative min-h-[92vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
-    <!-- 純前端極光夜空動態層 (無背景照片，全動態北極光閃動與波浪流轉) -->
+    <!-- 純前端極光夜空動態層 (無垂直條紋，純絲滑流體極光波浪與星塵) -->
     <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none aurora-sky-base">
-      <!-- 漫射極光流體雲帶 (CSS 多重交織波浪) -->
+      <!-- 漫射極光流體雲帶 (CSS 高斯模糊波浪底光) -->
       <div class="absolute -inset-24 aurora-ribbon-1"></div>
       <div class="absolute -inset-24 aurora-ribbon-2"></div>
       <div class="absolute -inset-24 aurora-ribbon-3"></div>
-      <div class="absolute -inset-x-28 top-0 h-[80%] aurora-curtain-shimmer"></div>
-      <!-- 北極光閃爍星塵與跳動垂直光簾 Canvas 引擎 -->
+      <!-- 北極光連續流體曲線與閃爍星塵 Canvas 引擎 -->
       <canvas id="hero-aurora-canvas" class="absolute inset-0 w-full h-full"></canvas>
       <!-- 底部柔和漸層銜接下方深色區塊 -->
-      <div class="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#05070B] via-[#05070B]/60 to-transparent"></div>
+      <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#05070B] via-[#05070B]/70 to-transparent"></div>
     </div>
 
     <!-- Hero Content (單一組雙層標題與居中磨砂預訂卡片) -->
@@ -1599,7 +1573,7 @@
     }
 
     // ========================================================
-    // 首頁純前端極光閃動、波動與流轉 Canvas 動畫引擎 (Pure Aurora Borealis)
+    // 首頁純前端絲滑極光波浪與微光流轉 Canvas 動畫引擎 (Smooth Ribbon Waves, Zero Vertical Lines)
     // ========================================================
     (function initHeroAuroraCanvas() {
       const canvas = document.getElementById('hero-aurora-canvas');
@@ -1610,15 +1584,15 @@
       let stars = [];
 
       function initStars() {
-        const count = Math.floor((width * height) / 4200);
+        const count = Math.floor((width * height) / 4800);
         stars = [];
         for (let i = 0; i < count; i++) {
           stars.push({
             x: Math.random() * width,
-            y: Math.random() * height * 0.85,
-            r: Math.random() * 1.15 + 0.3,
-            baseAlpha: Math.random() * 0.55 + 0.15,
-            twinkleSpeed: Math.random() * 0.04 + 0.012,
+            y: Math.random() * height * 0.82,
+            r: Math.random() * 1.1 + 0.35,
+            baseAlpha: Math.random() * 0.5 + 0.15,
+            twinkleSpeed: Math.random() * 0.035 + 0.01,
             phase: Math.random() * Math.PI * 2
           });
         }
@@ -1626,137 +1600,189 @@
 
       function resize() {
         const rect = canvas.parentElement.getBoundingClientRect();
-        width = canvas.width = Math.max(540, Math.min(1100, Math.floor(rect.width * 0.6)));
-        height = canvas.height = Math.max(360, Math.min(680, Math.floor(rect.height * 0.6)));
+        width = canvas.width = Math.max(640, Math.min(1280, Math.floor(rect.width * 0.75)));
+        height = canvas.height = Math.max(420, Math.min(800, Math.floor(rect.height * 0.75)));
         initStars();
       }
       window.addEventListener('resize', resize, { passive: true });
       resize();
 
-      // 四道交織的北極光波浪光簾 (翠綠主光幕、冰青光帶、深海藍綠波浪、高空微紫極光冠)
-      const ribbons = [
+      // 四道連續平滑的極光流體波浪帶 (完全不使用垂直矩形柱，改用連續貝茲/正弦平滑曲線與柔光暈染)
+      const waves = [
         {
-          baseY: 0.36,
-          amp1: 0.095,
-          amp2: 0.048,
-          freq1: 0.0042,
-          freq2: 0.0105,
-          speed1: 0.014,
-          speed2: -0.022,
-          rayFreq: 0.068,
-          raySpeed: 0.038,
-          curtainHeight: 0.44,
+          yOffset: 0.34,
+          thickness: 0.26,
+          amp1: 0.085,
+          amp2: 0.045,
+          freq1: 0.0028,
+          freq2: 0.0062,
+          speed1: 0.011,
+          speed2: -0.016,
+          breathSpeed: 0.018,
+          phase: 0.0,
           r: 52, g: 211, b: 153,      // 極光翠綠 (#34D399)
-          edgeR: 167, edgeG: 243, edgeB: 208,
-          alpha: 0.46
+          coreR: 167, coreG: 243, coreB: 208,
+          alpha: 0.42
         },
         {
-          baseY: 0.28,
-          amp1: 0.11,
-          amp2: 0.055,
-          freq1: 0.0035,
-          freq2: 0.0088,
-          speed1: -0.011,
-          speed2: 0.018,
-          rayFreq: 0.054,
-          raySpeed: -0.031,
-          curtainHeight: 0.48,
+          yOffset: 0.26,
+          thickness: 0.30,
+          amp1: 0.095,
+          amp2: 0.052,
+          freq1: 0.0022,
+          freq2: 0.0054,
+          speed1: -0.009,
+          speed2: 0.014,
+          breathSpeed: 0.014,
+          phase: 2.1,
           r: 45, g: 212, b: 191,      // 冰川青綠 (#2DD4BF)
-          edgeR: 110, edgeG: 231, edgeB: 183,
-          alpha: 0.36
+          coreR: 153, coreG: 246, coreB: 228,
+          alpha: 0.35
         },
         {
-          baseY: 0.44,
+          yOffset: 0.44,
+          thickness: 0.24,
+          amp1: 0.07,
+          amp2: 0.038,
+          freq1: 0.0032,
+          freq2: 0.007,
+          speed1: 0.014,
+          speed2: 0.019,
+          breathSpeed: 0.022,
+          phase: 4.2,
+          r: 56, g: 189, b: 248,      // 極地冰藍 (#38BDF8)
+          coreR: 186, coreG: 230, coreB: 253,
+          alpha: 0.28
+        },
+        {
+          yOffset: 0.20,
+          thickness: 0.28,
           amp1: 0.075,
           amp2: 0.04,
-          freq1: 0.0052,
-          freq2: 0.0135,
-          speed1: 0.018,
-          speed2: 0.026,
-          rayFreq: 0.082,
-          raySpeed: 0.048,
-          curtainHeight: 0.35,
-          r: 56, g: 189, b: 248,      // 極地冰藍 (#38BDF8)
-          edgeR: 125, edgeG: 211, edgeB: 252,
-          alpha: 0.30
-        },
-        {
-          baseY: 0.22,
-          amp1: 0.08,
-          amp2: 0.042,
-          freq1: 0.0038,
-          freq2: 0.0095,
-          speed1: -0.015,
-          speed2: -0.019,
-          rayFreq: 0.06,
-          raySpeed: 0.034,
-          curtainHeight: 0.36,
-          r: 167, g: 139, b: 250,     // 高空極光紫羅蘭 (#A78BFA)
-          edgeR: 196, edgeG: 181, edgeB: 253,
+          freq1: 0.0025,
+          freq2: 0.0058,
+          speed1: -0.012,
+          speed2: -0.015,
+          breathSpeed: 0.016,
+          phase: 1.3,
+          r: 139, g: 92, b: 246,      // 極光深空紫 (#8B5CF6)
+          coreR: 196, coreG: 181, coreB: 253,
           alpha: 0.20
         }
       ];
+
+      // 流動的柔和極光亮團 (Floating Aurora Glow Orbs)
+      const orbs = [
+        { xRatio: 0.28, yRatio: 0.32, rx: 0.28, ry: 0.14, speedX: 0.007, speedY: 0.009, r: 52, g: 211, b: 153, alpha: 0.22 },
+        { xRatio: 0.72, yRatio: 0.28, rx: 0.32, ry: 0.15, speedX: -0.008, speedY: 0.006, r: 45, g: 212, b: 191, alpha: 0.20 },
+        { xRatio: 0.50, yRatio: 0.40, rx: 0.35, ry: 0.13, speedX: 0.006, speedY: -0.008, r: 56, g: 189, b: 248, alpha: 0.18 }
+      ];
+
+      function getWaveY(w, x, time) {
+        return (
+          height * w.yOffset +
+          Math.sin(x * w.freq1 + time * w.speed1 + w.phase) * (height * w.amp1) +
+          Math.cos(x * w.freq2 + time * w.speed2 - w.phase) * (height * w.amp2) +
+          Math.sin(x * (w.freq1 * 0.5) - time * (w.speed1 * 0.7)) * (height * w.amp2 * 0.6)
+        );
+      }
 
       function render() {
         t += 1;
         ctx.clearRect(0, 0, width, height);
 
-        // 1. 繪製極地夜空閃爍星點
+        // 1. 繪製極地夜空柔和閃爍星點
         ctx.globalCompositeOperation = 'source-over';
         for (let i = 0; i < stars.length; i++) {
           const s = stars[i];
           const twinkle = 0.5 + 0.5 * Math.sin(t * s.twinkleSpeed + s.phase);
-          const a = s.baseAlpha * (0.35 + 0.65 * twinkle);
+          const a = s.baseAlpha * (0.3 + 0.7 * twinkle);
           ctx.fillStyle = `rgba(226, 232, 240, ${a.toFixed(3)})`;
           ctx.beginPath();
           ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
           ctx.fill();
         }
 
-        // 2. 繪製波動流轉與垂直閃動跳躍的北極光光簾
         ctx.globalCompositeOperation = 'lighter';
-        const step = 5;
-        for (let rIdx = 0; rIdx < ribbons.length; rIdx++) {
-          const rb = ribbons[rIdx];
-          const baseH = height * rb.curtainHeight;
 
-          for (let x = 0; x < width; x += step) {
-            // 多重正弦與餘弦波疊加，營造流體絲帶般自然擺動與折疊感
-            const wave =
-              Math.sin(x * rb.freq1 + t * rb.speed1) * (height * rb.amp1) +
-              Math.cos(x * rb.freq2 + t * rb.speed2) * (height * rb.amp2) +
-              Math.sin(x * (rb.freq1 * 2.1) - t * (rb.speed1 * 1.4)) * (height * rb.amp2 * 0.45);
+        // 2. 繪製漫射極光流體柔光團 (無邊界、無直線的極光雲氣呼吸感)
+        for (let i = 0; i < orbs.length; i++) {
+          const o = orbs[i];
+          const cx = width * (o.xRatio + 0.14 * Math.sin(t * o.speedX + i * 2));
+          const cy = height * (o.yRatio + 0.08 * Math.cos(t * o.speedY + i));
+          const radius = Math.max(width, height) * o.rx;
+          const pulse = 0.75 + 0.25 * Math.sin(t * 0.02 + i * 1.5);
 
-            const yCenter = height * rb.baseY + wave;
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.scale(1, o.ry / o.rx);
+          const g = ctx.createRadialGradient(0, 0, 0, 0, 0, radius);
+          g.addColorStop(0, `rgba(${o.r}, ${o.g}, ${o.b}, ${(o.alpha * pulse).toFixed(3)})`);
+          g.addColorStop(0.5, `rgba(${o.r}, ${o.g}, ${o.b}, ${(o.alpha * 0.4 * pulse).toFixed(3)})`);
+          g.addColorStop(1, `rgba(${o.r}, ${o.g}, ${o.b}, 0)`);
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(0, 0, radius, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
 
-            // 計算垂直光束的跳動閃爍 (Ray Shimmer & Flicker)
-            const rayPulse =
-              0.52 +
-              0.48 * Math.sin(x * rb.rayFreq + t * rb.raySpeed) *
-                     Math.cos(x * (rb.rayFreq * 0.47) - t * (rb.raySpeed * 0.75));
+        // 3. 繪製連續絲滑的北極光波浪絲帶 (整條連續 Polygon 路徑渲染，徹底消除垂直條紋)
+        const segments = 48;
+        const dx = width / segments;
 
-            // 局部極光爆發亮斑 (Moving Aurora Bright Knots)
-            const knot = Math.pow(Math.max(0, Math.sin(x * 0.006 - t * 0.016 + rIdx * 1.7)), 3) * 0.35;
+        for (let wIdx = 0; wIdx < waves.length; wIdx++) {
+          const w = waves[wIdx];
+          const breath = 0.78 + 0.22 * Math.sin(t * w.breathSpeed + w.phase);
+          const bandThick = height * w.thickness * (0.88 + 0.12 * Math.cos(t * 0.015 + wIdx));
 
-            const edgeFade = Math.sin((x / width) * Math.PI);
-            const intensity = Math.min(0.85, (rb.alpha * rayPulse + knot) * edgeFade);
+          const topPoints = [];
+          const bottomPoints = [];
 
-            if (intensity <= 0.012) continue;
-
-            const rayH = baseH * (0.72 + 0.42 * rayPulse);
-            const topY = yCenter - rayH * 0.68;
-            const bottomY = yCenter + rayH * 0.32;
-
-            const grad = ctx.createLinearGradient(0, topY, 0, bottomY);
-            grad.addColorStop(0, `rgba(${rb.r}, ${rb.g}, ${rb.b}, 0)`);
-            grad.addColorStop(0.5, `rgba(${rb.r}, ${rb.g}, ${rb.b}, ${(intensity * 0.48).toFixed(3)})`);
-            // 北極光簾幕下緣高亮翠綠/冰青跳動光鋒
-            grad.addColorStop(0.84, `rgba(${rb.edgeR}, ${rb.edgeG}, ${rb.edgeB}, ${intensity.toFixed(3)})`);
-            grad.addColorStop(1, `rgba(${rb.edgeR}, ${rb.edgeG}, ${rb.edgeB}, 0)`);
-
-            ctx.fillStyle = grad;
-            ctx.fillRect(x, topY, step + 1.5, bottomY - topY);
+          for (let i = 0; i <= segments; i++) {
+            const x = i * dx;
+            const centerY = getWaveY(w, x, t);
+            // 隨位置緩慢變化的絲帶寬度，模擬極光在夜空中舒展與收攏
+            const localSpread = 0.65 + 0.45 * Math.sin(i * 0.11 + t * 0.012 + wIdx);
+            topPoints.push({ x, y: centerY - bandThick * 0.65 * localSpread });
+            bottomPoints.push({ x, y: centerY + bandThick * 0.35 * localSpread });
           }
+
+          const minY = Math.min(...topPoints.map(p => p.y));
+          const maxY = Math.max(...bottomPoints.map(p => p.y));
+
+          const grad = ctx.createLinearGradient(0, minY, 0, maxY);
+          const peakAlpha = (w.alpha * breath).toFixed(3);
+          const midAlpha = (w.alpha * 0.55 * breath).toFixed(3);
+
+          grad.addColorStop(0, `rgba(${w.r}, ${w.g}, ${w.b}, 0)`);
+          grad.addColorStop(0.45, `rgba(${w.r}, ${w.g}, ${w.b}, ${midAlpha})`);
+          grad.addColorStop(0.78, `rgba(${w.coreR}, ${w.coreG}, ${w.coreB}, ${peakAlpha})`);
+          grad.addColorStop(1, `rgba(${w.r}, ${w.g}, ${w.b}, 0)`);
+
+          ctx.beginPath();
+          ctx.moveTo(topPoints[0].x, topPoints[0].y);
+          for (let i = 1; i <= segments; i++) {
+            const prev = topPoints[i - 1];
+            const curr = topPoints[i];
+            const midX = (prev.x + curr.x) * 0.5;
+            const midY = (prev.y + curr.y) * 0.5;
+            ctx.quadraticCurveTo(prev.x, prev.y, midX, midY);
+          }
+          ctx.lineTo(topPoints[segments].x, topPoints[segments].y);
+
+          for (let i = segments; i >= 1; i--) {
+            const prev = bottomPoints[i];
+            const curr = bottomPoints[i - 1];
+            const midX = (prev.x + curr.x) * 0.5;
+            const midY = (prev.y + curr.y) * 0.5;
+            ctx.quadraticCurveTo(prev.x, prev.y, midX, midY);
+          }
+          ctx.lineTo(bottomPoints[0].x, bottomPoints[0].y);
+          ctx.closePath();
+
+          ctx.fillStyle = grad;
+          ctx.fill();
         }
 
         requestAnimationFrame(render);
