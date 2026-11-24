@@ -276,8 +276,8 @@
         </button>
       </div>
 
-      <!-- 即時問答列表 -->
-      <div id="dispatches-container" class="space-y-4">
+      <!-- 即時路況報平安網格 (三個一排，共 30 筆最新現場路況與照片) -->
+      <div id="dispatches-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         <!-- 動態載入 -->
       </div>
     </section>
@@ -743,22 +743,49 @@
         renderVerifiedReviews(data.travelerReviews);
       }
 
-      // 即時問答
+      // 即時路況報平安 (三個一排，包含現場實景照片、最新路況燈號、車型與通報)
       if (data && data.communityDispatches) {
         const dispContainer = document.getElementById('dispatches-container');
         if (dispContainer) {
+          const defaultSnow = "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80";
           dispContainer.innerHTML = data.communityDispatches.map(item => {
+            const photoSrc = item.photoUrl || defaultSnow;
             return `
-              <div class="bg-white/[0.03] border border-white/10 p-5 space-y-2.5">
-                <div class="flex items-center justify-between text-xs font-mono">
-                  <div class="flex items-center gap-2">
-                    <span class="px-2 py-0.5 text-[10px] border ${item.tagClass}">${item.typeLabelZh}</span>
-                    <span class="text-white font-bold">${item.author}</span>
+              <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-amber-400/40 rounded-none flex flex-col justify-between overflow-hidden shadow-xl group transition-all duration-300">
+                <!-- 現場路況實拍照片 -->
+                <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+                  <img src="${photoSrc}" alt="${item.location}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+                  
+                  <!-- 路況警示燈號標籤 -->
+                  <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                    <span class="px-2 py-0.5 text-[10px] font-mono border ${item.tagClass || 'bg-amber-950/80 text-amber-300 border-amber-500/30'}">
+                      ● ${item.typeLabelZh}
+                    </span>
                   </div>
-                  <span class="text-slate-400">${item.location} • ${item.date}</span>
+
+                  <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+                    <span class="text-amber-300 truncate">📍 ${item.location}</span>
+                    <span class="text-slate-400 shrink-0">${item.date}</span>
+                  </div>
                 </div>
-                <p class="text-xs sm:text-sm text-slate-300 font-light leading-relaxed">${item.content}</p>
-                <div class="text-[10px] font-mono text-slate-400 pt-1">🚗 ${item.vehicle}</div>
+
+                <!-- 現場通報內容與車友資訊 -->
+                <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
+                  <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed">
+                    ${item.content}
+                  </p>
+
+                  <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+                    <div class="space-y-0.5">
+                      <span class="text-xs font-bold text-white block">${item.author}</span>
+                      <span class="text-[10px] text-slate-400 block truncate">🚗 ${item.vehicle}</span>
+                    </div>
+                    <span class="text-[10px] font-mono px-2 py-0.5 bg-emerald-950/80 text-emerald-300 border border-emerald-500/30">
+                      ✓ 現場回報
+                    </span>
+                  </div>
+                </div>
               </div>
             `;
           }).join('');
