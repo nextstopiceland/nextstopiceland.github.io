@@ -574,13 +574,25 @@
         <span data-i18n="pillSuperjeep">內陸高地越野</span>
       </button>
 
+      <button onclick="setCategoryFilter('aurora', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillAurora">夜間極光獵光</span>
+      </button>
+
+      <button onclick="setCategoryFilter('lagoon', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+        <span data-i18n="pillLagoon">地熱溫泉放鬆</span>
+      </button>
+
+      <button onclick="setCategoryFilter('klook-asia', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-cyan-950/40 text-cyan-200 border border-cyan-400/50 hover:border-cyan-300 hover:text-white">
+        <span data-i18n="pillKlook">★ Klook 亞洲旅客精選 (中文團/票券)</span>
+      </button>
+
     </div>
 
     <!-- 篩選狀態即時回饋條 & 排序工具 -->
     <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400 px-4 py-2.5 rounded-none bg-white/[0.04] backdrop-blur-md border border-white/10 max-w-4xl mx-auto">
       <div class="flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span><span data-i18n="currentFilterPrefix">當前篩選：</span><strong id="active-filter-label" class="text-white font-semibold">全部探險項目 (6 條精選行程已就緒)</strong></span>
+        <span><span data-i18n="currentFilterPrefix">當前篩選：</span><strong id="active-filter-label" class="text-white font-semibold">全部探險項目 (50+ 條精選行程已就緒)</strong></span>
       </div>
       <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
         <div class="flex items-center gap-1.5">
@@ -954,6 +966,9 @@
         pillSilfra: '大裂縫浮潛',
         pillVolcano: '活火山直升機',
         pillSuperjeep: '內陸高地越野',
+        pillAurora: '夜間極光獵光',
+        pillLagoon: '地熱溫泉放鬆',
+        pillKlook: '★ Klook 亞洲旅客精選 (中文團/票券)',
         seasonsHeading: 'Seasonal Expeditions & Timeless Wonders',
         seasonsSub: '依照旅行月份掌握氣溫走勢、日照長短與路況特性。搭配官方認證當季限定體驗與極簡穿搭守則。',
         tabSpring: '🌸 春 Spring (4-5月)',
@@ -989,6 +1004,9 @@
         pillSilfra: 'Silfra Snorkeling',
         pillVolcano: 'Volcano Helicopter',
         pillSuperjeep: 'Highland 4x4',
+        pillAurora: 'Northern Lights',
+        pillLagoon: 'Geothermal Spas',
+        pillKlook: '★ Klook Asia Highlights',
         seasonsHeading: 'Four Seasons of Iceland',
         seasonsSub: 'Plan by month to understand temperature trends, daylight hours, and road accessibility with curated seasonal expeditions and minimalist gear tips.',
         tabSpring: '🌸 Spring (Apr-May)',
@@ -1009,8 +1027,9 @@
 
       const seasonVal = document.getElementById('quick-season')?.value || 'all';
       const diffVal = document.getElementById('quick-difficulty')?.value || 'all';
+      const sortVal = document.getElementById('sort-select')?.value || 'featured';
 
-      const filtered = allExpeditions.filter(item => {
+      let filtered = allExpeditions.filter(item => {
         const matchCat = activeCategory === 'all' || item.category === activeCategory;
         
         let matchSeason = true;
@@ -1018,17 +1037,15 @@
           if (seasonVal === 'year-round') {
             matchSeason = item.seasonType === 'year-round';
           } else if (seasonVal === 'summer') {
-            // 夏季不含冬季限定藍冰洞與純夜間極光巴士
-            matchSeason = item.id !== 'vatna-blue-ice-cave' && item.id !== 'northern-lights-bus-cocoa';
+            // 夏季排除冬季限定行程
+            matchSeason = item.seasonType !== 'winter';
           } else if (seasonVal === 'winter') {
-            // 冬季全數可成團
-            matchSeason = true;
+            // 冬季排除夏季限定行程
+            matchSeason = item.seasonType !== 'summer';
           } else if (seasonVal === 'autumn') {
-            // 秋季冰洞尚未開放結凍
-            matchSeason = item.id !== 'vatna-blue-ice-cave';
+            matchSeason = item.seasonType !== 'summer';
           } else if (seasonVal === 'spring') {
-            // 春季冰洞春融關閉
-            matchSeason = item.id !== 'vatna-blue-ice-cave';
+            matchSeason = item.seasonType !== 'winter';
           } else {
             matchSeason = item.seasonType === seasonVal;
           }
@@ -1037,6 +1054,15 @@
         const matchDiff = diffVal === 'all' || item.difficultyLevel === diffVal;
         return matchCat && matchSeason && matchDiff;
       });
+
+      // 排序邏輯實作
+      if (sortVal === 'price-asc') {
+        filtered.sort((a, b) => (a.priceEuro || 0) - (b.priceEuro || 0));
+      } else if (sortVal === 'price-desc') {
+        filtered.sort((a, b) => (b.priceEuro || 0) - (a.priceEuro || 0));
+      } else if (sortVal === 'rating-desc') {
+        filtered.sort((a, b) => ((b.rating || 0) * 10000 + (b.reviewsCount || 0)) - ((a.rating || 0) * 10000 + (a.reviewsCount || 0)));
+      }
 
       if (filtered.length === 0) {
         grid.innerHTML = `
@@ -1061,10 +1087,11 @@
               <div class="relative w-full aspect-[16/10] overflow-hidden">
                 <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#0A101A] via-transparent to-black/30"></div>
-                <div class="absolute top-4 left-4">
-                  <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-cyan-500/20 backdrop-blur-md text-cyan-200 border border-cyan-400/30">
+                <div class="absolute top-4 left-4 flex flex-col gap-1 items-start">
+                  <span class="px-3 py-1 rounded-none text-[11px] font-semibold bg-cyan-950/80 backdrop-blur-md text-cyan-200 border border-cyan-400/40">
                     ${badge}
                   </span>
+                  ${item.partnerPlatform ? `<span class="px-2 py-0.5 text-[9px] font-mono tracking-widest uppercase font-bold ${item.partnerPlatform === 'Klook' ? 'bg-orange-500/80 text-white' : item.partnerPlatform === 'Viator' ? 'bg-emerald-600/80 text-white' : 'bg-sky-600/80 text-white'}">${item.partnerPlatform}</span>` : ''}
                 </div>
                 <div class="absolute top-4 right-4">
                   <span class="px-2.5 py-1 rounded-full text-[11px] font-mono bg-black/60 backdrop-blur-md text-amber-300 border border-white/15">
@@ -1466,7 +1493,7 @@
       });
 
       const labelMap = {
-        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (6 條精選行程已就緒)',
+        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (50+ 條精選行程已就緒)',
         'ice-caves': currentLang === 'en' ? 'Crystal Ice Caves (Winter Exclusive)' : '晶透藍冰洞（冬季天然限定）',
         'glacier-hike': currentLang === 'en' ? 'Glacier Hike & Ice Climbing (B2 Crampons)' : '冰川健行與垂直攀冰（含 B2 冰爪檢驗）',
         'silfra': currentLang === 'en' ? 'Silfra Tectonic Fissure Snorkeling' : '辛格韋德利板塊裂縫乾式浮潛',
@@ -1517,7 +1544,7 @@
       btnElement.classList.add('border-cyan-400', 'bg-cyan-500/20', 'text-white', 'font-semibold', 'shadow-lg', 'shadow-cyan-500/15');
 
       const labelMap = {
-        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (6 條精選行程已就緒)',
+        'all': currentLang === 'en' ? 'All Expeditions (6 Handpicked Tours Ready)' : '全部探險項目 (50+ 條精選行程已就緒)',
         'ice-caves': currentLang === 'en' ? 'Crystal Ice Caves (Winter Exclusive)' : '晶透藍冰洞（冬季天然限定）',
         'glacier-hike': currentLang === 'en' ? 'Glacier Hike & Ice Climbing (B2 Crampons)' : '冰川健行與垂直攀冰（含 B2 冰爪檢驗）',
         'silfra': currentLang === 'en' ? 'Silfra Tectonic Fissure Snorkeling' : '辛格韋德利板塊裂縫乾式浮潛',
