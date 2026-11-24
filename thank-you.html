@@ -55,55 +55,39 @@
     </nav>
   </header>
 
+    <!-- ======================================================== -->
+  <!-- HERO BANNER: 滿版極地極光大圖 + 官方 IG / Twitter(X) / 官方信箱 -->
   <!-- ======================================================== -->
-  <!-- HERO BANNER: 滿版極地極光大圖 (3秒視覺震撼 + 官方社群主按鈕) -->
-  <!-- ======================================================== -->
-  <section class="relative min-h-[60vh] flex flex-col justify-end pb-12 pt-20 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-white/10">
+  <section class="relative min-h-[42vh] flex flex-col justify-end pb-10 pt-16 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-white/10">
     <div class="absolute inset-0 z-0">
       <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2400&q=85"
            alt="Iceland Aurora & Glacier River"
-           class="w-full h-full object-cover object-center filter brightness-65 contrast-110 scale-105 transition-transform duration-1000">
+           class="w-full h-full object-cover object-center filter brightness-60 contrast-110 scale-105 transition-transform duration-1000">
       <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-[#05070B]/50 to-transparent"></div>
     </div>
 
     <div class="relative z-10 max-w-5xl mx-auto w-full text-center space-y-6">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-mono backdrop-blur-md shadow-lg">
-        <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
-        <span id="t-verified">PASS UNLOCKED · 全冰島即時攝影機地圖已就緒</span>
-      </div>
-
-      <div class="space-y-3">
-        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl text-white font-normal leading-[1.12]">
-          Welcome to the Arctic Circle<br/>
-          <span class="italic text-cyan-200" id="t-hero-sub">官方 IG 實景動態 ＆ 全球車友連線</span>
-        </h1>
-        <p class="text-sm sm:text-base text-slate-200 font-light max-w-2xl mx-auto leading-relaxed drop-shadow" id="t-hero-desc">
-          冰島天氣一小時變四次。追蹤我們的官方 Instagram 與各國車友群組，出發前即時看今日無修圖路況與極光爆發實況！
-        </p>
-      </div>
-
-      <!-- 3 大超吸睛官方社群直達膠囊按鈕 (IG + LINE / WhatsApp) -->
-      <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-        <!-- 1. 官方 Instagram (全球通用視覺核心) -->
+      <!-- 官方社群與官方信箱直達膠囊按鈕 (IG + Twitter/X + Email) -->
+      <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
+        <!-- 1. 官方 Instagram -->
         <a href="https://www.instagram.com/himydream.studio" target="_blank" rel="noopener noreferrer"
-           class="px-5 py-3 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 hover:opacity-95 text-white font-mono text-xs sm:text-sm font-bold flex items-center gap-2 shadow-[0_0_25px_rgba(236,72,153,0.4)] transition-all transform hover:-translate-y-0.5">
+           class="px-6 py-3 rounded-full bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 hover:opacity-95 text-white font-mono text-xs sm:text-sm font-bold flex items-center gap-2 shadow-[0_0_25px_rgba(236,72,153,0.35)] transition-all transform hover:-translate-y-0.5">
           <i data-lucide="instagram" class="w-4 h-4"></i>
-          <span>追蹤官方 Instagram (@himydream.studio)</span>
+          <span>Instagram (@himydream.studio)</span>
         </a>
 
-        <!-- 2. 中文 LINE (亞洲/台港專屬) -->
-        <a href="https://line.me/ti/p/~himydream" target="_blank" rel="noopener noreferrer"
-           id="line-cta-btn"
-           class="px-5 py-3 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-mono text-xs sm:text-sm font-bold flex items-center gap-2 shadow-[0_0_20px_rgba(6,199,85,0.35)] transition-all transform hover:-translate-y-0.5">
-          <i data-lucide="message-circle" class="w-4 h-4"></i>
-          <span id="t-line-btn">加入 LINE 即時群組 (路況報平安)</span>
+        <!-- 2. 全球 Twitter / X -->
+        <a href="https://twitter.com/himydream" target="_blank" rel="noopener noreferrer"
+           class="px-6 py-3 rounded-full bg-black hover:bg-slate-900 text-white border border-white/25 font-mono text-xs sm:text-sm font-bold flex items-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.15)] transition-all transform hover:-translate-y-0.5">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          <span>Twitter / X (@himydream)</span>
         </a>
 
-        <!-- 3. WhatsApp (歐美/全球專屬) -->
-        <a href="https://wa.me/message/himydream" target="_blank" rel="noopener noreferrer"
-           class="px-5 py-3 rounded-full bg-white/10 hover:bg-white/20 text-slate-200 border border-white/20 font-mono text-xs sm:text-sm font-medium flex items-center gap-2 backdrop-blur-md transition-all">
-          <i data-lucide="globe" class="w-4 h-4 text-cyan-400"></i>
-          <span>Global WhatsApp Group</span>
+        <!-- 3. 官方信箱 -->
+        <a href="mailto:himydream.studio0220@gmail.com"
+           class="px-6 py-3 rounded-full bg-cyan-950/80 hover:bg-cyan-900 text-cyan-300 border border-cyan-400/50 font-mono text-xs sm:text-sm font-medium flex items-center gap-2 backdrop-blur-md transition-all">
+          <i data-lucide="mail" class="w-4 h-4 text-cyan-400"></i>
+          <span>himydream.studio0220@gmail.com</span>
         </a>
       </div>
     </div>

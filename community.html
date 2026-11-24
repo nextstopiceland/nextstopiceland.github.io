@@ -731,5 +731,36 @@
       lucide.createIcons();
     });
   </script>
+
+  <!-- ======================================================== -->
+  <!-- 離站挽留彈窗 (Exit-Intent Modal) -->
+  <!-- ======================================================== -->
+  <div id="exit-intent-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden flex items-center justify-center p-4">
+    <div class="bg-[#090D14] border border-cyan-400/50 p-6 sm:p-8 max-w-lg w-full space-y-6 shadow-2xl relative text-center rounded-2xl overflow-hidden">
+      <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-400 via-teal-400 to-amber-400"></div>
+      <button onclick="closeExitIntentModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg font-mono p-1 cursor-pointer">✕</button>
+
+      <div class="w-12 h-12 rounded-full bg-cyan-500/20 border border-cyan-400/40 text-cyan-300 flex items-center justify-center mx-auto">
+        <i data-lucide="video" class="w-6 h-6"></i>
+      </div>
+
+      <div class="space-y-2">
+        <h3 class="text-xl font-editorial text-white">等一下！您還沒領取全島即時路況攝影機？</h3>
+        <p class="text-xs text-slate-300 font-light leading-relaxed">
+          冰島天氣一小時變四次。出發前先解鎖全島 80+ 即時攝影機、南岸強風警戒與 4WD 自駕專屬比價！
+        </p>
+      </div>
+
+      <div class="pt-2 flex flex-col sm:flex-row gap-3">
+        <a href="thank-you.html" class="flex-1 py-3 px-4 rounded-full bg-cyan-400 hover:bg-cyan-300 text-black font-mono text-xs font-bold transition-all shadow-lg text-center">
+          立即免費領取攝影機 ＆ 折扣
+        </a>
+        <button onclick="closeExitIntentModal()" class="py-3 px-4 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 text-xs font-mono transition-all cursor-pointer">
+          暫時不需要
+        </button>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
