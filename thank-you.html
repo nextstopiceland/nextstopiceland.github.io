@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>領取成功！全冰島即時路況攝影機與風速雷達 | NEXT STOP: ICELAND</title>
+  <meta name="description" content="感謝領取全冰島即時攝影機清單。加入 LINE 官方帳號與全球車友社群，掌握極地黑冰風暴第一手路況，並獲得專屬自駕分潤折扣。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #05070B; }
+  </style>
+</head>
+<body class="bg-[#05070B] text-slate-100 antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
+
+  <!-- 頂部導覽列 -->
+  <header class="sticky top-0 z-40 w-full bg-[#05070B]/90 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
+            NEXT STOP: ICELAND
+          </span>
+          <span class="text-[9px] tracking-[0.25em] text-cyan-400 font-mono font-medium">EXPEDITION DISPATCH</span>
+        </div>
+      </a>
+
+      <!-- 語言切換 -->
+      <div class="flex items-center gap-3">
+        <button onclick="toggleLang()" id="lang-btn" class="px-3 py-1 text-xs font-mono border border-white/20 bg-white/5 hover:border-cyan-400 text-slate-200 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-400 hover:text-white underline underline-offset-4 hidden sm:inline">
+          返回專刊文章
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 主內容容器 -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 space-y-16">
+
+    <!-- 1. 成功確認與核心誘餌交付區 -->
+    <section class="text-center space-y-6">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-mono">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+        <span id="t-verified">資料已成功送出 · 歡迎加入冰島極地連線</span>
+      </div>
+
+      <div class="space-y-3">
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl text-white font-normal leading-[1.15]">
+          Welcome to the Field Dispatch<br/>
+          <span class="italic text-cyan-200" id="t-hero-sub">全冰島即時路況攝影機 ＆ 私域連線</span>
+        </h1>
+        <p class="text-sm sm:text-base text-slate-300 font-light max-w-2xl mx-auto leading-relaxed" id="t-hero-desc">
+          冰島天氣一小時變四次。我們為你整理了 Vegagerðin 官方全島近百處即時攝影機清單，以及當遇到強風、暴雪與黑冰時的第一手路況直達通道。
+        </p>
+      </div>
+
+      <!-- 兩大核心私域管道 (繁中 LINE / 英文 WhatsApp & Email) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto pt-4 text-left">
+        <!-- LINE 官方社群 (中文主推) -->
+        <div class="p-5 bg-gradient-to-br from-[#06C755]/15 via-white/[0.02] to-transparent border border-[#06C755]/30 flex flex-col justify-between space-y-4 shadow-lg">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 text-[10px] font-mono tracking-wider bg-[#06C755]/30 text-[#06C755] border border-[#06C755]/50 font-bold uppercase">
+                TAIWAN &amp; HK COMMUNITY
+              </span>
+              <i data-lucide="message-circle" class="w-5 h-5 text-[#06C755]"></i>
+            </div>
+            <h3 class="text-base font-bold text-white">加入 LINE 官方群組 / 領攝影機地圖</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              每日自動推播黑冰與風速預警，旅途中遇到任何路況或行程疑問，群內車友與站長在線即時互助！
+            </p>
+          </div>
+          <a href="https://line.me/ti/p/~himydream" target="_blank" rel="noopener noreferrer"
+             class="w-full py-2.5 text-center text-xs font-mono font-bold tracking-wider bg-[#06C755] hover:bg-[#05b34c] text-white transition-all shadow-md">
+            一鍵加入 LINE 連線 (獲取 Google 攝影機圖層)
+          </a>
+        </div>
+
+        <!-- WhatsApp & Email (全球海外客主推) -->
+        <div class="p-5 bg-gradient-to-br from-cyan-500/15 via-white/[0.02] to-transparent border border-cyan-400/30 flex flex-col justify-between space-y-4 shadow-lg">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 text-[10px] font-mono tracking-wider bg-cyan-950 text-cyan-300 border border-cyan-400/40 font-bold uppercase">
+                GLOBAL DISPATCH
+              </span>
+              <i data-lucide="globe" class="w-5 h-5 text-cyan-400"></i>
+            </div>
+            <h3 class="text-base font-bold text-white">Global WhatsApp / Email Alerts</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              Connect with travelers across 25+ countries. Get real-time weather alerts, Road.is cams &amp; aurora forecast dispatches.
+            </p>
+          </div>
+          <a href="mailto:himydream.studio0220@gmail.com?subject=Join%20Iceland%20Global%20Dispatch"
+             class="w-full py-2.5 text-center text-xs font-mono font-bold tracking-wider bg-cyan-500 hover:bg-cyan-400 text-black transition-all shadow-md">
+            Join Global WhatsApp / Newsletter
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 全冰島精選重點路況攝影機直達卡片 -->
+    <section class="space-y-6 pt-4 border-t border-white/10">
+      <div class="text-center space-y-2">
+        <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest block">LIVE FIELD MONITORING</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white" id="t-cam-title">全冰島四大重點自駕路況攝影機</h2>
+        <p class="text-xs sm:text-sm text-slate-400 font-light max-w-xl mx-auto" id="t-cam-desc">
+          點擊直達冰島交通局（Vegagerðin）現場即時靜態／動態鏡頭，出門前確認地面結冰與能見度。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Cam 1: 南岸維克 -->
+        <div class="p-4 bg-white/[0.03] border border-white/10 space-y-3 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono text-amber-400 uppercase">SOUTH COAST</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Vík ＆ Reynisfjara</h4>
+            <p class="text-xs text-slate-400 font-light">
+              南岸陣風極強，下車握門與黑冰觀測重點路段。
+            </p>
+          </div>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white">
+            <span>查看維克現場攝影機</span>
+          </a>
+        </div>
+
+        <!-- Cam 2: 傑古沙龍冰河湖 -->
+        <div class="p-4 bg-white/[0.03] border border-white/10 space-y-3 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono text-cyan-400 uppercase">SOUTHEAST</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Jökulsárlón Lagoon</h4>
+            <p class="text-xs text-slate-400 font-light">
+              浮冰湖面與鑽石黑沙灘能見度、天候觀察。
+            </p>
+          </div>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white">
+            <span>查看冰河湖現場攝影機</span>
+          </a>
+        </div>
+
+        <!-- Cam 3: 斯奈山半島教會山 -->
+        <div class="p-4 bg-white/[0.03] border border-white/10 space-y-3 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono text-teal-400 uppercase">WEST ICELAND</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Kirkjufell ＆ Grundarfjörður</h4>
+            <p class="text-xs text-slate-400 font-light">
+              斯奈山峽灣側風與冬季積雪路面清雪進度。
+            </p>
+          </div>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white">
+            <span>查看斯奈山現場攝影機</span>
+          </a>
+        </div>
+
+        <!-- Cam 4: 北部米湖與高地 -->
+        <div class="p-4 bg-white/[0.03] border border-white/10 space-y-3 flex flex-col justify-between">
+          <div class="space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono text-indigo-400 uppercase">NORTH ICELAND</span>
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            </div>
+            <h4 class="text-sm font-bold text-white">Mývatn &amp; Möðrudalur</h4>
+            <p class="text-xs text-slate-400 font-light">
+              一號公路海拔最高路段，極寒與暴雪防護必看。
+            </p>
+          </div>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1 text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white">
+            <span>查看米湖現場攝影機</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 高轉化分潤推薦卡片 (Affiliate Conversion Engine) -->
+    <section class="space-y-6 pt-4 border-t border-white/10">
+      <div class="text-center space-y-2">
+        <span class="text-xs font-mono text-amber-400 uppercase tracking-widest block">PARTNER EXCLUSIVE PRIVILEGES</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-white" id="t-privilege-title">極地實測夥伴專屬自駕與行程特惠</h2>
+        <p class="text-xs sm:text-sm text-slate-400 font-light max-w-xl mx-auto" id="t-privilege-desc">
+          冰島踩線萬公里合作推薦：透明保險、免費取消與荒野通訊保障。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1: DiscoverCars -->
+        <div class="p-6 bg-gradient-to-br from-cyan-950/30 via-white/[0.02] to-transparent border border-cyan-400/30 space-y-4 flex flex-col justify-between shadow-xl">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950 text-cyan-300 border border-cyan-400/40 uppercase font-semibold">4WD RENTAL</span>
+              <span class="text-xs text-slate-400 font-mono">零自負額全險推薦</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">DiscoverCars 冰島租車比價</h3>
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+              全冰島 20+ 家本土與國際租車即時比價，提供含碎石險、防沙塵與風門保護方案，48 小時前免費取消。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-block text-center py-2 bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-400/50 text-xs font-mono font-bold transition-all">
+              前往 DiscoverCars 比價租車
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: GetYourGuide -->
+        <div class="p-6 bg-gradient-to-br from-amber-950/30 via-white/[0.02] to-transparent border border-amber-400/30 space-y-4 flex flex-col justify-between shadow-xl">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-amber-950 text-amber-300 border border-amber-400/40 uppercase font-semibold">EXPEDITION TOURS</span>
+              <span class="text-xs text-slate-400 font-mono">持證專業嚮導</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">GetYourGuide 冰川與冰洞</h3>
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+              瓦特納水晶藍冰洞、索爾黑馬攀冰與金圈地熱溫泉。支援出發前 24 小時全額免費退款，不怕暴雪攪局。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-block text-center py-2 bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/50 text-xs font-mono font-bold transition-all">
+              預訂認證冰川與極光行程
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Yesim eSIM -->
+        <div class="p-6 bg-gradient-to-br from-teal-950/30 via-white/[0.02] to-transparent border border-teal-400/30 space-y-4 flex flex-col justify-between shadow-xl">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-teal-950 text-teal-300 border border-teal-400/40 uppercase font-semibold">HIGH-SPEED ESIM</span>
+              <span class="text-xs text-slate-400 font-mono">荒野高覆蓋率</span>
+            </div>
+            <h3 class="text-lg font-bold text-white">Yesim 歐洲冰島高速 eSIM</h3>
+            <p class="text-xs text-slate-300 font-light leading-relaxed">
+              免換實體卡，掃描 QR Code 即刻開通。支援冰島兩大本土電信自動切換，峽灣山區查天氣路況不卡頓。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer"
+               class="w-full inline-block text-center py-2 bg-teal-500/20 hover:bg-teal-500/30 text-teal-300 border border-teal-400/50 text-xs font-mono font-bold transition-all">
+              領取 Yesim 高速上網方案
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 猜你接下來需要：回流全站高權重深度專刊 (延續 Cookie 壽命) -->
+    <section class="space-y-6 pt-4 border-t border-white/10">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest block">ESSENTIAL FIELD ARTICLES</span>
+          <h2 class="text-xl font-bold text-white" id="t-article-heading">出發前必看：冰島老司機真實經驗手冊</h2>
+        </div>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">
+          查看全部 50 篇專刊
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-left">
+        <a href="article-wind-door-protocol.html" class="p-4 bg-white/[0.03] border border-white/10 hover:border-cyan-400/50 transition-all group block">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block mb-1">Vol. 19 · WIND &amp; DOORS</span>
+          <h4 class="text-sm font-semibold text-white group-hover:text-cyan-200 transition-colors leading-snug">
+            冰島吹風開車門真的會折斷：停車朝向、雙手握門與車險理賠界線
+          </h4>
+          <p class="text-xs text-slate-400 font-light mt-1.5 line-clamp-2">
+            親身經歷差點被強風吹飛車門的驚險瞬間！為什麼所有車險都不賠風門折斷、停車一定要逆風的關鍵習慣。
+          </p>
+        </a>
+
+        <a href="article-gas-stations.html" class="p-4 bg-white/[0.03] border border-white/10 hover:border-cyan-400/50 transition-all group block">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block mb-1">Vol. 14 · REFUELING &amp; PIN</span>
+          <h4 class="text-sm font-semibold text-white group-hover:text-cyan-200 transition-colors leading-snug">
+            冰島加油站怎麼加才不會卡關？自助加油機操作、PIN 碼與油槍顏色辨識
+          </h4>
+          <p class="text-xs text-slate-400 font-light mt-1.5 line-clamp-2">
+            荒郊野外無人加油站刷卡技巧：為什麼千萬別按 Fill Up 滿油、如何看清黑色柴油與綠色汽油油槍。
+          </p>
+        </a>
+
+        <a href="article-car-return.html" class="p-4 bg-white/[0.03] border border-white/10 hover:border-cyan-400/50 transition-all group block">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block mb-1">Vol. 18 · CAR RETURN</span>
+          <h4 class="text-sm font-semibold text-white group-hover:text-cyan-200 transition-colors leading-snug">
+            還車前怎麼洗車與加油？善用加油站免費高壓水槍與油錶拍照存證
+          </h4>
+          <p class="text-xs text-slate-400 font-light mt-1.5 line-clamp-2">
+            車身卡滿火山灰會不會被罰款？各大加油站免費水槍沖洗位置、滿油拍照存證的省錢交車秘技。
+          </p>
+        </a>
+
+        <a href="community.html" class="p-4 bg-white/[0.03] border border-white/10 hover:border-cyan-400/50 transition-all group block">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block mb-1">LIVE PHOTO WALL</span>
+          <h4 class="text-sm font-semibold text-white group-hover:text-cyan-200 transition-colors leading-snug">
+            冰島旅遊經驗留言板 ＆ 全球車友現場照片牆
+          </h4>
+          <p class="text-xs text-slate-400 font-light mt-1.5 line-clamp-2">
+            來自 25+ 國家車友今日現場無修圖路況回報，留一句心得給下一位旅人，互相報平安。
+          </p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 底部版權與聯繫信箱 -->
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500 mt-20">
+    <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="mailto:himydream.studio0220@gmail.com" class="text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1.5 transition-colors">
+        <i data-lucide="mail" class="w-3.5 h-3.5 text-cyan-400"></i>
+        <span>聯繫我們：himydream.studio0220@gmail.com</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    let currentLang = 'zh';
+    function toggleLang() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      const isEn = currentLang === 'en';
+      document.getElementById('lang-btn').textContent = isEn ? '中文' : 'EN / 中文';
+      
+      document.getElementById('t-verified').textContent = isEn 
+        ? 'Dispatch Sent · Welcome to Iceland Explorer Network' 
+        : '資料已成功送出 · 歡迎加入冰島極地連線';
+
+      document.getElementById('t-hero-sub').textContent = isEn 
+        ? 'Live Road Cams & Global Community Dispatch' 
+        : '全冰島即時路況攝影機 ＆ 私域連線';
+
+      document.getElementById('t-hero-desc').textContent = isEn 
+        ? 'Icelandic weather changes four times an hour. Here is your direct access to Vegagerðin road cameras, wind radar, and verified local tips.' 
+        : '冰島天氣一小時變四次。我們為你整理了 Vegagerðin 官方全島近百處即時攝影機清單，以及當遇到強風、暴雪與黑冰時的第一手路況直達通道。';
+
+      document.getElementById('t-cam-title').textContent = isEn 
+        ? 'Top 4 Iceland Real-Time Road Cameras' 
+        : '全冰島四大重點自駕路況攝影機';
+
+      document.getElementById('t-privilege-title').textContent = isEn 
+        ? 'Exclusive Partner Discounts & Logistics' 
+        : '極地實測夥伴專屬自駕與行程特惠';
+    }
+  </script>
+</body>
+</html>
