@@ -52,15 +52,35 @@
   }
 
   function injectNavbarFavoriteLink() {
-    const nav = document.querySelector('header nav');
-    if (!nav || document.getElementById('nav-favorites-link')) return;
+    const navRight = document.querySelector('header nav .flex.items-center.gap-3') || document.querySelector('header nav');
+    if (!navRight || document.getElementById('nav-favorites-link')) return;
     const count = getFavorites().length;
-    const link = document.createElement('a');
-    link.id = 'nav-favorites-link';
-    link.href = 'favorites.html';
-    link.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-cyan-400/40 bg-cyan-950/40 hover:bg-cyan-900/60 text-xs font-mono text-cyan-300 hover:text-white transition-colors shrink-0';
-    link.innerHTML = `<span>♥</span><span>收藏</span><span class="fav-nav-count px-1.5 py-0.5 rounded-full bg-cyan-400/20 text-[10px]">${count}</span>`;
-    nav.appendChild(link);
+
+    // 建立小圖示容器 (包含留言板小 ICON + 收藏愛心 ICON，無冗餘文字)
+    const iconGroup = document.createElement('div');
+    iconGroup.id = 'nav-quick-icons';
+    iconGroup.className = 'flex items-center gap-2 shrink-0';
+
+    // 1. 留言板小 ICON (純圖示)
+    const commLink = document.createElement('a');
+    commLink.id = 'nav-community-icon';
+    commLink.href = 'community.html';
+    commLink.title = '冰島旅遊經驗留言板';
+    commLink.className = 'w-8 h-8 rounded-full border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0';
+    commLink.innerHTML = '<svg class="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>';
+
+    // 2. 收藏愛心 ICON (無收藏文字，純愛心 + 數字標籤)
+    const favLink = document.createElement('a');
+    favLink.id = 'nav-favorites-link';
+    favLink.href = 'favorites.html';
+    favLink.title = '我的行程收藏';
+    favLink.className = 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0';
+    favLink.innerHTML = '<span class="text-sm text-rose-400">♥</span><span class="fav-nav-count px-1 py-0.2 rounded-full bg-rose-500/20 text-[10px]">' + count + '</span>';
+
+    iconGroup.appendChild(commLink);
+    iconGroup.appendChild(favLink);
+
+    navRight.insertBefore(iconGroup, navRight.firstChild);
   }
 
   function injectArticleFavoriteButton() {
@@ -88,7 +108,7 @@
       btn.className = active
         ? 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-rose-400/60 bg-rose-500/20 text-rose-300 text-xs font-mono transition-colors cursor-pointer'
         : 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/25 bg-white/5 hover:border-cyan-400/60 text-slate-200 text-xs font-mono transition-colors cursor-pointer';
-      btn.innerHTML = active ? '<span>♥</span><span>已收藏</span>' : '<span>♡</span><span>收藏文章</span>';
+      btn.innerHTML = active ? '<span>♥</span>' : '<span>♡</span>';
     };
     renderBtn();
     btn.addEventListener('click', () => {
