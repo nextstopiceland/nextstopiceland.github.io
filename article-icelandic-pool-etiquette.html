@@ -102,55 +102,61 @@
     </div>
   </header>
 
+    <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner (Vol. 01-27 統一奢華視覺版型) -->
   <!-- ======================================================== -->
-  <!-- SECTION 1: HERO & ARTICLE HEADER -->
-  <!-- ======================================================== -->
-  <section class="relative pt-12 pb-16 overflow-hidden border-b border-white/10">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- 麵包屑 -->
-      <nav class="flex items-center gap-2 text-xs font-mono text-slate-400 mb-6">
-        <a href="index.html" class="hover:text-slate-200">HOME</a>
-        <span>/</span>
-        <a href="articles.html" class="hover:text-slate-200">FIELD NOTES</a>
-        <span>/</span>
-        <span class="text-cyan-400">VOL. 35</span>
-      </nav>
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80"
+           alt="Vol. 35 | Icelandic Pool & Sauna Culture: The Mandatory Naked Shower Rule"
+           class="w-full h-full object-cover object-center filter brightness-85">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/45 via-[#06101c]/55 to-[#06101c]"></div>
+    </div>
 
-      <!-- 文章分類與閱讀時間標籤 -->
-      <div class="flex flex-wrap items-center gap-3 mb-4 text-xs font-mono tracking-wider">
-        <span class="px-2.5 py-1 bg-cyan-950/80 border border-cyan-500/40 text-cyan-300 uppercase" data-zh="冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮" data-en="Homestay Etiquette, Culture & Gifts">冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮</span>
-        <span class="text-slate-400">·</span>
-        <span class="text-slate-400 uppercase tracking-widest" data-zh="6 分鐘閱讀" data-en="6 MIN READ">6 分鐘閱讀</span>
-        <span class="text-slate-400">·</span>
-        <span class="text-cyan-400/90 font-semibold uppercase">VOL. 35</span>
-      </div>
-
-      <!-- 英文精品大標在上，中文副標在下 -->
-      <div class="space-y-4 mb-8">
-        <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl text-white font-normal tracking-tight leading-[1.1]">
-          Icelandic Pool & Sauna Culture: The Mandatory Naked Shower Rule
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            Vol. 35 · Homestay Etiquette, Culture & Gifts
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮｜6 分鐘閱讀" data-en="Homestay Etiquette, Culture & Gifts | 6 分鐘閱讀">
+            冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          Vol. 35 | Icelandic Pool & Sauna Culture: The Mandatory Naked Shower Rule
         </h1>
-        <p class="text-lg sm:text-xl text-slate-300 font-light tracking-wide leading-relaxed" data-zh="冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴鐵律、泳衣保護與泡湯禮儀" data-en="Icelandic Thermal Pool Etiquette: Mandatory Naked Soap Showers, Hair Care & Hot Pot Culture">
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴鐵律、泳衣保護與泡湯禮儀" data-en="Vol. 35 | Icelandic Pool & Sauna Culture: The Mandatory Naked Shower Rule">
           冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴鐵律、泳衣保護與泡湯禮儀
         </p>
-      </div>
-
-      <!-- 導言引述框 -->
-      <div class="p-4 sm:p-5 border-l-2 border-cyan-400 bg-white/[0.02] mb-10 text-xs sm:text-sm text-slate-300 font-light leading-relaxed space-y-2">
-        <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest block">EXPEDITION PROTOCOL / DISPATCH SUMMARY</span>
-        <p data-zh="地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生鐵律，違者會被管理員當場糾正！" data-en="Why Iceland enforces mandatory naked soap showers before entering public pools and spas. Master locker room customs, hair protection from silica minerals, and hot pot etiquette.">
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生鐵律，違者會被管理員當場糾正！" data-en="Why Iceland enforces mandatory naked soap showers before entering public pools and spas. Master locker room customs, hair protection from silica minerals, and hot pot etiquette.">
           地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生鐵律，違者會被管理員當場糾正！
         </p>
       </div>
 
-      <!-- 主視覺圖 -->
-      <figure class="border border-white/15 bg-white/[0.02] p-2">
-        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1600&q=80" alt="Pristine geothermal pools: mandatory naked soap showers safeguard ultra-pure water quality" class="w-full aspect-[16/9] object-cover">
-        <figcaption class="text-xs font-mono text-slate-400 pt-2 px-1 flex flex-col sm:flex-row justify-between gap-1">
-          <span data-zh="純淨地熱溫泉水療與公共泳池：全裸肥皂淋浴是維持極致水質的最高公共衛生法規" data-en="Pristine geothermal pools: mandatory naked soap showers safeguard ultra-pure water quality">純淨地熱溫泉水療與公共泳池：全裸肥皂淋浴是維持極致水質的最高公共衛生法規</span>
-          <span class="text-slate-500 shrink-0">PHOTO: ARCTIC EXPEDITION JOURNAL</span>
-        </figcaption>
-      </figure>
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">CORE PROTOCOL</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block truncate">全島所有公共泳池（Sundlaug）...</span>
+          <span class="text-[11px] text-slate-400 block">第一手極地實測</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">SAFETY STANDARD</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block truncate">進更衣室前務必先在鞋櫃區「脫鞋赤腳進...</span>
+          <span class="text-[11px] text-slate-400 block">避免巨額損失避坑</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">FIELD GEAR &amp; SPECS</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block truncate">藍湖（Blue Lagoon）等高二...</span>
+          <span class="text-[11px] text-slate-400 block">官方持證標準</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">VERIFIED DISPATCH</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block">100% 真人踩線回饋</span>
+          <span class="text-[11px] text-slate-400 block">拒絕未求證農場文</span>
+        </div>
+      </div>
     </div>
   </section>
 
