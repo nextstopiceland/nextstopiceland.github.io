@@ -243,43 +243,31 @@
           </h2>
         </div>
 
-        <!-- 置中自動換行排版的磨砂膠囊按鈕 (直角 rounded-none 建築感排版，絕不裁切卡字) -->
-        <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
+        <!-- 簡潔俐落的分類膠囊按鈕 (5 大核心精選，高亮亞洲團Klook) -->
+        <div class="flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto">
           
-          <button onclick="setCategoryFilter('all', this)" class="category-pill active px-4 py-2.5 rounded-none text-xs font-semibold tracking-wide transition-all duration-300 border border-cyan-400 bg-cyan-500/20 text-white shadow-lg shadow-cyan-500/15">
-            <span data-i18n="pillAll">全部探險</span>
+          <button onclick="setCategoryFilter('all', this)" class="category-pill active px-3.5 py-2 rounded-none text-xs font-semibold tracking-wide transition-all duration-300 border border-cyan-400 bg-cyan-500/20 text-white shadow-lg shadow-cyan-500/15">
+            <span data-i18n="pillAll">全部行程</span>
           </button>
 
-          <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillCaves">晶透藍冰洞</span>
+          <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill px-3.5 py-2 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillCaves">藍冰洞與冰川</span>
           </button>
 
-          <button onclick="setCategoryFilter('glacier-hike', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillGlacier">冰川健行攀冰</span>
-          </button>
-
-          <button onclick="setCategoryFilter('silfra', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+          <button onclick="setCategoryFilter('silfra', this)" class="category-pill px-3.5 py-2 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
             <span data-i18n="pillSilfra">大裂縫浮潛</span>
           </button>
 
-          <button onclick="setCategoryFilter('volcano', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillVolcano">活火山直升機</span>
+          <button onclick="setCategoryFilter('volcano', this)" class="category-pill px-3.5 py-2 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillVolcano">火山與高地</span>
           </button>
 
-          <button onclick="setCategoryFilter('superjeep', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillSuperjeep">內陸高地越野</span>
+          <button onclick="setCategoryFilter('aurora', this)" class="category-pill px-3.5 py-2 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillAurora">極光與溫泉</span>
           </button>
 
-          <button onclick="setCategoryFilter('aurora', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillAurora">夜間極光獵光</span>
-          </button>
-
-          <button onclick="setCategoryFilter('lagoon', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-            <span data-i18n="pillLagoon">地熱溫泉放鬆</span>
-          </button>
-
-          <button onclick="setCategoryFilter('klook-asia', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-cyan-950/40 text-cyan-200 border border-cyan-400/50 hover:border-cyan-300 hover:text-white">
-            <span data-i18n="pillKlook">★ Klook 亞洲旅客精選 (中文團/票券)</span>
+          <button onclick="setCategoryFilter('klook-asia', this)" class="category-pill px-3.5 py-2 rounded-none text-xs font-bold tracking-wide transition-all duration-300 bg-gradient-to-r from-orange-500/20 to-amber-500/20 text-orange-300 border border-orange-400/60 hover:border-orange-300 hover:text-white shadow-md">
+            <span data-i18n="pillKlook">★ 亞洲團Klook</span>
           </button>
 
         </div>
@@ -899,15 +887,15 @@
         guideBadge: '100% 冰島官方 AIMG 專業認證登山嚮導帶隊',
         filterHeading: '探險行程分類篩選',
         filterDesc: '',
-        pillAll: '全部探險',
-        pillCaves: '晶透藍冰洞',
-        pillGlacier: '冰川健行攀冰',
+        pillAll: '全部行程',
+        pillCaves: '藍冰洞與冰川',
+        
         pillSilfra: '大裂縫浮潛',
-        pillVolcano: '活火山直升機',
-        pillSuperjeep: '內陸高地越野',
-        pillAurora: '夜間極光獵光',
-        pillLagoon: '地熱溫泉放鬆',
-        pillKlook: '★ Klook 亞洲旅客精選 (中文團/票券)',
+        pillVolcano: '火山與高地',
+        
+        pillAurora: '極光與溫泉',
+        
+        pillKlook: '★ 亞洲團Klook',
         seasonsHeading: 'Seasonal Expeditions & Timeless Wonders',
         seasonsSub: '依照旅行月份掌握氣溫走勢、日照長短與路況特性。搭配官方認證當季限定體驗與極簡穿搭守則。',
         tabSpring: '🌸 春 Spring (4-5月)',
@@ -937,15 +925,15 @@
         guideBadge: '100% Certified Local AIMG Mountain Guides',
         filterHeading: 'Expedition Category Filter',
         filterDesc: '',
-        pillAll: 'All Expeditions',
-        pillCaves: 'Crystal Caves',
-        pillGlacier: 'Glacier & Ice Climbing',
+        pillAll: 'All Tours',
+        pillCaves: 'Ice Caves & Glaciers',
+        
         pillSilfra: 'Silfra Snorkeling',
-        pillVolcano: 'Volcano Helicopter',
-        pillSuperjeep: 'Highland 4x4',
-        pillAurora: 'Northern Lights',
-        pillLagoon: 'Geothermal Spas',
-        pillKlook: '★ Klook Asia Highlights',
+        pillVolcano: 'Volcano & Highlands',
+        
+        pillAurora: 'Aurora & Spas',
+        
+        pillKlook: '★ Asian Tours Klook',
         seasonsHeading: 'Four Seasons of Iceland',
         seasonsSub: 'Plan by month to understand temperature trends, daylight hours, and road accessibility with curated seasonal expeditions and minimalist gear tips.',
         tabSpring: '🌸 Spring (Apr-May)',
@@ -969,7 +957,25 @@
       const sortVal = document.getElementById('sort-select')?.value || 'featured';
 
       let filtered = allExpeditions.filter(item => {
-        const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        let matchCat = false;
+        if (activeCategory === 'all') {
+          matchCat = true;
+        } else if (activeCategory === 'ice-caves') {
+          // 藍冰洞與冰川健行
+          matchCat = item.category === 'ice-caves' || item.category === 'glacier-hike';
+        } else if (activeCategory === 'silfra') {
+          matchCat = item.category === 'silfra';
+        } else if (activeCategory === 'volcano') {
+          // 火山與內陸高地
+          matchCat = item.category === 'volcano' || item.category === 'superjeep';
+        } else if (activeCategory === 'aurora') {
+          // 極光與地熱溫泉
+          matchCat = item.category === 'aurora' || item.category === 'lagoon';
+        } else if (activeCategory === 'klook-asia') {
+          matchCat = item.category === 'klook-asia';
+        } else {
+          matchCat = item.category === activeCategory;
+        }
         
         let matchSeason = true;
         if (seasonVal !== 'all') {
