@@ -153,7 +153,7 @@
 
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'card-fav-btn absolute top-3 right-3 z-20 w-8 h-8 rounded-full flex items-center justify-center backdrop-blur-md border transition-all cursor-pointer';
+      btn.className = 'card-fav-btn absolute top-2.5 right-2.5 z-20 w-7 h-7 rounded-full flex items-center justify-center backdrop-blur-md border transition-all cursor-pointer shadow-lg';
       const syncState = () => {
         const active = isFavorited(id);
         btn.style.backgroundColor = active ? 'rgba(244, 63, 94, 0.25)' : 'rgba(6, 16, 28, 0.7)';

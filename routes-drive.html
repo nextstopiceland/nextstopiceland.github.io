@@ -2132,13 +2132,13 @@
                 <img src="${imgUrl}" alt="${name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#0B111A] via-transparent to-black/40"></div>
                 
-                <div class="absolute top-3 left-3">
-                  <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-[#0E2439]/90 text-cyan-300 border border-cyan-400/30 uppercase">
+                <div class="absolute top-3 left-3 flex flex-col items-start gap-1.5 z-10 max-w-[calc(100%-48px)]">
+                  <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-[#0E2439]/90 text-cyan-300 border border-cyan-400/30 uppercase backdrop-blur-sm">
                     ${category}
                   </span>
                 </div>
-                <div class="absolute top-3 right-3">
-                  <span class="px-2 py-0.5 rounded-none text-xs font-mono font-extrabold bg-amber-500/20 text-amber-300 border border-amber-400/30">
+                <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between z-10">
+                  <span class="px-2.5 py-1 rounded-none text-xs font-mono font-bold bg-black/85 text-amber-300 border border-amber-400/40 backdrop-blur-md shadow-md">
                     ${v.estDailyEur}
                   </span>
                 </div>
