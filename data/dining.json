@@ -748,7 +748,8 @@
       "titleEn": "Save 70% Food Budget at Bónus Piggy & Krónan Supermarkets",
       "contentZh": "冰島外食每餐人均約 3,000 - 6,000 ISK（約 700 - 1,400 台幣）。自駕者請善用全島連鎖超市：最便宜首選『小粉紅豬（Bónus）』，其次為蔬果肉品齊全的『Krónan』；千萬避免 24 小時營業的 10-11 超市（定價高出 30-50%）。採買必備：Skyr 優格、冷凍熟小蝦仁、義大利麵、切片火腿與吐司，搭配氣炸鍋或青旅廚房可大幅節省開銷。",
       "contentEn": "Eating out costs 3,000 - 6,000 ISK per person per meal. Cut costs drastically by stocking up at pink pig 'Bónus' and fresh-produce 'Krónan'. Strictly avoid '10-11' convenience stores where prices are marked up 30-50%. Essential cart items: Skyr, frozen cooked prawns, pasta, cured ham, and loaf bread.",
-      "icon": "shopping-cart"
+      "icon": "shopping-cart",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "tap-water-coffee-refill",
@@ -758,7 +759,8 @@
       "titleEn": "Drink Straight from the Tap (Never Buy Water) & Free Coffee Refills",
       "contentZh": "冰島自來水直接汲取自冰川融雪與地下玄武岩層過濾，是世界上純淨度頂級的天然礦泉水。請自備水壺直接開冷水龍頭生飲（切勿飲用熱水，因熱水含地熱硫磺味）；在冰島購買瓶裝水被在地人視為繳『智商稅』。此外，許多鄉間麵包店、咖啡店與加油站均有『Kaffi Ábót』文化（黑咖啡免費或低價自助續杯）。",
       "contentEn": "Icelandic cold tap water is pure, unfiltered glacial spring water sourced from deep basalt layers—100% free and superior to bottled brands (buying bottled water is considered a tourist blunder). Turn tap fully cold to avoid geothermal sulfur odors. Many rural bakeries and cafes offer 'Kaffi Ábót' (free self-serve coffee refills).",
-      "icon": "coffee"
+      "icon": "coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "no-tipping-early-closing",
@@ -768,7 +770,8 @@
       "titleEn": "100% No-Tipping Policy & Strict 20:00 Early Closures in Remote Towns",
       "contentZh": "冰島餐廳帳單已依法內含服務費（Service Charge）與 11-24% 增值稅（VAT），刷卡機若跳出小費選項直接按 0 或 Skip 即可，服務人員完全不會感到冒犯。最重要自駕地雷：離開雷克雅維克後，東部峽灣與北部鄉間小鎮的餐廳廚房通常『晚間 20:00 - 20:30 就準時關火截單』，若夜間追極光才抵達小鎮將面臨無處用餐，車內必須常備乾糧泡麵。",
       "contentEn": "Tipping is never expected in Iceland—service and taxes (11-24% VAT) are legally built into menu prices; always select 'Skip' or '0' on card terminals without hesitation. Crucial warning: outside Reykjavík, rural village restaurant kitchens close promptly at 20:00 or 20:30. Always eat early or keep emergency groceries in your trunk.",
-      "icon": "clock"
+      "icon": "clock",
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     }
   ]
 }
