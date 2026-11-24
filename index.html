@@ -280,15 +280,22 @@
   <!-- 2. HERO 首屏全幅大 BANNER & FROSTED BOOKING CARD -->
   <!-- ======================================================== -->
   <section class="relative min-h-[92vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
-    <!-- 純前端極光夜空動態層 (無垂直條紋，純絲滑流體極光波浪與星塵) -->
-    <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none aurora-sky-base">
-      <!-- 漫射極光流體雲帶 (CSS 高斯模糊波浪底光) -->
-      <div class="absolute -inset-24 aurora-ribbon-1"></div>
-      <div class="absolute -inset-24 aurora-ribbon-2"></div>
-      <div class="absolute -inset-24 aurora-ribbon-3"></div>
-      <!-- 北極光連續流體曲線與閃爍星塵 Canvas 引擎 -->
-      <canvas id="hero-aurora-canvas" class="absolute inset-0 w-full h-full"></canvas>
-      <!-- 底部柔和漸層銜接下方深色區塊 -->
+    <!-- 高清壯麗冰島雪山地景底圖 ＋ 動態極光星空多層疊加 (還原視覺震撼度) -->
+    <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+      <!-- 壯麗冰島極地雪山實景底圖 -->
+      <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=2400&q=85" 
+           alt="Iceland Majestic Glaciers & Mountains" 
+           class="w-full h-full object-cover object-center scale-105 transform transition-all duration-1000 filter brightness-75 contrast-105">
+      
+      <!-- 輕透極光暗色微光漸層遮罩 (保證文字閱讀清晰，同時底圖清晰透光) -->
+      <div class="absolute inset-0 bg-gradient-to-b from-[#050e18]/65 via-[#05070B]/45 to-[#05070B]"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.18)_0%,_transparent_70%)]"></div>
+
+      <!-- 漫射極光流體雲帶與星空動畫 -->
+      <div class="absolute -inset-24 aurora-ribbon-1 opacity-70"></div>
+      <div class="absolute -inset-24 aurora-ribbon-2 opacity-60"></div>
+      <div class="absolute -inset-24 aurora-ribbon-3 opacity-50"></div>
+      <canvas id="hero-aurora-canvas" class="absolute inset-0 w-full h-full opacity-80"></canvas>
       <div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#05070B] via-[#05070B]/70 to-transparent"></div>
     </div>
 
