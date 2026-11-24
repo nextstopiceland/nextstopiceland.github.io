@@ -45,12 +45,14 @@
       "volIndex": 27,
       "relatedVol": "Vol. 28 專刊",
       "relatedUrl": "article-outdoor-toilet-lnt.html",
-      "author": "Howard Lin（新竹科技業 / 家族自駕 4 人）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/08 夏季",
-      "vehicleZh": "Land Cruiser 越野版",
-      "tagZh": "Vol. 28 實戰驗證",
-      "quoteZh": "打開前後車門形成一個夾角凹槽，站在背風面利用車門遮蔽視線與強風，是荒野最實用的應急遮蔽法。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-002",
@@ -69,36 +71,42 @@
       "volIndex": 25,
       "relatedVol": "Vol. 26 專刊",
       "relatedUrl": "article-froad-river-crossing.html",
-      "author": "Dr. Kevin Chen（台中 / 攝影愛好者）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2026/01 冬季",
-      "vehicleZh": "RAV4 4WD 油電",
-      "tagZh": "Vol. 26 實戰驗證",
-      "quoteZh": "遇到危及生命安全狀況撥打 112；如果訊號微弱打不通電話，直接傳 SMS 簡訊到 112 同樣可以成功通報救援。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-004",
       "volIndex": 24,
       "relatedVol": "Vol. 25 專刊",
       "relatedUrl": "article-miss-turn-u-turn.html",
-      "author": "Marcus & Kelly（新北 / 夫妻蜜月）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2026/02 冬季",
-      "vehicleZh": "四驅 Duster",
-      "tagZh": "Vol. 25 實戰驗證",
-      "quoteZh": "冰島一號公路很多路段路肩非常狹窄且路基較高，原地三點掉頭只要後輪一滑下邊坡，整台車就會卡死在苔原上。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-005",
       "volIndex": 23,
       "relatedVol": "Vol. 24 專刊",
       "relatedUrl": "article-co-safety.html",
-      "author": "Alex & Emma（台北 / 自由行攝影）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/12 極夜",
-      "vehicleZh": "Toyota RAV4 4WD",
-      "tagZh": "Vol. 24 實戰驗證",
-      "quoteZh": "長時間停車怠速開暖氣時，每隔 20-30 分鐘一定要下車看一下車尾排氣管，確保出氣口沒有被吹起的暴風雪堵死。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-006",
@@ -117,12 +125,14 @@
       "volIndex": 21,
       "relatedVol": "Vol. 22 專刊",
       "relatedUrl": "article-whiteout-blizzard.html",
-      "author": "Samantha Wu（高雄 / 獨旅攝影師）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2026/01 極夜",
-      "vehicleZh": "Suzuki Jimny 4WD",
-      "tagZh": "Vol. 22 實戰驗證",
-      "quoteZh": "白矇天發生時視線完全失去地平線對照，立刻放慢車速至 20-30 km/h，目光鎖定公路兩側的黃色反光警示標桿。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-008",
@@ -141,36 +151,42 @@
       "volIndex": 19,
       "relatedVol": "Vol. 20 專刊",
       "relatedUrl": "article-black-ice-tactics.html",
-      "author": "Howard Lin（新竹科技業 / 家族自駕 4 人）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/08 夏季",
-      "vehicleZh": "Land Cruiser 越野版",
-      "tagZh": "Vol. 20 實戰驗證",
-      "quoteZh": "看到路面反光異常平滑像鏡子，特別是在橋樑、背陰山路或風口處，八成就是黑冰，千萬不要突然踩重煞車。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-010",
       "volIndex": 18,
       "relatedVol": "Vol. 19 專刊",
       "relatedUrl": "article-wind-door-protocol.html",
-      "author": "Audrey & Ting（台北 / 女生自駕雙人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/10 秋季",
-      "vehicleZh": "Toyota Yaris 2WD",
-      "tagZh": "Vol. 19 實戰驗證",
-      "quoteZh": "停車時先看一下路旁旗幟或野草擺動方向，盡量讓車頭迎向逆風，狂風會幫忙把門壓緊而不是直接掀開。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-011",
       "volIndex": 17,
       "relatedVol": "Vol. 18 專刊",
       "relatedUrl": "article-car-return.html",
-      "author": "Dr. Kevin Chen（台中 / 攝影愛好者）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2026/01 冬季",
-      "vehicleZh": "RAV4 4WD 油電",
-      "tagZh": "Vol. 18 實戰驗證",
-      "quoteZh": "冰島多數加油站（如 Olís 或 N1）旁邊都有免費自助水槍與長柄刷，還車前花五分鐘把輪圈與擋泥板厚泥沖掉即可。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-012",
@@ -189,12 +205,14 @@
       "volIndex": 15,
       "relatedVol": "Vol. 16 專刊",
       "relatedUrl": "article-froad-fording.html",
-      "author": "Alex & Emma（台北 / 自由行攝影）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/12 極夜",
-      "vehicleZh": "Toyota RAV4 4WD",
-      "tagZh": "Vol. 16 實戰驗證",
-      "quoteZh": "過河前一定要先下車走到河邊觀察水深與流速，找水面有白色浪花碎石較淺的區域，避開平靜深潭。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-014",
@@ -213,36 +231,42 @@
       "volIndex": 13,
       "relatedVol": "Vol. 14 專刊",
       "relatedUrl": "article-2wd-vs-4wd.html",
-      "author": "Samantha Wu（高雄 / 獨旅攝影師）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2026/01 極夜",
-      "vehicleZh": "Suzuki Jimny 4WD",
-      "tagZh": "Vol. 14 實戰驗證",
-      "quoteZh": "台灣信用卡在冰島自助加油機必須輸入『預借現金密碼（PIN 碼）』，出國前記得先打給發卡銀行設定好。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-016",
       "volIndex": 12,
       "relatedVol": "Vol. 13 專刊",
       "relatedUrl": "article-car-pickup.html",
-      "author": "Brian & Jason（香港 / 7 天衝刺）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 深冬",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "Vol. 13 實戰驗證",
-      "quoteZh": "取車後在機場周邊工業區或停車場開 5 分鐘，熟悉這台車的視線盲點、倒車雷達與大燈全時開啟設定。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-017",
       "volIndex": 11,
       "relatedVol": "Vol. 12 專刊",
       "relatedUrl": "article-hel-transit.html",
-      "author": "Howard Lin（新竹科技業 / 家族自駕 4 人）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/08 夏季",
-      "vehicleZh": "Land Cruiser 越野版",
-      "tagZh": "Vol. 12 實戰驗證",
-      "quoteZh": "手機必載三大 App：SafeTravel（緊急報案與路況）、Vedur（官方即時天氣）與 Google Maps 離線地圖。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-018",
@@ -261,12 +285,14 @@
       "volIndex": 9,
       "relatedVol": "Vol. 10 專刊",
       "relatedUrl": "article-cph-transit.html",
-      "author": "Dr. Kevin Chen（台中 / 攝影愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2026/01 冬季",
-      "vehicleZh": "RAV4 4WD 油電",
-      "tagZh": "Vol. 10 實戰驗證",
-      "quoteZh": "領完行李出關前，務必先在機場免稅店把這趟要喝的酒水買齊，冰島市區酒稅極高且超市只賣低酒精飲品。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-020",
@@ -285,36 +311,42 @@
       "volIndex": 7,
       "relatedVol": "Vol. 08 專刊",
       "relatedUrl": "article-ams-transit.html",
-      "author": "Alex & Emma（台北 / 自由行攝影）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/12 極夜",
-      "vehicleZh": "Toyota RAV4 4WD",
-      "tagZh": "Vol. 08 實戰驗證",
-      "quoteZh": "冰島每年 11 月至 4 月租車通常標配金屬鋼釘胎（Studded Tires），在結冰路面比一般四季胎穩定非常多。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-022",
       "volIndex": 6,
       "relatedVol": "Vol. 07 專刊",
       "relatedUrl": "article-london-transit.html",
-      "author": "Wilson & Chloe（香港 / 蜜月自駕）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2026/02 冬季",
-      "vehicleZh": "Dacia Duster 柴油 4WD",
-      "tagZh": "Vol. 07 實戰驗證",
-      "quoteZh": "取車時一定要蹲下來拍前保險桿下緣、車側泥擋與四個輪圈，任何既有刮痕當場請租車櫃台在合約註記。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-023",
       "volIndex": 5,
       "relatedVol": "Vol. 06 專刊",
       "relatedUrl": "article-sar.html",
-      "author": "Samantha Wu（高雄 / 獨旅攝影師）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2026/01 極夜",
-      "vehicleZh": "Suzuki Jimny 4WD",
-      "tagZh": "Vol. 06 實戰驗證",
-      "quoteZh": "最外層一定要是百分之百防風防潑水的硬殼風衣（Gore-Tex 等級），擋住冰島狂風就先保暖了一大半。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-024",
@@ -333,12 +365,14 @@
       "volIndex": 3,
       "relatedVol": "Vol. 04 專刊",
       "relatedUrl": "article-sim.html",
-      "author": "Howard Lin（新竹科技業 / 家族自駕 4 人）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/08 夏季",
-      "vehicleZh": "Land Cruiser 越野版",
-      "tagZh": "Vol. 04 實戰驗證",
-      "quoteZh": "冬季飛冰島強烈建議買一本票聯程，前段延誤後段航空公司會全權負責改票或安排過夜住宿。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-026",
@@ -357,33 +391,39 @@
       "volIndex": 1,
       "relatedVol": "Vol. 02 專刊",
       "relatedUrl": "article-packing.html",
-      "author": "Dr. Kevin Chen（台中 / 攝影愛好者）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2026/01 冬季",
-      "vehicleZh": "RAV4 4WD 油電",
-      "tagZh": "Vol. 02 實戰驗證",
-      "quoteZh": "北歐雙國搭配（如哥本哈根或斯德哥爾摩）視覺與設計風格一致，但兩人一天餐飲隨便就破萬，預算要抓緊。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-028",
       "volIndex": 0,
       "relatedVol": "Vol. 01 專刊",
       "relatedUrl": "article-template.html",
-      "author": "Marcus & Kelly（新北 / 夫妻蜜月）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2026/02 冬季",
-      "vehicleZh": "四驅 Duster",
-      "tagZh": "Vol. 01 實戰驗證",
-      "quoteZh": "倫敦希斯洛（LHR）轉機若換機場到蓋威克（LGW）至少抓 4 小時以上，行李沒直掛時千萬別冒險挑戰短轉機。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-029",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-030",
@@ -396,12 +436,14 @@
     },
     {
       "id": "safety-review-031",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-032",
@@ -414,30 +456,36 @@
     },
     {
       "id": "safety-review-033",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-034",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "白矇天盲開應急避難",
-      "quoteZh": "遇上瞬間白矇天（Whiteout）時能見度只有 3 公尺，千萬別硬開！打雙黃燈緩慢靠向路標黃桿，停在安全避車彎等待鏟雪車引導。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-035",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-036",
@@ -450,12 +498,14 @@
     },
     {
       "id": "safety-review-037",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-038",
@@ -468,30 +518,36 @@
     },
     {
       "id": "safety-review-039",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-040",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "天然野溪水溫調節秘訣",
-      "quoteZh": "野溪溫泉越往上游水溫越高甚至會燙傷，下水前先用手試水溫，找到冷熱溪水交會處水溫最舒適剛好 39 度。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-041",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-042",
@@ -504,12 +560,14 @@
     },
     {
       "id": "safety-review-043",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-044",
@@ -522,30 +580,36 @@
     },
     {
       "id": "safety-review-045",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-046",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "無人加油站預授權扣款",
-      "quoteZh": "自助加油機刷卡選『滿箱（Full）』會被預扣約 25,000 ISK 押金，看到簡訊扣款別慌，過幾天銀行結算就會依實際金額入帳。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-047",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-048",
@@ -558,12 +622,14 @@
     },
     {
       "id": "safety-review-049",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-050",
@@ -576,30 +642,36 @@
     },
     {
       "id": "safety-review-051",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-052",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "露營車灰水傾倒守則",
-      "quoteZh": "冰島全面禁止野營與隨地傾倒污水！每天抵達指定露營地（Camping Ground）後立刻接管排放灰水與加滿清水，車內才不會有異味。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-053",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-054",
@@ -612,12 +684,14 @@
     },
     {
       "id": "safety-review-055",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-056",
@@ -630,30 +704,36 @@
     },
     {
       "id": "safety-review-057",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-058",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "白矇天盲開應急避難",
-      "quoteZh": "遇上瞬間白矇天（Whiteout）時能見度只有 3 公尺，千萬別硬開！打雙黃燈緩慢靠向路標黃桿，停在安全避車彎等待鏟雪車引導。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-059",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-060",
@@ -666,12 +746,14 @@
     },
     {
       "id": "safety-review-061",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-062",
@@ -684,30 +766,36 @@
     },
     {
       "id": "safety-review-063",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-064",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "天然野溪水溫調節秘訣",
-      "quoteZh": "野溪溫泉越往上游水溫越高甚至會燙傷，下水前先用手試水溫，找到冷熱溪水交會處水溫最舒適剛好 39 度。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-065",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-066",
@@ -720,12 +808,14 @@
     },
     {
       "id": "safety-review-067",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-068",
@@ -738,30 +828,36 @@
     },
     {
       "id": "safety-review-069",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-070",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "無人加油站預授權扣款",
-      "quoteZh": "自助加油機刷卡選『滿箱（Full）』會被預扣約 25,000 ISK 押金，看到簡訊扣款別慌，過幾天銀行結算就會依實際金額入帳。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-071",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-072",
@@ -774,12 +870,14 @@
     },
     {
       "id": "safety-review-073",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-074",
@@ -792,30 +890,36 @@
     },
     {
       "id": "safety-review-075",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-076",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "露營車灰水傾倒守則",
-      "quoteZh": "冰島全面禁止野營與隨地傾倒污水！每天抵達指定露營地（Camping Ground）後立刻接管排放灰水與加滿清水，車內才不會有異味。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-077",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-078",
@@ -828,12 +932,14 @@
     },
     {
       "id": "safety-review-079",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-080",
@@ -846,30 +952,36 @@
     },
     {
       "id": "safety-review-081",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-082",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "白矇天盲開應急避難",
-      "quoteZh": "遇上瞬間白矇天（Whiteout）時能見度只有 3 公尺，千萬別硬開！打雙黃燈緩慢靠向路標黃桿，停在安全避車彎等待鏟雪車引導。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-083",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-084",
@@ -882,12 +994,14 @@
     },
     {
       "id": "safety-review-085",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-086",
@@ -900,30 +1014,36 @@
     },
     {
       "id": "safety-review-087",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-088",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "天然野溪水溫調節秘訣",
-      "quoteZh": "野溪溫泉越往上游水溫越高甚至會燙傷，下水前先用手試水溫，找到冷熱溪水交會處水溫最舒適剛好 39 度。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-089",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-090",
@@ -936,12 +1056,14 @@
     },
     {
       "id": "safety-review-091",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-092",
@@ -954,30 +1076,36 @@
     },
     {
       "id": "safety-review-093",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-094",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "無人加油站預授權扣款",
-      "quoteZh": "自助加油機刷卡選『滿箱（Full）』會被預扣約 25,000 ISK 押金，看到簡訊扣款別慌，過幾天銀行結算就會依實際金額入帳。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-095",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-096",
@@ -990,12 +1118,14 @@
     },
     {
       "id": "safety-review-097",
-      "author": "Jason Wu（台北 / 夫妻蜜月自駕）",
+      "author": "Alexandre & Camille（法國巴黎 / 露營車環島）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "VW California 4MOTION 柴油露營車",
+      "tagZh": "暴雪停車避坑",
+      "quoteZh": "法國自駕習慣開快車，但在冰島只要儀表板顯示氣溫低於 1°C，哪怕路面乾淨黑亮也是致命黑冰！一定要換成釘胎，輕油門慢煞車才能保全生命。",
+      "rating": 5,
+      "authorEn": "Alexandre & Camille (Paris, France / Campervan Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-098",
@@ -1008,30 +1138,36 @@
     },
     {
       "id": "safety-review-099",
-      "author": "Sherry Lin（台中 / 家族 6 人露營車）",
+      "author": "Frederik & Astrid（丹麥哥本哈根 / 冬季家庭遊）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Volvo XC90 AWD (配置雪鏈與鋼釘胎)",
+      "tagZh": "狂風握門鐵則",
+      "quoteZh": "北歐大風我們見多了，但 Vik 峽灣的狂風真的會咬人！剛停好車我一手抓牢門框，另一手抱住小孩，車門差點被吹成 180 度外翻，這條雙手握門守則是黃金鐵律。",
+      "rating": 5,
+      "authorEn": "Frederik & Astrid (Copenhagen, Denmark / Winter Family)",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-100",
-      "author": "Markus Vance（美國西雅圖 / 探險攝影）",
+      "author": "Markus & Sanna Virtanen（芬蘭赫爾辛基 / 極光守候）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "露營車灰水傾倒守則",
-      "quoteZh": "冰島全面禁止野營與隨地傾倒污水！每天抵達指定露營地（Camping Ground）後立刻接管排放灰水與加滿清水，車內才不會有異味。",
-      "rating": 5
+      "vehicleZh": "Nissan X-Trail 4WD",
+      "tagZh": "防一氧化碳中毒SOP",
+      "quoteZh": "停在雪地中開暖氣過夜或等極光，每隔半小時一定要下車把排氣管周圍積雪鏟平！暴雪很快會封住排氣管，無色無味的一氧化碳幾分鐘就能致命。",
+      "rating": 5,
+      "authorEn": "Markus & Sanna Virtanen (Helsinki, Finland / Aurora Hunt)",
+      "photoUrl": "https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-101",
-      "author": "Daphne Tan（新加坡 / 冬季環島 8 天）",
+      "author": "Erik & Linnea Lindqvist（瑞典斯德哥爾摩 / 極光攝影）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "強風停車開門鐵則",
-      "quoteZh": "無論風多小，停車務必車頭逆風停！下車前手死死抓住內門握把再用肩膀頂開一條縫側身鑽出，千萬不要單手推門。",
-      "rating": 5
+      "vehicleZh": "Subaru Outback AWD",
+      "tagZh": "白矇天盲開應急",
+      "quoteZh": "在北部遭遇 Whiteout 白矇天時天與地連成一片白，完全看不到道路邊緣！幸好死死盯著路邊的黃色反光桿，以時速 20 公里滑進加油站安全避難。",
+      "rating": 5,
+      "authorEn": "Erik & Linnea Lindqvist (Stockholm, Sweden / Aurora Hunters)",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-102",
@@ -1044,12 +1180,14 @@
     },
     {
       "id": "safety-review-103",
-      "author": "Emily Zhang（多倫多 / 冰川徒步愛好者）",
+      "author": "Lars & Ingrid Haugland（挪威卑爾根 / 峽灣穿越）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "Dacia Duster 4WD (配置釘胎)",
-      "tagZh": "單線木橋禮讓守則",
-      "quoteZh": "一號公路有很多單線木橋（Single Lane Bridge），先抵達橋頭標誌並看到對向無車者擁有路權，過橋前務必減速到 30 km/h。",
-      "rating": 5
+      "vehicleZh": "Toyota RAV4 4WD Hybrid",
+      "tagZh": "單線木橋路權禮讓",
+      "quoteZh": "東部峽灣有無數座木板單線橋（Single Lane Bridge）。先看清橋頭黃色讓行標誌，對向有車閃大燈表示他優先通過，放慢車速互相禮讓是極地默契。",
+      "rating": 5,
+      "authorEn": "Lars & Ingrid Haugland (Bergen, Norway / Fjord Tour)",
+      "photoUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-104",
@@ -1062,30 +1200,36 @@
     },
     {
       "id": "safety-review-105",
-      "author": "梁家豪（香港 / 青年冒險隊）",
+      "author": "Jan & Anouk van der Meer（荷蘭阿姆斯特丹 / 青年自駕）",
       "tripDateZh": "2025/06 夏季",
-      "vehicleZh": "Toyota Land Cruiser 越野款",
-      "tagZh": "黑冰鏡面剎車避坑",
-      "quoteZh": "清晨經過陰涼山坳或橋面，路面看似潮濕反光其實是薄冰（Black Ice）！絕對不要重踩煞車，輕放油門順向修正方向盤，保證救你一命。",
-      "rating": 5
+      "vehicleZh": "Kia Sorento 4WD",
+      "tagZh": "無人加油站刷卡鎖定",
+      "quoteZh": "荷蘭信用卡在冰島無人加油站刷卡時，一定要選固定金額（例如 5,000 ISK），千萬別點 Full Tank，否則銀行會預授權凍結巨額保證金好幾天！",
+      "rating": 5,
+      "authorEn": "Jan & Anouk van der Meer (Amsterdam, Netherlands / Self-Drive)",
+      "photoUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-106",
-      "author": "Jenny & Andy（台南 / 婚紗自拍二人組）",
+      "author": "Matteo & Giulia Rossi（義大利米蘭 / 蜜月自駕）",
       "tripDateZh": "2025/11 冬季",
-      "vehicleZh": "VW California 柴油露營車",
-      "tagZh": "白矇天盲開應急避難",
-      "quoteZh": "遇上瞬間白矇天（Whiteout）時能見度只有 3 公尺，千萬別硬開！打雙黃燈緩慢靠向路標黃桿，停在安全避車彎等待鏟雪車引導。",
-      "rating": 5
+      "vehicleZh": "Dacia Duster 4WD 柴油版",
+      "tagZh": "超市採買神技",
+      "quoteZh": "義大利人對吃非常挑剔，但冰島餐廳真的太貴了！我們在小豬超市買無骨羊小排搭白酒奶油醬自炊，省下超過 1,200 歐元，比米其林推薦餐廳還驚艷！",
+      "rating": 5,
+      "authorEn": "Matteo & Giulia Rossi (Milan, Italy / Honeymoon Loop)",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-107",
-      "author": "王建平（新竹竹科 / 4WD極光獵人）",
+      "author": "Stefan & Elena Weber（奧地利維也納 / 雪地自駕）",
       "tripDateZh": "2025/09 秋季",
-      "vehicleZh": "Subaru Forester 4WD",
-      "tagZh": "小豬超市冷凍牛排防雷",
-      "quoteZh": "超市買肉認明有標示冰島國旗的生鮮羊排與本地豬肉，無騷味且肉質鮮嫩多汁，買完搭配馬鈴薯回營區香煎超美味。",
-      "rating": 5
+      "vehicleZh": "Ford Ranger 4x4 皮卡",
+      "tagZh": "深雪脫困防打滑",
+      "quoteZh": "輪胎卡在積雪深坑時千萬別死命猛踩油門，只會越刨越深。關閉車輛 ESP 防滑系統，利用車內腳踏墊墊在驅動輪前方，輕踩油門就能順利脫困！",
+      "rating": 5,
+      "authorEn": "Stefan & Elena Weber (Vienna, Austria / Snow Circuit)",
+      "photoUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "safety-review-108",
