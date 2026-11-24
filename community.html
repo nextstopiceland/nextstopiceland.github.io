@@ -148,7 +148,7 @@
         </h1>
       </div>
 
-      <!-- 上方三大核心專區切換按鈕 (免往下拉，點擊直達或切換對應卡片) -->
+      <!-- 上方三大核心專區切換按鈕 (單選切換：點選哪一個就只顯示該專區資料) -->
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-white/15 max-w-3xl">
         <button type="button" onclick="switchCommunityTab('photos')" id="tab-btn-photos"
                 class="p-4 text-left transition-all border-2 border-cyan-400 bg-cyan-500/20 text-white shadow-[0_0_15px_rgba(34,211,238,0.2)] cursor-pointer group">
@@ -157,7 +157,7 @@
             <i data-lucide="camera" class="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform"></i>
           </div>
           <h3 class="text-base font-bold text-white mt-1">全球旅人現場照片牆</h3>
-          <p class="text-xs text-slate-300 mt-0.5">最新無修圖極地路況照片</p>
+          <p class="text-xs text-slate-300 mt-0.5">現場實拍無修圖路況 (40 筆實況)</p>
         </button>
 
         <button type="button" onclick="switchCommunityTab('safety')" id="tab-btn-safety"
@@ -167,7 +167,7 @@
             <i data-lucide="shield-check" class="w-4 h-4 text-teal-400 group-hover:scale-110 transition-transform"></i>
           </div>
           <h3 class="text-base font-bold text-white mt-1">自駕安全經驗分享</h3>
-          <p class="text-xs text-slate-300 mt-0.5">精選 6 篇實名車友防護心得</p>
+          <p class="text-xs text-slate-300 mt-0.5">實戰避坑精華心得 (100+ 則)</p>
         </button>
 
         <button type="button" onclick="switchCommunityTab('road')" id="tab-btn-road"
@@ -237,56 +237,32 @@
       </div>
     </section>
 
-    <!-- 區塊二：原汁原味 6 大避坑實測深評 (VERIFIED DEEP REVIEWS) -->
-    <section class="space-y-8 pt-8 border-t border-white/10" id="safety-reviews-section">
+    <!-- 區塊二：原汁原味避坑實測深評 (VERIFIED DEEP REVIEWS) -->
+    <section class="space-y-8 pt-8 border-t border-white/10 hidden" id="safety-reviews-section">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
         <div class="space-y-1.5">
-          <span class="text-xs font-mono uppercase tracking-widest text-teal-400 block">FIELD TEST LAB VERIFIED</span>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-mono uppercase tracking-widest text-teal-400 block">FIELD TEST LAB VERIFIED</span>
+            <span class="px-2 py-0.5 bg-teal-950/80 border border-teal-500/30 text-teal-300 text-[10px] font-mono">100+ 篇避坑回饋</span>
+          </div>
           <h2 class="font-editorial text-3xl sm:text-4xl text-white font-normal">
             自駕安全經驗分享
           </h2>
         </div>
-                <!-- 28 篇專屬切換按鈕 (點選 01 只顯示 01 留言與心得，依序可點選至 28 篇，最新在最上方) -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-2 max-w-full no-scrollbar" id="safety-filter-buttons">
-          <button type="button" onclick="filterSafetyReviews('ALL')" id="s-btn-ALL" class="px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50 whitespace-nowrap cursor-pointer">全部 28 篇</button>
-          <button type="button" onclick="filterSafetyReviews(0)" id="s-btn-0" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 01</button>
-          <button type="button" onclick="filterSafetyReviews(1)" id="s-btn-1" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 02</button>
-          <button type="button" onclick="filterSafetyReviews(2)" id="s-btn-2" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 03</button>
-          <button type="button" onclick="filterSafetyReviews(3)" id="s-btn-3" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 04</button>
-          <button type="button" onclick="filterSafetyReviews(4)" id="s-btn-4" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 05</button>
-          <button type="button" onclick="filterSafetyReviews(5)" id="s-btn-5" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 06</button>
-          <button type="button" onclick="filterSafetyReviews(6)" id="s-btn-6" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 07</button>
-          <button type="button" onclick="filterSafetyReviews(7)" id="s-btn-7" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 08</button>
-          <button type="button" onclick="filterSafetyReviews(8)" id="s-btn-8" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 09</button>
-          <button type="button" onclick="filterSafetyReviews(9)" id="s-btn-9" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 10</button>
-          <button type="button" onclick="filterSafetyReviews(10)" id="s-btn-10" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 11</button>
-          <button type="button" onclick="filterSafetyReviews(11)" id="s-btn-11" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 12</button>
-          <button type="button" onclick="filterSafetyReviews(12)" id="s-btn-12" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 13</button>
-          <button type="button" onclick="filterSafetyReviews(13)" id="s-btn-13" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 14</button>
-          <button type="button" onclick="filterSafetyReviews(14)" id="s-btn-14" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 15</button>
-          <button type="button" onclick="filterSafetyReviews(15)" id="s-btn-15" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 16</button>
-          <button type="button" onclick="filterSafetyReviews(16)" id="s-btn-16" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 17</button>
-          <button type="button" onclick="filterSafetyReviews(17)" id="s-btn-17" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 18</button>
-          <button type="button" onclick="filterSafetyReviews(18)" id="s-btn-18" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 19</button>
-          <button type="button" onclick="filterSafetyReviews(19)" id="s-btn-19" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 20</button>
-          <button type="button" onclick="filterSafetyReviews(20)" id="s-btn-20" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 21</button>
-          <button type="button" onclick="filterSafetyReviews(21)" id="s-btn-21" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 22</button>
-          <button type="button" onclick="filterSafetyReviews(22)" id="s-btn-22" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 23</button>
-          <button type="button" onclick="filterSafetyReviews(23)" id="s-btn-23" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 24</button>
-          <button type="button" onclick="filterSafetyReviews(24)" id="s-btn-24" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 25</button>
-          <button type="button" onclick="filterSafetyReviews(25)" id="s-btn-25" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 26</button>
-          <button type="button" onclick="filterSafetyReviews(26)" id="s-btn-26" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 27</button>
-          <button type="button" onclick="filterSafetyReviews(27)" id="s-btn-27" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 28</button>
-        </div>
+        <button onclick="toggleUploadModal()" class="px-5 py-2.5 bg-gradient-to-r from-teal-500/20 to-cyan-500/20 hover:from-teal-500/30 hover:to-cyan-500/30 text-teal-200 border border-teal-400/50 text-xs font-mono tracking-wider transition-all flex items-center gap-2 shrink-0 shadow-lg cursor-pointer">
+          <i data-lucide="shield-plus" class="w-4 h-4 text-teal-300"></i>
+          <span>我也要分享避坑經驗</span>
+        </button>
       </div>
 
-      <div id="verified-reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 四個一排網格 (一排 4 個，最多 100+ 筆) -->
+      <div id="verified-reviews-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <!-- 動態由 reviews.json 載入 -->
       </div>
     </section>
 
     <!-- 區塊三：即時路況報平安 ＆ 車友問答 (LIVE DISPATCH & Q&A) -->
-    <section class="space-y-8 pt-8 border-t border-white/10" id="live-road-section">
+    <section class="space-y-8 pt-8 border-t border-white/10" id="live-road-section" class="space-y-8 pt-8 border-t border-white/10 hidden">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
         <div class="space-y-1">
           <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block">LIVE ROAD DISPATCH</span>
@@ -444,23 +420,36 @@
       const btnSafety = document.getElementById('tab-btn-safety');
       const btnRoad = document.getElementById('tab-btn-road');
 
-      // 重設所有按鈕樣式
+      // 重設所有按鈕樣式為未選中
       [btnPhotos, btnSafety, btnRoad].forEach(b => {
         if (b) {
           b.className = "p-4 text-left transition-all border border-white/15 bg-white/5 hover:border-cyan-400/50 text-slate-300 hover:text-white cursor-pointer group";
         }
       });
 
-      // 預設全顯示，點擊時平滑捲動到該區塊
+      // 隱藏所有專區，僅顯示點擊的該專區
+      if (secPhotos) secPhotos.classList.add('hidden');
+      if (secSafety) secSafety.classList.add('hidden');
+      if (secRoad) secRoad.classList.add('hidden');
+
       if (tab === 'photos') {
         if (btnPhotos) btnPhotos.className = "p-4 text-left transition-all border-2 border-cyan-400 bg-cyan-500/20 text-white shadow-[0_0_15px_rgba(34,211,238,0.2)] cursor-pointer group";
-        secPhotos && secPhotos.scrollIntoView({ behavior: 'smooth' });
+        if (secPhotos) {
+          secPhotos.classList.remove('hidden');
+          secPhotos.scrollIntoView({ behavior: 'smooth' });
+        }
       } else if (tab === 'safety') {
         if (btnSafety) btnSafety.className = "p-4 text-left transition-all border-2 border-teal-400 bg-teal-500/20 text-white shadow-[0_0_15px_rgba(45,212,191,0.2)] cursor-pointer group";
-        secSafety && secSafety.scrollIntoView({ behavior: 'smooth' });
+        if (secSafety) {
+          secSafety.classList.remove('hidden');
+          secSafety.scrollIntoView({ behavior: 'smooth' });
+        }
       } else if (tab === 'road') {
         if (btnRoad) btnRoad.className = "p-4 text-left transition-all border-2 border-amber-400 bg-amber-500/20 text-white shadow-[0_0_15px_rgba(245,158,11,0.2)] cursor-pointer group";
-        secRoad && secRoad.scrollIntoView({ behavior: 'smooth' });
+        if (secRoad) {
+          secRoad.classList.remove('hidden');
+          secRoad.scrollIntoView({ behavior: 'smooth' });
+        }
       }
     }
 
@@ -663,39 +652,43 @@
       window.location.href = 'thank-you.html';
     }
 
-    // 載入深評 (Verified Reviews)
+    // 載入深評 (Verified Reviews - 四個一排，一排4個，最高支援 100+ 則實測)
     function renderVerifiedReviews(reviews) {
       const container = document.getElementById('verified-reviews-grid');
       if (!container || !reviews) return;
 
       container.innerHTML = reviews.map(r => {
+        const linkHtml = r.relatedUrl ? `
+          <a href="${r.relatedUrl}" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4 decoration-cyan-400/40">
+            ${r.relatedVol || '完整攻略'}
+          </a>
+        ` : '';
+
         return `
-          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 p-6 flex flex-col justify-between space-y-4 transition-all duration-300 group">
-            <div class="space-y-3">
+          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-teal-400/40 p-5 flex flex-col justify-between space-y-4 transition-all duration-300 group shadow-lg">
+            <div class="space-y-2.5">
               <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase tracking-wider">
-                  ${r.tagZh}
+                <span class="text-[10px] font-mono px-2 py-0.5 bg-teal-950/70 border border-teal-500/30 text-teal-300 uppercase tracking-wider">
+                  ${r.tagZh || '實戰避坑'}
                 </span>
                 <div class="flex items-center text-amber-300 text-xs">
                   ★★★★★
                 </div>
               </div>
-              <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed tracking-wide italic">
+              <p class="text-xs text-slate-200 font-light leading-relaxed italic">
                 "${r.quoteZh}"
               </p>
             </div>
-            <div class="pt-4 border-t border-white/10 space-y-2">
+            <div class="pt-3 border-t border-white/10 space-y-1.5 text-xs font-mono">
               <div class="flex items-center justify-between">
                 <div>
-                  <h4 class="text-xs font-bold text-white group-hover:text-cyan-200 transition-colors">${r.author}</h4>
-                  <p class="text-[10px] font-mono text-slate-400">${r.tripDateZh}</p>
+                  <h4 class="text-xs font-bold text-white group-hover:text-teal-200 transition-colors">${r.author}</h4>
+                  <p class="text-[10px] text-slate-400">${r.tripDateZh}</p>
                 </div>
-                <a href="${r.relatedUrl}" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4">
-                  ${r.relatedVol}
-                </a>
+                ${linkHtml}
               </div>
-              <div class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
-                🚗 ${r.vehicleZh}
+              <div class="text-[10px] text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
+                🚗 ${r.vehicleZh || '4WD極地租車'}
               </div>
             </div>
           </div>
