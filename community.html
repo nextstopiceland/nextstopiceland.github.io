@@ -537,9 +537,9 @@
               
               <!-- 浮動標籤 (國籍與標籤) -->
               <div class="absolute top-3 left-3 flex items-center gap-2">
-                <span class="px-2.5 py-1 text-xs font-mono bg-black/75 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
-                  <span>${item.countryFlag || '🌍'}</span>
-                  <span>${item.countryName || '極地旅人'}</span>
+                <span class="px-2 py-0.5 text-[11px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
+                  <span class="text-xs leading-none">${item.countryFlag || '🌍'}</span>
+                  <span>${(item.countryName || '').replace(/^[^\w\s\(\)]+/, '').trim() || '極地旅人'}</span>
                 </span>
                 ${item.tag ? `<span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-950/80 border border-cyan-500/30 text-cyan-300">${item.tag}</span>` : ''}
               </div>
@@ -610,6 +610,7 @@
       const countryEl = document.getElementById('input-modal-country');
       const countryText = countryEl.options[countryEl.selectedIndex].text;
       const flag = countryText.split(' ')[0];
+      const cleanCountryName = countryText.replace(/^[^\w\s\(\)]+/, '').trim();
       const location = document.getElementById('input-modal-location').value.trim();
       const vehicle = document.getElementById('input-modal-vehicle').value.trim();
       const content = document.getElementById('input-modal-content').value.trim();
@@ -626,7 +627,7 @@
         id: 'user-photo-' + Date.now(),
         author: author,
         countryCode: countryCode,
-        countryName: countryText,
+        countryName: cleanCountryName,
         countryFlag: flag,
         location: location,
         date: '剛剛 (Just now)',
