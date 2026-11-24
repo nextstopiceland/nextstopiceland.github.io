@@ -80,7 +80,13 @@
     iconGroup.appendChild(commLink);
     iconGroup.appendChild(favLink);
 
-    navRight.appendChild(iconGroup);
+    // 放置於翻譯按鈕 (lang-btn) 的右邊、手機漢堡按鈕的左邊
+    const langBtn = document.getElementById('lang-btn');
+    if (langBtn && langBtn.nextSibling) {
+      navRight.insertBefore(iconGroup, langBtn.nextSibling);
+    } else {
+      navRight.appendChild(iconGroup);
+    }
   }
 
   function injectArticleFavoriteButton() {
