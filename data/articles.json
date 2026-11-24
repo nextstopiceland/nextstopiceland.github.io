@@ -2950,7 +2950,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：瓦特納冰川周邊木屋，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Glacier Guesthouses. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-budget-self-catering.html",
+      "readMoreUrl": "article-budget-self-catering.html"
     },
     {
       "id": "vol-45-lýsi-cod-liver-oil-and-arctic-",
@@ -3010,7 +3012,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克市區巡禮，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Reykjavik Souvenirs. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-lysi-and-souvenirs.html",
+      "readMoreUrl": "article-lysi-and-souvenirs.html"
     },
     {
       "id": "vol-46-omnom-chocolate-and-wool-lopap",
@@ -3070,7 +3074,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：雷克雅維克城市漫遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Reykjavik City Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-omnom-and-lopapeysa.html",
+      "readMoreUrl": "article-omnom-and-lopapeysa.html"
     },
     {
       "id": "vol-47-ring-road-clockwise-vs-counter",
@@ -3130,7 +3136,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：經典一號公路行程，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: Ring Road Package. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-ring-road-clockwise-vs-counter.html",
+      "readMoreUrl": "article-ring-road-clockwise-vs-counter.html"
     },
     {
       "id": "vol-48-golden-circle-in-one-day:-rout",
@@ -3192,7 +3200,9 @@
           "bodyZh": "西峽灣道路多依山傍海，部分路段尚未完全鋪設柏油，冬季常因大雪封閉，最佳探訪季節為 6 月至 9 月初。由於聚落分散，加油站與住宿點較為稀疏，建議提前鎖定伊薩菲厄澤（Ísafjörður）或帕特雷克斯菲厄澤周邊據點：探索西峽灣秘境旅宿，享受推開窗即是峽灣水色與靜謐極光的愜意時光。",
           "bodyEn": "Winding coastal passes demand mindful driving, with June through early September offering optimal access. With sparse services, secure remote guesthouses in advance: Discover Westfjords Stays across Ísafjörður and tranquil fishing havens."
         }
-      ]
+      ],
+      "url": "article-westfjords-untamed.html",
+      "readMoreUrl": "article-westfjords-untamed.html"
     },
     {
       "id": "vol-49-south-coast-road-book:-waterfa",
@@ -3252,7 +3262,9 @@
           "bodyZh": "本主題推薦搭配實戰行程：冰島南岸精華一日遊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
           "bodyEn": "Recommended field trip integration: South Coast Full Day. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
-      ]
+      ],
+      "url": "article-south-coast-road-book.html",
+      "readMoreUrl": "article-south-coast-road-book.html"
     },
     {
       "id": "vol-50-diamond-circle-and-eastfjords-",
@@ -3314,7 +3326,9 @@
           "bodyZh": "冰川底部的天然藍冰洞完全是冬季限定（每年 11 月至 3 月初最為穩定清澈）；而綠意盎然的高地彩色火山與魯冰花海則是盛夏專屬。釐清自己內心最渴望見證的景觀：瀏覽當季限定探險行程，無論選擇哪一個季節出發，冰島都能展現無可取代的震撼地質力量。",
           "bodyEn": "Natural sub-glacial crystal ice caves exist exclusively in cold winter months, whereas vibrant rhyolite highland valleys thrive in summer. Align your expedition with your bucket-list priorities: Explore Seasonal Expeditions for unforgettable polar memories."
         }
-      ]
+      ],
+      "url": "article-seasonal-duel.html",
+      "readMoreUrl": "article-seasonal-duel.html"
     }
   ],
   "stormAlertConfig": {
