@@ -1961,14 +1961,16 @@
           <!-- 頂部資訊區 (直角幾何排版) -->
           <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 pb-6 border-b border-white/10">
             <div class="space-y-3">
-              <div class="flex items-center gap-2 flex-wrap">
-                <span class="px-2.5 py-1 rounded-none text-xs font-mono font-bold bg-cyan-400 text-[#0E2439] uppercase tracking-wider">
+              <div class="flex items-center gap-2.5 flex-wrap text-xs font-mono">
+                <span class="font-bold text-cyan-300 uppercase tracking-widest">
                   ${item.durationDays} DAYS ITINERARY
                 </span>
-                <span class="px-2.5 py-1 rounded-none text-xs font-mono bg-white/10 text-cyan-300 border border-cyan-400/30">
+                <span class="text-white/20 select-none">/</span>
+                <span class="text-slate-200 font-medium">
                   ${routeType}
                 </span>
-                <span class="px-2.5 py-1 rounded-none text-xs font-mono bg-white/5 text-slate-300 border border-white/10">
+                <span class="text-white/20 select-none">/</span>
+                <span class="text-slate-400 font-light">
                   ${season}
                 </span>
               </div>
