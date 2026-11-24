@@ -948,7 +948,6 @@
         renderSeriesFilterButtons();
         renderFieldArticles();
         renderStormSection();
-      loadReviewsData();
         loadReviewsData();
       } catch (err) {
         console.error('Failed to load ./data/articles.json:', err);
@@ -1011,7 +1010,10 @@
     function renderFieldArticles() {
       const container = document.getElementById('field-articles-grid');
       const countBadge = document.getElementById('articles-count-badge');
-      if (!container || !articlesData || !articlesData.fieldArticles) return;
+      if (!container || !articlesData || !articlesData.fieldArticles) {
+        console.warn('renderFieldArticles: container or articlesData missing', { container: !!container, articlesData: !!articlesData });
+        return;
+      }
 
       const isEn = currentLang === 'en';
       let articles = articlesData.fieldArticles;
@@ -1069,9 +1071,14 @@
           const affKwEn = aff.keywordEn || aff.en || '';
           const affKwZh = aff.keywordZh || aff.zh || affKwEn;
           const affLabel = isEn ? (aff.labelEn || 'Explore Booking') : (aff.labelZh || '查看推薦行程');
-          const affUrl = (typeof getAffiliateUrl === 'function')
-            ? getAffiliateUrl(affType, affKwEn, affKwZh, { lang: isEn ? 'en' : 'zh' })
-            : '#';
+          let affUrl = '#';
+          try {
+            if (typeof getAffiliateUrl === 'function') {
+              affUrl = getAffiliateUrl(affType, affKwEn, affKwZh, { lang: isEn ? 'en' : 'zh' });
+            }
+          } catch (e) {
+            affUrl = '#';
+          }
 
           affiliateHtml = `
             <div class="pt-3 border-t border-white/10">
