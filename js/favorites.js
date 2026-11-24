@@ -52,11 +52,11 @@
   }
 
   function injectNavbarFavoriteLink() {
-    const navRight = document.querySelector('header nav .flex.items-center.gap-3') || document.querySelector('header nav');
-    if (!navRight || document.getElementById('nav-favorites-link')) return;
+    if (document.getElementById('nav-favorites-link')) return;
+
     const count = getFavorites().length;
 
-    // 建立小圖示容器 (包含留言板小 ICON + 收藏愛心 ICON，無冗餘文字)
+    // 建立小圖示容器 (包含留言板小 ICON + 收藏愛心 ICON)
     const iconGroup = document.createElement('div');
     iconGroup.id = 'nav-quick-icons';
     iconGroup.className = 'flex items-center gap-2 shrink-0';
@@ -80,12 +80,18 @@
     iconGroup.appendChild(commLink);
     iconGroup.appendChild(favLink);
 
-    // 放置於翻譯按鈕 (lang-btn) 的右邊、手機漢堡按鈕的左邊
-    const langBtn = document.getElementById('lang-btn');
-    if (langBtn && langBtn.nextSibling) {
-      navRight.insertBefore(iconGroup, langBtn.nextSibling);
-    } else {
-      navRight.appendChild(iconGroup);
+    // 精確尋找導覽列右側容器 (絕不可退回整個 header nav，避免跑到 LOGO 後方)
+    const langBtn = document.getElementById('lang-btn') || document.getElementById('lang-toggle-btn');
+    if (langBtn && langBtn.parentNode) {
+      // 放在翻譯按鈕右邊
+      langBtn.parentNode.insertBefore(iconGroup, langBtn.nextSibling);
+      return;
+    }
+
+    const rightContainer = document.querySelector('header nav > div:last-child');
+    if (rightContainer && rightContainer !== document.querySelector('header nav > div:first-child')) {
+      rightContainer.appendChild(iconGroup);
+      return;
     }
   }
 
