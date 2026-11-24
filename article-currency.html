@@ -72,9 +72,9 @@
         <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
         <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
         <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
-        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
       </div>
-      <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+      <a href="articles.html" onclick="smartGoBack(); return false;" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
         <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
         <span>所有文章</span>
       </a>
@@ -539,6 +539,12 @@
   <!-- ======================================================== -->
   <!-- 旅人實測留言與避坑回饋區塊 (FIELD COMMENTS & Q&A) -->
   <!-- ======================================================== -->
+  
+  <!-- ======================================================== -->
+  <!-- 延伸閱讀推薦模組 (NEXT / PREV & RELATED DISPATCHES) -->
+  <!-- ======================================================== -->
+  <div id="article-related-root"></div>
+
   <div id="article-comments-root"></div>
 
   <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
@@ -550,6 +556,7 @@
   </footer>
 
     <script src="./js/comments-module.js"></script>
+    <script src="./js/article-navigation.js"></script>
   <script>lucide.createIcons();</script>
 </body>
 </html>

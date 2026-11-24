@@ -72,13 +72,13 @@
         <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
         <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
         <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
-        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
       </div>
       <div class="flex items-center gap-4">
         <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
           EN / 中文
         </button>
-        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
           <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
           <span data-zh="所有文章" data-en="All Articles">所有文章</span>
         </a>
@@ -762,6 +762,12 @@
   <!-- ======================================================== -->
   <!-- 旅人實測留言與避坑回饋區塊 (FIELD COMMENTS & Q&A) -->
   <!-- ======================================================== -->
+  
+  <!-- ======================================================== -->
+  <!-- 延伸閱讀推薦模組 (NEXT / PREV & RELATED DISPATCHES) -->
+  <!-- ======================================================== -->
+  <div id="article-related-root"></div>
+
   <div id="article-comments-root"></div>
 
   <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
@@ -787,5 +793,6 @@
     }
   </script>
   <script src="./js/comments-module.js"></script>
+  <script src="./js/article-navigation.js"></script>
 </body>
 </html>

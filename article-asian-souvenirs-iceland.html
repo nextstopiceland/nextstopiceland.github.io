@@ -86,7 +86,7 @@
         <span class="font-editorial text-xl tracking-wider">NEXT STOP: ICELAND</span>
       </a>
       <nav class="hidden md:flex items-center gap-6 text-xs tracking-widest uppercase font-mono text-slate-300">
-        <a href="articles.html" class="hover:text-cyan-400 transition">All Field Dispatches</a>
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="hover:text-cyan-400 transition">All Field Dispatches</a>
         <a href="routes-drive.html" class="hover:text-cyan-400 transition">Driving Guide</a>
         <a href="aurora.html" class="hover:text-cyan-400 transition">Aurora Radar</a>
         <a href="glaciers-spas.html" class="hover:text-cyan-400 transition">Spas &amp; Glaciers</a>
@@ -95,7 +95,7 @@
         <button id="langToggle" class="text-xs font-mono uppercase tracking-widest px-2.5 py-1 rounded border border-white/20 text-slate-300 hover:text-white hover:border-white transition">
           ZH / EN
         </button>
-        <a href="articles.html" class="text-xs font-mono uppercase tracking-widest text-cyan-400 hover:underline underline-offset-4">
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="text-xs font-mono uppercase tracking-widest text-cyan-400 hover:underline underline-offset-4">
           All Articles
         </a>
       </div>
@@ -508,6 +508,12 @@
   <!-- ======================================================== -->
   <!-- 旅人實測留言與避坑回饋區塊 (FIELD COMMENTS & Q&A) -->
   <!-- ======================================================== -->
+  
+  <!-- ======================================================== -->
+  <!-- 延伸閱讀推薦模組 (NEXT / PREV & RELATED DISPATCHES) -->
+  <!-- ======================================================== -->
+  <div id="article-related-root"></div>
+
   <div id="article-comments-root"></div>
 
   <footer class="border-t border-white/10 bg-[#040a12] py-12 text-slate-400 text-xs font-mono">
@@ -518,7 +524,7 @@
         <span>FIELD DISPATCH VOL. 33</span>
       </div>
       <div class="flex flex-wrap gap-6 text-[11px] tracking-wider uppercase">
-        <a href="articles.html" class="hover:text-cyan-400 transition">All Notes</a>
+        <a href="articles.html" onclick="smartGoBack(); return false;" class="hover:text-cyan-400 transition">All Notes</a>
         <a href="routes-drive.html" class="hover:text-cyan-400 transition">Driving Guide</a>
         <a href="aurora.html" class="hover:text-cyan-400 transition">Aurora</a>
         <a href="glaciers-spas.html" class="hover:text-cyan-400 transition">Hot Springs</a>
@@ -560,5 +566,6 @@
     });
   </script>
   <script src="./js/comments-module.js"></script>
+  <script src="./js/article-navigation.js"></script>
 </body>
 </html>
