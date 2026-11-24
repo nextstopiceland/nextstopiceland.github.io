@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Self-Service Gas Stations, N1 Fuel Cards & Pre-Auth Traps | NEXT STOP: ICELAND</title>
+  <meta name="description" content="無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法：刷卡操作 SOP、柴油與汽油防加錯油防線及荒野半箱油法則。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-[#06101c]/85 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-8 h-8 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.2em] font-extrabold text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors uppercase">NEXT STOP: ICELAND</span>
+          <span class="text-[9px] tracking-[0.22em] text-cyan-400 font-mono">ARCTIC CHRONICLES</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
+        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
+        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
+        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
+        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span data-zh="所有文章" data-en="All Articles">所有文章</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=2400&q=85"
+           alt="Self-Service Gas Stations, N1 Fuel Cards & Pre-Auth Traps"
+           class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/50 via-[#06101c]/55 to-[#06101c]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            VOL. 17 · SELF-DRIVE &amp; FUEL LOGISTICS
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="冰島租車、取還車與新手練車指南｜6 分鐘閱讀" data-en="Self-Drive &amp; Fuel Logistics | 6 MIN READ">
+            冰島租車、取還車與新手練車指南｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          Self-Service Gas Stations,<br/>
+          <span class="italic text-cyan-200">N1 Fuel Cards &amp; Pre-Auth Traps</span>
+        </h1>
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法" data-en="Automated Fuel Terminals, 4-Digit Chip PINs, N1 Prepaid Cards &amp; Pre-Auth Traps">
+          無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法
+        </p>
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。" data-en="Unattended arctic fuel terminals require strict procedural discipline: keypad card workflows, avoiding 25,000 ISK pre-authorization holds, and preventing fatal diesel vs petrol misfueling.">
+          冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。
+        </p>
+      </div>
+
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">4-DIGIT PIN MANDATE</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="實體 4 位數 PIN 碼" data-en="4-Digit Chip PIN">實體 4 位數 PIN 碼</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="出國前務必開通預借現金密碼" data-en="Activate cash advance PIN prior">出國前務必開通預借現金密碼</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">NO FULL TANK BUTTON</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="嚴禁按 Full Tank" data-en="Never Select Full Tank">嚴禁按 Full Tank</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="否則凍結 25,000 ISK 押金" data-en="Avoids 25,000 ISK bank hold">否則凍結 25,000 ISK 押金</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">N1 PREPAID SAVIOR</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="N1 實體預付儲值卡" data-en="N1 Prepaid Cards">N1 實體預付儲值卡</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="無 PIN 碼救星與門市折扣條碼" data-en="Zero PIN required &amp; fob discounts">無 PIN 碼救星與門市折扣條碼</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">FUEL NOZZLE COLOR</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="黑槍柴油 / 綠槍汽油" data-en="Black Diesel / Green Petrol">黑槍柴油 / 綠槍汽油</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="加錯油發動引擎保險不賠" data-en="Misfueling destroys engines">加錯油發動引擎保險不賠</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-4">
+    <div class="border border-cyan-500/30 bg-white/[0.03] p-6 sm:p-8 space-y-4">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">KEY ACTIONABLE TAKEAWAYS</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white">Three Golden Rules of Fueling in Iceland</h2>
+        <p class="text-xs sm:text-sm text-slate-400" data-zh="核心實戰要點：冰島自助加油前不可不知的三大保命鐵律" data-en="Three non-negotiable benchmarks before pulling into unattended Icelandic filling stations.">核心實戰要點：冰島自助加油前不可不知的三大保命鐵律</p>
+      </div>
+      <ul class="space-y-3 text-xs sm:text-sm text-slate-200 font-light leading-[2.2] tracking-[0.08em] pt-2 border-t border-white/10">
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">01.</span>
+          <span data-zh="冰島無人自助加油站（N1、Olís、Orkan）強制要求輸入 4 位數信用卡實體 PIN 碼（台灣信用卡的預借現金密碼），出國前未向發卡銀行開通將無法在無人站刷卡加油。" data-en="Icelandic automated fuel terminals (N1, Olís, Orkan) strictly require a 4-digit credit card chip PIN (often linked to cash-advance PINs in East Asia); without activation, cards are universally rejected.">冰島無人自助加油站（N1、Olís、Orkan）強制要求輸入 4 位數信用卡實體 PIN 碼（台灣信用卡的預借現金密碼），出國前未向發卡銀行開通將無法在無人站刷卡加油。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">02.</span>
+          <span data-zh="刷卡時千萬別按「Full Tank（加滿）」！系統會立即鎖住高達 20,000–35,000 ISK 的預授權押金，需等待數天至數週才會退回，建議每次直接選擇固定金額（如 5,000 或 10,000 ISK）。" data-en="Never press 'Full Tank / Fill-Up'! Doing so triggers an immediate 20,000–35,000 ISK pre-authorization hold on your card taking weeks to release; always select fixed amounts like 5,000 or 10,000 ISK instead.">刷卡時千萬別按「Full Tank（加滿）」！系統會立即鎖住高達 20,000–35,000 ISK 的預授權押金，需等待數天至數週才會退回，建議每次直接選擇固定金額（如 5,000 或 10,000 ISK）。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">03.</span>
+          <span data-zh="加油前務必雙重核對油箱蓋內側標示與油槍顏色：綠色油槍為 95 無鉛汽油（Bensín）、黑色油槍為柴油（Dísel / Diesel），加錯油一旦發動引擎將直接毀損油路系統且保險全不理賠。" data-en="Always double-check inside the fuel door: Green nozzle = 95 Unleaded Petrol (Bensín), Black nozzle = Diesel (Dísel). Starting the ignition after misfueling destroys fuel rails and is 100% excluded by all insurance.">加油前務必雙重核對油箱蓋內側標示與油槍顏色：綠色油槍為 95 無鉛汽油（Bensín）、黑色油槍為柴油（Dísel / Diesel），加錯油一旦發動引擎將直接毀損油路系統且保險全不理賠。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: 四大核心段落 & 一大兩小圖文上下左右交錯排版 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+    <!-- 導言 -->
+    <div class="max-w-3xl border-l-2 border-cyan-400 pl-6 space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">ARCTIC FUEL DISPENSING ARCHITECTURE</span>
+      <p class="text-sm sm:text-base text-slate-300 leading-[2.5] tracking-[0.12em] font-light" data-zh="在冰島一號環島公路與荒涼的東部峽灣，城鎮之間的距離往往相隔數十甚至上百公里。全島除了少數大城鎮附設超商門市外，超過 80% 的加油站皆為風雪中的「全自動無人加油機」。沒有店員、沒有現金收銀台，一切仰賴戶外金屬鍵盤與晶片卡操作。若在零下十度的刺骨強風中因 PIN 碼錯誤被拒、或是選錯 Full Tank 導致額度被鎖乾，整趟自駕行程將陷入進退兩難。以下為自駕新手完整拆解無人加油機操作、預授權押金機制、N1 儲值卡與防加錯油防線。" data-en="Across Iceland's Ring Road and remote fjords, settlements sit hours apart. Over 80% of gas stations are completely unattended automated pumps in the wind and snow. Understanding keypad sequences, avoiding pre-authorization traps, utilizing N1 fuel cards, and checking diesel vs petrol designations is vital.">
+        在冰島一號環島公路與荒涼的東部峽灣，城鎮之間的距離往往相隔數十甚至上百公里。全島除了少數大城鎮附設超商門市外，超過 80% 的加油站皆為風雪中的「全自動無人加油機」。沒有店員、沒有現金收銀台，一切仰賴戶外金屬鍵盤與晶片卡操作。若在零下十度的刺骨強風中因 PIN 碼錯誤被拒、或是選錯 Full Tank 導致額度被鎖乾，整趟自駕行程將陷入進退兩難。以下為自駕新手完整拆解無人加油機操作、預授權押金機制、N1 儲值卡與防加錯油防線。
+      </p>
+    </div>
+
+    <!-- 核心段落 (1)：右側「一張大圖配兩張小圖」 + 左文 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 01 / TERMINAL KEYPAD SEQUENCE</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Unattended Gas Station 6-Step Keypad SOP</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="一、無人自助加油站刷卡機 6 步驟操作 SOP" data-en="1. Automated Fuel Pump 6-Step Operational SOP">一、無人自助加油站刷卡機 6 步驟操作 SOP</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="冰島無人加油站（如 N1、Olís、OB、Orkan）的戶外刷卡機操作介面通常支援英文切換（按國旗圖示或螢幕按鈕）。操作時請務必遵循嚴格的 6 步驟順序：" data-en="Unattended pumps across Iceland support English interfaces. Follow this standardized 6-step keypad procedure:">
+            冰島無人加油站（如 N1、Olís、Orkan）的戶外刷卡終端機通常支援英文切換，操作時請遵循標準 6 步驟：
+          </p>
+          <ol class="space-y-3 text-xs sm:text-sm text-slate-300 leading-[2.2] font-light list-none">
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 1 · 插入晶片信用卡（Insert Chip Card）</strong>
+              晶片朝上插入讀卡槽，不要急著抽卡，等待螢幕讀取晶片資訊。
+            </li>
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 2 · 輸入 4 位數 PIN 碼（Enter PIN &amp; Press OK）</strong>
+              於金屬數字小鍵盤輸入 4 位數信用卡 PIN 碼，並按下綠色確認鍵（Enter / OK）。
+            </li>
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 3 · 選擇固定金額（Select Fixed Amount）</strong>
+              螢幕跳出金額選單時，<strong class="text-amber-200">切勿選擇 Full Tank</strong>！請點選 3,000、5,000 或 10,000 ISK。
+            </li>
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 4 · 選取幫浦編號並抽出卡片（Select Pump &amp; Take Card）</strong>
+              按鍵盤選擇你車輛停放的油島幫浦編號（Pump 1, 2, 3...），螢幕提示「Take Card」後立即取回信用卡收好。
+            </li>
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 5 · 取下正確油槍扣扳機加油（Lift Nozzle &amp; Dispense）</strong>
+              拔起對應油槍（黑槍柴油 / 綠槍汽油）插入油箱扣動扳機，機器將加到指定金額後自動跳槍停止。
+            </li>
+            <li class="p-3 bg-white/[0.02] border border-white/10">
+              <strong class="text-cyan-300 font-mono block mb-1">STEP 6 · 掛回油槍列印收據（Replace Nozzle &amp; Receipt）</strong>
+              油槍歸位。如需紙本明細，可至刷卡機再次插入同一張信用卡，螢幕將詢問是否列印收據（Print Receipt）。
+            </li>
+          </ol>
+        </div>
+      </div>
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1600&q=85" alt="4x4 SUV at Remote Gas Station in Iceland" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冰島荒野加油站全面無人化，刷卡機嚴格要求輸入 4 位數實體晶片 PIN 碼" data-en="Automated Icelandic fuel terminals require a physical 4-digit card PIN">冰島荒野加油站全面無人化，刷卡機嚴格要求輸入 4 位數實體晶片 PIN 碼</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=80" alt="Credit Card Chip Payment Terminal" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="出國前務必向發卡銀行致電開通「預借現金密碼」，即為冰島無人刷卡機認證之 PIN 碼" data-en="Contact your bank prior to departure to activate your cash-advance PIN">出國前務必向發卡銀行致電開通「預借現金密碼」，即為冰島無人刷卡機認證之 PIN 碼</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80" alt="Icelandic Ring Road with Snowy Mountain Horizon" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="城鎮之間距離遙遠，出發前確認油量並預先熟悉無人加油機操作至關重要" data-en="Distances between stations are vast; master the pump sequence before heading out">城鎮之間距離遙遠，出發前確認油量並預先熟悉無人加油機操作至關重要</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (2)：左側「一張大圖配兩張小圖」 + 右文（左右交錯） -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1600&q=85" alt="Off-Road Vehicle Driving on Icy Arctic Road" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="選擇 Full Tank 會導致發卡行立即凍結最高 35,000 ISK 額度，連續加油容易導致信用卡刷爆" data-en="Pressing Full Tank freezes up to 35,000 ISK in pre-authorization holds per transaction">選擇 Full Tank 會導致發卡行立即凍結最高 35,000 ISK 額度，連續加油容易導致信用卡刷爆</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80" alt="Snowy Arctic Mountain Pass" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="選擇 5,000 或 10,000 ISK 固定面額，即使油箱先滿，系統也會依實際加油公升數精確結算" data-en="Fixed values like 5,000 or 10,000 ISK auto-settle strictly on actual fuel consumed">選擇 5,000 或 10,000 ISK 固定面額，即使油箱先滿，系統也會依實際加油公升數精確結算</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80" alt="Remote Icelandic Highway View" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="保持隨時可上網的極地 eSIM，即時接收發卡行刷卡簡訊確認預授權與實際扣款" data-en="Keep a reliable eSIM active to monitor real-time banking SMS alerts">保持隨時可上網的極地 eSIM，即時接收發卡行刷卡簡訊確認預授權與實際扣款</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 02 / PRE-AUTHORIZATION HOLD TRAPS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Why You Should Never Press "Full Tank"</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="二、為什麼千萬別按「Full Tank」？預授權扣款陷阱與解法" data-en="2. The 25,000 ISK Pre-Authorization Trap &amp; How to Solve It">二、為什麼千萬別按「Full Tank」？預授權扣款陷阱與解法</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="許多自駕旅人在冰島加油時，看到螢幕上有「Full Tank / Fill-Up（加滿）」選項，直覺就按了下去。隨後幾秒內，手機立刻收到銀行通知簡訊：「您已消費約 NT$6,500 – NT$8,500（20,000 至 35,000 ISK）！」旅人往往嚇得以為自己被加油站超收或盜刷。其實，這不是真正的最終請款，而是國際加油機常見的「預先授權圈存押金（Pre-authorization Hold）」。" data-en="Selecting 'Full Tank' prompts the pump to secure an immediate pre-authorization hold of 20,000 to 35,000 ISK ($150-$250 USD) to ensure your account has sufficient funds. Although this is not a final charge, it freezes your available credit line.">
+            看到螢幕上有「Full Tank / Fill-Up」按下去後，手機常跳出消費折合台幣 6,000–8,500 元（<strong class="text-white">20,000 至 35,000 ISK</strong>）的簡訊！這並非超收，而是加油機為了防止加霸王油所設定的「預授權圈存押金（Pre-auth Hold）」。
+          </p>
+          <p data-zh="問題在於：雖然加完油後加油站會向發卡行發送實際加油金額（例如實際只加了 6,800 ISK），但各大銀行解除預授權圈存的速度極慢，往往需要 3 個工作天、甚至長達 2 至 4 週！如果在環島一週期間每天加一次油且每次都選 Full Tank，你的信用卡可能被同時圈存超過 10 萬甚至 15 萬克朗的額度，導致額度偏低或學生副卡直接刷爆拒付！正確解法非常簡單：永遠選擇固定金額（如 5,000 或 10,000 ISK）。若車輛油箱只加了 4,200 ISK 就自動跳槍，系統只會向銀行請款 4,200 ISK，剩餘未加的 800 ISK 授權會當場秒速釋放，完全不會產生高額圈存押金。" data-en="While the actual cost settles later, international banks can take 3 days to several weeks to release the hold. Consecutive Full Tank fill-ups can freeze hundreds of dollars of credit limit. The solution: always choose fixed denominations (e.g., 5,000 or 10,000 ISK). If your tank fills up at 4,200 ISK, the pump bills strictly 4,200 ISK and releases the remainder instantly.">
+            由於跨國銀行解除圈存需時數天至數週，連續按 Full Tank 會導致信用額度瞬間被高額押金吃光。<strong class="text-white">最佳解法：永遠選擇固定面額（如 5,000 或 10,000 ISK）</strong>。即使油箱提早跳槍（例如只加了 4,200 ISK），系統只會向銀行請款實際金額 4,200 ISK，剩餘額度當場釋放，絕無押金卡死問題。出發前也可預訂<a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Iceland 4x4 Car Rental" data-aff-zh="冰島四驅休旅車租賃" data-aff-label-en="Iceland 4x4 Car Rental" data-aff-label-zh="冰島四驅休旅車租賃" class="underline underline-offset-4 hover:text-white" target="_blank" rel="noopener noreferrer">冰島四驅休旅車租賃</a>並提前評估各車款油箱容積。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (3)：右側「一張大圖配兩張小圖」 + 左文 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 03 / PREPAID GAS CARDS &amp; FOB SAVINGS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">N1 Prepaid Fuel Cards: The Ultimate Zero-PIN Savior</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="三、N1 預付儲值卡購買與無 PIN 碼救星" data-en="3. N1 Prepaid Fuel Cards &amp; Keychain Discount Tokens">三、N1 預付儲值卡購買與無 PIN 碼救星</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="萬一你人在冰島荒野、站在狂風呼嘯的無人加油站前，才發現自己的信用卡怎麼試都顯示「PIN Code Invalid / Declined」，此時該怎麼辦？最完美的避險解法，就是在行程剛開始、行經雷克雅維克、凱夫拉維克（KEF）或環島各大城鎮（如阿克雷里 Akureyri、埃伊爾斯塔濟 Egilsstaðir）白天有店員值守的 N1 或 Olís 門市，走進店內購買「實體預付加油卡（Prepaid Fuel Card）」。" data-en="If your credit cards are declined at an automated pump due to PIN issues, the foolproof backup is purchasing physical N1 Prepaid Fuel Cards at staffed convenience stations in major towns like Reykjavik, Akureyri, or Egilsstadir.">
+            若出國前忘記向銀行開通 4 位數 PIN 碼，或所有信用卡在機台都被拒絕，最佳救星就是在白天有店員值守的城鎮 N1 或 Olís 門市，走進店內櫃檯購買<strong class="text-white">「實體預付加油卡（Prepaid Fuel Card）」</strong>。
+          </p>
+          <p data-zh="N1 預付加油卡提供 3,000、5,000 與 10,000 ISK 等固定面額，在門市櫃檯購買時可以使用 Apple Pay、Google Pay、現金或無 PIN 碼的普通信用卡直接結帳。當你帶著這張卡到任何全無人的荒野 N1 加油機時，直接插入卡槽，機台「完全不需要輸入任何 PIN 碼」，也「不會凍結任何預授權押金」，加多少扣多少，餘額直接保留在卡片內下次繼續使用！此外，在取車時租車公司通常會隨車匙附贈一枚塑膠折扣感應扣（Fuel Discount Fob / Key Tag）。加油前先在機器感應區拍一下折扣扣，每公升可立即折抵 3 至 5 ISK，持扣進店還能免費享用熱黑咖啡！" data-en="Available in 3,000, 5,000, and 10,000 ISK values, prepaid cards can be purchased over the counter via Apple Pay or standard chip cards. At unattended pumps, inserting the prepaid card bypasses all PIN requirements with zero bank holds! Moreover, tap the rental agency discount key fob before fueling to save 3-5 ISK per liter and receive free coffee at staffed N1 stops.">
+            N1 預付卡提供 3,000、5,000 與 10,000 ISK 面額，在櫃檯可用 Apple Pay 或現金購買。<strong class="text-white">在無人加油站使用時免輸 PIN 碼、免押金</strong>，餘額永久有效。此外，加油前別忘了感應租車公司附贈的<strong class="text-cyan-300">鑰匙圈折扣條碼（Fuel Key Fob）</strong>，每公升現省 3–5 ISK 並享門市免費咖啡。行車時請保持<a href="https://yesim.tpk.lu/uMFlbh7Z" style="color: #67e8f9;" data-aff-type="esim" data-aff-en="Yesim eSIM" data-aff-zh="Yesim 高速 eSIM 網卡" data-aff-label-en="Yesim eSIM" data-aff-label-zh="Yesim 高速 eSIM 網卡" class="underline underline-offset-4 hover:text-white" target="_blank" rel="noopener noreferrer">Yesim 高速 eSIM 網卡</a>連線隨時定位下一座 N1 加油站位置。
+          </p>
+        </div>
+      </div>
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1600&q=85" alt="Icelandic Roadside Fueling Station and Mountain Backdrop" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="城鎮 N1 門市販售之實體預付卡插入機台免輸 PIN 碼，是信用卡刷不過時的終極救星" data-en="Prepaid cards purchased at staffed N1 stations bypass all PIN prompts completely">城鎮 N1 門市販售之實體預付卡插入機台免輸 PIN 碼，是信用卡刷不過時的終極救星</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80" alt="Scenic Coastal Road along Icelandic Fjords" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="東部峽灣與北部荒原加油站間距動輒百公里，隨身備有一張 10,000 ISK 預付卡備用最安心" data-en="Keep a 10,000 ISK prepaid card on hand for remote stretches in the Eastfjords">東部峽灣與北部荒原加油站間距動輒百公里，隨身備有一張 10,000 ISK 預付卡備用最安心</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=900&q=80" alt="Remote Icelandic Highway and Mountain Valleys" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="感應鑰匙扣折扣碼後再插卡，即可享受每公升克朗折扣與免費店內熱咖啡福利" data-en="Scan your rental key tag before payment to claim per-liter discounts and free hot coffee">感應鑰匙扣折扣碼後再插卡，即可享受每公升克朗折扣與免費店內熱咖啡福利</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (4)：左側「一張大圖配兩張小圖」 + 右文（左右交錯） -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1600&q=85" alt="Fueling Up 4x4 Vehicle on Arctic Expedition" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="綠色油槍為 95 汽油（Bensín），黑色油槍為柴油（Dísel），加錯油引擎發動將全損報廢" data-en="Green nozzle = 95 Petrol (Bensín), Black nozzle = Diesel (Dísel); misfueling voids all insurance">綠色油槍為 95 汽油（Bensín），黑色油槍為柴油（Dísel），加錯油引擎發動將全損報廢</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80" alt="Fuel Cap and Nozzle Inspection" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="取車時務必核對油箱外蓋內側貼紙，確認車輛吃柴油還是汽油再插油槍" data-en="Always verify the sticker inside the fuel filler flap before picking up any nozzle">取車時務必核對油箱外蓋內側貼紙，確認車輛吃柴油還是汽油再插油槍</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80" alt="Icelandic Wilderness Highway" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="萬一加錯油切勿發動引擎！保持熄火狀態立即叫拖吊抽乾油箱可將損失降到最低" data-en="If misfueled, DO NOT start the engine. Immediate towing and tank flushing saves the powertrain">萬一加錯油切勿發動引擎！保持熄火狀態立即叫拖吊抽乾油箱可將損失降到最低</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 04 / FUEL MISMATCH DEFENSE &amp; NOZZLE COLORS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Green 95 Petrol vs. Black Diesel: Misfueling Defense</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="四、綠色 95 汽油 vs. 黑色柴油：防加錯油終極防線" data-en="4. Petrol vs. Diesel Designation &amp; Emergency Action Protocols">四、綠色 95 汽油 vs. 黑色柴油：防加錯油終極防線</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在冰島自駕最昂貴也最愚蠢的低級錯誤，就是「加錯油（Misfueling）」。冰島加油站的油槍顏色與標示有嚴格標準：綠色握把油槍標示為「95 / Bensín」（95 無鉛汽油）；黑色握把油槍標示為「Dísel / Diesel」（柴油）。在取車驗車時，務必打開油箱外蓋，親眼確認內蓋上的警語貼紙（通常印有明確的 DIESEL 或 PETROL ONLY 字樣）。" data-en="Misfueling is among the most catastrophic self-drive blunders. Iceland follows standard European pump markings: Green handle = 95 / Bensín (Unleaded Petrol); Black handle = Dísel / Diesel. Inspect the label inside the fuel door upon vehicle pickup.">
+            冰島油槍標示嚴格：<strong class="text-emerald-300">綠色油槍標示「95 / Bensín」為汽油</strong>；<strong class="text-white">黑色油槍標示「Dísel / Diesel」為柴油</strong>。取車時務必打開油箱蓋，確認車身明確貼紙。
+          </p>
+          <p data-zh="柴油引擎具備精密的高壓共軌供油幫浦，若誤加汽油，汽油缺乏柴油的潤滑特性，會在數分鐘內磨損金屬幫浦產生大量金屬碎屑，並徹底摧毀高壓噴油嘴與燃油管路；而汽油車誤加柴油則會造成嚴重積碳、爆震熄火。全島所有保險（包含零自負額全險）都將「加錯油」列為絕對人為疏失除外不賠。萬一察覺加錯油，請嚴格執行黃金保命原則：<strong class='text-amber-200'>「絕對不要轉動鑰匙、絕對不要按下啟動鍵發動引擎（DO NOT START ENGINE）」</strong>！只要不發動引擎，錯誤燃油僅留在庫存油箱中，只需叫拖車將車拖至修車廠抽乾油箱並清洗管路（費用約 500–800 歐元）；但若一旦發動引擎將油液吸入引擎循環系統，維修更換總報價高達 8,000 至 15,000 歐元且 100% 由租車人全額賠償！" data-en="If you pump petrol into a diesel SUV, gasoline strips fuel pump lubrication, generating metal shavings that destroy high-pressure injectors. All insurance tiers strictly exclude misfueling damages. If you realize you fueled incorrectly, DO NOT START THE ENGINE under any circumstance! If unstarted, the cost is just a few hundred Euros to tow and flush the fuel tank. Starting it circulates contaminated fuel, resulting in an 8,000–15,000 EUR complete engine and fuel line write-off.">
+            所有車險均將加錯油列為人為疏失絕對不賠。若不慎加錯油，請牢記唯一的保命鐵則：<strong class="text-amber-200">「絕對不要轉動鑰匙、絕對不要按下 START 發動引擎！」</strong>引擎只要不啟動，油料僅停留在油箱內部，只需叫拖車拖去抽乾清洗油箱（約數百歐元）；若一旦發動引擎，整組供油迴路報銷，修復代價高達 <strong class="text-white">8,000 至 15,000 歐元</strong>，全數由承租人自行吸收。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: 荒野斷油風險、冬季極限防凍與 112 道路救援 SOP -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-12">
+    <div class="max-w-3xl space-y-3">
+      <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block">05 / CRITICAL FUEL LOGISTICS, FREEZE RISKS &amp; RESCUE PROTOCOLS</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">The Half-Tank Rule, Winter Diesel &amp; Empty Tank Rescue</h2>
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light" data-zh="深入解析冰島環島極限燃油管理：為什麼看到加油站一定要加滿、零下低溫柴油是否會結凍，以及荒野開到油箱全空時該如何處置。" data-en="Mastering arctic fuel logistics: why the half-tank rule is vital in remote fjords, how winter diesel operates in sub-zero cold, and what to do if you run out of fuel.">
+        深入解析冰島環島極限燃油管理：為什麼看到加油站一定要加滿、零下低溫柴油是否會結凍，以及荒野開到油箱全空時該如何處置。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 1. 荒野半箱油鐵則 (Half-Tank Rule) -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">RULE #01 · THE HALF-TANK RULE</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-cyan-950/80 text-cyan-300 border border-cyan-500/30" data-zh="極地自駕生存核心" data-en="Core Arctic Survival Rule">極地自駕生存核心</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">The Half-Tank Rule (半箱油鐵則)</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="1. 儀表指針低於 1/2 即逢站必加（避免東部峽灣 100km 無油站拋錨）" data-en="1. Refuel Whenever Fuel Drops Below Half Tank">1. 儀表指針低於 1/2 即逢站必加（避免東部峽灣 100km 無油站拋錨）</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="在台灣或歐美城市開車習慣亮油燈才找加油站，但在冰島這是致命習慣！冰島東部峽灣、北部米湖與南部黑沙灘平原，加油站之間常相距 80 至 120 公里，且遇到暴風雪封路繞道時油耗會倍增。嚴格遵守：只要指針降到半箱（1/2），路上看到任何加油站一律進去補滿。" data-en="In remote regions like the Eastfjords, stations sit over 100km apart. Strong headwinds and snow drifts drastically increase fuel consumption. Refuel whenever the tank reaches half full.">
+          東部峽灣與北部高海拔路段，加油站常相距 80 至 120 公里，且逆風破雪前進時油耗會增加 30% 以上。嚴格執行「半箱油鐵則」：指針只要掉到 1/2，沿途看到任何油站一律直接加滿。
+        </p>
+      </div>
+
+      <!-- 2. 冬季抗凍柴油 (Winter Diesel) -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">RULE #02 · ARCTIC WINTER DIESEL</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-cyan-950/80 text-cyan-300 border border-cyan-500/30" data-zh="全島官方抗凍標準" data-en="Certified Arctic Spec">全島官方抗凍標準</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Winter Anti-Freeze Diesel Formulas</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="2. 冰島加油站冬季自動供應 -20°C 抗凍柴油（無需自購防凍添加劑）" data-en="2. Iceland Pumps Provide -20°C Winter Diesel Automatically">2. 冰島加油站冬季自動供應 -20°C 抗凍柴油（無需自購防凍添加劑）</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="許多旅人擔心柴油在零下十幾度會析出石蠟結晶堵塞油路。事實上，冰島石油局法規規定全島所有油站自每年 10 月起自動更換為「冬季抗凍柴油（Winter Diesel）」，凝固點通常在零下 20°C 至 -25°C 以下，旅人完全無需自費購買任何防凍劑倒入油箱。" data-en="Icelandic fuel distributors automatically blend anti-gel additives into diesel from October onwards, lowering the cloud point below -20°C without requiring third-party chemical additives.">
+          冰島各油商自 10 月起依規定自動供應「冬季防凍柴油（Winter Diesel）」，具備耐受 -20°C 以下低溫之抗凝結晶特性，旅人正常在油站加油即可，完全不需額外添加防凍劑。
+        </p>
+      </div>
+
+      <!-- 3. 荒野開到油箱全空拋錨 -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">HAZARD #03 · RUNNING OUT OF FUEL</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-rose-950/80 text-rose-300 border border-rose-500/30" data-zh="拖吊救援自費數百歐元" data-en="Non-Covered Towing Callout">拖吊救援自費數百歐元</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Out of Fuel Stranding &amp; Engine Purging</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="3. 開到完全沒油拋錨：柴油車需專業技師手動排氣復位（費用高昂）" data-en="3. Empty Tank Towing &amp; Fuel Line Bleeding (Cost: 400–1,000 EUR)">3. 開到完全沒油拋錨：柴油車需專業技師手動排氣復位（費用高昂）</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="若不慎開到油箱完全見底熄火，汽油車在補入油料後通常可重新啟動；但現代柴油車一旦吸入空氣進入共軌管路，將無法自行點火，必須由維修技師到場以手動排氣泵浦進行油路排氣（Bleeding）。道路救援送油出車費與人工費通常在 400 至 1,000 歐元起跳。" data-en="Running completely dry in a diesel vehicle draws air into the high-pressure common rail, requiring manual priming by a technician before the car will start. Emergency fuel delivery invoices run 400–1,000 EUR.">
+          柴油車一旦吸入空氣至高壓管路，即使送油來也無法直接發動，必須由專用技師進行管路手動排氣（Bleeding）。偏遠荒野道路救援送油出車費高昂，且所有保險均不理賠開到沒油的拖吊費。
+        </p>
+      </div>
+
+      <!-- 4. 暴風雪受困車內暖氣油耗管理 -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">HAZARD #04 · CABIN HEATING IN BLIZZARDS</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-amber-950/80 text-amber-300 border border-amber-500/30" data-zh="怠速防一氧化碳中毒" data-en="CO Poisoning Prevention">怠速防一氧化碳中毒</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Blizzard Idling &amp; Carbon Monoxide Safety</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="4. 受困暴雪怠速取暖油耗（每小時約 1–1.5 公升）與排氣管清雪防中毒" data-en="4. Idling Fuel Consumption &amp; Tailpipe Snow Clearing SOP">4. 受困暴雪怠速取暖油耗（每小時約 1–1.5 公升）與排氣管清雪防中毒</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="冬季若在路上遭遇暴風雪受困等待救援，車輛怠速開暖氣每小時約消耗 1 至 1.5 公升燃油。油箱保持半箱以上能在車內持續供暖 15 至 20 小時維持生命安全。但切記每隔 20 分鐘必須下車確認「排氣管未被積雪堵塞」，以防無色無味的一氧化碳倒灌車室造成致命危險。" data-en="A vehicle idles using ~1-1.5 liters of fuel per hour to keep the cabin heated during blizzards. Maintain a full tank to survive up to 20 hours while ensuring the exhaust tailpipe is cleared of drifting snow every 20 minutes.">
+          受困暴風雪時，怠速供暖每小時消耗約 1–1.5L 燃油，半箱油足以維持生命供暖超過 15 小時。但請務必每 20 分鐘下車清除車尾排氣管積雪，防止一氧化碳倒灌車室釀成致命慘劇。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: 冰島三大連鎖加油站品牌評測與全站自駕延伸攻略 (6 大模組) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">GAS STATION BRANDS &amp; EXTENDED FIELD DISPATCHES</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">Icelandic Fuel Brands &amp; Self-Drive Field Guides</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島三大主要連鎖加油站特色比較與自駕系列延伸必讀專刊" data-en="Comparison of Iceland's 3 major fuel chains alongside companion self-drive field guides.">冰島三大主要連鎖加油站特色比較與自駕系列延伸必讀專刊</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1. N1 加油站 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">01 / N1 BRAND PROFILE</span>
+          <h3 class="text-base font-bold text-white" data-zh="N1：全島覆蓋率最高主力連鎖" data-en="N1: Highest Nationwide Coverage">N1：全島覆蓋率最高主力連鎖</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="冰島最大的國營化綜合油商，全島站點最多。大城鎮門市附設熱狗熱食超商與乾淨免費洗手間，支援販售 N1 預付儲值卡。" data-en="Iceland's most ubiquitous station network with large convenience stores in hub towns offering hot dogs, clean restrooms, and prepaid cards.">
+            冰島站點最密集的油商，大城鎮門市附設熱狗熱食超商與乾淨洗手間，也是唯一購買實體預付卡最便利的連鎖體系。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Iceland 4x4 Car Rental" data-aff-zh="比價冰島 4x4 四驅租車" data-aff-label-en="Compare 4x4 Rentals" data-aff-label-zh="比價冰島 4x4 四驅租車" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">比價冰島 4x4 四驅租車</a>
+        </div>
+      </div>
+
+      <!-- 2. Olís & OB -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">02 / OLÍS &amp; OB PROFILE</span>
+          <h3 class="text-base font-bold text-white" data-zh="Olís &amp; OB：美味羊肉湯與折扣扣" data-en="Olís &amp; OB: Lamb Soup &amp; Discount Fobs">Olís &amp; OB：美味羊肉湯與折扣扣</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="Olís 多附設大型 Grill 餐廳，以高性價比冰島傳統羊肉湯（Kjötsúpa）聞名；OB 則為其附屬之無人自助折扣加油站。" data-en="Olís stations frequently feature grill restaurants renowned for traditional Icelandic lamb soup, while OB is its self-service automated sister brand.">
+            Olís 附設大型複合餐廳，其傳統羊肉湯美味暖胃；OB 則為其純自助型油站，配合鑰匙折扣扣可享即時每公升油價折抵。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="dining.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="查看冰島公路餐廳與超市美食指南" data-en="Explore Highway Dining &amp; Supermarkets">查看冰島公路餐廳與超市美食指南</a>
+        </div>
+      </div>
+
+      <!-- 3. Orkan & Atlantsolía -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">03 / ORKAN DISCOUNT STATIONS</span>
+          <h3 class="text-base font-bold text-white" data-zh="Orkan：主打折扣的純無人油站" data-en="Orkan: Budget Automated Stations">Orkan：主打折扣的純無人油站</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="全自助粉黑配色無人加油站，油價通常比 N1 便宜 2–4 ISK/公升，但完全無超商門市，必須使用有 PIN 碼之信用卡刷卡。" data-en="Automated unmanned stations offering slightly lower fuel prices, but lacking shops or staff; requires a functional PIN credit card.">
+            全自助粉黑配色無人加油站，油價略平價但完全無超商門市與工作人員，必須依賴 4 位數 PIN 碼信用卡付款。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-currency.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀無人加油站信用卡 4 位數 PIN 碼攻略" data-en="Read Automated Gas Station 4-Digit PIN Guide">閱讀無人加油站信用卡 4 位數 PIN 碼攻略</a>
+        </div>
+      </div>
+
+      <!-- 4. Vol. 14 車型抉擇矩陣 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">04 / VOL. 14 VEHICLE MATRIX</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 14 二驅還是四驅？四季抉擇矩陣" data-en="Vol. 14 2WD vs 4WD Vehicle Matrix">Vol. 14 二驅還是四驅？四季抉擇矩陣</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="深入剖析夏季 2WD 經濟小型車與秋冬 4WD 高底盤 SUV 油耗表現、側風抗性與 F-Road 准入標準。" data-en="Fuel efficiency, crosswind handling, and legal highland requirements comparing 2WD compacts to 4x4 SUVs.">
+            深入剖析夏季 2WD 經濟小型車與秋冬 4WD 高底盤 SUV 油耗表現、側風抗性與 F-Road 准入標準。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-2wd-vs-4wd.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 14 二驅轎車還是四驅越野？車型抉擇矩陣" data-en="Read Vol. 14 2WD vs 4WD Seasonal Selection Matrix">閱讀 Vol. 14 二驅轎車還是四驅越野？車型抉擇矩陣</a>
+        </div>
+      </div>
+
+      <!-- 5. Vol. 15 金屬鋼釘雪胎解析 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">05 / VOL. 15 STUDDED TIRES</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 15 金屬鋼釘雪胎與雪鏈解析" data-en="Vol. 15 Studded Tires &amp; Snow Chains">Vol. 15 金屬鋼釘雪胎與雪鏈解析</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="冬季自駕認識每年 11 月至 4 月法定強制配備之鎢合金鋼釘雪胎抓地力極限與黑冰行車減速守則。" data-en="Legal regulations for tungsten carbide studded tires from Nov to Apr and defensive driving on black ice.">
+            冬季自駕認識每年 11 月至 4 月法定強制配備之鎢合金鋼釘雪胎抓地力極限與黑冰行車減速守則。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-studded-tires.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析" data-en="Read Vol. 15 Metal Studded Tires vs Snow Chains">閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析</a>
+        </div>
+      </div>
+
+      <!-- 6. Vol. 16 內陸高地與涉水法則 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">06 / VOL. 16 HIGHLAND FORDING</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 16 內陸高地與涉水駕駛法則" data-en="Vol. 16 Highland F-Roads &amp; River Fording">Vol. 16 內陸高地與涉水駕駛法則</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="高地內部完全無加油站！進入 F-Road 前油箱必須全滿，並掌握 V 字水流判讀與涉水進水免責條款。" data-en="No gas stations exist in the Highlands; top off your fuel tank and master river wading dynamics before crossing.">
+            高地內部完全無加油站！進入 F-Road 前油箱必須全滿，並掌握 V 字水流判讀與涉水進水免責條款。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-froad-fording.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 16 內陸高地與涉水駕駛法則" data-en="Read Vol. 16 Highland F-Roads &amp; River Fording">閱讀 Vol. 16 內陸高地與涉水駕駛法則</a>
+          <a href="article-car-return.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 18 還車驗收與免費洗車秘技" data-en="Read Vol. 18 Car Return &amp; Free Wash Bays">閱讀 Vol. 18 還車驗收與免費洗車秘技</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 6: 租車行程冰島資源總整理（WHAT'S INCLUDED & LOGISTICS）4 張帶圖卡片 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div>
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">WHAT'S INCLUDED &amp; LOGISTICS</span>
+      <h2 class="font-editorial text-2xl sm:text-3xl text-white">Plan &amp; Book Your Iceland Fuel &amp; Drive Journey</h2>
+      <p class="text-xs sm:text-sm text-slate-400 mt-1" data-zh="自駕加油行程資源總整理：四季四驅租車比價、國際航班機票、特色環島住宿與專業嚮導行程快速預訂" data-en="Essential self-drive logistics: 4x4 rentals, flights to KEF, ring road cabins, and certified glacier tours &amp; eSIMs.">自駕加油行程資源總整理：四季四驅租車比價、國際航班機票、特色環島住宿與專業嚮導行程快速預訂</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 4x4 租車 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / DISCOVERCARS 4X4</span>
+            <h3 class="font-editorial text-xl text-white">4x4 &amp; SUV Rental Comparison</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="冰島四驅休旅車比價與油箱規格" data-en="4x4 SUV Rentals &amp; Tank Specs">冰島四驅休旅車比價與油箱規格</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="一次比價 Toyota RAV4、Duster 與 Land Cruiser 等省油與高續航四驅休旅車，確認柴油與汽油車型配置。" data-en="Compare fuel-efficient RAV4, Duster, and Land Cruiser 4WD SUVs with clear diesel vs petrol powertrain specs.">一次比價 Toyota RAV4、Duster 與 Land Cruiser 等省油與高續航四驅休旅車，確認柴油與汽油車型配置。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Iceland 4x4 Car Rental" data-aff-zh="比價冰島 4x4 四驅租車" data-aff-label-en="Compare 4x4 Rentals" data-aff-label-zh="比價冰島 4x4 四驅租車" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">比價冰島 4x4 四驅租車</a>
+            <a href="https://www.rentalcover.com/" style="color: #67e8f9;" data-aff-type="insurance" data-aff-en="RentalCover Zero Excess" data-aff-zh="加購 RentalCover 第三方全額車險" data-aff-label-en="Add Zero-Excess Insurance" data-aff-label-zh="加購 RentalCover 第三方全額車險" class="theme-dark text-xs font-mono underline underline-offset-4">加購 RentalCover 第三方全額車險</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Expedia 機票 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Flights to Iceland KEF" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / EXPEDIA FLIGHTS</span>
+            <h3 class="font-editorial text-xl text-white">Flights to Reykjavik (KEF)</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="飛往冰島雷克雅維克便宜機票" data-en="Flights to Reykjavik KEF">飛往冰島雷克雅維克便宜機票</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="搜尋長榮、華航與歐洲主要轉機點直掛凱夫拉維克國際機場的聯程機票，規劃順暢冰島自駕航程。" data-en="Search flexible transatlantic stopover and multi-city tickets to Keflavik International Airport across major carriers.">搜尋長榮、華航與歐洲主要轉機點直掛凱夫拉維克國際機場的聯程機票，規劃順暢冰島自駕航程。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/b55DqOqC" style="color: #67e8f9;" data-aff-type="flight" data-aff-en="Flights to Iceland KEF" data-aff-zh="查詢飛往冰島 (KEF) 航班優惠" data-aff-label-en="Search KEF Flights on Expedia" data-aff-label-zh="查詢飛往冰島 (KEF) 航班優惠" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">查詢飛往冰島 (KEF) 航班優惠</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Hotels.com 住宿 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Ring Road Stays" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / HOTELS.COM STAYS</span>
+            <h3 class="font-editorial text-xl text-white">Ring Road Stays &amp; Cabins</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="鄰近加油站的特色木屋與飯店" data-en="Hotels Near Fuel Stations">鄰近加油站的特色木屋與飯店</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="預訂一號環島公路旁附設專屬免費停車場與自炊廚房的飯店木屋，方便清晨出發前即時補滿油料。" data-en="Book Ring Road hotels and cabins with parking, strategically located near service stations for stress-free morning starts.">預訂一號環島公路旁附設專屬免費停車場與自炊廚房的飯店木屋，方便清晨出發前即時補滿油料。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" style="color: #67e8f9;" data-aff-type="hotel" data-aff-en="Iceland Hotels" data-aff-zh="預訂冰島環島飯店與極光木屋" data-aff-label-en="Book Stays on Hotels.com" data-aff-label-zh="預訂冰島環島飯店與極光木屋" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">預訂冰島環島飯店與極光木屋</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: GetYourGuide OP5GPUI 行程與 Yesim eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="GetYourGuide Tours and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; YESIM ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Glacier Tours &amp; Arctic eSIM</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="冰川探險行程與極地高速 eSIM" data-en="Glacier Tours &amp; Yesim eSIM">冰川探險行程與極地高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="不想長途自駕費神找油？參加專業嚮導領隊的超級吉普冰川團，並備妥連線穩定的 Yesim 冰島高速 eSIM。" data-en="Book certified glacier and super jeep expeditions on GetYourGuide, paired with high-speed Yesim mobile data.">不想長途自駕費神找油？參加專業嚮導領隊的超級吉普冰川團，並備妥連線穩定的 Yesim 冰島高速 eSIM。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Glacier+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher" style="color: #67e8f9;" data-aff-type="activity" data-aff-en="Iceland Glacier Tours" data-aff-zh="GetYourGuide 預訂冰川與超級吉普車團" data-aff-label-en="Book Tours on GetYourGuide" data-aff-label-zh="GetYourGuide 預訂冰川與超級吉普車團" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">GetYourGuide 預訂冰川與超級吉普車團</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" style="color: #67e8f9;" data-aff-type="esim" data-aff-en="Iceland eSIM" data-aff-zh="購買 Yesim 冰島高速 eSIM 網卡" data-aff-label-en="Buy Yesim Iceland eSIM" data-aff-label-zh="購買 Yesim 冰島高速 eSIM 網卡" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">購買 Yesim 冰島高速 eSIM 網卡</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ======================================================== -->
+  <!-- 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    let pageLang = 'zh';
+    function togglePageLang() {
+      pageLang = pageLang === 'zh' ? 'en' : 'zh';
+      window.currentLang = pageLang;
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = pageLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+      if (typeof bindAffiliateTextLinks === 'function') {
+        bindAffiliateTextLinks();
+      }
+    }
+  </script>
+</body>
+</html>

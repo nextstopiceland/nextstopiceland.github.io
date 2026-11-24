@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>The Ultimate Arctic Toilet Survival Guide | NEXT STOP: ICELAND</title>
+  <meta name="description" content="冰島荒野沒廁所怎麼辦？全島公廁地圖、加油站洗手間與暴風雪成人紙尿褲實測。荒野逢站必上鐵律、景點感應刷卡公廁收費與極地應急如廁包清單。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-[#06101c]/85 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-8 h-8 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.2em] font-extrabold text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors uppercase">NEXT STOP: ICELAND</span>
+          <span class="text-[9px] tracking-[0.22em] text-cyan-400 font-mono">ARCTIC CHRONICLES</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
+        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
+        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
+        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
+        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span data-zh="所有文章" data-en="All Articles">所有文章</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=2400&q=85"
+           alt="The Ultimate Arctic Toilet Survival Guide"
+           class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/50 via-[#06101c]/60 to-[#06101c]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            VOL. 27 · ARCTIC TOILET SURVIVAL &amp; GEAR
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="極地如廁生存術（含紙尿褲實測）與穿搭裝備｜6 分鐘閱讀" data-en="Arctic Toilet Survival &amp; Gear | 6 MIN READ">
+            極地如廁生存術（含紙尿褲實測）與穿搭裝備｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          The Ultimate Arctic<br/>
+          <span class="italic text-cyan-200">Toilet Survival Guide</span>
+        </h1>
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="冰島荒野沒廁所怎麼辦？全島公廁地圖、加油站洗手間與暴風雪成人紙尿褲實測" data-en="No Restrooms for 100km: Public Toilet Maps, Card-Tap Gates &amp; Adult Diaper Trials">
+          冰島荒野沒廁所怎麼辦？全島公廁地圖、加油站洗手間與暴風雪成人紙尿褲實測
+        </p>
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。" data-en="Across vast volcanic outwashes stretching hundreds of kilometers, restrooms vanish completely. Master the golden rules of Icelandic pit stops: station mapping, 200 ISK contactless turnstiles, and winter adult diaper survival techniques.">
+          在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。
+        </p>
+      </div>
+
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">RULE OF THUMB</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="逢站必上黃金鐵則" data-en="Always Stop at Pumps">逢站必上黃金鐵則</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="連鎖加油站洗手間多為免費" data-en="Free facilities at major chains">連鎖加油站洗手間多為免費</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">200 ISK TAP CARD</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="景點感應信用卡閘門" data-en="200 ISK Tap Gates">景點感應信用卡閘門</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="熱門瀑布公廁全面無現金" data-en="Cashless turnstiles at falls">熱門瀑布公廁全面無現金</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">ADULT PULL-UP DIAPERS</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="暴雪夜間紙尿褲實測" data-en="Adult Pull-Up Defense">暴雪夜間紙尿褲實測</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="免於零下強風脫三層雪褲" data-en="Avoid peeling 3-layer pants">免於零下強風脫三層雪褲</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">5-PIECE EMERGENCY KIT</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="車載如廁應急包" data-en="In-Car Emergency Kit">車載如廁應急包</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="尿袋・防凍濕巾・不透光密封袋" data-en="Gel bags, wipes &amp; dark zip bags">尿袋・防凍濕巾・不透光密封袋</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-4">
+    <div class="border border-cyan-500/30 bg-white/[0.03] p-6 sm:p-8 space-y-4">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">KEY ACTIONABLE TAKEAWAYS</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white">Three Crucial Rules for Arctic Wilderness Restroom Logistics</h2>
+        <p class="text-xs sm:text-sm text-slate-400" data-zh="核心實戰要點：冰島長途自駕如廁不可不知的三大實戰準則" data-en="Three non-negotiable protocols to ensure personal hygiene, protect moss ecosystems, and eliminate frostbite risks.">核心實戰要點：冰島長途自駕如廁不可不知的三大實戰準則</p>
+      </div>
+      <ul class="space-y-3 text-xs sm:text-sm text-slate-200 font-light leading-[2.2] tracking-[0.08em] pt-2 border-t border-white/10">
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">01.</span>
+          <span data-zh="嚴格執行「逢站必上」鐵律：南部熔岩荒原與東部峽灣常連續 80–120 公里無城鎮，看到 N1、Olís 或 Orkan 大型連鎖加油站務必下車免費如廁。" data-en="Strictly enforce the 'Every Station Stop' rule: southern sandur plains and eastern fjords feature 80–120 km stretches without settlements; always use free restrooms at major N1, Olís, or Orkan service hubs.">嚴格執行「逢站必上」鐵律：南部熔岩荒原與東部峽灣常連續 80–120 公里無城鎮，看到 N1、Olís 或 Orkan 大型連鎖加油站務必下車免費如廁。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">02.</span>
+          <span data-zh="備妥感應信用卡（熱門瀑布公廁刷卡 200 ISK）：連鎖加油站多為免費洗手間，但斯科加瀑布、塞里雅蘭瀑布等景點採感應刷卡閘門（約 200–300 ISK），不收現金。" data-en="Carry contactless credit cards for 200 ISK tourist turnstiles: while petrol stations offer free facilities, iconic waterfalls (Skógafoss, Seljalandsfoss) operate cashless turnstiles charging 200–300 ISK.">備妥感應信用卡（熱門瀑布公廁刷卡 200 ISK）：連鎖加油站多為免費洗手間，但斯科加瀑布、塞里雅蘭瀑布等景點採感應刷卡閘門（約 200–300 ISK），不收現金。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">03.</span>
+          <span data-zh="暴風雪與夜間追極光「成人紙尿褲」終極防線：冬季強風破 25 m/s 或半夜在無光害冰河湖追極光（公廁夜間關閉）時，穿褲型成人紙尿褲或備妥車用應急尿袋，能避免女生在零下強風脫三層雪褲失溫。" data-en="Adult pull-up diapers as extreme weather lifelines: during 25 m/s gale blizzards or sub-zero nocturnal aurora watches at glacier lagoons (where public toilets lock at sunset), pull-up pants prevent severe hypothermia from stripping down 3 layers of pants in howling wind.">暴風雪與夜間追極光「成人紙尿褲」終極防線：冬季強風破 25 m/s 或半夜在無光害冰河湖追極光（公廁夜間關閉）時，穿褲型成人紙尿褲或備妥車用應急尿袋，能避免女生在零下強風脫三層雪褲失溫。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: 四大核心段落 & 一大兩小圖文上下左右交錯排版 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+    <!-- 導言 -->
+    <div class="max-w-3xl border-l-2 border-cyan-400 pl-6 space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">ARCTIC HIGHWAY PHYSIOLOGY &amp; LEAVE NO TRACE</span>
+      <p class="text-sm sm:text-base text-slate-300 leading-[2.5] tracking-[0.12em] font-light" data-zh="在冰島自駕旅行，廣袤蒼茫的黑沙灘、冰川舌與無垠火山苔原令人心醉神迷。然而，這片純淨大地的背後隱藏著一個最現實、最令人尷尬的生理考驗：『廁所極其稀缺！』在一號環島公路上，經常動輒開車一兩個小時見不到一間房屋或一棵可以遮擋的樹木。更嚴重的是，冰島脆弱的火山苔原（Moss）需要數百年才能長成，隨地便溺或丟棄衛生紙不僅違法且將遭受冰島居民強烈譴責與高額罰款。了解全島洗手間規律與隨車應急裝備，是每位文明旅人的必修生存課題。" data-en="Iceland's vast volcanic wilderness is awe-inspiring, yet sparse infrastructure poses an acute physiological challenge: restrooms are few and far between. On remote stretches of Route 1, hours can pass without a single building or tree for cover. Furthermore, delicate volcanic moss takes centuries to recover; roadside defecation is strictly illegal and deeply condemned. Mastering restroom logistics is essential etiquette for arctic explorers.">
+        冰島無垠的苔原與黑沙原壯麗絕倫，但基礎公廁設施極為稀疏。常常行車一兩個小時不見一間房舍，且全島完全沒有樹木掩蔽。火山苔原極度脆弱，嚴禁隨地便溺。掌握加油站與景點洗手間位置，並備妥極地如廁裝備，是每位旅人不可或缺的自駕常識。
+      </p>
+    </div>
+
+    <!-- 段落 1：冰島如廁地圖真相：免費加油站 vs. 200 ISK 感應刷卡公廁 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1200&q=80" alt="N1 gas station restroom facilities in Iceland" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="N1 與 Olís 附設餐廳之大型休息站洗手間多數免費開放，是自駕旅人最重要的如廁綠洲" data-en="Staffed N1 and Olís stations feature clean, complimentary restrooms—essential oases along Route 1">N1 與 Olís 附設餐廳之大型休息站洗手間多數免費開放，是自駕旅人最重要的如廁綠洲</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80" alt="Contactless card terminal on public restroom turnstile" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="熱門瀑布（斯科加、塞里雅蘭）公廁全面改為 200–300 ISK 感應信用卡閘門" data-en="Tourist waterfall restrooms utilize cashless contactless card turnstiles (200–300 ISK)">熱門瀑布（斯科加、塞里雅蘭）公廁全面改為 200–300 ISK 感應信用卡閘門</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="Fragile protected green moss field in Iceland" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冰島火山苔原極度脆弱，嚴禁隨意踐踏便溺，違者面臨警方高額罰鍰" data-en="Sub-arctic moss fields take decades to regenerate; wild defecation is heavily penalized">冰島火山苔原極度脆弱，嚴禁隨意踐踏便溺，違者面臨警方高額罰鍰</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 01 / RESTROOM DISTRIBUTION &amp; CHARGES</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Iceland Restroom Realities</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="一、冰島如廁地圖真相：免費加油站 vs. 200 ISK 感應刷卡公廁" data-en="1. Restroom Topography: Free Fuel Hubs vs. 200 ISK Card Gates">一、冰島如廁地圖真相：免費加油站 vs. 200 ISK 感應刷卡公廁</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在冰島全島，公共洗手間主要集中在三大場所：連鎖加油站、國家公園旅客服務中心與知名觀光瀑布停車場。其中，擁有工作人員駐守與熱食餐廳的大型 N1、Olís 與 Orkan 休息站（如南岸的 Hvolsvöllur、Vík、Kirkjubæjarklaustur），其洗手間絕大多數免費供旅客使用，且維護得非常乾淨暖和。" data-en="Restrooms concentrate in three zones: staffed fuel stations, National Park visitor centers, and major waterfalls. Staffed N1 and Olís stations offer free, heated facilities with warm water.">
+            冰島公廁主要分佈在連鎖加油站、遊客中心與大型景點。有超商與餐廳附設的大型 N1、Olís 站點多數免費開放且附設暖氣與熱水，是自駕途中最可靠的休息點。
+          </p>
+          <p data-zh="然而，在斯科加瀑布（Skógafoss）、塞里雅蘭瀑布（Seljalandsfoss）、辛格韋德利國家公園（Þingvellir）等地，公廁入口全面設置了旋轉金屬閘門，<strong>必須使用感應式信用卡（Visa / Mastercard）或 Apple Pay 感應扣款 200 至 300 ISK（約新台幣 45–70 元）</strong>方能開啟！更重要的是：到了夜晚 18:00–20:00 之後，絕大多數景點遊客中心與公廁都會鐵捲門深鎖！出發前請隨時查閱站內 <a href='routes-drive.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>全島免費公廁與補給熱點雷達</a>，並確保配備穩定的 <a href='https://yesim.tpk.lu/uMFlbh7Z' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>Yesim 歐洲冰島 eSIM</a> 隨時查詢沿途營業中站點。" data-en="Scenic falls utilize cashless contactless turnstiles costing 200–300 ISK. Crucially, tourist restrooms lock at sundown (18:00-20:00). Check real-time stops via our Routes Hub and stay connected with Yesim eSIM.">
+            熱門瀑布公廁全面改採感應刷卡付費（不收現金）。傍晚後景點公廁大多關閉，出發前查清補給站點並維持網路順暢極為重要。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 段落 2：為什麼去冰島強烈建議帶「褲型成人紙尿褲」？真人極地實測報告 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80" alt="Winter clothing 3 layers against arctic gales" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冬季極地穿搭包含三層厚褲（發熱羊毛＋抓絨中層＋防水雪褲），在戶外脫褲如廁極易造成嚴重失溫" data-en="Peeling down 3 layers of thermal and snow pants in -15°C katabatic winds induces rapid hypothermia">冬季極地穿搭包含三層厚褲（發熱羊毛＋抓絨中層＋防水雪褲），在戶外脫褲如廁極易造成嚴重失溫</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80" alt="Adult pull-up pants packaged in ziploc bags" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="輕薄吸水性強的褲型成人紙尿褲（拉拉褲），在暴雪與極光守夜時能提供無比安全感" data-en="Compact adult pull-up pants provide psychological and thermal peace of mind during blizzards">輕薄吸水性強的褲型成人紙尿褲（拉拉褲），在暴雪與極光守夜時能提供無比安全感</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80" alt="Nocturnal aurora watching at remote Jokulsarlon glacier lagoon" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="半夜在傑古沙龍冰河湖守候極光長達 4 小時，公廁全數深鎖，紙尿褲是終極保暖防線" data-en="Watching auroras overnight at Jokulsarlon where all toilets are locked; diapers are genuine lifesavers">半夜在傑古沙龍冰河湖守候極光長達 4 小時，公廁全數深鎖，紙尿褲是終極保暖防線</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 02 / EXTREME COLD PHYSIOLOGY &amp; FIELD TRIALS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Why Adult Diapers Save Lives in Blizzards</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="二、為什麼去冰島強烈建議帶「褲型成人紙尿褲」？真人極地實測報告" data-en="2. Adult Pull-Up Diapers: The Cold-Weather Real-World Trial">二、為什麼去冰島強烈建議帶「褲型成人紙尿褲」？真人極地實測報告</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="初聽『去冰島帶成人紙尿褲』許多人會莞爾一笑，但經歷過冰島冬季殘酷風暴的資深背包客都明白：<strong class='text-amber-200'>這絕非玩笑，而是攸關失溫與尊嚴的救命神器！</strong>在冰島冬天，女性旅客標準穿搭為三層：底層美利諾羊毛褲、中層抓絨保暖褲、外層 Gore-Tex 防風雪褲，外加雪靴與冰爪。" data-en="Bringing adult pull-up diapers sounds amusing until you face a howling arctic blizzard. Stripping down 3 layers of thermal wear in sub-zero winds to squat behind a car exposes bare skin to severe frostbite.">
+            在冰島冬季穿著三層厚重保暖雪褲時，戶外如廁是一場嚴酷考驗。寒風刺骨、全無遮蔽，稍有不慎即引發局部凍傷與嚴重失溫。
+          </p>
+          <p data-zh="試想在每秒 25 公尺的暴風雪或零下 -15°C 的深夜，在毫無灌木遮蔽的荒野路邊，女生要脫下三層雪褲蹲在雪地如廁，狂風夾帶冰砂會在 10 秒內將臀部皮膚凍到失去知覺，更隨時面臨被車門反折打擊或跌入雪溝的危險！半夜在傑古沙龍冰河湖（Jökulsárlón）守候極光 3–5 小時，現場公廁早已在傍晚打烊，最近的加油站遠在 60 公里外。穿上一件輕薄高分子吸水的『褲型成人拉拉褲』，不僅多了一層防風保暖襯墊，更徹底解除了生理急迫感造成的恐慌。" data-en="At Jokulsarlon Glacier Lagoon during a 4-hour nocturnal aurora watch, all facilities close at dusk. Wearing a discreet pull-up diaper eliminates physiological panic and adds a layer of windproofing.">
+            半夜在曠野等待極光數小時，公廁全面關閉。穿著貼身的褲型成人紙尿褲，既具備額外防風保暖效果，更能徹底化解生理內急的恐慌與尷尬。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 段落 3：自駕車內「極地如廁應急包」5 件必備清單 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1516431883659-655d41c09bf9?auto=format&fit=crop&w=1200&q=80" alt="Spacious 4WD SUV interior storage and glove compartment" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="自駕出發前在車門儲物槽與手套箱放置「極地如廁應急包」，以備不時之需" data-en="Stash a 5-piece emergency hygiene kit in door bins and glove compartments before setting out">自駕出發前在車門儲物槽與手套箱放置「極地如廁應急包」，以備不時之需</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=900&q=80" alt="Car emergency gel urine pouch" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="內含高分子固化凝膠之應急尿袋，液體接觸後 30 秒迅速固化不滲漏" data-en="Car urine pouches with polymer coagulant turn liquid into solid odor-free gel in 30 seconds">內含高分子固化凝膠之應急尿袋，液體接觸後 30 秒迅速固化不滲漏</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1545063914-a1a6ec821c88?auto=format&fit=crop&w=900&q=80" alt="Black opaque ziploc odor-proof trash bags" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="必備黑色不透光密封夾鏈袋，使用後的廢棄物必須帶回加油站垃圾桶丟棄" data-en="Black opaque sealable bags are mandatory for packing out all waste to petrol station bins">必備黑色不透光密封夾鏈袋，使用後的廢棄物必須帶回加油站垃圾桶丟棄</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 03 / IN-CAR EMERGENCY KIT CHECKLIST</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">5-Item In-Car Toilet Survival Kit</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="三、自駕車內「極地如廁應急包」5 件必備清單" data-en="3. The 5 Essential Components of an Arctic In-Car Hygiene Kit">三、自駕車內「極地如廁應急包」5 件必備清單</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在取車後前往小豬超市（Bónus）或黃笑臉超市（Krónan）採買時，建議隨車常備一個透明防水袋，組裝你的『極地如廁自救包』放在副駕駛座下方。租賃車款建議透過 <a href='https://discovercars.tpk.lu/sUldB222' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>DiscoverCars 寬敞休旅車比價</a> 挑選後座空間寬敞、後排可放平之中大型 4x4 SUV，在風暴中若需在車內更換衣物更為從容。" data-en="Assemble a hygiene kit in a sealed drybag stashed under passenger seats. Renting spacious mid-to-full size 4WD SUVs via DiscoverCars allows comfortable in-car adjustments during harsh gales.">
+            在超市採買時組裝一組隨車如廁急救包。選擇車室空間寬敞的中大型四驅休旅車，在極端風暴下於後座應急處理更為餘裕。
+          </p>
+          <div class="space-y-4 pt-1">
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="1. 褲型成人紙尿褲（拉拉褲）2–4 片" data-en="1. Adult Pull-Up Pants (2–4 pairs)">1. 褲型成人紙尿褲（拉拉褲）2–4 片</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="選擇彈性腰圍、高分子吸收體之薄型款式，出門前直接套在內褲外層，隨穿隨脫無負擔。" data-en="Ultra-thin high-absorbency pull-ups worn discreetly under base layers.">
+                挑選薄型透氣款式，長途拉車或夜間追極光前直接穿著。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="2. 固化凝膠車用應急尿袋 3–5 包" data-en="2. Solidifying Gel Urine Pouches (3–5 units)">2. 固化凝膠車用應急尿袋 3–5 包</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="內含高分子高吸水樹脂（SAP），排尿後 30 秒內自動轉化為無味固體凝膠，男女通用不外溢。" data-en="Unisex ergonomic opening with SAP polymers turning liquid into odorless jelly rapidly.">
+                男女通用接口設計，液體迅速凝固為無味果凍狀，安全不滲漏。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="3. 純水防凍保濕濕紙巾 ＋ 乾洗手凝露" data-en="3. Anti-Freeze Wet Wipes &amp; Hand Sanitizer">3. 純水防凍保濕濕紙巾 ＋ 乾洗手凝露</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="冰島零下低溫常使普通濕紙巾凍成冰磚！請將濕紙巾放在車內有暖氣出風口處保溫。" data-en="Keep wet wipes in heated cabin pockets to prevent freezing solid into ice sheets.">
+                放置於車室暖氣送風處防止凍結成硬塊，配合乾洗手維護衛生。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="4. 黑色加厚不透光密封夾鏈袋（帶回垃圾桶丟棄）" data-en="4. Opaque Black Sealed Trash Bags">4. 黑色加厚不透光密封夾鏈袋（帶回垃圾桶丟棄）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="冰島全面奉行無痕山林（Leave No Trace），廢棄物密封後帶回住宿或加油站垃圾桶丢棄。" data-en="Pack out all hygiene waste responsibly to station bins; never abandon waste in nature.">
+                嚴格遵守無痕原則，所有廢棄物密封妥當，帶至加油站大型垃圾桶集中丟棄。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 段落 4：沿途洗手間最完善的地熱溫泉與周邊體驗推薦 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80" alt="Sky Lagoon geothermal retreat with heated luxury changing facilities" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="藍湖與天空之湖具備頂級地熱地暖更衣室與淋浴設施，是極地自駕旅途最奢華的舒壓中繼站" data-en="Sky Lagoon and Blue Lagoon offer world-class heated facilities—the ultimate mid-trip rejuvenation">藍湖與天空之湖具備頂級地熱地暖更衣室與淋浴設施，是極地自駕旅途最奢華的舒壓中繼站</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=80" alt="Seljalandsfoss waterfall visitors center and paid facilities" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="塞里雅蘭瀑布遊客中心附設暖氣洗手間與熱咖啡吧，需感應信用卡入場" data-en="Seljalandsfoss visitor center features card-operated warm restrooms and a coffee shop">塞里雅蘭瀑布遊客中心附設暖氣洗手間與熱咖啡吧，需感應信用卡入場</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1489674267075-cee793167910?auto=format&fit=crop&w=900&q=80" alt="Guided luxury small group tour minibus on South Coast" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="參加專業小巴行程，嚮導會精準掌握沿途每 1.5–2 小時的定點休息如廁站" data-en="Guided minibus day tours schedule guaranteed restroom breaks every 90 minutes at warm hubs">參加專業小巴行程，嚮導會精準掌握沿途每 1.5–2 小時的定點休息如廁站</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 04 / EXPEDITIONS &amp; NEARBY ATTRACTIONS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Thermal Sanctuaries &amp; Guided Tours</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="四、沿途洗手間最完善的地熱溫泉與周邊體驗推薦" data-en="4. Thermal Havens with Premium Facilities &amp; Guided Solutions">四、沿途洗手間最完善的地熱溫泉與周邊體驗推薦</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在規劃冰島環島路線時，善於安排『中繼補給節點』是避免如廁尷尬的最高智慧。冰島全島各大地熱溫泉水療中心，無疑是設施最奢華、地暖最充足的洗手間與淋浴聖地！" data-en="Weaving high-end geothermal baths into your daily itinerary is the smartest way to combine scenic relaxation with spotless, heated changing and restroom facilities.">
+            將地熱溫泉水療自然融入每日自駕節奏，是享受極致美景同時獲得最乾淨、溫暖設施的絕佳策略。
+          </p>
+          <p data-zh="你可以隨時查閱站內 <a href='glaciers-spas.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>冰川與地熱溫泉圖鑑</a>、隨時關注 <a href='aurora.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>追極光即時雷達</a>，並參考 <a href='dining.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>全島餐廳與咖啡指南</a> 找尋沿途溫馨的烘焙咖啡館。強烈推薦線上預約 <a href='https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland+Transfer+Ticket&partner_id=OP5GPUI&utm_medium=online_publisher' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>藍湖地熱溫泉（Blue Lagoon）門票與接駁專車</a>，或預訂首都近郊的 <a href='https://www.getyourguide.com/s/?q=Sky+Lagoon+Iceland+Pure+Pass&partner_id=OP5GPUI&utm_medium=online_publisher' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>雷克雅維克天空之湖（Sky Lagoon）七步水療體驗</a>，享受尊榮暖和的地熱更衣間；若擔心長途自駕的如廁與找路壓力，更可直接報名由合格嚮導控時的 <a href='https://viator.tpk.lu/j9gLhFjQ' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>專業嚮導南岸小巴多日團</a>（司機會定時停靠乾淨公廁）；晚上入住精選的 <a href='https://hotels.tpk.lu/uK6ia0Jf' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>冰島高評價住宿與極光木屋</a>，舒適從容地探索冰火國度。" data-en="Browse our Spas Guide, Aurora Radar, and Dining Blueprint. Pre-book Blue Lagoon Tickets &amp; Transfers or Sky Lagoon Pure Passes via GetYourGuide. Alternatively, join a guided South Coast Minibus Tour on Viator where drivers schedule regular warm restroom stops, and reserve premier cottages on Hotels.com.">
+            建議預訂藍湖溫泉或天空之湖門票，享受頂級更衣淋浴環境。無車或不想操心的旅客可參加專業小巴行程，安心遊歷南岸各大壯麗景點。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: 關聯自駕專題推薦 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">RELATED ARCTIC GEAR &amp; DRIVING MASTERCLASSES</span>
+      <h2 class="font-editorial text-3xl text-white">Recommended Arctic Expedition Guides</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="深入研讀全套極地穿搭、加油站操作與風雪求生守則，打造從容完美的冰島遠征。" data-en="Master essential sub-arctic packing, fuel logistics, and emergency blizzard preparedness.">深入研讀全套極地穿搭、加油站操作與風雪求生守則，打造從容完美的冰島遠征。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">01 / VOL. 02 PACKING CHECKLIST</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 02 冰島四季行李打包全攻略" data-en="Vol. 02 Seasonal Packing Checklist">Vol. 02 冰島四季行李打包全攻略</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="三層洋蔥式穿搭實戰法則、防風防水衝鋒衣與保暖雪靴選購避坑指南。" data-en="The 3-layer onion layering system, GORE-TEX outer shells, and sub-zero footwear essentials.">
+            三層洋蔥式穿搭實戰法則、防風防水衝鋒衣與保暖雪靴選購避坑指南。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-packing.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 02 行李打包攻略" data-en="Read Vol. 02 Packing Checklist">閱讀 Vol. 02 行李打包攻略</a>
+        </div>
+      </div>
+
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">02 / VOL. 17 GAS STATIONS &amp; PIN</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法" data-en="Vol. 17 Gas Stations &amp; PIN Codes">Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="荒野無人加油站刷卡機 SOP、避免 Full Tank 圈存 25,000 ISK 與 N1 預付儲值卡救星。" data-en="Unattended pump sequences, avoiding 25,000 ISK holds, and N1 prepaid gas cards.">
+            荒野無人加油站刷卡機 SOP、避免 Full Tank 圈存 25,000 ISK 與 N1 預付儲值卡救星。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-gas-stations.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 17 加油站實戰攻略" data-en="Read Vol. 17 Fuel Automation Guide">閱讀 Vol. 17 加油站實戰攻略</a>
+        </div>
+      </div>
+
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">03 / VOL. 21 OVERNIGHT PARKING</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 21 暴雪夜間停車守則與手煞車防凍" data-en="Vol. 21 Overnight Blizzard Parking">Vol. 21 暴雪夜間停車守則與手煞車防凍</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="過夜防手煞車拉索凍死排檔 SOP、前後雨刷手動立起防馬達燒毀與木屋屋簷冰錐落雪防護。" data-en="Prevent frozen handbrake cables with gear locking, upright wiper defense, and roof eaves falling icicle safety.">
+            過夜防手煞車拉索凍死排檔 SOP、前後雨刷手動立起防馬達燒毀與木屋屋簷冰錐落雪防護。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-overnight-parking.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 21 暴雪夜間停車守則" data-en="Read Vol. 21 Overnight Parking Protocol">閱讀 Vol. 21 暴雪夜間停車守則</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    let pageLang = 'zh';
+    function togglePageLang() {
+      pageLang = pageLang === 'zh' ? 'en' : 'zh';
+      window.currentLang = pageLang;
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = pageLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+      if (typeof bindAffiliateTextLinks === 'function') {
+        bindAffiliateTextLinks();
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Parking on Ice: Downwind Heading & Handbrake Defense | NEXT STOP: ICELAND</title>
+  <meta name="description" content="暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起。極地低溫防煞車卡死排檔技巧、擋風玻璃防黏除霜與屋簷落雪冰錐防護指南。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-[#06101c]/85 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-8 h-8 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.2em] font-extrabold text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors uppercase">NEXT STOP: ICELAND</span>
+          <span class="text-[9px] tracking-[0.22em] text-cyan-400 font-mono">ARCTIC CHRONICLES</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
+        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
+        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
+        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
+        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span data-zh="所有文章" data-en="All Articles">所有文章</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=2400&q=85"
+           alt="Parking on Ice: Downwind Heading & Handbrake Defense in Iceland"
+           class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/50 via-[#06101c]/60 to-[#06101c]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            VOL. 21 · PARKING, BLIZZARDS &amp; WIND PROTOCOL
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="雪地停車、暴風雪駕駛與荒野救援 SOP｜6 分鐘閱讀" data-en="Parking, Blizzards &amp; Wind Protocol | 6 MIN READ">
+            雪地停車、暴風雪駕駛與荒野救援 SOP｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          Parking on Ice:<br/>
+          <span class="italic text-cyan-200">Downwind Heading &amp; Handbrake Defense</span>
+        </h1>
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起" data-en="Overnight Blizzard Parking Protocol: Leeward Heading, Handbrake Freeze Prevention &amp; Wiper Arm Defense">
+          暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起
+        </p>
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。" data-en="Sub-zero blizzard nights can seize emergency brake cables and weld rubber wiper blades to windshields. Master the arctic parking SOP: leaving gears engaged, standing wiper arms upright, and maintaining safe clearances from falling roof icicles.">
+          在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。
+        </p>
+      </div>
+
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">HANDBRAKE SEIZURE</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="拉索結冰後輪咬死" data-en="Cable Freezing Risk">拉索結冰後輪咬死</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="自排 P 檔／手排 1 檔替代" data-en="Engage Park / 1st gear">自排 P 檔／手排 1 檔替代</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">WIPER BLADES UP</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="手動垂直立起前後雨刷" data-en="Wiper Arm Lift">手動垂直立起前後雨刷</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="防膠條黏死與馬達燒毀" data-en="Prevent motor burnout">防膠條黏死與馬達燒毀</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">EAVES CLEARANCE</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="遠離屋簷退縮 2 公尺" data-en="2m Roof Eaves Buffer">遠離屋簷退縮 2 公尺</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="防巨大冰錐砸穿天窗玻璃" data-en="Avoid falling icicle impacts">防巨大冰錐砸穿天窗玻璃</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">3-MIN MORNING AUDIT</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="晨間出發 3 分鐘檢核" data-en="3-Min Departure Check">晨間出發 3 分鐘檢核</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="挖排氣管・刮車頂・敲輪拱" data-en="Tailpipe, roof &amp; wheel wells">挖排氣管・刮車頂・敲輪拱</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-4">
+    <div class="border border-cyan-500/30 bg-white/[0.03] p-6 sm:p-8 space-y-4">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">KEY ACTIONABLE TAKEAWAYS</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white">Three Non-Negotiable Rules for Overnight Arctic Parking</h2>
+        <p class="text-xs sm:text-sm text-slate-400" data-zh="核心實戰要點：冰島極端暴雪低溫夜間停車不可不知的三大保命準則" data-en="Three non-negotiable protocols to prevent frozen handbrakes, shattered wiper motors, and crushed car roofs.">核心實戰要點：冰島極端暴雪低溫夜間停車不可不知的三大保命準則</p>
+      </div>
+      <ul class="space-y-3 text-xs sm:text-sm text-slate-200 font-light leading-[2.2] tracking-[0.08em] pt-2 border-t border-white/10">
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">01.</span>
+          <span data-zh="嚴寒暴雪之夜停車時，自排車排入 P 檔（手排車排入 1 檔或倒車檔），盡量避免拉滿傳統機械手煞車防纜線凍死。" data-en="On freezing blizzard nights, leave automatic transmissions firmly in Park (manuals in 1st or Reverse gear) and avoid pulling mechanical emergency handbrakes tightly to eliminate frozen cable seizures.">嚴寒暴雪之夜停車時，自排車排入 P 檔（手排車排入 1 檔或倒車檔），盡量避免拉滿傳統機械手煞車防纜線凍死。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">02.</span>
+          <span data-zh="下車時務必將前擋與後擋雨刷手動立起，避免橡膠刮水條與融冰凍結黏死在玻璃表面導致馬達燒毀。" data-en="Always manually pull front and rear wiper arms away from windshield glass into vertical standing position before locking the vehicle, preventing rubber strips from welding onto icy glass and blowing the motor fuse.">下車時務必將前擋與後擋雨刷手動立起，避免橡膠刮水條與融冰凍結黏死在玻璃表面導致馬達燒毀。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">03.</span>
+          <span data-zh="車身切勿緊貼建築物屋簷停放，防止日間屋頂積雪融化形成巨大冰錐或雪崩砸毀車頂玻璃。" data-en="Never park directly underneath building roof eaves; daytime indoor heating melts lower snow layers, dropping razor-sharp heavy icicles and miniature avalanches that shatter panoramic sunroofs and roofs.">車身切勿緊貼建築物屋簷停放，防止日間屋頂積雪融化形成巨大冰錐或雪崩砸毀車頂玻璃。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: 四大核心段落 & 一大兩小圖文上下左右交錯排版 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+    <!-- 導言 -->
+    <div class="max-w-3xl border-l-2 border-cyan-400 pl-6 space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">SUB-ZERO THERMAL RETRACTION &amp; ARCTIC OVERNIGHT MECHANICS</span>
+      <p class="text-sm sm:text-base text-slate-300 leading-[2.5] tracking-[0.12em] font-light" data-zh="在冰島冬季荒野自駕，白天車輛行駛產生的煞車高溫與車艙暖氣，往往掩蓋了室外零下 -10°C 至 -25°C 極寒環境的破壞力。當夜晚引擎熄火、車輛在郊區木屋或農場露天停放整夜時，融化又急凍的雪水會以極具侵略性的方式滲入底盤拉索、黏著車窗玻璃並結合成堅如鋼鐵的冰塊。若依照一般溫暖國家的駕駛習慣隨手拉滿手煞車、放平雨刷並緊貼屋簷停放，隔日清晨極可能迎來後輪咬死無法動彈、雨刷馬達燒毀甚至天窗被冰錐砸穿的慘痛代價。掌握極地夜間停車守則，是確保冬季環島不被困在荒野木屋的必備生存智慧。" data-en="Winter self-driving in Iceland subjects rental cars to brutal sub-zero freezing after high-friction daytime runs. Melting slush migrates into parking brake cable sleeves, freezes wiper strips onto windscreens, and creates hanging guillotine icicles on rooflines. Practicing arctic-grade overnight parking ensures smooth morning departures without stranded wheels or insurance disputes.">
+        在冰島冬季荒野自駕，白天車輛行駛產生的煞車高溫與車艙暖氣，往往掩蓋了室外零下 -10°C 至 -25°C 極寒環境的破壞力。當夜晚引擎熄火、車輛在郊區木屋或農場露天停放整夜時，融化又急凍的雪水會以極具侵略性的方式滲入底盤拉索、黏著車窗玻璃並結合成堅如鋼鐵的冰塊。掌握極地夜間停車守則，是確保冬季環島不被困在荒野木屋的必備生存智慧。
+      </p>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 1：為什麼極地嚴寒過夜不能拉死傳統機械手煞車？ -->
+    <!-- 排版：左側圖（1 大 2 小） + 右側內文 -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?auto=format&fit=crop&w=1200&q=80" alt="Sub-zero arctic snow parking and frozen vehicle wheels" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冬季過夜零下極寒，融雪水分滲入手煞車拉索套管結冰，會將機械煞車分泵徹底咬死" data-en="Moisture inside parking brake Bowden cables freezes solid overnight, welding brake calipers shut">冬季過夜零下極寒，融雪水分滲入手煞車拉索套管結冰，會將機械煞車分泵徹底咬死</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=900&q=80" alt="Frozen wheel and brake disc in deep snow" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="後輪碟盤與來令片因結冰黏合，強行催油門將導致輪胎拖曳打滑磨損" data-en="Pads frozen against brake rotors drag tires and can damage driveline components">後輪碟盤與來令片因結冰黏合，強行催油門將導致輪胎拖曳打滑磨損</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1516431883659-655d41c09bf9?auto=format&fit=crop&w=900&q=80" alt="Arctic 4x4 transmission selector in park gear" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="在平坦雪地停放時，排入 P 檔（手排車 1 檔或倒車檔）是防結凍最佳方案" data-en="Rely on transmission Park pawl or low gear rather than tightly engaged handbrake cables">在平坦雪地停放時，排入 P 檔（手排車 1 檔或倒車檔）是防結凍最佳方案</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 01 / BRAKE SYSTEM FREEZE DYNAMICS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">The Frozen Handbrake Trap</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="一、為什麼極地嚴寒過夜不能拉死傳統機械手煞車？" data-en="1. Why You Must Never Pull Mechanical Handbrakes Tightly Overnight">一、為什麼極地嚴寒過夜不能拉死傳統機械手煞車？</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在冰島自駕的冬季白晝，車輛輪胎旋轉帶起大量雪水與碎冰泥漿，而頻繁煞車產生的摩擦高溫會將底盤積雪融化成液態水。當夜晚你將車輛停入郊區木屋，環境氣溫迅速跌落至 -10°C 甚至更低。此時，若你如同平時習慣將傳統機械手煞車拉桿死死拉滿，手煞車鋼索（Bowden Cable）拉扯著後輪煞車卡鉗分泵，而滲入拉索金屬外層套管與防塵套內的積水會在深夜全面凍結成堅冰，將鋼索與分泵緊箍咬死！" data-en="During daytime travel, brake friction melts slush into liquid water. At night, temperatures plummet below -15°C. When a mechanical handbrake cable is pulled tight, water inside the cable housing freezes solid, locking the brake shoes or calipers firmly against the rear rotors.">
+            白天車輛煞車摩擦的高溫會將積雪融化為水，而在零下低溫過夜時，滲入底盤手煞車鋼索套管的水分會全面結凍成冰。若死死拉滿手煞車，鋼索將完全失去彈性退回空間，導致後輪卡鉗牢牢鎖死。
+          </p>
+          <p data-zh="隔日清晨當你坐進駕駛艙鬆開手煞車拉桿時，拉桿雖然放下，但底盤鋼索已被凍僵無法回彈，後煞車來令片依然死咬後碟盤。此時踩油門，後輪根本無法轉動，只會在雪地上被前輪拖行產生刺耳尖叫與橡膠焦味，強行硬開更會磨平輪胎並扯斷煞車結構，而在偏遠荒野呼叫救援拖吊車現場解凍加熱，費用動輒高達 €400 至 €800 歐元。" data-en="The next morning, releasing the lever does nothing; the cable remains frozen fast. Driving in this state drags locked rear tires across packed snow, ruining tread and risking broken components, with remote thawing rescue calls costing upwards of €400.">
+            隔日早晨手煞車拉桿即使被放下，凍結的鋼索仍無法回縮。後輪在冰面上被前輪強拖打滑，除損耗輪胎胎面外，在偏僻木屋呼叫救援技師攜帶噴槍熱風解凍往往需自費數百歐元。
+          </p>
+          <div class="border-l border-cyan-400 pl-4 py-1 text-cyan-200 font-normal">
+            <span class="block text-white font-medium" data-zh="極地過夜平地駐車 SOP：" data-en="Arctic Flat Ground Parking SOP:">極地過夜平地駐車 SOP：</span>
+            <span data-zh="若停放於平坦地面，自排車請確實排入 P 檔（利用變速箱內駐車棘爪機械卡住輸出軸），手排車熄火後掛入 1 檔（若車頭朝下坡則掛入倒車檔 R 檔，利用引擎內部壓縮比阻力鎖死驅動輪），手煞車僅輕輕帶起一兩格或完全不拉。若遇極輕微坡度，可在背風側輪胎後方墊入石頭或雪地輪檔（Wheel Chock），防患於未然。" data-en="On flat surfaces, shift automatics firmly into Park (locking transmission pawl) and manuals into 1st (or Reverse if facing downhill). Leave the handbrake disengaged or barely notched, using snow wheel chocks if parked on gentle inclines.">
+              若停於平坦地面，自排車確實排入 P 檔（利用變速箱駐車爪鎖定），手排車掛入 1 檔或倒車檔 R 檔（利用引擎壓縮比鎖死），手煞車完全不拉或僅輕帶一格，即可免除鋼索結冰夢魘。
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 2：雨刷立起與擋風玻璃防黏 SOP -->
+    <!-- 排版：左側內文 + 右側圖（1 大 2 小） -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=80" alt="Wiper arms raised in upright position on snow-covered vehicle windshield" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="夜間熄火後將前後雨刷手動立起，是防止橡膠膠條與擋風玻璃凍結黏死的黃金鐵則" data-en="Raising wiper arms into vertical stance prevents delicate rubber blades from freezing to glass">夜間熄火後將前後雨刷手動立起，是防止橡膠膠條與擋風玻璃凍結黏死的黃金鐵則</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1489674267075-cee793167910?auto=format&fit=crop&w=900&q=80" alt="Ice scraper tool removing thick frost from car windshield" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="晨間除霜務必使用原車配備的塑膠刮冰板，嚴禁澆淋熱水以防玻璃炸裂" data-en="Use automotive ice scrapers; never pour hot water onto frozen glass which causes explosive cracking">晨間除霜務必使用原車配備的塑膠刮冰板，嚴禁澆淋熱水以防玻璃炸裂</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80" alt="Defrosting car cabin with engine heat and defroster blowers" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="發動後開啟前擋風玻璃強效除霜暖風，待內外溫差縮小後再輕輕刷除積冰" data-en="Engage windshield defrosters and allow ambient cabin warm-up before activating wiper sweeps">發動後開啟前擋風玻璃強效除霜暖風，待內外溫差縮小後再輕輕刷除積冰</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 02 / WINDSHIELD &amp; WIPER MOTOR PRESERVATION</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Wiper Blades Up: Defrosting Protocols</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="二、雨刷立起（Wiper Blades Up）與擋風玻璃結霜防黏 SOP" data-en="2. Wiper Blades Up &amp; Windshield Defrosting Protocols">二、雨刷立起（Wiper Blades Up）與擋風玻璃結霜防黏 SOP</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="開車抵達住宿點時，車室內維持著 22°C 暖氣，擋風玻璃表面仍保有溫熱。此時外界飄落的雪花接觸到玻璃瞬間融化為水；然而在熄火後不到半小時內，玻璃溫度驟降至零下，剛融化的雪水便會重新凝固為堅硬的冰層。如果雨刷緊貼在玻璃上，柔軟的橡膠刮水條就會被深深嵌在冰層之中，兩者完美『黏死』焊接在一起。" data-en="When you arrive, interior heating keeps windshields above freezing temporarily. Falling snow melts into liquid, and as the car cools in sub-zero air, that water refreezes, welding the soft rubber wiper blades rigidly to the glass.">
+            車內餘溫融化雪水後在零下夜間迅速急凍。若雨刷平貼在車窗上，橡膠條會與玻璃冰層徹底黏合，隔日若強行啟動將撕裂膠條。
+          </p>
+          <p data-zh="現代租賃車輛大多配備 Auto 自動感應雨刷。隔日清晨當你按下發動按鈕時，雨刷電腦偵測到前方積雪便會立即驅動雨刷馬達進行刮拭！由於雨刷條已被牢固凍死在玻璃上，強大的電機扭矩無法推動雨刷支臂，瞬間會燒斷雨刷保險絲甚至將整顆雨刷馬達（Wiper Motor）線圈燒毀。在暴雪紛飛的冰島，失去雨刷功能的車輛完全無法行駛，甚至面臨昂貴的零件更換索賠。" data-en="Many modern rentals feature automatic wipers. The instant the ignition turns on, the wiper motor commands a sweep against the frozen glass, shearing rubber teeth and blowing fuses or burning out wiper motor gearboxes instantly.">
+            多數新車具備 Auto 雨刷功能。若黏住的雨刷在點火瞬間被強制啟動，電機扭力無法克服冰阻力，將燒斷雨刷保險絲或直接燒毀馬達線圈，導致車輛在暴雪中失去視線寸步難行。
+          </p>
+          <div class="border-l border-cyan-400 pl-4 py-1 text-cyan-200 font-normal">
+            <span class="block text-white font-medium" data-zh="下車與除霜正確操作守則：" data-en="Nightly Wiper &amp; Defrosting Protocol:">下車與除霜正確操作守則：</span>
+            <span data-zh="1. 熄火前務必將方向盤旁的雨刷撥桿切至「OFF」關閉自動感應。<br/>2. 拔出鑰匙下車後，手動將前擋風玻璃兩支雨刷與後擋風玻璃雨刷向上拉起成 90 度垂直站立姿勢（Wiper Arms Up）。<br/>3. 隔日除霜絕對禁止澆淋熱水（冰冷玻璃遭遇滾水會因劇烈熱脹冷縮瞬間粉碎炸裂！），正確方式是啟動引擎暖車並開啟前擋風玻璃除霧按鈕（Defroster），等待車窗微溫後以車載刮冰板平推刮除殘冰。" data-en="1. Always turn wipers switch to OFF before shutdown.<br/>2. Manually pull wiper arms away from glass into 90-degree upright posture.<br/>3. NEVER pour hot water on frozen glass (thermal shock causes instant shattering). Use warm air blowers and plastic scrapers.">
+              1. 熄火前務必關閉雨刷 Auto 自動感應模式。<br/>
+              2. 下車時手動將前後雨刷扳起垂直站立，遠離玻璃表面。<br/>
+              3. 隔日嚴禁淋潑熱水防玻璃炸裂，以暖車出風口＋塑膠刮冰板耐心除冰。
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 3：暴風雪夜間車頭朝向與屋簷安全距離守則 -->
+    <!-- 排版：左側圖（1 大 2 小） + 右側內文 -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1516431883659-655d41c09bf9?auto=format&fit=crop&w=1200&q=80" alt="Snow-covered wooden cabin parking in Iceland with distance from roof eaves" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="木屋或農場停車時應利用主建築物遮蔽強風，但必須保持距屋簷 2 公尺以上安全退縮距離" data-en="Park on the leeward side of buildings for wind protection, but maintain a 2-meter buffer from eaves">木屋或農場停車時應利用主建築物遮蔽強風，但必須保持距屋簷 2 公尺以上安全退縮距離</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1579033461380-adb47c3eb938?auto=format&fit=crop&w=900&q=80" alt="Giant icicles hanging precariously from building roof eaves in winter" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="屋頂室內暖氣融雪形成重達數十公斤的尖銳冰錐，墜落如同重力炸彈足以砸穿天窗" data-en="Dagger-like icicles formed by indoor heating can detach suddenly, penetrating panoramic sunroofs">屋頂室內暖氣融雪形成重達數十公斤的尖銳冰錐，墜落如同重力炸彈足以砸穿天窗</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80" alt="Icelandic 4x4 parked facing into the wind on open gravel road" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="在無遮蔽空曠停車場，車頭迎風停放可防止強風掀翻車門並減少底盤積雪" data-en="In open unsheltered lots, park vehicle nose directly into the wind to minimize door wind risks">在無遮蔽空曠停車場，車頭迎風停放可防止強風掀翻車門並減少底盤積雪</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 03 / SHELTER ORIENTATION &amp; ROOFLINE HAZARDS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Wind Heading vs. Roof Eaves Hazards</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="三、暴風雪夜間車頭朝向與屋簷安全距離守則" data-en="3. Blizzard Wind Heading &amp; Roof Eaves Buffer Zones">三、暴風雪夜間車頭朝向與屋簷安全距離守則</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="在狂暴的極地暴風雪之夜，車輛停放的位置與角度決定了整夜的安危。許多自駕旅客為了卸載行李方便，喜歡將車身緊緊貼在木屋門廊或傾斜屋簷下方。然而，木屋室內暖氣會透過屋頂持續將最底層的厚雪加溫融化成水；當水流至冰冷的屋簷邊緣時，會急遽凝固成重達數公斤甚至數十公斤、尖銳如刀鋒的巨大冰錐（Icicles）。" data-en="Many drivers park as close to cabin porches as possible to unload bags quickly. But indoor geothermal heating continuously melts base snow, which drains to the sub-zero eaves, congealing into dagger-like icicles weighing tens of kilograms.">
+            為了搬運行李省力而將車輛緊貼木屋屋簷停放，是極度危險的舉動。室內暖氣持續融化屋頂底層雪水，在零下外緣凍結成重達數十公斤的尖銳懸掛冰錐。
+          </p>
+          <p data-zh="一旦隔日清晨氣溫微升或風勢劇烈震動，巨大冰錐或整片積雪會瞬間從屋頂滑脫墜落！這相當於從三公尺高空投下數十公斤的水泥磚，足以直接砸碎休旅車的全景玻璃天窗、壓癟車頂橫樑與前擋風玻璃。在冰島租車合約中，『高空落冰砸損車體（Falling Ice / Roof Snow Damage）』與風門險相同，同樣屬於自負額全險除外條款，動輒面臨數千歐元的車體結構賠償。" data-en="When morning winds shake eaves, icicles collapse like concrete blocks. A falling ice block effortlessly shatters panoramic sunroofs and buckles A-pillars, an event universally classified as an uninsured act of negligence.">
+            一旦晨風搖撼，懸掛冰錐與板狀厚雪墜落如同重力炸彈，可瞬間貫穿休旅車全景天窗與前擋玻璃。租車合約皆將屋頂落冰砸車列為除外責任，需自費承擔全額車頂與天窗更換費用。
+          </p>
+          <div class="border-l border-cyan-400 pl-4 py-1 text-cyan-200 font-normal">
+            <span class="block text-white font-medium" data-zh="風向選位與屋簷退縮實戰要點：" data-en="Tactical Eaves Clearance &amp; Wind Anchoring:">風向選位與屋簷退縮實戰要點：</span>
+            <span data-zh="1. <strong>退縮 2 公尺原則：</strong>車身邊界與任何斜頂建築物屋簷投影線，必須保持至少 2 公尺以上水平安全間距。<br/>2. <strong>背風側避風：</strong>在有大型水泥建築物或丘陵地形時，可將車輛停放於建築物的下風處（Leeward Side）作為天然擋風牆，減緩強風對車窗密封條的風嘯侵擾。<br/>3. <strong>空曠無遮蔽處迎風停放：</strong>若身處完全無遮蔽的開闊曠野停車場，車頭應對準預報主風向（Head into Wind）。如此一來風壓自然壓緊引擎蓋與車門，避免強風從車尾倒灌灌翻行李廂蓋，並符合 <a href='article-wind-door-protocol.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>Vol. 19 雙手握門黃金鐵則</a> 的逆風開門安全邏輯。" data-en="1. 2-Meter Buffer: Park at least 2 meters beyond roof drip-lines.<br/>2. Leeward Shielding: Shelter behind cabins to escape gale gusts.<br/>3. Open Field Nose-In: In open lots, park vehicle nose directly into oncoming wind for aerodynamic security.">
+              1. <strong>退縮 2 公尺原則：</strong>車體與屋簷投影線嚴格保持 2 公尺以上距離，徹底避開落冰彈著點。<br/>
+              2. <strong>背風側避風：</strong>利用堅固建築物本體作為天然擋風屏障，降低深夜風雪對車身的拍打。<br/>
+              3. <strong>空曠曠野迎風停車：</strong>在無遮蔽停車場將車頭迎向風向停放，利於防門反折與引擎隔熱。
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 4：隔日清晨出發前的「暖車與輪拱除雪 3 分鐘檢核」 -->
+    <!-- 排版：左側內文 + 右側圖（1 大 2 小） -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1200&q=80" alt="Clearing thick accumulated snow from vehicle roof and glass in arctic morning" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="出發前必須將車頂與全車窗厚雪清除乾淨，防止行駛煞車時積雪順勢向前傾滑阻擋駕駛視線" data-en="Completely clear roof snow before driving to prevent snow slides blinding your front view during braking">出發前必須將車頂與全車窗厚雪清除乾淨，防止行駛煞車時積雪順勢向前傾滑阻擋駕駛視線</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1545063914-a1a6ec821c88?auto=format&fit=crop&w=900&q=80" alt="Inspecting and clearing exhaust tailpipe buried in deep snowdrift" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="發動引擎前務必挖通排氣尾管積雪，避免一氧化碳廢氣倒灌車室引發無聲中毒窒息" data-en="Dig out buried tailpipes before starting engine to prevent deadly carbon monoxide cabin poisoning">發動引擎前務必挖通排氣尾管積雪，避免一氧化碳廢氣倒灌車室引發無聲中毒窒息</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Knocking hard frozen ice chunks from front wheel wells to restore steering clearance" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="出發前用雪刷把輕敲擊除輪拱內的硬結泥冰坨，確保前輪具備完整轉向舵角空間" data-en="Dislodge packed frozen slush in wheel wells to prevent tire rubbing and locked steering angles">出發前用雪刷把輕敲擊除輪拱內的硬結泥冰坨，確保前輪具備完整轉向舵角空間</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 04 / 3-MINUTE MORNING DEPARTURE AUDIT</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">The Morning 3-Minute Departure Audit</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="四、隔日清晨出發前的「暖車與輪拱除雪 3 分鐘檢核」" data-en="4. Morning 3-Minute Warm-Up &amp; Snow Clearance Audit">四、隔日清晨出發前的「暖車與輪拱除雪 3 分鐘檢核」</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="經過一夜狂暴暴風雪洗禮，整輛四驅休旅車往往已被深埋在數十公分的積雪或吹雪雪堆之中。許多旅客貪圖溫暖，拉開車門發動車輛後就躲在車內開暖氣滑手機，卻不知道在極地環境下，未經檢驗直接怠速暖車或上路充滿了致命隱患。" data-en="After an arctic blizzard night, your vehicle sits buried in deep drifts. Don't simply jump in and idle the engine while waiting for cabin heat; ignoring pre-departure inspections introduces mortal carbon monoxide dangers and blind-driving hazards.">
+            暴雪過夜後車體常被積雪掩埋。直接發動引擎怠速取暖而不做外觀巡檢，可能引發排氣管回灌一氧化碳中毒，或行駛中盲駕追撞。
+          </p>
+          <p data-zh="在踏上冰原公路前，請嚴格執行極地自駕者的「晨間出發 3 分鐘檢核三步驟」：" data-en="Before heading onto ring road icy asphalt, execute this mandatory 3-minute arctic departure checklist:">
+            在踏上環島公路前，請花 3 分鐘確實執行以下晨間出發檢核：
+          </p>
+          <div class="space-y-4 pt-1">
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 1：優先挖通排氣尾管（防一氧化碳中毒）" data-en="Step 1: Unblock Exhaust Tailpipe First (CO Defense)">步驟 1：優先挖通排氣尾管（防一氧化碳中毒）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="夜間吹雪極易將車尾排氣管完全掩埋。若直接發動怠速暖車，高濃度的一氧化碳（CO）廢氣無法排出，會順著底盤空隙與空調外循環進氣口無聲倒灌進車室內，幾分鐘內就會導致車內人員昏迷甚至奪命！出發前第一件事，必須拿雪鏟或用腳將排氣管後方 50 公分範圍內的積雪徹底踢通挖空。" data-en="Drifting snow readily packs tailpipes. Running an engine with a clogged exhaust sends toxic carbon monoxide straight into the passenger cabin. Always dig out the tailpipe radius first before turning the key.">
+                排氣管若被吹雪堵塞，怠速運轉會使致命的一氧化碳廢氣倒灌車室造成窒息。發動前必須優先清空排氣管後方積雪。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 2：推除車頂厚雪（防剎車盲駕遮擋）" data-en="Step 2: Scrape Entire Roof Snow (Prevent Blinding Slides)">步驟 2：推除車頂厚雪（防剎車盲駕遮擋）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="切勿只刮開前擋風玻璃一小塊窺視孔就開車上路！如果車頂留有 20–30 公分厚雪，在公路上行駛時，後方會形成漫天白霧阻礙後車視線；更危險的是，當遇到狀況踩下急煞車時，車頂整片沉重的雪塊會在慣性作用下瞬間向前滑落覆蓋整片前擋風玻璃，雨刷完全推不動，瞬間陷入 100% 盲駕恐慌狀態！" data-en="Never drive with a heavy snow blanket on the roof. Under sudden braking, that entire heavy snow slab slides forward across your windshield, instantly blinding you and snapping wiper mechanisms.">
+                車頂厚雪若未清除，緊急煞車時整片雪塊會向前暴衝滑落前擋風玻璃，造成瞬間完全盲駕！出發前必須用雪刷將車頂積雪推除乾淨。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 3：敲除前後輪拱泥冰塊（恢復全舵角轉向）" data-en="Step 3: Dislodge Wheel Well Ice Chunks (Restore Steering Angles)">步驟 3：敲除前後輪拱泥冰塊（恢復全舵角轉向）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="前一日行駛時輪胎甩入輪拱內的雪水泥漿，過夜後已凝固成如岩石般堅硬的冰坨。若不清理，車輛轉向時前輪胎側壁會直接撞擊冰塊，限制方向盤轉動舵角，甚至割破雪胎導致爆胎。拿隨車雪刷的手柄塑料端輕敲輪拱內壁，將懸垂的硬冰塊全數敲落震出。" data-en="Slush thrown into wheel arches freezes rock-hard. These jagged ice chunks restrict full steering articulation and can puncture winter tires. Tap the wheel arches with scraper handles to dislodge trapped ice.">
+                前日甩入輪拱的泥雪凍成硬冰塊，轉彎時會劇烈磨損輪胎並限制轉向角度。出發前務必以雪刷柄輕敲輪拱敲落冰坨。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: 冰島冬季安全自駕關聯專題推薦 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">RELATED WINTER DRIVE PROTOCOLS</span>
+      <h2 class="font-editorial text-3xl text-white">Recommended Arctic Driving Guides</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="深入研讀極地自駕系列指南，全方位保障冰島旅程零事故與理賠糾紛。" data-en="Deep dive into our arctic self-drive masterclasses for seamless winter expeditions without damage claims.">深入研讀極地自駕系列指南，全方位保障冰島旅程零事故與理賠糾紛。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1. Vol. 19 雙手握門黃金鐵則 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">01 / VOL. 19 WIND DOOR PROTOCOL</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 19 下車雙手握門黃金鐵則與風門險真相" data-en="Vol. 19 Holding Vehicle Doors with Both Hands">Vol. 19 下車雙手握門黃金鐵則與風門險真相</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="瞬間 40m/s 陣風車門反折機制、零自負額全險除外責任與迎風停車上下車 4 步驟 SOP。" data-en="40m/s gale door snapping physics, insurance exclusion clauses, and 4-step entering/exiting SOP.">
+            瞬間 40m/s 陣風車門反折機制、零自負額全險除外責任與迎風停車上下車 4 步驟 SOP。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-wind-door-protocol.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 19 下車雙手握門黃金鐵則" data-en="Read Vol. 19 Holding Vehicle Doors Protocol">閱讀 Vol. 19 下車雙手握門黃金鐵則</a>
+        </div>
+      </div>
+
+      <!-- 2. Vol. 20 暗冰防滑對策 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">02 / VOL. 20 BLACK ICE TACTICS</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 20 黑色結冰路面防滑與反打方向盤救援" data-en="Vol. 20 Black Ice &amp; Counter-Steering">Vol. 20 黑色結冰路面防滑與反打方向盤救援</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="黑冰成因、橋樑風口辨識訣竅、打滑時點放煞車與順著打滑方向反打方向盤救車步驟。" data-en="Black ice mechanics, shadow spot detection, cadenced braking, and counter-steering skid recovery.">
+            黑冰成因、橋樑風口辨識訣竅、打滑時點放煞車與順著打滑方向反打方向盤救車步驟。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-black-ice-tactics.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 20 黑色結冰路面防滑與反打方向盤救援" data-en="Read Vol. 20 Black Ice &amp; Slush Defensive Tactics">閱讀 Vol. 20 黑色結冰路面防滑與反打方向盤救援</a>
+        </div>
+      </div>
+
+      <!-- 3. Vol. 15 金屬鋼釘雪胎與雪鏈 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">03 / VOL. 15 STUDDED TIRES</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析" data-en="Vol. 15 Studded Tires vs Snow Chains">Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="11 月至 4 月強制釘胎規定、碳化鎢鋼釘破冰原理與冰島為何全面禁止使用傳統雪鏈。" data-en="Mandatory studded tires from Nov to Apr, tungsten carbide studs, and why chains are banned.">
+            11 月至 4 月強制釘胎規定、碳化鎢鋼釘破冰原理與冰島為何全面禁止使用傳統雪鏈。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-studded-tires.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析" data-en="Read Vol. 15 Metal Studded Tires vs Snow Chains">閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析</a>
+        </div>
+      </div>
+
+      <!-- 4. Vol. 17 無人加油站操作 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">04 / VOL. 17 GAS STATIONS &amp; PIN</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法" data-en="Vol. 17 Gas Stations &amp; PIN Codes">Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="荒野無人加油站刷卡機 SOP、避免 Full Tank 圈存 25,000 ISK 與 N1 預付儲值卡救星。" data-en="Unattended pump sequences, avoiding 25,000 ISK holds, and N1 prepaid gas cards.">
+            荒野無人加油站刷卡機 SOP、避免 Full Tank 圈存 25,000 ISK 與 N1 預付儲值卡救星。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-gas-stations.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 17 無人加油站 4 位數 PIN 碼與預授權扣款解法" data-en="Read Vol. 17 Gas Stations, PINs &amp; Pre-Auth Traps">閱讀 Vol. 17 無人加油站 4 位數 PIN 碼與預授權扣款解法</a>
+        </div>
+      </div>
+
+      <!-- 5. Vol. 18 還車驗收與清潔 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">05 / VOL. 18 DROP-OFF PROTOCOL</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 18 還車驗收免扣款秘技與免費洗車" data-en="Vol. 18 Drop-Off Protocol &amp; Wash Bays">Vol. 18 還車驗收免扣款秘技與免費洗車</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="加油站免費高壓水槍洗車 SOP、Full-to-Full 滿油同框拍照存證與清晨無人還車自保錄影法。" data-en="Free DIY wash bays, Full-to-Full odometer photo proofs, and after-hours key drop-box protocols.">
+            加油站免費高壓水槍洗車 SOP、Full-to-Full 滿油同框拍照存證與清晨無人還車自保錄影法。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-car-return.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 18 還車驗收與免費洗車秘技" data-en="Read Vol. 18 Car Return &amp; Free Wash Bays">閱讀 Vol. 18 還車驗收與免費洗車秘技</a>
+        </div>
+      </div>
+
+      <!-- 6. Vol. 06 極地搜救險 SAR -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">06 / VOL. 06 ARCTIC SAR INSURANCE</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 06 海外旅平險與極地搜救險（SAR）指南" data-en="Vol. 06 Arctic SAR &amp; Travel Insurance">Vol. 06 海外旅平險與極地搜救險（SAR）指南</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="雪地打滑翻車直升機搜救費用、ICE-SAR 義務出勤邊界與高額醫療轉送自保條款解密。" data-en="Winter rollover rescue costs, volunteer ICE-SAR scope, and medical evacuation claims.">
+            雪地打滑翻車直升機搜救費用、ICE-SAR 義務出勤邊界與高額醫療轉送自保條款解密。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-sar.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 06 海外旅平險與極地搜救險（SAR）指南" data-en="Read Vol. 06 Travel Insurance &amp; SAR Guide">閱讀 Vol. 06 海外旅平險與極地搜救險（SAR）指南</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="出發前預備好冰島極地防風四驅車、機票、特色暖氣木屋住宿與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">出發前預備好冰島極地防風四驅車、機票、特色暖氣木屋住宿與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="冬季自駕必須選擇高底盤 4WD SUV，標配金屬鋼釘雪胎與完整保險，遠離煞車結凍與雪地受困風險。" data-en="Rent heavy-duty 4x4 SUVs equipped with tungsten studded tires and full comprehensive insurance.">冬季自駕必須選擇高底盤 4WD SUV，標配金屬鋼釘雪胎與完整保險，遠離煞車結凍與雪地受困風險。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Compare 4x4 Rentals" data-aff-zh="立即搜尋冰島四驅休旅車比價" data-aff-label-en="Compare 4x4 Rentals" data-aff-label-zh="立即搜尋冰島四驅休旅車比價" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">立即搜尋冰島四驅休旅車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Expedia 機票 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia International Flights" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS</span>
+            <h3 class="font-editorial text-xl text-white">Expedia Global Flight Search</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Expedia 國際機票預訂" data-en="Expedia Flights to Iceland">Expedia 國際機票預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="比價直飛與轉機凱夫拉維克（KEF）之國際航班，靈活安排中停倫敦、阿姆斯特丹或巴黎順遊路線。" data-en="Find the best airfare routes to Keflavík (KEF) with flexible layovers in London, Paris, or Amsterdam.">比價直飛與轉機凱夫拉維克（KEF）之國際航班，靈活安排中停倫敦、阿姆斯特丹或巴黎順遊路線。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://expedia.tpk.lu/64QomGwo" style="color: #67e8f9;" data-aff-type="flight" data-aff-en="Search KEF Flights" data-aff-zh="搜尋前往冰島機票特惠" data-aff-label-en="Search KEF Flights" data-aff-label-zh="搜尋前往冰島機票特惠" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">搜尋前往冰島機票特惠</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Hotels.com 住宿 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Icelandic Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="挑選具備寬敞空曠背風停車場的南岸與斯奈山農莊小木屋，遠離屋簷落冰風險，舒適享受地熱溫泉。" data-en="Book cozy countryside cottages and aurora lodges with sheltered, spacious off-eaves parking lots.">挑選具備寬敞空曠背風停車場的南岸與斯奈山農莊小木屋，遠離屋簷落冰風險，舒適享受地熱溫泉。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" style="color: #67e8f9;" data-aff-type="hotel" data-aff-en="Explore Cabin Stays" data-aff-zh="預訂冰島特色木屋飯店" data-aff-label-en="Explore Cabin Stays" data-aff-label-zh="預訂冰島特色木屋飯店" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">預訂冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: GetYourGuide OP5GPUI 行程與 Yesim eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="GetYourGuide Tours and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; YESIM ESIM</span>
+            <h3 class="font-editorial text-xl text-white">South Coast Tours &amp; Arctic eSIM</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="冬季極地探險團與極地高速 eSIM" data-en="Winter Guided Tours &amp; Yesim eSIM">冬季極地探險團與極地高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="遇強烈風暴時改搭專業改裝超級吉普專車巡航，並配備全天候接收 Road.is 警報的 Yesim 高速 eSIM。" data-en="Hop onto certified Super Jeep winter day tours and keep connected with high-speed Yesim cellular data.">遇強烈風暴時改搭專業改裝超級吉普專車巡航，並配備全天候接收 Road.is 警報的 Yesim 高速 eSIM。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+South+Coast+Winter+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" style="color: #67e8f9;" data-aff-type="activity" data-aff-en="South Coast Tours" data-aff-zh="GetYourGuide 預訂冬季探險行程" data-aff-label-en="Book Tours on GetYourGuide" data-aff-label-zh="GetYourGuide 預訂冬季探險行程" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">GetYourGuide 預訂冬季探險行程</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" style="color: #67e8f9;" data-aff-type="esim" data-aff-en="Iceland eSIM" data-aff-zh="購買 Yesim 冰島高速 eSIM 網卡" data-aff-label-en="Buy Yesim Iceland eSIM" data-aff-label-zh="購買 Yesim 冰島高速 eSIM 網卡" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">購買 Yesim 冰島高速 eSIM 網卡</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ======================================================== -->
+  <!-- 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    let pageLang = 'zh';
+    function togglePageLang() {
+      pageLang = pageLang === 'zh' ? 'en' : 'zh';
+      window.currentLang = pageLang;
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = pageLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+      if (typeof bindAffiliateTextLinks === 'function') {
+        bindAffiliateTextLinks();
+      }
+    }
+  </script>
+</body>
+</html>

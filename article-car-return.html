@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Drop-Off Car Return & Fuel Cleanliness Standards | NEXT STOP: ICELAND</title>
+  <meta name="description" content="還車驗車驗收免扣款秘技：加油站免費自助高壓水槍洗車 SOP、Full-to-Full 滿油拍照存證、簽署零車損確認單與 Key Drop Box 投鑰匙防爭議錄影法。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-[#06101c]/85 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-8 h-8 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.2em] font-extrabold text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors uppercase">NEXT STOP: ICELAND</span>
+          <span class="text-[9px] tracking-[0.22em] text-cyan-400 font-mono">ARCTIC CHRONICLES</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
+        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
+        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
+        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
+        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span data-zh="所有文章" data-en="All Articles">所有文章</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=2400&q=85"
+           alt="Drop-Off Car Return & Fuel Cleanliness Standards"
+           class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/50 via-[#06101c]/55 to-[#06101c]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            VOL. 18 · SELF-DRIVE &amp; RETURN PROTOCOL
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="冰島租車、取還車與新手練車指南｜6 分鐘閱讀" data-en="Self-Drive &amp; Return Protocol | 6 MIN READ">
+            冰島租車、取還車與新手練車指南｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          Drop-Off Car Return &amp;<br/>
+          <span class="italic text-cyan-200">Fuel Cleanliness Standards</span>
+        </h1>
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="還車驗車驗收免扣款秘技：洗車場自助高壓水槍免費沖洗與油錶拍照存證" data-en="Post-Trip Vehicle Handover, Free Wash Bays, Full-Tank Audits &amp; Key Drop Box SOP">
+          還車驗車驗收免扣款秘技：洗車場自助高壓水槍免費沖洗與油錶拍照存證
+        </p>
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="還車前若車身全被火山灰泥覆蓋，車行可能額外加收數百歐元清潔費。善用冰島加油站隨附的免費高壓水槍與長柄刷，10 分鐘完成車體清潔。" data-en="Heavy volcanic grime on vehicle returns often triggers steep cleaning penalties. Learn how to leverage free gas station spray wash bays, execute final airport refueling audits, and secure signed release sheets.">
+          還車前若車身全被火山灰泥覆蓋，車行可能額外加收數百歐元清潔費。善用冰島加油站隨附的免費高壓水槍與長柄刷，10 分鐘完成車體清潔。
+        </p>
+      </div>
+
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">FREE WASH BAYS</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="免費自助高壓洗車" data-en="Free DIY Wash Lances">免費自助高壓洗車</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="N1/Olís 沖淨火山泥省清潔費" data-en="Prevent 150-350 EUR cleaning fees">N1/Olís 沖淨火山泥省清潔費</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">FULL-TO-FULL AUDIT</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="滿油拍照三重存證" data-en="Full Fuel Triple Proof">滿油拍照三重存證</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="滿格指針＋里程數＋加油收據" data-en="Gauge, odometer &amp; receipt photo">滿格指針＋里程數＋加油收據</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">SIGNED CHECK-IN SHEET</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="零車損簽署確認單" data-en="Signed Zero-Damage Slip">零車損簽署確認單</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="取得現場工作人員紙本簽核" data-en="Get formal written sign-off">取得現場工作人員紙本簽核</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">KEY DROP BOX SOP</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="投鑰匙 360 度 4K 錄影" data-en="Key Drop 360° Video">投鑰匙 360 度 4K 錄影</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="無人櫃檯防事後爭議扣款" data-en="Watertight after-hours protection">無人櫃檯防事後爭議扣款</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-4">
+    <div class="border border-cyan-500/30 bg-white/[0.03] p-6 sm:p-8 space-y-4">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">KEY ACTIONABLE TAKEAWAYS</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white">Three Crucial Rules for Painless Vehicle Drop-Off</h2>
+        <p class="text-xs sm:text-sm text-slate-400" data-zh="核心實戰要點：冰島還車驗收免除高額清潔罰款與爭議扣款的三大保命準則" data-en="Three decisive protocols to avoid excessive cleaning penalties and disputed damage charges upon car return.">核心實戰要點：冰島還車驗收免除高額清潔罰款與爭議扣款的三大保命準則</p>
+      </div>
+      <ul class="space-y-3 text-xs sm:text-sm text-slate-200 font-light leading-[2.2] tracking-[0.08em] pt-2 border-t border-white/10">
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">01.</span>
+          <span data-zh="冰島加油站（N1、Olís、Orkan）幾乎皆設有免費自助洗車區，還車前先沖洗火山灰泥與融雪鹽漬，能避免被車行加收 €150–€350 歐元的深度清潔罰款，也能讓驗車人員一眼確認無新增刮痕。" data-en="Nearly all Icelandic service stations (N1, Olís, Orkan) feature free outdoor DIY wash bays; rinsing volcanic mud and road salt prevents €150–€350 cleaning fines and allows inspectors to verify zero new paint scratches.">冰島加油站（N1、Olís、Orkan）幾乎皆設有免費自助洗車區，還車前先沖洗火山灰泥與融雪鹽漬，能避免被車行加收 €150–€350 歐元的深度清潔罰款，也能讓驗車人員一眼確認無新增刮痕。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">02.</span>
+          <span data-zh="務必在距離凱夫拉維克機場（KEF）或還車點 10 公里內完成最後一次加油（Full-to-Full），並拍下「滿格油錶＋總里程數＋最後一張加油收據」同框存證。" data-en="Always complete your final refueling within 10 km of Keflavik Airport (KEF) or your drop-off depot, capturing a single clear photograph showing the full fuel needle, total odometer, and your printed pump receipt.">務必在距離凱夫拉維克機場（KEF）或還車點 10 公里內完成最後一次加油（Full-to-Full），並拍下「滿格油錶＋總里程數＋最後一張加油收據」同框存證。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">03.</span>
+          <span data-zh="遇紅眼早班機於非營業時間還車（Key Drop Box 投鑰匙）時，務必比照取車標準進行還車 360 度 4K 繞車錄影，拍下無新增傷痕的車漆、擋風玻璃與輪圈狀態，防範事後爭議扣款。" data-en="When returning cars after hours via the Key Drop Box for early flights, execute a full 360-degree 4K video walkthrough with flashlight on, recording pristine paint, windshield, and wheel conditions to preclude arbitrary post-drop charges.">遇紅眼早班機於非營業時間還車（Key Drop Box 投鑰匙）時，務必比照取車標準進行還車 360 度 4K 繞車錄影，拍下無新增傷痕的車漆、擋風玻璃與輪圈狀態，防範事後爭議扣款。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: 四大核心段落 & 一大兩小圖文上下左右交錯排版 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+    <!-- 導言 -->
+    <div class="max-w-3xl border-l-2 border-cyan-400 pl-6 space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">VEHICLE HANDOVER INTEGRITY &amp; CHECK-IN AUDITING</span>
+      <p class="text-sm sm:text-base text-slate-300 leading-[2.5] tracking-[0.12em] font-light" data-zh="歷經環島一週的壯闊冒險，自駕旅途最關鍵的收尾就是「順利還車」。許多旅人開著滿是黑色火山泥與融雪鹽巴的四驅車直接開進車行，幾天後信用卡卻被扣除 €250 歐元的深度清潔費；或是因為在雷克雅維克市區加滿油開到機場油針微降，被加收數萬克朗的高額代加油手續費。只要掌握加油站免費水槍沖洗、滿油存證與嚴密驗收清單，就能以 100% 完美的狀態結束冰島探險。" data-en="The grand finale of any Arctic road trip is a flawless vehicle drop-off. Returning an SUV caked in volcanic sludge often prompts €250 deep-cleaning penalties, while refueling 50km away can lead to steep refueling fees. Mastering free wash bays, odometer audits, and check-in protocols guarantees peace of mind.">
+        歷經環島一週的壯闊冒險，自駕旅途最關鍵的收尾就是「順利還車」。許多旅人開著滿是黑色火山泥與融雪鹽巴的四驅車直接開進車行，幾天後信用卡卻被扣除 €250 歐元的深度清潔費；或是因為在雷克雅維克市區加滿油開到機場油針微降，被加收數萬克朗的高額代加油手續費。只要掌握加油站免費水槍沖洗、滿油存證與嚴密驗收清單，就能以 100% 完美的狀態結束冰島探險。
+      </p>
+    </div>
+
+    <!-- 核心段落 (1)：右側「一張大圖配兩張小圖」 + 左文 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 01 / FREE STATION WASH BAYS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Free Gas Station Wash Bays &amp; Grime Removal</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="一、加油站免費高壓水槍與長柄刷使用 SOP" data-en="1. Free Gas Station Wash Bays &amp; Grime Removal SOP">一、加油站免費高壓水槍與長柄刷使用 SOP</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="環島結束後，車輛下半身必然被黑色玄武岩泥漿、碎石塵土與融雪化學鹽漬厚厚包裹。在冰島租車合約中，常規的行車塵土是允許的，但如果車輛「泥濘至無法直接肉眼檢視車身烤漆舊傷」，或是車內地毯被火山黑沙嚴重污染，車行有權直接加收高達 €150 至 €350 歐元（約台幣 5,000–12,000 元）的「特殊深度清潔費（Deep Cleaning Fee）」！" data-en="Circumnavigating Iceland covers vehicles in basalt mud and road brine. While standard road dirt is acceptable, returning a car so caked in sludge that paint panels cannot be inspected invites €150–€350 deep-cleaning penalties.">
+            環島後車身必然包裹著火山黑泥與融雪鹽漬。合約雖允許常規髒污，但若車身髒到「無法肉眼判讀烤漆刮痕」，車行將依條款加收高達 <strong class="text-white">€150 至 €350 歐元</strong> 的特殊深度清潔費。
+          </p>
+          <p data-zh="最貼心的是：全冰島幾乎所有大型加油站（N1、Olís、Orkan、OB）的戶外附屬區，都設有「完全免費的自助洗車區（Car Wash Bays）」。那裡提供常開的高壓冷水水槍、長柄洗車毛刷與流動清潔水槽。還車前一天下午或前往機場途中，預留 10 分鐘將車開進洗車專用道：先用高壓水槍由上而下強力沖刷全車烤漆、輪拱內側積雪與車牌，再用長柄刷沾水刷洗下包圍厚泥，最後清水整車沖淨。整輛車瞬間煥然一新，驗車人員現場一眼就能看清烤漆完好無缺，徹底杜絕任何被刁難清潔費的藉口。" data-en="Fortunately, nearly all major fuel stations across Iceland provide 100% free outdoor wash bays with high-pressure water hoses and long-handled bristle brushes. Spend 10 minutes rinsing off the road grime, wheel arches, and license plates before drop-off to present a pristine vehicle.">
+            冰島各大連鎖加油站（如 N1、Olís）幾乎都備有<strong class="text-cyan-300">完全免費的戶外自助洗車區</strong>，提供高壓水槍與長柄刷槽。出發還車前花 10 分鐘由上而下沖掉火山灰泥、輪拱積雪與車牌泥漿，不僅能免除數百歐元清潔罰款，更能讓驗車人員現場一眼確認全車毫髮無損。出發前也可預訂<a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Iceland 4x4 Car Rental" data-aff-zh="冰島四驅休旅車比價" data-aff-label-en="Compare Iceland 4x4 Rentals" data-aff-label-zh="冰島四驅休旅車比價" class="underline underline-offset-4 hover:text-white" target="_blank" rel="noopener noreferrer">冰島四驅休旅車比價</a>並了解各大車行的還車清潔規範。
+          </p>
+        </div>
+      </div>
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1600&q=85" alt="Washing Car and Vehicle Body Cleaning at Iceland Gas Station" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冰島各加油站均設有免費自助高壓洗車專區，還車前 10 分鐘沖洗能免除數百歐元深度清潔費" data-en="Free DIY wash stations at Icelandic gas pumps save travelers hundreds of Euros in cleaning surcharges">冰島各加油站均設有免費自助高壓洗車專區，還車前 10 分鐘沖洗能免除數百歐元深度清潔費</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80" alt="4WD Off-Road SUV with Mud on Mountain Road" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="輪拱內部與車尾保險桿最容易卡厚重火山泥，使用高壓水槍務必著重沖洗此處" data-en="Wheel wells and rear bumpers accumulate the thickest volcanic grime; target them thoroughly">輪拱內部與車尾保險桿最容易卡厚重火山泥，使用高壓水槍務必著重沖洗此處</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="Driving along Icelandic Highway toward Airport" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="車內地毯與座椅若沾染大量黑沙，進站洗車時順道拍打腳踏墊能防止內裝清潔扣款" data-en="Shake out floor mats during your wash stop to ensure interior upholstery remains debris-free">車內地毯與座椅若沾染大量黑沙，進站洗車時順道拍打腳踏墊能防止內裝清潔扣款</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (2)：左側「一張大圖配兩張小圖」 + 右文（左右交錯） -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1600&q=85" alt="Refueling Vehicle Near Keflavik Airport" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="務必於距離 KEF 機場 10 公里內的 Reykjanesbær 加滿油，並拍下滿格油錶與里程數" data-en="Top off fuel within 10km of KEF Airport in Reykjanesbær, photographing gauge and mileage">務必於距離 KEF 機場 10 公里內的 Reykjanesbær 加滿油，並拍下滿格油錶與里程數</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80" alt="Icelandic Highway Leading to Reykjanes Peninsula" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="若在 50 公里外的雷克雅維克加滿油開到機場，指針微降會被車行加收高額代工費" data-en="Refueling 50km away in Reykjavik results in fuel penalties upon arrival at the airport">若在 50 公里外的雷克雅維克加滿油開到機場，指針微降會被車行加收高額代工費</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80" alt="Gas Station Pump and Nozzle Dispenser" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="加油完畢後務必至刷卡機插卡列印紙本收據，作為無可爭辯的最後一哩滿油憑證" data-en="Print a physical receipt from the terminal as indisputable proof of final fill-up">加油完畢後務必至刷卡機插卡列印紙本收據，作為無可爭辯的最後一哩滿油憑證</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 02 / FULL-TO-FULL FUEL PROTOCOL</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Full-to-Full Fuel Mandates &amp; Airport Fuel Stops</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="二、Full-to-Full 滿油還車規範與最後一哩路加油點" data-en="2. Full-to-Full Fuel Mandate &amp; Final Airport Fuel Stops">二、Full-to-Full 滿油還車規範與最後一哩路加油點</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="冰島 99% 的租車合約皆採用「滿油取車、滿油還車（Full-to-Full）」政策。許多新手常犯的致命失誤是：在離開雷克雅維克市區時將油箱加滿，然後一路開了 50 公里抵達凱夫拉維克（KEF）機場還車。此時雖然指針看似仍在滿格邊緣，但現代數位油錶極為靈敏，驗車人員一通電即發現少了約 4–5 公升燃油。車行不僅會按高出市價近 1.5 倍的單價補收油資，更會加收高達 €30 至 €50 歐元的「代加油服務手續費（Refueling Service Fee）」！" data-en="Most contracts enforce a Full-to-Full policy. Filling up in downtown Reykjavik and driving 50km to KEF consumes 4-5 liters; inspectors will immediately flag the shortfall, billing inflated fuel rates plus €30–€50 service charges.">
+            冰島租車均嚴格執行「滿油取、滿油還（Full-to-Full）」。若在 50 公里外的首都加滿油開到機場，即使油針只掉一微小刻度，車行除按昂貴單價補收油資外，還會額外收取高達 <strong class="text-white">€30 至 €50 歐元</strong> 的代加油服務費。
+          </p>
+          <p data-zh="黃金準則：最後一次加油務必在距離還車點「10 公里以內」的凱夫拉維克周邊城鎮（雷恰內斯拜爾 Reykjanesbær）加油站完成。推薦使用機場周邊的 N1（Fitjar 站）、Orkan 或 Olís，加到油槍自動跳停。加完油後請坐在駕駛座上，用手機拍下一張極度關鍵的存證照片：<strong class='text-cyan-300'>將「油錶指針指向頂部 F 滿格」、「儀表板總里程數（Odometer）」與「剛印出的實體加油收據（載明時間與公升數）」置於同一個清晰鏡頭內！</strong>這張照片是日後面對任何未滿油爭議扣款時最強大的免死金牌。" data-en="Always perform your final refueling within 10km of KEF in Reykjanesbær (e.g., N1 Fitjar or Orkan). Take a single, high-resolution photo showing the fuel needle at Full, the total odometer reading, and your dated paper receipt together in the frame. This represents indisputable legal evidence.">
+            最後一次加油務必在距還車點 10 公里內的 Reykjanesbær 完成（如 N1 Fitjar 或 Orkan）。加完油後請立即在駕駛座拍下黃金存證照：<strong class="text-white">「滿格油針＋總里程數＋最後一張紙本加油收據」同框入鏡</strong>。若對加油機數字鍵盤操作不熟悉，可先閱讀 <a href="article-gas-stations.html" style="color: #67e8f9;" class="underline underline-offset-4 hover:text-white">Vol. 17 無人加油站 4 位數 PIN 碼與預授權扣款解法</a> 避開扣押金陷阱。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (3)：右側「一張大圖配兩張小圖」 + 左文 -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 03 / ONSITE CHECK-IN PROTOCOL</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Staffed Check-In Audits &amp; Signed Release Slips</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="三、現場驗車驗收清單與簽署 Check-In 確認單" data-en="3. Staffed Vehicle Inspections &amp; Signed Handover Reports">三、現場驗車驗收清單與簽署 Check-In 確認單</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="若你在租車行營業時間內還車（通常為 08:00–18:00），強烈建議一定要堅持要求現場工作人員陪同完成「實體驗收點交」。千萬不要把鑰匙隨手丟在櫃檯說聲謝謝就轉身走人！現場驗車時，請主動拿出第一天取車時由雙方簽名的「車損初始紀錄單（Initial Inspection Sheet）」或你取車時拍攝的 360 度錄影，引導工作人員逐一檢查車身四面。" data-en="During business hours, always insist on a joint inspection with staff. Do not simply hand over the keys and walk away. Present your initial inspection sheet from day one and guide the agent around the vehicle.">
+            在營業時間內還車，務必堅持由店員陪同完成「現場實體驗收」。切勿將鑰匙隨便放在桌上便離開！拿出第一天取車的初始車況報告與錄影，引導工作人員逐一比對。
+          </p>
+          <p data-zh="檢查的核心重點涵蓋：前擋風玻璃是否有碎石新裂痕、迎風面車漆是否遭火山風沙打磨、輪圈與輪胎側壁有無割裂傷痕、車頂有無受損，以及車門鉸鏈開合是否正常。當工作人員確認車況無誤後，請務必現場取得一份由對方簽字的「還車簽收確認單（Drop-Off Check-In Report）」或電子驗收結算單，確認上方明確註記「No New Damage（無新增車損）」且「Fuel Level: Full（滿油）」。在收到押金刷退確認或信用卡額度完全解凍之前，這份文件必須妥善保存至少 3 個月！" data-en="Inspect the windshield for gravel chips, paint panels for sandblasting, tire sidewalls for tears, and door hinges for wind hyperextension. Crucially, obtain a signed copy of the Drop-Off Check-In Report marked 'No New Damage' and 'Fuel Level: Full' before departing. Retain this slip for at least 3 months until all security deposits clear.">
+            重點檢查項目包含：擋風玻璃碎石痕、迎風面風沙磨損、輪圈輪胎側壁、車頂以及車門鉸鏈開合功能。驗車完畢後，<strong class="text-cyan-300">務必現場索取載明「No New Damage（無新增損傷）」與「Fuel: Full（滿油）」並有專員簽字的驗收單</strong>（紙本或 Email 電子單），在信用卡押金全額解凍前務必妥善保管。
+          </p>
+        </div>
+      </div>
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1600&q=85" alt="Vehicle Handover and Inspection Check-in at Rental Office" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="現場驗車完畢後務必取得註記「No New Damage」的簽字確認單，防止後續無端扣款" data-en="Always secure an official sign-off marked 'No New Damage' before leaving the rental depot">現場驗車完畢後務必取得註記「No New Damage」的簽字確認單，防止後續無端扣款</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=80" alt="Rental Car Dashboard and Instrument Cluster Check" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="通電啟動引擎確認儀表無故障警示燈亮起，並請專員一併確認里程數登錄" data-en="Power on the cluster to confirm zero warning lights and log final mileage">通電啟動引擎確認儀表無故障警示燈亮起，並請專員一併確認里程數登錄</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80" alt="Scenic Icelandic Highway Fleet Return" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="如事前購買第三方零自負全險，若遇極微小爭議亦可持確認單據順利全額出險" data-en="Zero-excess policies combined with formal return receipts ensure rapid claims processing">如事前購買第三方零自負全險，若遇極微小爭議亦可持確認單據順利全額出險</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心段落 (4)：左側「一張大圖配兩張小圖」 + 右文（左右交錯） -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1600&q=85" alt="Night and Early Morning Key Drop Box Handover" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="非營業時間使用 Key Drop Box 投鑰匙還車，務必執行完整 360 度 4K 繞車錄影存證" data-en="After-hours key drop-box returns require an exhaustive 360-degree 4K video recording with flashlight">非營業時間使用 Key Drop Box 投鑰匙還車，務必執行完整 360 度 4K 繞車錄影存證</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=900&q=80" alt="Airport Terminal Roadside Early Morning" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="清晨 4-6 點光線昏暗，請務必開啟手機常亮閃光燈，貼近車門下擺與前保險桿細節慢速錄影" data-en="In early morning darkness, use steady smartphone torches to illuminate lower sills and bumper corners">清晨 4-6 點光線昏暗，請務必開啟手機常亮閃光燈，貼近車門下擺與前保險桿細節慢速錄影</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=80" alt="Key Drop Box Safe Deposit Box" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="錄影一鏡到底包含鑰匙投入牆上金屬 Drop Box 投入口的特寫畫面，杜絕鑰匙遺失爭議" data-en="Record the key being dropped into the wall slot in one continuous, unedited video shot">錄影一鏡到底包含鑰匙投入牆上金屬 Drop Box 投入口的特寫畫面，杜絕鑰匙遺失爭議</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 04 / AFTER-HOURS KEY DROP BOX</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">After-Hours Key Drop Box: Self-Defense Video Protocol</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="四、深夜／清晨無人櫃檯還車自保錄影法" data-en="4. After-Hours Key Drop Box Self-Defense Video SOP">四、深夜／清晨無人櫃檯還車自保錄影法</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="冰島多數飛往歐洲各大轉運樞紐（倫敦、法蘭克福、阿姆斯特丹、哥本哈根）的早班航班集中於清晨 06:00 至 07:30 起飛，這意味著旅人必須在凌晨 04:00 至 05:00 抵達租車中心還車。此時車行櫃檯尚未開門，所有旅客只能將車輛停在指定還車格內，並將鑰匙投入門外的「投幣式鑰匙箱（Key Drop Box）」。" data-en="Many transatlantic and European feeder flights depart KEF between 06:00 and 07:30 AM, necessitating drop-offs around 04:00–05:00 AM when rental counters are unstaffed. Keys must be placed into the exterior Key Drop Box slot.">
+            冰島飛往歐洲轉機點的航班多在清晨 06:00–07:30 起飛，旅人常需在凌晨 04:00–05:00 還車。此時櫃檯未開放，僅能使用門外「鑰匙投入箱（Key Drop Box）」無人還車。
+          </p>
+          <p data-zh="無人櫃檯還車最大的潛在風險，在於工作人員於上班後檢查時，若車身出現任何新刮痕（甚至可能是其他還車旅客倒車擦撞），責任將全數推給上一位承租人。若要確保 100% 毫無爭議，請嚴格執行「一鏡到底 4K 錄影 SOP」：開啟手機 4K 60fps 錄影並常開補光閃光燈，從車牌開始順時針繞車一圈，鏡頭貼近前保險桿、左右車門兩側、後視鏡、輪圈鋁圈、四片車窗與前擋風玻璃；接著鏡頭轉進車內，拍下乾淨腳踏墊、中控台通電後指向 F 的油錶指針與總里程；最後保持錄影不中斷，一路拍著鑰匙投進牆面 Key Drop Box 金屬孔洞的瞬間！保留這段影片直到信用卡押金全額解凍，任何事後爭議均可秒速打臉撤銷。" data-en="Without a staff sign-off, you risk being blamed for damage caused by other drivers in the parking lot. Execute an unbroken 4K video walkthrough with flashlight on: film all panels, glass, and wheels, transition into the cabin to capture the full fuel gauge, and record the key dropping into the slot. Keep this video until your deposit is fully refunded.">
+            無人還車最怕白天專員檢查時發現刮痕將責任推給前車。自保防線：<strong class="text-white">開啟手機 4K 錄影與閃光燈一鏡到底</strong>，環繞拍攝車身四面烤漆、輪圈、擋風玻璃，接著拍下儀表滿油指針與里程，最後拍下將鑰匙投入金屬 Drop Box 的畫面。保留影片至信用卡押金全額退回，即可享有最高等級的法律自保保障。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: 還車高頻罰款項目、爭議扣款申訴與押金解凍時間表 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-12">
+    <div class="max-w-3xl space-y-3">
+      <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block">05 / POST-RETURN CHARGES, DEPOSIT TIMELINES &amp; DISPUTE CLAIMS</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">Security Deposit Release &amp; Chargeback Defense</h2>
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-light" data-zh="深入剖析還車後最常發生的爭議扣款項目、押金刷退標準工作天，以及遭遇車行無端請款時的信用卡爭議處理 SOP。" data-en="Comprehensive analysis of post-rental chargebacks, pre-auth release schedules, and how to effectively dispute unauthorized repair invoices.">
+        深入剖析還車後最常發生的爭議扣款項目、押金刷退標準工作天，以及遭遇車行無端請款時的信用卡爭議處理 SOP。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 1. 信用卡押金解凍時間表 -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">TIMELINE #01 · PRE-AUTH RELEASE</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-cyan-950/80 text-cyan-300 border border-cyan-500/30" data-zh="標準 7–21 個工作天" data-en="7–21 Business Days">標準 7–21 個工作天</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Security Deposit Unfreeze Schedule</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="1. 取車刷取的 20,000–350,000 ISK 押金退還機制" data-en="1. Credit Card Security Deposit Unfreezing Protocol">1. 取車刷取的 20,000–350,000 ISK 押金退還機制</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="取車時車行會預扣一筆安全押金（若有買零自負額全險約 20,000–40,000 ISK，若無保險則高達 200,000–350,000 ISK）。還車確認無損後，車行系統會發送釋放指令，但受限於國際威士/萬事達卡跨國結算流程，發卡銀行通常需 7 至 21 個工作天才能完全釋放額度。若超過一個月未解凍，可憑還車簽收單請發卡銀行人工撤銷。" data-en="Pre-authorized deposits (20,000 to 350,000 ISK depending on insurance coverage) are released upon undamaged check-in, taking 7 to 21 business days to reflect on bank statements across borders.">
+          取車預扣之押金於還車點收完畢後由車行送出釋放指令，但跨國銀行作業通常需 7 至 21 個工作天。若超過 30 天額度仍未回沖，可檢附現場簽收單致電發卡銀行客服要求手動調閱解凍。
+        </p>
+      </div>
+
+      <!-- 2. 代繳過路費與隧道罰單 (Vaðlaheiðargöng) -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">TIMELINE #02 · TOLL &amp; TUNNEL FINES</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-amber-950/80 text-amber-300 border border-amber-500/30" data-zh="最常被秋後算帳項目" data-en="Frequent Surprise Charges">最常被秋後算帳項目</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Toll Road Fees &amp; Admin Surcharges</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="2. 北部一號公路隧道（Vaðlaheiðargöng）未於 24H 內線上繳費" data-en="2. Vadlaheidargong Tunnel Toll Fines &amp; Admin Fees">2. 北部一號公路隧道（Vaðlaheiðargöng）未於 24H 內線上繳費</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="冰島北部阿克雷里的一號公路隧道為全自動車牌辨識收費（約 1,900 ISK），且現場完全無收費站，必須於通過前或通過後 24 小時內上網（veggjald.is）繳費。若忘記繳納，車行收到官方罰單後，除補收通行費外，會加收高達 3,000–5,000 ISK 的「行政手續代辦費（Processing Fee）」！" data-en="Akureyri's Vaðlaheiðargöng tunnel requires online payment (veggjald.is) within 24 hours of passing. Unpaid tolls result in car companies charging the toll plus a 3,000–5,000 ISK administrative penalty.">
+          北部阿克雷里隧道為車牌辨識收費，務必於通行前後 24 小時內至 veggjald.is 繳費。若逾期未繳，車行除扣取過路費外，會額外加收 3,000–5,000 ISK 的高額代處理行政手續費。
+        </p>
+      </div>
+
+      <!-- 3. 辛格維利爾國家公園與景點停車費 (Parka.is) -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">TIMELINE #03 · PARKA PARKING AUDITS</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-amber-950/80 text-amber-300 border border-amber-500/30" data-zh="攝影機車牌全自動辨識" data-en="Automated Camera Scans">攝影機車牌全自動辨識</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">National Park Parking Surcharges</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="3. 辛格維利爾、塞里雅蘭與雷克雅維克市區未繳停車費" data-en="3. Unpaid Parking Fines via Parka.is App">3. 辛格維利爾、塞里雅蘭與雷克雅維克市區未繳停車費</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="黃金圈國家公園（Þingvellir）、水濂洞瀑布（Seljalandsfoss）、黑沙灘（Reynisfjara）與傑古沙龍冰河湖停車場皆配備車牌辨識攝影機。離場當天必須使用 Parka.is App 或現場自動繳費機繳清停車費（約 750–1,000 ISK）。若離場未繳，罰金連同車行行政費會直接於還車後從信用卡扣取數千克朗。" data-en="Thingvellir, Seljalandsfoss, and Reynisfjara enforce camera-monitored parking via Parka.is. Unpaid tickets incur steep administrative processing fees from car agencies post-trip.">
+          各大熱門景點停車場均設有車牌辨識，離場當天務必透過 Parka.is App 或現場繳費機結清。若欠繳停車費，車行收到帳單後會直接從信用卡扣取停車罰款外加數千克朗行政手續費。
+        </p>
+      </div>
+
+      <!-- 4. 遭遇無端扣款之信用卡爭議款（Chargeback）申訴 SOP -->
+      <div class="border border-white/15 bg-white/[0.02] p-6 space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-mono text-cyan-400 uppercase font-bold">TIMELINE #04 · DISPUTE CHARGEBACK SOP</span>
+          <span class="text-[11px] font-mono px-2 py-0.5 bg-rose-950/80 text-rose-300 border border-rose-500/30" data-zh="事後爭議必備自保防線" data-en="Chargeback Protection">事後爭議必備自保防線</span>
+        </div>
+        <h4 class="font-editorial text-2xl text-white">Disputed Charges &amp; Bank Chargeback Claims</h4>
+        <p class="text-xs sm:text-sm font-bold text-cyan-200" data-zh="4. 還車後遭遇未授權扣款時之消保與銀行爭議調單 SOP" data-en="4. Disputing Unauthorized Rental Fees with Your Bank">4. 還車後遭遇未授權扣款時之消保與銀行爭議調單 SOP</p>
+        <p class="text-xs text-slate-300 leading-[2.2] font-light" data-zh="若回國後收到車行莫名扣款幾百歐元修車費或清潔費，請立即採取三步驟：第一步寄 Email 要求車行出具「正式車損明細、修復發票與對應部位比對照片」；第二步若車行無法提供合理證明，立即致電發卡銀行申請「爭議款止付調單（Chargeback Dispute）」；第三步將還車時拍攝的 360 度 4K 影片截圖、滿油照片與簽收單打包附給銀行，由國際威士/萬事達卡組織仲裁全額退款。" data-en="If hit with unexpected post-rental repair fees, request an itemized invoice, photo evidence, and technician logs immediately. If unresolved, file a formal Chargeback Dispute with your credit card issuer backed by your 4K drop-off video walkthrough.">
+          回國若收到不明扣款，立即要求車行出示「車損發票與比對照片」。若屬惡意刁難，立即向發卡銀行提出「信用卡爭議款調單仲裁（Chargeback）」，並附上還車簽收單與 4K 繞車影片截圖，銀行將強制暫停請款並依證據判定退款。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: 自駕全系列深度攻略矩陣 (6 大完整導覽模組) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">COMPLETE RETURN, VEHICLE &amp; DRIVING LOGISTICS</span>
+      <h2 class="font-editorial text-3xl sm:text-4xl text-white">Full-Spectrum Iceland Driving Intelligence</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="串聯冰島租車、取還車、無人加油與極端天候應對的實戰自駕指南庫" data-en="Complete field intelligence connecting vehicle selection, airport logistics, fuel automation, and extreme weather survival.">串聯冰島租車、取還車、無人加油與極端天候應對的實戰自駕指南庫</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1. Vol. 17 無人加油站操作 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">01 / VOL. 17 FUEL AUTOMATION</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法" data-en="Vol. 17 Gas Stations &amp; PIN Codes">Vol. 17 無人加油站 4 位數 PIN 碼與扣款解法</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="解鎖無人加油機 6 步驟 SOP、為什麼千萬別按 Full Tank 預授權陷阱與 N1 預付儲值卡救星。" data-en="Master keypad sequences, why you should never press Full Tank, and how N1 prepaid cards save trips.">
+            解鎖無人加油機 6 步驟 SOP、為什麼千萬別按 Full Tank 預授權陷阱與 N1 預付儲值卡救星。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-gas-stations.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 17 無人加油站 4 位數 PIN 碼與預授權扣款解法" data-en="Read Vol. 17 Gas Stations, PINs &amp; Pre-Auth Traps">閱讀 Vol. 17 無人加油站 4 位數 PIN 碼與預授權扣款解法</a>
+        </div>
+      </div>
+
+      <!-- 2. Vol. 16 內陸高地與涉水法則 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">02 / VOL. 16 HIGHLAND RIVER FORDING</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 16 內陸高地與涉水駕駛法則" data-en="Vol. 16 Highland F-Roads &amp; River Crossings">Vol. 16 內陸高地與涉水駕駛法則</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="高地 F-Road 夏季開放時程、V 字波紋判讀法與為什麼任何全險皆免責除外底盤進水。" data-en="Highland opening dates, bathymetry reading, and insurance exclusions on chassis submersion.">
+            高地 F-Road 夏季開放時程、V 字波紋判讀法與為什麼任何全險皆免責除外底盤進水。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-froad-fording.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 16 內陸高地與涉水駕駛法則" data-en="Read Vol. 16 Highland F-Roads &amp; River Fording">閱讀 Vol. 16 內陸高地與涉水駕駛法則</a>
+        </div>
+      </div>
+
+      <!-- 3. Vol. 15 金屬鋼釘雪胎與黑冰 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">03 / VOL. 15 STUDDED WINTER TIRES</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 15 金屬鋼釘雪胎與雪鏈解析" data-en="Vol. 15 Studded Tires &amp; Snow Chains">Vol. 15 金屬鋼釘雪胎與雪鏈解析</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="認識每年 11 月至 4 月法定強制配備之鎢合金鋼釘雪胎標準、鏡面黑冰抓地力極限與防滑守則。" data-en="Legal requirements for studded winter tires from Nov to Apr and defensive driving on black ice.">
+            認識每年 11 月至 4 月法定強制配備之鎢合金鋼釘雪胎標準、鏡面黑冰抓地力極限與防滑守則。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-studded-tires.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析" data-en="Read Vol. 15 Metal Studded Tires vs Snow Chains">閱讀 Vol. 15 冬季金屬鋼釘雪胎與雪鏈解析</a>
+        </div>
+      </div>
+
+      <!-- 4. Vol. 14 車型抉擇矩陣 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">04 / VOL. 14 VEHICLE SELECTION MATRIX</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 14 二驅轎車還是四驅越野？四季抉擇矩陣" data-en="Vol. 14 2WD vs 4WD Vehicle Matrix">Vol. 14 二驅轎車還是四驅越野？四季抉擇矩陣</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="四季車款抉擇矩陣、F-Road 法定准入標準、科技執法罰單與強風吹斷車門高頻車損防護指南。" data-en="Choosing between 2WD and 4WD SUVs across seasons, speed camera penalties, and wind-blown door hazards.">
+            四季車款抉擇矩陣、F-Road 法定准入標準、科技執法罰單與強風吹斷車門高頻車損防護指南。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-2wd-vs-4wd.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 14 二驅轎車還是四驅越野？車型抉擇矩陣" data-en="Read Vol. 14 2WD vs 4WD Seasonal Selection Matrix">閱讀 Vol. 14 二驅轎車還是四驅越野？車型抉擇矩陣</a>
+        </div>
+      </div>
+
+      <!-- 5. Vol. 06 極地搜救險 SAR -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">05 / VOL. 06 ARCTIC SAR INSURANCE</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 06 海外旅平險與極地搜救險（SAR）指南" data-en="Vol. 06 Arctic SAR &amp; Travel Insurance">Vol. 06 海外旅平險與極地搜救險（SAR）指南</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="荒野暴雪受困直升機搜救費用、ICE-SAR 義務搜救界線與高額醫療轉送自保條款解密。" data-en="Helicopter evacuation expenses, volunteer ICE-SAR scope, and medical repatriation coverage.">
+            荒野暴雪受困直升機搜救費用、ICE-SAR 義務搜救界線與高額醫療轉送自保條款解密。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-sar.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 06 海外旅平險與極地搜救險（SAR）指南" data-en="Read Vol. 06 Travel Insurance &amp; SAR Guide">閱讀 Vol. 06 海外旅平險與極地搜救險（SAR）指南</a>
+        </div>
+      </div>
+
+      <!-- 6. 極地通訊網卡與路線 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">06 / ARCTIC ESIM &amp; RING ROAD ITINERARIES</span>
+          <h3 class="text-base font-bold text-white" data-zh="極地高速網卡與全島自駕路線" data-en="High-Speed Arctic eSIM &amp; Routes">極地高速網卡與全島自駕路線</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="具備高覆蓋率的 Yesim 高速 eSIM 確保沿途即時查閱 Road.is 路況與即時收發信用卡消費確認簡訊。" data-en="High-coverage Yesim eSIM ensures uninterrupted Road.is monitoring and bank transaction alerts.">
+            具備高覆蓋率的 Yesim 高速 eSIM 確保沿途即時查閱 Road.is 路況與即時收發信用卡消費確認簡訊。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="routes-drive.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="查看冰島 5–14 天環島精選路線路書" data-en="Explore 5–14 Day Ring Road Itineraries">查看冰島 5–14 天環島精選路線路書</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 6: 租車行程冰島資源總整理（WHAT'S INCLUDED & LOGISTICS）4 張帶圖卡片 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div>
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">WHAT'S INCLUDED &amp; LOGISTICS</span>
+      <h2 class="font-editorial text-2xl sm:text-3xl text-white">Plan &amp; Book Your Iceland Return &amp; Departure Journey</h2>
+      <p class="text-xs sm:text-sm text-slate-400 mt-1" data-zh="冰島還車離境資源總整理：四季四驅租車比價、國際返程機票、KEF 機場週邊住宿與極地高速 eSIM 網卡" data-en="Essential departure logistics: 4x4 rentals, outbound flights from KEF, airport gateway hotels, and high-speed eSIM data.">冰島還車離境資源總整理：四季四驅租車比價、國際返程機票、KEF 機場週邊住宿與極地高速 eSIM 網卡</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 4x4 租車 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / DISCOVERCARS 4X4</span>
+            <h3 class="font-editorial text-xl text-white">4x4 &amp; SUV Rental Comparison</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="冰島四驅休旅車比價與還車條款" data-en="4x4 Fleet &amp; Return Terms">冰島四驅休旅車比價與還車條款</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="一次比價 Toyota RAV4、Duster 與 Land Cruiser 等省油高續航四驅休旅車，確認免排隊快速還車方案。" data-en="Compare RAV4, Duster, and Land Cruiser 4WD SUVs with express airport return options.">一次比價 Toyota RAV4、Duster 與 Land Cruiser 等省油高續航四驅休旅車，確認免排隊快速還車方案。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://discovercars.tpk.lu/sUldB222" style="color: #67e8f9;" data-aff-type="car" data-aff-en="Iceland 4x4 Car Rental" data-aff-zh="比價冰島 4x4 四驅租車" data-aff-label-en="Compare 4x4 Rentals" data-aff-label-zh="比價冰島 4x4 四驅租車" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">比價冰島 4x4 四驅租車</a>
+            <a href="https://www.rentalcover.com/" style="color: #67e8f9;" data-aff-type="insurance" data-aff-en="RentalCover Zero Excess" data-aff-zh="加購 RentalCover 第三方全額車險" data-aff-label-en="Add Zero-Excess Insurance" data-aff-label-zh="加購 RentalCover 第三方全額車險" class="theme-dark text-xs font-mono underline underline-offset-4">加購 RentalCover 第三方全額車險</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Expedia 機票 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Flights to Iceland KEF" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / EXPEDIA FLIGHTS</span>
+            <h3 class="font-editorial text-xl text-white">Flights from Reykjavik (KEF)</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="凱夫拉維克離境返程航班比價" data-en="Flights Out of KEF Airport">凱夫拉維克離境返程航班比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="搜尋經由歐洲主要樞紐（倫敦、阿姆斯特丹、法蘭克福）直掛亞洲的返程機票，規劃順暢冰島離境航程。" data-en="Search flexible return tickets from Keflavik Airport across major European hubs and partner airlines.">搜尋經由歐洲主要樞紐（倫敦、阿姆斯特丹、法蘭克福）直掛亞洲的返程機票，規劃順暢冰島離境航程。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/b55DqOqC" style="color: #67e8f9;" data-aff-type="flight" data-aff-en="Flights from Iceland KEF" data-aff-zh="查詢自冰島 (KEF) 返程航班優惠" data-aff-label-en="Search Outbound Flights on Expedia" data-aff-label-zh="查詢自冰島 (KEF) 返程航班優惠" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">查詢自冰島 (KEF) 返程航班優惠</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Hotels.com 住宿 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com KEF Airport Stays" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / HOTELS.COM STAYS</span>
+            <h3 class="font-editorial text-xl text-white">KEF Airport Gateway Stays</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="凱夫拉維克機場前哨飯店" data-en="KEF Airport Gateway Stays">凱夫拉維克機場前哨飯店</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="搭乘清晨早班機？預訂距離還車點僅 5 分鐘車程的機場週邊飯店，前一晚洗車加滿油，從容清晨交車登機。" data-en="Catching an early dawn flight? Book stays within 5 minutes of KEF for stress-free evening washes and early morning check-in.">搭乘清晨早班機？預訂距離還車點僅 5 分鐘車程的機場週邊飯店，前一晚洗車加滿油，從容清晨交車登機。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" style="color: #67e8f9;" data-aff-type="hotel" data-aff-en="KEF Airport Hotels" data-aff-zh="預訂凱夫拉維克 (KEF) 機場週邊住宿" data-aff-label-en="Book Stays on Hotels.com" data-aff-label-zh="預訂凱夫拉維克 (KEF) 機場週邊住宿" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">預訂凱夫拉維克 (KEF) 機場週邊住宿</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: GetYourGuide OP5GPUI 行程與 Yesim eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="GetYourGuide Tours and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; YESIM ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Airport Transfers &amp; Arctic eSIM</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="機場專車接送與極地高速 eSIM" data-en="Airport Transfers &amp; Yesim eSIM">機場專車接送與極地高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="還車至市區門市後，預訂 Flybus 或私人接駁車前往航廈，並使用 Yesim eSIM 即時確認押金刷退通知。" data-en="Book terminal transfers after dropping off city rental cars, keeping Yesim eSIM active for deposit notifications.">還車至市區門市後，預訂 Flybus 或私人接駁車前往航廈，並使用 Yesim eSIM 即時確認押金刷退通知。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Keflavik+Airport+Transfer&partner_id=OP5GPUI&utm_medium=online_publisher" style="color: #67e8f9;" data-aff-type="activity" data-aff-en="KEF Airport Transfers" data-aff-zh="GetYourGuide 預訂 KEF 機場接駁專車" data-aff-label-en="Book Transfers on GetYourGuide" data-aff-label-zh="GetYourGuide 預訂 KEF 機場接駁專車" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">GetYourGuide 預訂 KEF 機場接駁專車</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" style="color: #67e8f9;" data-aff-type="esim" data-aff-en="Iceland eSIM" data-aff-zh="購買 Yesim 冰島高速 eSIM 網卡" data-aff-label-en="Buy Yesim Iceland eSIM" data-aff-label-zh="購買 Yesim 冰島高速 eSIM 網卡" class="theme-dark text-xs font-mono underline underline-offset-4" target="_blank" rel="noopener noreferrer">購買 Yesim 冰島高速 eSIM 網卡</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ======================================================== -->
+  <!-- 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    let pageLang = 'zh';
+    function togglePageLang() {
+      pageLang = pageLang === 'zh' ? 'en' : 'zh';
+      window.currentLang = pageLang;
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = pageLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+      if (typeof bindAffiliateTextLinks === 'function') {
+        bindAffiliateTextLinks();
+      }
+    }
+  </script>
+</body>
+</html>

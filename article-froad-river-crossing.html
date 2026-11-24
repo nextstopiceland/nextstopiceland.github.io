@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>F-Road River Crossings: Wading Depth & Current Evaluation | NEXT STOP: ICELAND</title>
+  <meta name="description" content="夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法。冰島內陸高地蘭曼納勞卡渡河技巧、引擎進水保險不賠真相與安全推薦行程。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
+
+  <!-- TOP NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-[#06101c]/85 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-8 h-8 object-contain">
+        <div class="flex flex-col">
+          <span class="tracking-[0.2em] font-extrabold text-xs sm:text-sm text-white group-hover:text-cyan-300 transition-colors uppercase">NEXT STOP: ICELAND</span>
+          <span class="text-[9px] tracking-[0.22em] text-cyan-400 font-mono">ARCTIC CHRONICLES</span>
+        </div>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
+        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
+        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
+        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
+        <a href="articles.html" class="text-cyan-300 font-semibold">冰島紀錄文章</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <button id="lang-toggle-btn" onclick="togglePageLang()" class="px-3 py-1 border border-white/20 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors">
+          EN / 中文
+        </button>
+        <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+          <span data-zh="所有文章" data-en="All Articles">所有文章</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 1: 頂部滿版大圖 Hero Banner -->
+  <!-- ======================================================== -->
+  <section class="relative min-h-[80vh] flex flex-col justify-end pb-10 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img id="article-hero-img" src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=2400&q=85"
+           alt="F-Road River Crossings: Wading Depth & Current Evaluation in Iceland"
+           class="w-full h-full object-cover object-center">
+      <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/50 via-[#06101c]/60 to-[#06101c]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto w-full space-y-8">
+      <div class="max-w-4xl space-y-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-block px-3 py-1 text-[11px] font-mono tracking-[0.25em] text-cyan-300 bg-cyan-950/60 border border-cyan-400/30 uppercase">
+            VOL. 26 · HIGHLAND F-ROADS &amp; RIVER FORDING
+          </span>
+          <span class="inline-block px-3 py-1 text-[11px] font-mono text-slate-300 bg-black/50 border border-white/15" data-zh="雪地停車、暴風雪駕駛與荒野救援 SOP｜6 分鐘閱讀" data-en="Highland F-Roads &amp; River Crossings | 6 MIN READ">
+            雪地停車、暴風雪駕駛與荒野救援 SOP｜6 分鐘閱讀
+          </span>
+        </div>
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-normal text-white leading-[1.15] tracking-wide">
+          F-Road River Crossings:<br/>
+          <span class="italic text-cyan-200">Wading Depth &amp; Current Evaluation</span>
+        </h1>
+        <p class="text-base sm:text-lg text-cyan-100/90 font-normal tracking-wider" data-zh="夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法" data-en="Highland F-Road Fording Masterclass: Depth Gauging, Air Intake Redlines &amp; Diagonal Crossing">
+          夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法
+        </p>
+        <p class="text-sm sm:text-base text-slate-200 font-light leading-relaxed max-w-2xl" data-zh="夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！" data-en="Navigating unbridged glacial torrents en route to Landmannalaugar demands rigorous technical acumen. Standard rental insurances universally exclude water ingestion damage, leaving drivers on the hook for €30,000 engine replacements.">
+          夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！
+        </p>
+      </div>
+
+      <!-- 底部 4 張迷你導覽小卡 -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-white/15">
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">HYDRO-LOCK EXCLUSION</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="引擎進水保險絕對不賠" data-en="Zero Insurance Coverage">引擎進水保險絕對不賠</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="修復帳單高達 €15,000–€35,000" data-en="€15k–€35k out-of-pocket">修復帳單高達 €15,000–€35,000</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">WADING REDLINE</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="水深半輪（35–40cm）折返" data-en="Half-Wheel Redline">水深半輪（35–40cm）折返</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="接近進氣口嚴禁冒險下水" data-en="Never submerge air intake">接近進氣口嚴禁冒險下水</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">DIAGONAL CROSSING</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="順水下游 30–45 度切入" data-en="Downstream Diagonal">順水下游 30–45 度切入</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="4L 鎖定 1 檔 5–10km/h 等速" data-en="4L 1st gear constant speed">4L 鎖定 1 檔 5–10km/h 等速</span>
+        </div>
+        <div class="p-3 bg-[#06101c]/80 backdrop-blur-md border border-white/15">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase block">SUPERJEEP TOURS</span>
+          <span class="text-xs sm:text-sm font-medium text-white mt-0.5 block" data-zh="無痛改搭高地巨輪團" data-en="Join Highland Guided Tours">無痛改搭高地巨輪團</span>
+          <span class="text-[11px] text-slate-400 block" data-zh="免除數萬歐元沉車風險" data-en="Zero financial river gamble">免除數萬歐元沉車風險</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-4">
+    <div class="border border-cyan-500/30 bg-white/[0.03] p-6 sm:p-8 space-y-4">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">KEY ACTIONABLE TAKEAWAYS</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white">Three Non-Negotiable Rules for Highland River Fording</h2>
+        <p class="text-xs sm:text-sm text-slate-400" data-zh="核心實戰要點：冰島內陸高地 F-Road 涉水渡河不可不知的三大保命準則" data-en="Three non-negotiable protocols to prevent engine hydrolock, chassis water damage, and catastrophic insurance rejections.">核心實戰要點：冰島內陸高地 F-Road 涉水渡河不可不知的三大保命準則</p>
+      </div>
+      <ul class="space-y-3 text-xs sm:text-sm text-slate-200 font-light leading-[2.2] tracking-[0.08em] pt-2 border-t border-white/10">
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">01.</span>
+          <span data-zh="一般都市 SUV 嚴禁渡河＋全險絕對免責：即便租用核准走 F-Road 的高底盤越野車，引擎吸入河水（Hydro-lock）與底盤損壞在全島所有車險（含零自負額全險）皆列為絕對不理賠項目，修復費動輒 €15,000–€35,000 歐元。" data-en="Compact/urban SUVs are strictly prohibited from fording. Even for approved 4x4s, water damage and engine hydro-lock are 100% excluded across all Icelandic insurance policies, leaving renters personally liable for €15,000 to €35,000 in damages.">一般都市 SUV 嚴禁渡河＋全險絕對免責：即便租用核准走 F-Road 的高底盤越野車，引擎吸入河水（Hydro-lock）與底盤損壞在全島所有車險（含零自負額全險）皆列為絕對不理賠項目，修復費動輒 €15,000–€35,000 歐元。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">02.</span>
+          <span data-zh="排氣管與進氣口涉水紅線：水深一旦超過輪胎高度的一半（約 35–40 cm）或接近引擎蓋下緣進氣口，原廠四驅車必須立即折返，不可冒險下水。" data-en="The half-wheel wading redline: if water depth exceeds halfway up the wheel rim (approx. 35–40 cm) or laps near the engine air intake, standard 4x4 vehicles must abort and turn back immediately.">排氣管與進氣口涉水紅線：水深一旦超過輪胎高度的一半（約 35–40 cm）或接近引擎蓋下緣進氣口，原廠四驅車必須立即折返，不可冒險下水。</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="text-cyan-400 font-mono font-bold shrink-0">03.</span>
+          <span data-zh="順水斜向（下游 30–45 度）低速等速推進：切入 4L 低速四驅並鎖定一檔，沿前車胎痕朝下游方向呈 30–45 度斜角以 5–10 km/h 穩定推進，忌河中央停車或換檔。" data-en="Drive downstream at a 30–45 degree angle in low-range 4L (1st gear). Maintain a constant 5–10 km/h bow-wave speed following previous tire tracks; never stop or shift gears mid-river.">順水斜向（下游 30–45 度）低速等速推進：切入 4L 低速四驅並鎖定一檔，沿前車胎痕朝下游方向呈 30–45 度斜角以 5–10 km/h 穩定推進，忌河中央停車或換檔。</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 3: 四大核心段落 & 一大兩小圖文上下左右交錯排版 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+    <!-- 導言 -->
+    <div class="max-w-3xl border-l-2 border-cyan-400 pl-6 space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">GLACIAL HYDROLOGY &amp; UNBRIDGED RIVER TRAVERSALS</span>
+      <p class="text-sm sm:text-base text-slate-300 leading-[2.5] tracking-[0.12em] font-light" data-zh="冰島內陸高地（Highlands）以蠻荒壯麗的火山地貌著稱，尤其是著名的蘭曼納勞卡（Landmannalaugar）與索斯莫克（Þórsmörk）。然而通往這些秘境的 F-Road（山路）最大挑戰並非碎石陡坡，而是數十條完全沒有橋樑的冰川融水河流！冰川河流的水位隨氣溫與降雨劇烈波動，午後融雪使水深暴漲數倍，河底暗藏流沙與大圓石。許多自駕旅客自恃租賃了 4x4 車款便冒險衝入急流，結果引擎瞬間吸水水錘（Hydro-lock）熄火報廢，整台車漂流翻覆。了解高地涉水法則，才能在安全與探險之間取得完美平衡。" data-en="Traversing the raw volcanic interior of Landmannalaugar and Þórsmörk means encountering unbridged glacial torrents. Fed by melting ice caps, these rivers fluctuate wildly between morning shallows and afternoon flash surges. Misjudging depth or entering perpendicularly easily drowns air filters, snapping connecting rods and writing off the car with zero insurance relief.">
+        冰島內陸高地 F-Road 的最大考驗在於數十條完全無橋樑的冰川融水河流。午後氣溫上升使冰川融水暴漲，流速湍急且河底充滿暗礁與泥沙。許多旅人輕忽水深冒險衝入，導致引擎進水爆裂報廢，更需自負數萬歐元賠償。掌握科學渡河準則，是深入高地的關鍵必修課。
+      </p>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 1：租車合約裡的「禁渡河條款」與重裝 4x4 涉水極限 -->
+    <!-- 排版：左側圖（1 大 2 小） + 右側內文 -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80" alt="Glacial river crossing in Icelandic highlands" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="冰島所有常規車險（含零自負額全險）皆將涉水進水損失列為絕對除外責任" data-en="All rental insurances universally exclude river crossing and water ingestion damages">冰島所有常規車險（含零自負額全險）皆將涉水進水損失列為絕對除外責任</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80" alt="Heavy duty 4x4 with raised air intake snorkel" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="未加裝涉水喉（Snorkel）的市售原廠四驅車，引擎進氣口高度通常僅約 50–60 公分" data-en="Stock 4x4 air intakes sit around 50–60 cm; river bow waves easily flood the airbox">未加裝涉水喉（Snorkel）的市售原廠四驅車，引擎進氣口高度通常僅約 50–60 公分</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=80" alt="Rental contract exclusion clause highlight" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="引擎吸入溪水造成連桿彎曲破裂，整顆引擎更換與高地特種拖吊費動輒破百萬台幣" data-en="Hydrolocked engine replacements and remote highland recoveries easily exceed €30,000">引擎吸入溪水造成連桿彎曲破裂，整顆引擎更換與高地特種拖吊費動輒破百萬台幣</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 01 / INSURANCE LIABILITY &amp; MECHANICAL RISKS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">The River Crossing Exclusion Trap</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="一、租車合約裡的「禁渡河條款」與重裝 4x4 涉水極限" data-en="1. Insurance Exclusions: Why Water Damage is 100% Uninsured">一、租車合約裡的「禁渡河條款」與重裝 4x4 涉水極限</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="許多自駕旅客以為加購了頂級白金全險（Platinum Insurance）便能高枕無憂。然而，在冰島全島每一家租車公司的合約條款中，皆以粗體大字明確標註：<strong class='text-amber-200'>『任何因車輛涉水渡河所導致的底盤浸水、變速箱油水混入、電子線路短路，以及引擎吸入水分造成之水錘壞損（Hydro-lock），100% 列為絕對人為疏失除外條款，不適用任何保險理賠！』</strong>" data-en="Almost all rental agreements state unequivocally: river crossing damage is considered gross driver negligence. No insurance package covers water ingestion or submerged drivelines.">
+            租車合約最殘酷的現實是：涉水造成的任何機械損壞，全險一律不賠！引擎進水導致的活塞連桿彎曲爆裂（水錘），修復帳單全由租車人 100% 自負。
+          </p>
+          <p data-zh="未改裝涉水喉（Snorkel）的市售原廠四驅車（如 Dacia Duster、Toyota RAV4 或 Land Cruiser），其引擎進氣口通常隱藏在前水箱護罩或前葉子板內側，高度僅約 50 至 65 公分。當車輛下水激起湧浪（Bow Wave）時，冰冷的河水會瞬間被真空吸入燃燒室。水不可壓縮，強大的活塞慣性會瞬間折斷金屬連桿並打穿引擎缸體！全新原廠引擎更換連同高地偏遠特種拖吊，總費用動輒 €15,000 至 €35,000 歐元（約合新台幣 50 萬至 120 萬元）。出發前請務必透過 <a href='https://discovercars.tpk.lu/sUldB222' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>DiscoverCars 重裝 4x4 越野車比價</a> 查清各車型底盤高度與涉水限制，並查閱 <a href='routes-drive.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>路線與自駕指南</a> 確認當季 F-Road 開放狀態。" data-en="Standard 4x4s place air intakes behind grille panels at roughly 55 cm. Ingested water creates catastrophic hydrostatic lock, destroying blocks instantly. Compare vetted heavy-duty 4x4s on DiscoverCars and consult our Routes Guide prior to departing.">
+            原廠進氣口高度有限，衝水時車頭推起的浪花極易倒灌進氣箱引發引擎報廢。出發前務必確認車款涉水極限，並掌握高地山路即時路況。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 2：下車探測 4 步驟：水深、流速與 V 字型河床判讀 -->
+    <!-- 排版：左側內文 + 右側圖（1 大 2 小） -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80" alt="Wading boots testing glacial river depth in Iceland" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="渡河前必須停車換上涉水鞋親自步行入水探測水深與河床硬度，切忌坐在車內盲目猜測" data-en="Always step out in neoprene wading boots to physically probe depth and riverbed firmness">渡河前必須停車換上涉水鞋親自步行入水探測水深與河床硬度，切忌坐在車內盲目猜測</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1516431883659-655d41c09bf9?auto=format&fit=crop&w=900&q=80" alt="River surface wave ripples indicating shallow ford" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="水面平緩呈現規律 V 字細碎波紋處通常為硬質淺灘；平靜深沉或翻起白浪處常為深潭暗坑" data-en="Calm V-ripples signal shallow gravel bars; mirror-calm or frothing white boils indicate deep holes">水面平緩呈現規律 V 字細碎波紋處通常為硬質淺灘；平靜深沉或翻起白浪處常為深潭暗坑</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1548777123-e216912df7d8?auto=format&fit=crop&w=900&q=80" alt="Water level line compared against 4x4 tire rim" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="水深一旦超過輪胎鋼圈軸心（約 35 公分），原廠車必須立刻折返，不可強渡" data-en="If depth exceeds wheel hub center (approx. 35 cm), turn back immediately">水深一旦超過輪胎鋼圈軸心（約 35 公分），原廠車必須立刻折返，不可強渡</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 02 / RECONNAISSANCE &amp; HYDROLOGY</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">4-Step River Reconnaissance</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="二、下車探測 4 步驟：水深、流速與 V 字型河床判讀" data-en="2. Pre-Fording Recon: Gauging Water Depth, Current &amp; Riverbeds">二、下車探測 4 步驟：水深、流速與 V 字型河床判讀</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="抵達無橋河流前，首要法則是：<strong class='text-white'>『絕對不要直接開車下水！』</strong>在無人帶路的荒野，下車觀察與親自探深是唯一保證存活的方式。請依循以下 4 步驟評估水情：" data-en="The prime rule of glacial rivers: NEVER drive in sight-unseen. Step out of your vehicle and systematically execute these 4 reconnaissance checkpoints:">
+            抵達河岸時切勿直接衝下水。下車觀察水面波紋與親自試探深度，是判斷能否通行的唯一準則：
+          </p>
+          <div class="space-y-4 pt-1">
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 1：選擇上午渡河（避開午後冰川洪峰）" data-en="Step 1: Ford in Morning Hours">步驟 1：選擇上午渡河（避開午後冰川洪峰）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="冰川融雪河流的水位在清晨與上午處於全日最低點。隨著日間陽光照射與氣溫攀升，冰川加速融化，河流在下午 2 點至傍晚會暴漲 30–50 公分以上！若需穿越高地，應盡早出發，避免在黃昏面對暴漲濁流。" data-en="Glacial rivers hit low-water marks between 8–11 AM. Intense midday solar radiation accelerates glacier melt, swelling water levels by 30–50 cm by late afternoon. Plan crossings early.">
+                冰川河流上午水位最低。午後隨氣溫上升融水暴增，河水常暴漲數十公分。行駛高地山路務必趁早渡河。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 2：判讀水面波紋（V 字碎波 vs. 深潭鏡面）" data-en="Step 2: Read Water Wave Signatures">步驟 2：判讀水面波紋（V 字碎波 vs. 深潭鏡面）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="水流急促且翻起劇烈白色泡沫處，下方通常有巨大圓石暗礁；水面平靜深黑如鏡處，往往是水深超過 1 公尺的深潭陷阱！最理想的過河點通常是河面寬闊、水流平緩均勻、呈現規律細碎 V 字波紋的碎石淺灘（Gravel Ford）。" data-en="White churning froth hides submerged boulders, while deceptively calm glassy waters indicate deep pools over 1 meter deep. Seek wide sections featuring gentle, uniform V-ripples.">
+                白浪翻滾處常藏巨大暗石，平靜深暗處則是深水坑。寬闊平緩、呈現規律細碎波紋的礫石淺灘才是最佳路徑。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 3：觀察前車胎痕與等待大車示範" data-en="Step 3: Track Past Paths &amp; Wait for Locals">步驟 3：觀察前車胎痕與等待大車示範</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="尋找兩岸對向泥地上的清晰車胎痕，這代表過去車輛成功進出的常規路線。若對水深拿捏不準，最聰明的做法是停在岸邊等待當地超級吉普或旅行小巴經過，仔細觀察其下水軌跡與車輪淹沒深度。" data-en="Match entry and exit tire tracks on opposite banks. If uncertain, park safely on dry gravel and wait 15 minutes for a local tour operator to demonstrate the safe crossing line.">
+                對照兩岸對向車痕尋找安全進出點。若信心不足，停在岸邊等待當地改裝大車通行，借鏡其涉水路線與水深。
+              </p>
+            </div>
+            <div class="border-l border-cyan-400 pl-4 py-1">
+              <strong class="text-white block font-medium" data-zh="步驟 4：穿上涉水鞋步測（超過膝蓋立即折返）" data-en="Step 4: Wade In on Foot">步驟 4：穿上涉水鞋步測（超過膝蓋立即折返）</strong>
+              <p class="text-xs text-slate-300 font-light" data-zh="若前方無車可借鏡，必須換上防寒涉水鞋與短褲，手持登山杖親自踏入河中探步。只要水深漫過膝蓋（約 40 公分），或者水流強大到能輕易推移雙腳，代表這條河流已經超越原廠 SUV 的極限，必須果斷調頭折返！" data-en="Wade in using trekking poles for balance. If glacial current pushes against your shins forcefully or reaches above your knees (approx. 40 cm), it is impassable for standard stock 4WDs. Turn back.">
+                換上涉水鞋手持登山杖親自下水步測。水深一旦超過膝蓋（約 40 公分）或水流衝擊過強，必須果斷折返切勿強闖。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 3：順水斜向切入法（Downstream Diagonal Crossing）操駕 SOP -->
+    <!-- 排版：左側圖（1 大 2 小） + 右側內文 -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80" alt="4x4 wading downstream at 30-45 degree diagonal angle" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="車頭朝向下游呈 30–45 度斜角切入推進，利用水流自然推力減少車頭阻力並避免河水漫上引擎蓋" data-en="Enter river pointing 30–45 degrees downstream; the current aids forward momentum and prevents wave crests">車頭朝向下游呈 30–45 度斜角切入推進，利用水流自然推力減少車頭阻力並避免河水漫上引擎蓋</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80" alt="Creating a gentle continuous bow wave at 5-10 km/h" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="保持 5–10 km/h 穩定等速推進形成推進湧浪（Bow Wave），引擎轉速維持在 1,500–2,000 RPM" data-en="Maintain constant 5–10 km/h pace to push a steady bow wave, keeping revs steady at 1,800 RPM">保持 5–10 km/h 穩定等速推進形成推進湧浪（Bow Wave），引擎轉速維持在 1,500–2,000 RPM</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="4x4 reaching dry riverbank and applying brakes gently" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="順利上岸後不可立刻高速行駛，需在平地上輕踩點放煞車 3–5 次利用摩擦熱蒸發煞車碟盤水分" data-en="Pump brakes gently upon reaching dry gravel to burn off water film and restore braking bite">順利上岸後不可立刻高速行駛，需在平地上輕踩點放煞車 3–5 次利用摩擦熱蒸發煞車碟盤水分</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 03 / TACTICAL DRIVING EXECUTION</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Downstream Diagonal Crossing SOP</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="三、順水斜向切入法（Downstream Diagonal Crossing）操駕 SOP" data-en="3. The Downstream Diagonal Crossing Technique">三、順水斜向切入法（Downstream Diagonal Crossing）操駕 SOP</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="確認河水深度符合安全標準後，進入車內執行精密渡河駕駛。絕大多數新手最常見的致命失誤，就是『將車身與河流垂直 90 度筆直橫切』。水流衝擊車身側面面積最大，強大水壓極易將車身推入下游深坑，激起的水浪更會直接灌上引擎蓋。" data-en="Entering perpendicularly at 90 degrees maximizes broadside drag, allowing swift currents to push wheels sideways off underwater ledges while water cascades across the hood.">
+            千萬不要以 90 度垂直橫切河流！水流側向衝擊面積最大，車身容易被急流推偏翻滾，水花亦會湧入進氣口。
+          </p>
+          <p data-zh="標準黃金涉水法為『順水斜向切入法』：下水前將加力箱切換至 <strong>4L（低速四驅）並手動鎖定在 1 檔</strong>。車頭切入河水時，<strong>朝下游方向呈 30 至 45 度斜角切入</strong>。此時急流的水壓會轉化為推進輔助，車頭前方會推起一道均勻的小湧浪（Bow Wave），形成車頭進氣口後方的相對低窪乾區。全程保持油門開度均勻，以 5 至 10 km/h 步巡等速推進，<strong>嚴禁在河中央收油門、踩煞車或換檔</strong>！一旦在水中熄火，絕對禁止重新發動引擎（會將殘存水分吸入缸體徹底報廢）。" data-en="Lock into 4L 1st gear. Angle vehicle 30–45 degrees downstream so the current assists forward motion. Maintain steady throttle at 5–10 km/h to establish a continuous bow wave that creates an air depression behind the bumper. Never shift gears or stop mid-river.">
+            下水前掛入 4L 低速四驅鎖定 1 檔。車頭順著下游方向呈 30–45 度斜切推進，維持等速形成保護性湧浪。河中央嚴禁換檔停頓，若不幸熄火切忌二次點火！
+          </p>
+          <div class="border-l border-cyan-400 pl-4 py-1 text-cyan-200 font-normal">
+            <span class="block text-white font-medium" data-zh="上岸後制動恢復提醒：" data-en="Post-Crossing Brake Recovery:">上岸後制動恢復提醒：</span>
+            <span data-zh="車輛四輪完全上岸後，煞車來令片與碟盤表面被水膜覆蓋，煞車性能暫時喪失 70%！請在平坦砂石路上以低速滑行，連續輕點煞車 3 至 5 次，利用磨擦熱量將水分迅速蒸發，恢復正常煞車抓地力。並隨時利用 <a href='https://yesim.tpk.lu/uMFlbh7Z' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>Yesim 歐洲冰島 eSIM</a> 上網回報高地護林站（Ranger Station）最新路況。" data-en="Wet brake pads lose up to 70% stopping bite immediately after fording. Gently pump brakes 3–5 times over dry gravel to evaporate water films. Stay updated with your Yesim eSIM.">
+              上岸後碟盤濕滑制動力大幅衰退。請在砂石路上輕踩點煞數次蒸發水氣，並透過 Yesim 穩定網路確認前方路況。
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------- -->
+    <!-- 段落 4：不想拿數萬歐元賭渡河？蘭曼納勞卡與高地推薦行程 -->
+    <!-- 排版：左側內文 + 右側圖（1 大 2 小） -->
+    <!-- ---------------------------------------------------- -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-7 order-2 lg:order-1 space-y-4">
+        <figure class="border border-white/15 bg-white/[0.02] p-2">
+          <img src="https://images.unsplash.com/photo-1489674267075-cee793167910?auto=format&fit=crop&w=1200&q=80" alt="Landmannalaugar rhyolite mountains and geothermal river" class="w-full aspect-[16/9] object-cover">
+          <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="搭乘專業高地超級吉普前往蘭曼納勞卡彩色火山，享受天然地熱野溪溫泉而無須承擔自駕沉車風險" data-en="Reach colorful rhyolite peaks of Landmannalaugar stress-free aboard heavy-duty Superjeeps">搭乘專業高地超級吉普前往蘭曼納勞卡彩色火山，享受天然地熱野溪溫泉而無須承擔自駕沉車風險</figcaption>
+        </figure>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80" alt="Thorsmork giant superjeep glacier river tour crossing Krossa" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="索斯莫克（Þórsmörk）以凶猛兇殘的克羅薩河（Krossá）聞名，普通車輛必沉，唯有巨輪吉普能安渡" data-en="Thórsmörk's treacherous Krossá river swallows standard 4WDs; only expert Superjeeps cross safely">索斯莫克（Þórsmörk）以凶猛兇殘的克羅薩河（Krossá）聞名，普通車輛必沉，唯有巨輪吉普能安渡</figcaption>
+          </figure>
+          <figure class="border border-white/15 bg-white/[0.02] p-2">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=900&q=80" alt="Highland cabin lodge at the edge of volcanic wilderness" class="w-full aspect-[4/3] object-cover">
+            <figcaption class="text-[11px] font-mono text-slate-400 pt-2 px-1" data-zh="高地探險前後，建議入住海克拉火山周邊舒適木屋，徹底放鬆身心" data-en="Settle into cozy countryside lodges near Mount Hekla before embarking into high-latitude plateaus">高地探險前後，建議入住海克拉火山周邊舒適木屋，徹底放鬆身心</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="lg:col-span-5 order-1 lg:order-2 space-y-4">
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">MODULE 04 / EXPEDITIONS &amp; NEARBY ATTRACTIONS</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-white">Highland Expeditions &amp; Zero-Risk Tours</h2>
+        <h3 class="text-base font-bold text-cyan-200" data-zh="四、不想拿數萬歐元賭渡河？蘭曼納勞卡與高地推薦行程" data-en="4. Highland Alternatives: Certified Superjeep Expeditions">四、不想拿數萬歐元賭渡河？蘭曼納勞卡與高地推薦行程</h3>
+        <div class="text-xs sm:text-sm text-slate-300 leading-[2.5] tracking-[0.12em] space-y-5 font-light">
+          <p data-zh="老練的冰島極地嚮導常說：『高地渡河是經驗、水文與數萬歐元車價的博弈。』如果你並非長期涉足極限越野的老手，拿著自掏腰包租來的原廠四驅車去挑戰無橋河流，心理壓力極其巨大。此時最聰明、最划算的方案，就是『把專業渡河交給專業嚮導』。" data-en="Highland river navigation is a high-stakes gamble with tens of thousands of euros on the line. For travelers without extensive off-road experience, delegating crossing to certified local Superjeep operators provides complete peace of mind.">
+            對於缺乏高難度越野經驗的旅客而言，開著租賃車強渡深河代價極高。改搭由當地老手駕駛的超級吉普，是飽覽高地絕景同時杜絕理賠風險的明智抉擇。
+          </p>
+          <p data-zh="你可以隨時查閱站內的 <a href='expeditions.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>冰島探險團總覽</a>、探索野溪溫泉地圖 <a href='glaciers-spas.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>冰川與地熱溫泉圖鑑</a>，並參考 <a href='dining.html' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>全島餐廳與補給指南</a> 準備高地行動糧。強烈推薦線上預訂 <a href='https://www.getyourguide.com/s/?q=Landmannalaugar+Super+Jeep+Tour&partner_id=OP5GPUI&utm_medium=online_publisher' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>蘭曼納勞卡彩色火山 Superjeep 越野健行團</a>，搭乘配備 46 吋巨輪的特種四驅車直抵野溪溫泉；或者參加最著名的 <a href='https://viator.tpk.lu/j9gLhFjQ' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>索斯莫克（Þórsmörk）冰川山谷巨輪越野一日遊</a>，安全飛馳穿越凶險的克羅薩河。行程前後建議提早入住海克拉火山周邊的 <a href='https://hotels.tpk.lu/uK6ia0Jf' target='_blank' rel='noopener noreferrer' style='color: #67e8f9;' class='underline underline-offset-4 hover:text-white'>冰島高地門戶住宿與極光木屋</a>，舒適享受難忘的高地荒野之美。" data-en="Check out our curated Expeditions Portal, Spas Guide, and Food &amp; Supplies Blueprint. Book the Landmannalaugar Superjeep Day Tour via GetYourGuide, or conquer the untamed Krossá glacial waters on a Þórsmörk Guided Superjeep Trip on Viator. Book serene countryside lodges on Hotels.com near Hella and Selfoss.">
+            建議即時查閱站內探險與溫泉圖鑑，預約蘭曼納勞卡超級吉普健行團，或參加索斯莫克峽谷巨輪一日遊，安心穿梭狂野河流。入住鄰近高地門戶的景觀木屋，安全享受極致火山地貌。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 4: 冰島冬季安全自駕關聯專題推薦 -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">RELATED HIGHLAND &amp; OFF-ROAD PROTOCOLS</span>
+      <h2 class="font-editorial text-3xl text-white">Recommended Highland Driving Guides</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="深入研讀極地自駕系列指南，全方位保障冰島旅程零事故與理賠糾紛。" data-en="Deep dive into our arctic self-drive masterclasses for seamless winter expeditions without damage claims.">深入研讀極地自駕系列指南，全方位保障冰島旅程零事故與理賠糾紛。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- 1. Vol. 16 穿越內陸高地 F-Road -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">01 / VOL. 16 F-ROAD REGULATIONS</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 16 穿越內陸高地 F-Road 與安全涉水守則" data-en="Vol. 16 Crossing Highlands F-Roads">Vol. 16 穿越內陸高地 F-Road 與安全涉水守則</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="法定 F-Road 准入車型清單、開放季節時間表與碎石路段行車技巧。" data-en="Mandatory 4x4 classification rules, seasonal opening timelines, and gravel techniques.">
+            法定 F-Road 准入車型清單、開放季節時間表與碎石路段行車技巧。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-froad-fording.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 16 穿越內陸高地 F-Road" data-en="Read Vol. 16 Crossing Highlands F-Roads">閱讀 Vol. 16 穿越內陸高地 F-Road</a>
+        </div>
+      </div>
+
+      <!-- 2. Vol. 14 車型抉擇矩陣 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">02 / VOL. 14 2WD VS 4WD</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 14 二驅轎車還是四驅越野？四季抉擇矩陣" data-en="Vol. 14 2WD vs 4WD Vehicle Matrix">Vol. 14 二驅轎車還是四驅越野？四季抉擇矩陣</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="高地 F-Road 與荒野碎石路段必備 4WD 底盤與差速鎖性能深度剖析。" data-en="Why 4WD high ground clearance is legally mandatory for unpaved highland routes.">
+            高地 F-Road 與荒野碎石路段必備 4WD 底盤與差速鎖性能深度剖析。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-2wd-vs-4wd.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 14 車型抉擇矩陣" data-en="Read Vol. 14 2WD vs 4WD Vehicle Matrix">閱讀 Vol. 14 車型抉擇矩陣</a>
+        </div>
+      </div>
+
+      <!-- 3. Vol. 19 雙手握門黃金鐵則 -->
+      <div class="border border-white/15 bg-white/[0.03] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <span class="text-[10px] font-mono text-cyan-400 uppercase">03 / VOL. 19 WIND DOOR PROTOCOL</span>
+          <h3 class="text-base font-bold text-white" data-zh="Vol. 19 下車雙手握門黃金鐵則與風門險真相" data-en="Vol. 19 Holding Vehicle Doors Protocol">Vol. 19 下車雙手握門黃金鐵則與風門險真相</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light" data-zh="瞬間 40m/s 陣風車門反折機制、零自負額全險除外責任與迎風停車上下車 4 步驟 SOP。" data-en="40m/s gale door snapping physics, insurance exclusion clauses, and 4-step entering/exiting SOP.">
+            瞬間 40m/s 陣風車門反折機制、零自負額全險除外責任與迎風停車上下車 4 步驟 SOP。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-white/10 flex flex-col gap-2">
+          <a href="article-wind-door-protocol.html" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="閱讀 Vol. 19 下車雙手握門黃金鐵則" data-en="Read Vol. 19 Holding Vehicle Doors Protocol">閱讀 Vol. 19 下車雙手握門黃金鐵則</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECTION 5: 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- ======================================================== -->
+  <!-- 租車行程冰島資源總整理 (WHAT'S INCLUDED & LOGISTICS) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-white/10 space-y-8">
+    <div class="space-y-2">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">FIELD DISPATCH LOGISTICS</span>
+      <h2 class="font-editorial text-3xl text-white">What's Included &amp; Recommended Logistics</h2>
+      <p class="text-xs sm:text-sm text-slate-400" data-zh="冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。" data-en="Essential expedition gear, car rental partners, hotels, and high-speed satellite connectivity.">冰島自駕探險必備資源總整理：四季四驅租車比價、國際航班機票、特色暖氣木屋住宿、中文包車與極地通訊網卡。</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!-- Card 1: DiscoverCars 租車自駕比價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80" alt="DiscoverCars 4x4 Rental" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">01 / CAR RENTAL</span>
+            <h3 class="font-editorial text-xl text-white">4x4 Winter Fleet Rental</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="DiscoverCars 冰島租車自駕比價" data-en="DiscoverCars Iceland 4x4">DiscoverCars 冰島租車自駕比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。" data-en="Compare 4x4 SUVs, winter studded vehicles, and campervans with zero-excess full coverage.">全島四驅車、高底盤越野 SUV、雪胎車款與暖氣露營車即時比價，含零自負額全險保障。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="DiscoverCars 冰島四驅租車比價" data-en="Compare 4x4 Rentals on DiscoverCars">DiscoverCars 冰島四驅租車比價</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 歐洲轉機機票與 eSIM -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80" alt="Expedia Global Flights and Yesim eSIM" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">02 / FLIGHTS &amp; ESIM</span>
+            <h3 class="font-editorial text-xl text-white">Flights &amp; Satellite Connectivity</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="歐洲轉機機票與 Yesim 高速 eSIM" data-en="Flights &amp; Yesim High-Speed eSIM">歐洲轉機機票與 Yesim 高速 eSIM</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。" data-en="Book international flights to Keflavík and stay connected across arctic highways with Yesim.">直飛或中停倫敦、阿姆斯特丹、巴黎飛抵 KEF 機場，並備妥荒野全覆蓋之高速上網卡。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Expedia 搜尋前往冰島機票特惠" data-en="Search KEF Flights on Expedia">Expedia 搜尋前往冰島機票特惠</a>
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="購買 Yesim 歐洲冰島高速 eSIM" data-en="Buy Yesim Iceland High-Speed eSIM">購買 Yesim 歐洲冰島高速 eSIM</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: 精選飯店與極光木屋 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Hotels.com Accommodations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">03 / STAYS &amp; CABINS</span>
+            <h3 class="font-editorial text-xl text-white">Heated Cabins &amp; Aurora Lodges</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="Hotels.com 暖氣木屋住宿預訂" data-en="Hotels.com Cabin Stays">Hotels.com 暖氣木屋住宿預訂</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。" data-en="Reserve sheltered cottages, countryside hotels, and downtown boutique stays across Iceland.">精選全島避風停車場木屋、雷克雅維克設計旅宿與南岸景觀飯店，支援彈性免費取消。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10">
+            <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="預訂 Hotels.com 冰島特色木屋飯店" data-en="Book Accommodations on Hotels.com">預訂 Hotels.com 冰島特色木屋飯店</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: 包車多日團與景點評價 -->
+      <div class="border border-white/20 bg-white/[0.03] group overflow-hidden flex flex-col justify-between">
+        <div class="aspect-[16/10] overflow-hidden bg-slate-900">
+          <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" alt="Expeditions, Tours and Reviews" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <span class="text-[10px] font-mono text-cyan-400 uppercase block">04 / TOURS &amp; REVIEWS</span>
+            <h3 class="font-editorial text-xl text-white">Guided Tours &amp; Global Reviews</h3>
+            <p class="text-xs font-bold text-cyan-200" data-zh="包車多日團、深度體驗與評價比價" data-en="Guided Expeditions &amp; Reviews">包車多日團、深度體驗與評價比價</p>
+            <p class="text-xs text-slate-400 font-light leading-relaxed" data-zh="無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。" data-en="Book certified small-group tours on Viator &amp; GYG, cross-checked with Tripadvisor &amp; KKday reviews.">無車族可選專業超級吉普團，並參考 Tripadvisor 與 KKday 真實旅人評價安心預約。</p>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex flex-col gap-1.5">
+            <a href="https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="GetYourGuide 預訂熱門探險行程" data-en="Book Tours on GetYourGuide">GetYourGuide 預訂熱門探險行程</a>
+            <a href="https://viator.tpk.lu/j9gLhFjQ" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Viator 預訂歐美包車與多日團" data-en="Book Multi-Day Tours on Viator">Viator 預訂歐美包車與多日團</a>
+            <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="KKday 冰島中文行程與溫泉票券" data-en="Explore KKday Iceland Tours">KKday 冰島中文行程與溫泉票券</a>
+            <a href="https://tripadvisor.tpk.lu/EaPQmZiF" target="_blank" rel="noopener noreferrer" style="color: #67e8f9;" class="theme-dark text-xs font-mono underline underline-offset-4 hover:text-white" data-zh="Tripadvisor 查看全球真實旅人評價" data-en="Check Reviews on Tripadvisor">Tripadvisor 查看全球真實旅人評價</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/10 bg-[#05080f]/90 py-8 px-6 text-center text-xs text-slate-500">
+    <div class="flex flex-wrap items-center justify-center gap-3">
+      <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+      <span class="text-slate-700">|</span>
+      <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    let pageLang = 'zh';
+    function togglePageLang() {
+      pageLang = pageLang === 'zh' ? 'en' : 'zh';
+      window.currentLang = pageLang;
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = pageLang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+      if (typeof bindAffiliateTextLinks === 'function') {
+        bindAffiliateTextLinks();
+      }
+    }
+  </script>
+</body>
+</html>
