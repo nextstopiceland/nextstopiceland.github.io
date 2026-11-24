@@ -1454,6 +1454,22 @@
 
       const name = getT(item, 'name');
       const tagline = getT(item, 'tagline');
+
+      // 徒步冰川與遠征難度亮點資訊：以顯眼 Amber/Gold 徽章高亮顯示
+      let taglineHtml = tagline;
+      if (tagline) {
+        if (tagline.includes("•")) {
+          const parts = tagline.split("•");
+          const desc = parts[0].trim();
+          const hike = parts.slice(1).join("•").trim();
+          taglineHtml = `${desc} <span class="text-slate-500 font-mono mx-1">•</span> <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-400/50 text-amber-300 font-mono font-semibold tracking-wide text-xs shadow-sm shadow-amber-500/10"><i data-lucide="footprints" class="w-3 h-3 text-amber-300"></i><span>${hike}</span></span>`;
+        } else if (tagline.includes("&")) {
+          const parts = tagline.split("&");
+          const desc = parts[0].trim();
+          const hike = parts.slice(1).join("&").trim();
+          taglineHtml = `${desc} <span class="text-slate-500 font-mono mx-1">•</span> <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-400/50 text-amber-300 font-mono font-semibold tracking-wide text-xs shadow-sm shadow-amber-500/10"><i data-lucide="footprints" class="w-3 h-3 text-amber-300"></i><span>${hike}</span></span>`;
+        }
+      }
       const difficulty = getT(item, 'difficulty');
       const driveDist = getT(item, 'driveDistance');
       const bestSeason = getT(item, 'bestSeason');
@@ -1480,7 +1496,7 @@
                 ${difficulty ? `<span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30">${difficulty}</span>` : ''}
               </div>
               <h3 class="text-lg sm:text-xl font-bold text-white group-hover:text-cyan-300 transition-colors">${name}</h3>
-              <p class="text-xs text-slate-400 mt-0.5">${tagline}</p>
+              <div class="text-xs text-slate-300 mt-1 flex flex-wrap items-center gap-1.5 leading-relaxed">${taglineHtml}</div>
             </div>
             <div class="flex items-center gap-2 self-start sm:self-auto shrink-0">
               <button onclick="focusMapCoordinate(${lat}, ${lng}, 8.5)"
