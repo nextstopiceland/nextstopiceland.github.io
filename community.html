@@ -646,8 +646,8 @@
 
       toggleUploadModal();
       renderCommunityPhotos();
-      // 上傳成功後自動跳轉至解鎖專屬感謝頁與全島攝影機
-      alert('上傳成功！感謝您的現場分享！');
+      // 旅人完成留言與照片上傳後，跳轉至專屬解鎖感謝頁 (thank-you.html)
+      window.location.href = 'thank-you.html';
     }
 
     // 載入深評 (Verified Reviews - 四個一排，一排4個，最高支援 100+ 則實測，包含固定冰島雪地實景照片)
