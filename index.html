@@ -639,68 +639,117 @@
         </div>
       </div>
 
-      <!-- 3 張精選評價卡片 -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                車門防風避坑
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+      <!-- 4 張精選實景照片與實名留言卡片 (四個一排，圖文並茂) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- 卡片 1: 黑沙灘強風避坑 -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80" alt="Vik 黑沙灘現場" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white">🇹🇼 台灣</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-950/80 border border-cyan-500/30 text-cyan-300">車門防風避坑</span>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "幸好出發前看了 Vol. 19 握門守則！在黑沙灘開門瞬間真的遇到強風怪，同伴死死抓住門把才省下 40 萬賠償。隔壁小車沒扶好直接被吹翻折斷..."
-            </p>
+            <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+              <span class="text-cyan-300 truncate">📍 Vik 黑沙灘停車場</span>
+              <span class="text-amber-300">★★★★★</span>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Marcus &amp; Kelly（新北）</div>
-              <div class="text-[10px] font-mono text-slate-400">RAV4 4WD（釘胎）</div>
+          <div class="p-4 space-y-3 flex-1 flex flex-col justify-between">
+            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
+              "出發前務必看雙手握門守則！在黑沙灘開門瞬間真的遇到強風怪，同伴死死抓把手才保住車門，隔壁小車沒抓好直接吹翻鉸鏈爆裂..."
+            </p>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
+              <div>
+                <span class="text-xs font-bold text-white block">Marcus &amp; Kelly</span>
+                <span class="text-[10px] text-slate-400 block truncate">🚗 RAV4 4WD（釘胎）</span>
+              </div>
+              <a href="article-wind-door-protocol.html" class="text-cyan-400 hover:text-white underline underline-offset-4 shrink-0">握門指南</a>
             </div>
-            <a href="article-wind-door-protocol.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 19</a>
           </div>
         </div>
 
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                成人紙尿褲實測
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+        <!-- 卡片 2: 教會山極光大爆發 -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80" alt="斯奈山半島教會山極光" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white">🇭🇰 香港</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-emerald-950/80 border border-emerald-500/30 text-emerald-300">極光大爆發</span>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "在南岸暴雪遇到封路卡了 4 小時、晚上冰河湖看極光公廁全鎖。零下 8 度穿拉拉褲坐在車內安心到想哭，女生冬天去冰島真的必備！"
-            </p>
+            <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+              <span class="text-cyan-300 truncate">📍 斯奈山半島 教會山</span>
+              <span class="text-amber-300">★★★★★</span>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Audrey &amp; Ting（台北）</div>
-              <div class="text-[10px] font-mono text-slate-400">女生自駕雙人組</div>
+          <div class="p-4 space-y-3 flex-1 flex flex-col justify-between">
+            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
+              "晚上極光 KP 來到 5 級！在教會山水面倒影整個綠光紫光狂舞，零下三度守候完全值得，防風手套與頭燈完全是保命神裝！"
+            </p>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
+              <div>
+                <span class="text-xs font-bold text-white block">Eva &amp; Marcus</span>
+                <span class="text-[10px] text-slate-400 block truncate">🚗 Land Cruiser 4WD</span>
+              </div>
+              <a href="aurora.html" class="text-cyan-400 hover:text-white underline underline-offset-4 shrink-0">極光攻略</a>
             </div>
-            <a href="article-toilet-survival.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 27</a>
           </div>
         </div>
 
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                小豬超市自炊神書
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+        <!-- 卡片 3: 傑古沙龍冰河湖 -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80" alt="傑古沙龍冰河湖實景" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white">🇫🇷 法國</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-950/80 border border-cyan-500/30 text-cyan-300">極地藍冰</span>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "照著 Vol. 43 清單買了冰島無騷味醃羊排、海鮮包與龍蝦湯，在民宿自炊三天全家吃得比餐廳還開懷，餐費直接省下三萬多台幣！"
-            </p>
+            <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+              <span class="text-cyan-300 truncate">📍 傑古沙龍冰河湖</span>
+              <span class="text-amber-300">★★★★★</span>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Howard Lin（新竹）</div>
-              <div class="text-[10px] font-mono text-slate-400">家族自駕 4 人</div>
+          <div class="p-4 space-y-3 flex-1 flex flex-col justify-between">
+            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
+              "冰河湖現場藍冰透徹無比，日落時分光線折射在鑽石黑沙灘上美得像另一個星球。照著路書順向環島，行程節奏剛剛好！"
+            </p>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
+              <div>
+                <span class="text-xs font-bold text-white block">Alexandre Dupont</span>
+                <span class="text-[10px] text-slate-400 block truncate">🚗 Toyota RAV4 4WD</span>
+              </div>
+              <a href="glaciers-spas.html" class="text-cyan-400 hover:text-white underline underline-offset-4 shrink-0">冰川指南</a>
             </div>
-            <a href="article-bonus-supermarket-guide.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 43</a>
+          </div>
+        </div>
+
+        <!-- 卡片 4: 小豬超市自炊神書 -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl">
+          <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="小豬超市採買自炊" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+            <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white">🇸🇬 新加坡</span>
+              <span class="px-2 py-0.5 text-[10px] font-mono bg-amber-950/80 border border-amber-500/30 text-amber-300">超市自炊省錢</span>
+            </div>
+            <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+              <span class="text-cyan-300 truncate">📍 小豬超市 自炊採買</span>
+              <span class="text-amber-300">★★★★★</span>
+            </div>
+          </div>
+          <div class="p-4 space-y-3 flex-1 flex flex-col justify-between">
+            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
+              "照著清單買了冰島無騷味醃羊排、海鮮包與濃湯，在木屋自炊三天全家吃得超開懷，餐費直接省下三萬多台幣，太強大了！"
+            </p>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
+              <div>
+                <span class="text-xs font-bold text-white block">Tan Wei Ming</span>
+                <span class="text-[10px] text-slate-400 block truncate">🚗 Suzuki Jimny 4WD</span>
+              </div>
+              <a href="article-bonus-supermarket-guide.html" class="text-cyan-400 hover:text-white underline underline-offset-4 shrink-0">採買神書</a>
+            </div>
           </div>
         </div>
       </div>
