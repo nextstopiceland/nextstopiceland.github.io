@@ -249,15 +249,37 @@
             自駕安全經驗分享
           </h2>
         </div>
-        <!-- 6 個專屬主題點擊切換/看更多按鈕 -->
-        <div class="flex items-center gap-2 overflow-x-auto pb-1 max-w-full no-scrollbar" id="safety-filter-buttons">
-          <button type="button" onclick="filterSafetyReviews('ALL')" id="s-btn-ALL" class="px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50 whitespace-nowrap cursor-pointer">全部 6 篇</button>
-          <button type="button" onclick="filterSafetyReviews(0)" id="s-btn-0" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">01. 車門防風</button>
-          <button type="button" onclick="filterSafetyReviews(1)" id="s-btn-1" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">02. 器材電池</button>
-          <button type="button" onclick="filterSafetyReviews(2)" id="s-btn-2" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">03. 荒野如廁</button>
-          <button type="button" onclick="filterSafetyReviews(3)" id="s-btn-3" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">04. 超市自炊</button>
-          <button type="button" onclick="filterSafetyReviews(4)" id="s-btn-4" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">05. 黑冰自救</button>
-          <button type="button" onclick="filterSafetyReviews(5)" id="s-btn-5" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">06. 極光溫泉</button>
+                <!-- 28 篇專屬切換按鈕 (點選 01 只顯示 01 留言與心得，依序可點選至 28 篇，最新在最上方) -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-2 max-w-full no-scrollbar" id="safety-filter-buttons">
+          <button type="button" onclick="filterSafetyReviews('ALL')" id="s-btn-ALL" class="px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50 whitespace-nowrap cursor-pointer">全部 28 篇</button>
+          <button type="button" onclick="filterSafetyReviews(0)" id="s-btn-0" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 01</button>
+          <button type="button" onclick="filterSafetyReviews(1)" id="s-btn-1" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 02</button>
+          <button type="button" onclick="filterSafetyReviews(2)" id="s-btn-2" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 03</button>
+          <button type="button" onclick="filterSafetyReviews(3)" id="s-btn-3" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 04</button>
+          <button type="button" onclick="filterSafetyReviews(4)" id="s-btn-4" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 05</button>
+          <button type="button" onclick="filterSafetyReviews(5)" id="s-btn-5" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 06</button>
+          <button type="button" onclick="filterSafetyReviews(6)" id="s-btn-6" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 07</button>
+          <button type="button" onclick="filterSafetyReviews(7)" id="s-btn-7" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 08</button>
+          <button type="button" onclick="filterSafetyReviews(8)" id="s-btn-8" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 09</button>
+          <button type="button" onclick="filterSafetyReviews(9)" id="s-btn-9" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 10</button>
+          <button type="button" onclick="filterSafetyReviews(10)" id="s-btn-10" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 11</button>
+          <button type="button" onclick="filterSafetyReviews(11)" id="s-btn-11" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 12</button>
+          <button type="button" onclick="filterSafetyReviews(12)" id="s-btn-12" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 13</button>
+          <button type="button" onclick="filterSafetyReviews(13)" id="s-btn-13" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 14</button>
+          <button type="button" onclick="filterSafetyReviews(14)" id="s-btn-14" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 15</button>
+          <button type="button" onclick="filterSafetyReviews(15)" id="s-btn-15" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 16</button>
+          <button type="button" onclick="filterSafetyReviews(16)" id="s-btn-16" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 17</button>
+          <button type="button" onclick="filterSafetyReviews(17)" id="s-btn-17" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 18</button>
+          <button type="button" onclick="filterSafetyReviews(18)" id="s-btn-18" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 19</button>
+          <button type="button" onclick="filterSafetyReviews(19)" id="s-btn-19" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 20</button>
+          <button type="button" onclick="filterSafetyReviews(20)" id="s-btn-20" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 21</button>
+          <button type="button" onclick="filterSafetyReviews(21)" id="s-btn-21" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 22</button>
+          <button type="button" onclick="filterSafetyReviews(22)" id="s-btn-22" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 23</button>
+          <button type="button" onclick="filterSafetyReviews(23)" id="s-btn-23" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 24</button>
+          <button type="button" onclick="filterSafetyReviews(24)" id="s-btn-24" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 25</button>
+          <button type="button" onclick="filterSafetyReviews(25)" id="s-btn-25" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 26</button>
+          <button type="button" onclick="filterSafetyReviews(26)" id="s-btn-26" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 27</button>
+          <button type="button" onclick="filterSafetyReviews(27)" id="s-btn-27" class="px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer">Vol. 28</button>
         </div>
       </div>
 
@@ -447,7 +469,7 @@
 
     let allVerifiedReviews = [];
     function filterSafetyReviews(target) {
-      for (let i = 0; i < 6; i++) {
+      for (let i = 0; i < 28; i++) {
         const btn = document.getElementById('s-btn-' + i);
         if (btn) btn.className = "px-3 py-1.5 text-xs font-mono bg-white/5 text-slate-300 border border-white/15 hover:border-teal-400/50 hover:text-white whitespace-nowrap cursor-pointer";
       }
@@ -460,7 +482,7 @@
       } else {
         const activeBtn = document.getElementById('s-btn-' + target);
         if (activeBtn) activeBtn.className = "px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50 whitespace-nowrap cursor-pointer";
-        const filtered = [allVerifiedReviews[target]].filter(Boolean);
+        const filtered = allVerifiedReviews.filter(r => r.volIndex === target);
         renderVerifiedReviews(filtered);
       }
     }
