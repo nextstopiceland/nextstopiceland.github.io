@@ -233,74 +233,78 @@
         冰川攀登、活火山健行與極地冰原探索全指南。
       </p>
 
-      <!-- 居中懸浮毛玻璃快篩卡 (Frosted Glass Quick-Search) -->
-      <div class="mt-10 w-full max-w-4xl glass-frosted rounded-3xl p-5 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.6)] border border-white/25 transition-all">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+      <!-- 探險行程分類篩選膠囊 (移至最頂端 Hero，即刻激發探索慾望) -->
+      <div class="mt-8 w-full max-w-5xl transition-all">
+        
+        <div class="text-center mb-5">
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">INSTANT CATEGORY FILTER</span>
+          <h2 class="text-xl sm:text-2xl font-editorial font-bold text-white mt-1" data-i18n="filterHeading">
+            探險行程分類篩選
+          </h2>
+        </div>
+
+        <!-- 置中自動換行排版的磨砂膠囊按鈕 (直角 rounded-none 建築感排版，絕不裁切卡字) -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
           
-          <!-- 1. Activity Type -->
-          <div class="md:col-span-4 text-left">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-cyan-300 mb-1 flex items-center gap-1.5">
-              <i data-lucide="mountain-snow" class="w-3.5 h-3.5"></i>
-              <span data-i18n="filterActivity">Activity Type (體驗類別)</span>
-            </label>
-            <select id="quick-activity" onchange="applyQuickSearch()" class="w-full bg-slate-900/70 hover:bg-slate-900/90 text-white font-medium text-xs sm:text-sm rounded-xl px-3.5 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400 transition-colors">
-              <option value="all" data-i18n="optActAll">全部體驗 (All Activities)</option>
-              <option value="ice-caves" data-i18n="optActCaves">晶透藍冰洞 (Blue Ice Caves)</option>
-              <option value="glacier-hike" data-i18n="optActGlacier">冰川徒步攀冰 (Glacier & Ice Climbing)</option>
-              <option value="silfra" data-i18n="optActSilfra">板塊大裂縫浮潛 (Silfra Snorkeling)</option>
-              <option value="volcano" data-i18n="optActVolcano">活火山直升機 (Volcano Helicopter)</option>
-              <option value="superjeep" data-i18n="optActJeep">高地越野 (F-Road Superjeep)</option>
-            </select>
-          </div>
+          <button onclick="setCategoryFilter('all', this)" class="category-pill active px-4 py-2.5 rounded-none text-xs font-semibold tracking-wide transition-all duration-300 border border-cyan-400 bg-cyan-500/20 text-white shadow-lg shadow-cyan-500/15">
+            <span data-i18n="pillAll">全部探險</span>
+          </button>
 
-          <!-- 2. Season -->
-          <div class="md:col-span-3 text-left">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-cyan-300 mb-1 flex items-center gap-1.5">
-              <i data-lucide="cloud-snow" class="w-3.5 h-3.5"></i>
-              <span data-i18n="filterSeason">Season (出行季節)</span>
-            </label>
-            <select id="quick-season" onchange="applyQuickSearch()" class="w-full bg-slate-900/70 hover:bg-slate-900/90 text-white text-xs sm:text-sm rounded-xl px-3 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400">
-              <option value="all" data-i18n="optSeaAll">不限季節 (All Seasons)</option>
-              <option value="spring" data-i18n="optSeaSpr">春季限定 (4–5月 Spring)</option>
-              <option value="summer" data-i18n="optSeaSum">夏季熱門 (6–8月 Summer)</option>
-              <option value="autumn" data-i18n="optSeaAut">秋季極光 (9–10月 Autumn)</option>
-              <option value="winter" data-i18n="optSeaWin">冬季雪國 (11–3月 Winter)</option>
-              <option value="year-round" data-i18n="optSeaYear">全年皆宜 (Year-round)</option>
-            </select>
-          </div>
+          <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillCaves">晶透藍冰洞</span>
+          </button>
 
-          <!-- 3. Difficulty -->
-          <div class="md:col-span-3 text-left">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-cyan-300 mb-1 flex items-center gap-1.5">
-              <i data-lucide="gauge" class="w-3.5 h-3.5"></i>
-              <span data-i18n="filterDiff">Difficulty (難度級別)</span>
-            </label>
-            <select id="quick-difficulty" onchange="applyQuickSearch()" class="w-full bg-slate-900/70 hover:bg-slate-900/90 text-white text-xs sm:text-sm rounded-xl px-3 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400">
-              <option value="all" data-i18n="optDiffAll">全部難度 (All Levels)</option>
-              <option value="easy" data-i18n="optDiffEasy">Level 1 初階漫步</option>
-              <option value="medium" data-i18n="optDiffMed">Level 2 中級挑戰</option>
-              <option value="extreme" data-i18n="optDiffExt">Level 3 極限攀冰</option>
-            </select>
-          </div>
+          <button onclick="setCategoryFilter('glacier-hike', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillGlacier">冰川健行攀冰</span>
+          </button>
 
-          <!-- CTA 膠囊按鈕 -->
-          <div class="md:col-span-2 flex flex-col justify-end">
-            <label class="hidden md:block text-[11px] invisible mb-1">Action</label>
-            <button onclick="scrollToExpeditions()" class="w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-[#0E2439] font-bold text-xs sm:text-sm tracking-wide shadow-lg hover:shadow-cyan-400/25 transform hover:-translate-y-0.5 transition-all text-center flex items-center justify-center gap-1">
-              <span data-i18n="exploreBtn">Explore</span>
-              <i data-lucide="arrow-down" class="w-3.5 h-3.5"></i>
-            </button>
-          </div>
+          <button onclick="setCategoryFilter('silfra', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillSilfra">大裂縫浮潛</span>
+          </button>
+
+          <button onclick="setCategoryFilter('volcano', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillVolcano">活火山直升機</span>
+          </button>
+
+          <button onclick="setCategoryFilter('superjeep', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillSuperjeep">內陸高地越野</span>
+          </button>
+
+          <button onclick="setCategoryFilter('aurora', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillAurora">夜間極光獵光</span>
+          </button>
+
+          <button onclick="setCategoryFilter('lagoon', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
+            <span data-i18n="pillLagoon">地熱溫泉放鬆</span>
+          </button>
+
+          <button onclick="setCategoryFilter('klook-asia', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-cyan-950/40 text-cyan-200 border border-cyan-400/50 hover:border-cyan-300 hover:text-white">
+            <span data-i18n="pillKlook">★ Klook 亞洲旅客精選 (中文團/票券)</span>
+          </button>
 
         </div>
 
-        <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
-          <span class="text-slate-300 text-[11px] flex items-center gap-1.5">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span data-i18n="guideBadge">100% 冰島官方 AIMG 專業認證登山嚮導帶隊</span>
-          </span>
-          <span class="text-cyan-300 text-[11px] font-mono">B2 BOOTS COMPATIBLE</span>
+        <!-- 篩選狀態即時回饋條 & 排序工具 -->
+        <div class="mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400 px-4 py-2.5 rounded-none bg-white/[0.04] backdrop-blur-md border border-white/10 max-w-4xl mx-auto">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span><span data-i18n="currentFilterPrefix">當前篩選：</span><strong id="active-filter-label" class="text-white font-semibold">全部探險項目 (50+ 條精選行程已就緒)</strong></span>
+          </div>
+          <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
+            <div class="flex items-center gap-1.5">
+              <i data-lucide="arrow-up-down" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span data-i18n="sortLabel">排序：</span>
+              <select id="sort-select" onchange="renderExpeditionCards()" class="bg-slate-900/90 text-white text-xs rounded-lg px-2.5 py-1 border border-white/15 focus:outline-none focus:border-cyan-400">
+                <option value="featured" data-i18n="sortFeatured">精選推薦 (Featured)</option>
+                <option value="price-asc" data-i18n="sortPriceAsc">價格：低至高 (Price ↑)</option>
+                <option value="price-desc" data-i18n="sortPriceDesc">價格：高至低 (Price ↓)</option>
+                <option value="rating-desc" data-i18n="sortRating">最高評分 (Top Rated ★)</option>
+              </select>
+            </div>
+            <button onclick="resetFilters()" data-i18n="resetFilterBtn" class="text-cyan-400 hover:text-white underline transition-colors shrink-0">重設篩選</button>
+          </div>
         </div>
+
       </div>
 
     </div>
@@ -535,80 +539,17 @@
   </section>
 
 
-  <section id="expedition-list-section" class="max-w-6xl mx-auto px-6 py-16">
-    
-    <div class="text-center max-w-2xl mx-auto mb-8">
-      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400">INSTANT FILTERING</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="filterHeading">
-        探險行程分類篩選
-      </h2>
-
-    </div>
-
-    <!-- 置中自動換行排版的磨砂膠囊按鈕 (直角 rounded-none 建築感排版，絕不裁切卡字) -->
-    <div class="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
-      
-      <button onclick="setCategoryFilter('all', this)" class="category-pill active px-4 py-2.5 rounded-none text-xs font-semibold tracking-wide transition-all duration-300 border border-cyan-400 bg-cyan-500/20 text-white shadow-lg shadow-cyan-500/15">
-        <span data-i18n="pillAll">全部探險</span>
-      </button>
-
-      <button onclick="setCategoryFilter('ice-caves', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillCaves">晶透藍冰洞</span>
-      </button>
-
-      <button onclick="setCategoryFilter('glacier-hike', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillGlacier">冰川健行攀冰</span>
-      </button>
-
-      <button onclick="setCategoryFilter('silfra', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillSilfra">大裂縫浮潛</span>
-      </button>
-
-      <button onclick="setCategoryFilter('volcano', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillVolcano">活火山直升機</span>
-      </button>
-
-      <button onclick="setCategoryFilter('superjeep', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillSuperjeep">內陸高地越野</span>
-      </button>
-
-      <button onclick="setCategoryFilter('aurora', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillAurora">夜間極光獵光</span>
-      </button>
-
-      <button onclick="setCategoryFilter('lagoon', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-white/[0.04] backdrop-blur-md text-slate-200 border border-white/15 hover:border-cyan-400/50 hover:text-white">
-        <span data-i18n="pillLagoon">地熱溫泉放鬆</span>
-      </button>
-
-      <button onclick="setCategoryFilter('klook-asia', this)" class="category-pill px-4 py-2.5 rounded-none text-xs font-medium tracking-wide transition-all duration-300 bg-cyan-950/40 text-cyan-200 border border-cyan-400/50 hover:border-cyan-300 hover:text-white">
-        <span data-i18n="pillKlook">★ Klook 亞洲旅客精選 (中文團/票券)</span>
-      </button>
-
-    </div>
-
-    <!-- 篩選狀態即時回饋條 & 排序工具 -->
-    <div class="mt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400 px-4 py-2.5 rounded-none bg-white/[0.04] backdrop-blur-md border border-white/10 max-w-4xl mx-auto">
+  <section id="expedition-list-section" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-8">
       <div class="flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span><span data-i18n="currentFilterPrefix">當前篩選：</span><strong id="active-filter-label" class="text-white font-semibold">全部探險項目 (50+ 條精選行程已就緒)</strong></span>
+        <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-300 font-semibold">CURATED ARCTIC TOURS</span>
       </div>
-      <div class="flex items-center gap-4 w-full sm:w-auto justify-between sm:justify-end">
-        <div class="flex items-center gap-1.5">
-          <i data-lucide="arrow-up-down" class="w-3.5 h-3.5 text-cyan-400"></i>
-          <span data-i18n="sortLabel">排序：</span>
-          <select id="sort-select" onchange="renderExpeditionCards()" class="bg-slate-900/90 text-white text-xs rounded-lg px-2.5 py-1 border border-white/15 focus:outline-none focus:border-cyan-400">
-            <option value="featured" data-i18n="sortFeatured">精選推薦 (Featured)</option>
-            <option value="price-asc" data-i18n="sortPriceAsc">價格：低至高 (Price ↑)</option>
-            <option value="price-desc" data-i18n="sortPriceDesc">價格：高至低 (Price ↓)</option>
-            <option value="rating-desc" data-i18n="sortRating">最高評分 (Top Rated ★)</option>
-          </select>
-        </div>
-        <button onclick="resetFilters()" data-i18n="resetFilterBtn" class="text-cyan-400 hover:text-white underline transition-colors shrink-0">重設篩選</button>
-      </div>
+      <span class="text-xs font-mono text-slate-400">實時更新 • 官方保障</span>
     </div>
 
     <!-- 探險行程卡牌容器 (由 fetch('./data/expeditions.json') 動態渲染) -->
-    <div id="expeditions-grid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"></div>
+    <div id="expeditions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"></div>
 
   </section>
 
@@ -1550,7 +1491,7 @@
         'superjeep': currentLang === 'en' ? 'Highland 4x4 Superjeep Off-Road Safari' : '內陸高地改裝巨輪 4x4 越野'
       };
       document.getElementById('active-filter-label').textContent = labelMap[category] || category;
-      document.getElementById('quick-activity').value = category;
+      // quick-activity removed
       renderExpeditionCards();
       renderSeasonContent();
     }
@@ -1567,9 +1508,9 @@
     }
 
     function resetFilters() {
-      document.getElementById('quick-activity').value = 'all';
-      document.getElementById('quick-season').value = 'all';
-      document.getElementById('quick-difficulty').value = 'all';
+      // quick-activity removed
+      // quick-season removed
+      // quick-difficulty removed
       const allBtn = document.querySelector('.category-pill');
       if (allBtn) allBtn.click();
     }
