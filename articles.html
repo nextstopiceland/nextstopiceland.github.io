@@ -298,50 +298,14 @@
       </div>
 
 
-      <!-- ======================================================== -->
-      <!-- 旅人真實避坑回饋熱度牆 (VERIFIED TRAVELER REVIEWS) -->
-      <!-- ======================================================== -->
-      <div id="verified-reviews-section" class="pt-16 border-t border-white/10 space-y-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <div class="space-y-2">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">
-                COMMUNITY VOICE &amp; REAL TRAVEL DISPATCHES
-              </span>
-              <span class="px-2 py-0.5 bg-cyan-950/80 border border-cyan-400/30 text-cyan-300 text-[10px] font-mono">
-                VERIFIED REVIEWS
-              </span>
-            </div>
-            <h2 class="font-editorial text-3xl sm:text-4xl text-white font-normal">
-              真實分享＋讀者留言<br/><span class="text-xl sm:text-2xl text-cyan-200/90 font-sans font-light italic">Authentic Stories &amp; Reader Comments</span>
-            </h2>
-            <p class="text-xs sm:text-sm text-slate-300 font-light max-w-2xl leading-relaxed">
-              來自剛從冰島歸來的真實車友回饋，每句心得都是在極端天候中換來的實戰經驗。寫冰島旅記真實記錄分享，歡迎大家留言給下一位旅客！
-            </p>
-          </div>
-          <div class="flex flex-col items-start sm:items-end gap-1.5 shrink-0 text-right">
-            <a href="community.html" class="px-4 py-2 bg-gradient-to-r from-teal-500/20 to-cyan-500/20 hover:from-teal-500/30 hover:to-cyan-500/30 text-teal-200 border border-teal-400/50 text-xs font-mono tracking-wider transition-all inline-flex items-center gap-2">
-              <span>真實分享＋讀者留言 (Authentic Stories &amp; Reader Comments)</span>
-            </a>
-            <a href="community.html" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4 decoration-cyan-400/40">
-              進入獨立留言板 ＆ 照片牆
-            </a>
-          </div>
-        </div>
 
-        <!-- 6 則真實評價卡片網格 (動態從 data/reviews.json 載入) -->
-        <div id="traveler-reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- 動態載入評價卡片 -->
-        </div>
-      </div>
 
 
 
 
     </section>
 
-    <!-- ======================================================== -->
-    <!-- 4. 全站暴風雪警報與 112 SOS 安全中心 (#storm-safety-section) -->
+    
     
 
   </main>
@@ -836,8 +800,7 @@
         renderFieldArticles();
               }
       if (window.__EMBEDDED_REVIEWS_DATA__) {
-        loadReviewsData();
-      }
+              }
       lucide.createIcons();
       loadArticlesData();
 
@@ -865,8 +828,7 @@
         renderSeriesFilterButtons();
         renderFieldArticles();
               }
-      loadReviewsData();
-    }
+          }
 
     // 渲染系列篩選按鈕列
     function renderSeriesFilterButtons() {
@@ -1069,84 +1031,7 @@
 
 
 
-    // 渲染冰島旅遊經驗留言板
-    async function loadReviewsData() {
-      const container = document.getElementById('traveler-reviews-grid');
-      if (!container) return;
-      let data = null;
-      try {
-        const res = await fetch('./data/reviews.json');
-        if (res.ok) {
-          data = await res.json();
-        }
-      } catch (err) {
-        console.warn('Fetch ./data/reviews.json failed, checking embedded data:', err);
-      }
-      if (!data && window.__EMBEDDED_REVIEWS_DATA__) {
-        data = window.__EMBEDDED_REVIEWS_DATA__;
-      }
-      if (!data || !data.travelerReviews) return;
 
-
-
-      const isEn = currentLang === 'en';
-      const SNOW_PHOTOS = [
-        "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=800&q=80",
-        "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
-      ];
-
-      container.innerHTML = data.travelerReviews.map((r, idx) => {
-        const author = isEn ? r.authorEn : r.author;
-        const tripDate = isEn ? r.tripDateEn : r.tripDateZh;
-        const vehicle = isEn ? r.vehicleEn : r.vehicleZh;
-        const tag = isEn ? r.tagEn : r.tagZh;
-        const quote = isEn ? r.quoteEn : r.quoteZh;
-        const photoSrc = r.photoUrl || SNOW_PHOTOS[idx % SNOW_PHOTOS.length];
-
-        return `
-          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 rounded-none flex flex-col justify-between overflow-hidden shadow-xl group transition-all duration-300">
-            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
-              <img src="${photoSrc}" alt="冰島雪地路況實錄" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
-              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
-                <span class="px-2 py-0.5 text-[10px] font-mono bg-cyan-950/80 border border-cyan-500/30 text-cyan-300 uppercase tracking-wider">
-                  ${tag}
-                </span>
-              </div>
-              <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
-                <span class="text-cyan-300 truncate">📍 冰島極地實測</span>
-                <span class="text-amber-300">★★★★★</span>
-              </div>
-            </div>
-
-            <div class="p-5 space-y-3 flex-1 flex flex-col justify-between">
-              <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed italic">
-                "${quote}"
-              </p>
-
-              <div class="pt-4 border-t border-white/10 space-y-2">
-                <div class="flex items-center justify-between">
-                  <div>
-                    <h4 class="text-xs font-bold text-white group-hover:text-cyan-200 transition-colors">${author}</h4>
-                    <p class="text-[10px] font-mono text-cyan-300/80">${tripDate}</p>
-                  </div>
-                  <span class="text-[10px] font-mono text-emerald-400 bg-emerald-950/60 px-1.5 py-0.5 border border-emerald-500/30">
-                    ✓ 實戰認證
-                  </span>
-                </div>
-                <div class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
-                  🚗 ${vehicle}
-                </div>
-              </div>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
 
 
 
@@ -1323,8 +1208,7 @@
 
       // 重新渲染動態卡片
       renderFieldArticles();
-            loadReviewsData();
-
+            
       // 若閱讀器處於開啟狀態，同步更新內文
       const modal = document.getElementById('article-reader-modal');
       if (modal && !modal.classList.contains('hidden') && activeArticleId) {
