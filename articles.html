@@ -230,14 +230,7 @@
           <span>雜誌特刊 Field Articles (50)</span>
           <i data-lucide="arrow-down" class="w-3.5 h-3.5 text-cyan-400"></i>
         </a>
-        <a href="#storm-safety-section" class="px-4 py-2 rounded-none bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-xs font-mono text-amber-300 transition-all flex items-center gap-1.5">
-          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span>四級暴風雪燈號指南</span>
-        </a>
-        <button onclick="openSosModal()" class="px-4 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs font-mono text-red-300 transition-all flex items-center gap-1.5">
-          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-red-400"></i>
-          <span>112 極地緊急救援</span>
-        </button>
+
       </div>
     </div>
   </section>
@@ -339,75 +332,7 @@
 
     <!-- ======================================================== -->
     <!-- 4. 全站暴風雪警報與 112 SOS 安全中心 (#storm-safety-section) -->
-    <!-- ======================================================== -->
-    <section id="storm-safety-section" class="scroll-mt-24 space-y-12 pt-8 border-t border-white/10">
-      <div class="flex flex-col md:flex-row md:items-end justify-between pb-6 border-b border-white/10 gap-4">
-        <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block mb-1">SAFETY & DISASTER PROTOCOL</span>
-          <h2 class="text-xl md:text-2xl font-medium text-white" data-i18n="stormSectionHeading">
-            四級風暴燈號警報 ＆ 112 SOS 生存指南
-          </h2>
-          <p class="text-xs sm:text-sm text-slate-400 mt-1 max-w-2xl" data-i18n="stormSectionSubHeading">
-            掌握公路局 Road.is 與氣象局 Vedur.is 燈號語言。當橘紅燈亮起時，切勿心存僥倖，嚴格執行極地避難標準程序。
-          </p>
-        </div>
-        <button onclick="copyCurrentGps()" class="px-4 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-cyan-300 hover:text-white flex items-center gap-2 transition-all shrink-0">
-          <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
-          <span id="gps-btn-text">複製即時 GPS 經緯度</span>
-        </button>
-      </div>
-
-      <!-- 四級風暴燈號卡片網格 (動態注入 stormLevels) -->
-      <div class="space-y-4">
-        <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300 flex items-center gap-2">
-          <i data-lucide="gauge" class="w-4 h-4 text-cyan-400"></i>
-          <span data-i18n="stormLevelsTitle">四級風暴燈號判定與駕駛應變</span>
-        </h3>
-        <div id="storm-levels-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-          <!-- 動態載入 綠、黃、橙、紅 燈號卡片 -->
-        </div>
-      </div>
-
-      <!-- 三大官方監測站快速通道 (動態注入 officialPortals) -->
-      <div class="space-y-4">
-        <h3 class="text-sm font-mono uppercase tracking-wider text-slate-300 flex items-center gap-2">
-          <i data-lucide="external-link" class="w-4 h-4 text-teal-400"></i>
-          <span data-i18n="officialPortalsTitle">三大冰島官方權威即時監測站</span>
-        </h3>
-        <div id="official-portals-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <!-- 動態載入 Vedur, Road.is, SafeTravel -->
-        </div>
-      </div>
-
-      <!-- 112 緊急救援與報位 SOP -->
-      <div class="glass-dark rounded-none p-6 sm:p-8 border border-red-500/30 space-y-6 shadow-2xl">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-white/10">
-          <div>
-            <span class="text-xs font-mono text-red-400 uppercase tracking-widest font-bold">EMERGENCY RESCUE</span>
-            <h3 class="text-xl font-bold text-white mt-1 flex items-center gap-2">
-              <i data-lucide="alert-triangle" class="w-5 h-5 text-red-400"></i>
-              <span data-i18n="sosProtocolHeading">112 極地求救與 GPS 精確報位 5 大步驟</span>
-            </h3>
-          </div>
-          <div class="flex items-center gap-3">
-            <a href="tel:112" class="px-5 py-2.5 rounded-none bg-red-600 hover:bg-red-500 text-white text-xs font-mono font-bold tracking-wider transition-all flex items-center gap-2 shadow-lg">
-              <i data-lucide="phone" class="w-3.5 h-3.5"></i>
-              <span>直撥 112</span>
-            </a>
-            <a href="sms:112" class="px-4 py-2.5 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-slate-200 text-xs font-mono font-bold tracking-wider transition-all flex items-center gap-2">
-              <i data-lucide="message-square" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span>112 SMS 簡訊</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- 5 大 SOP 步驟清單 -->
-        <ol id="sos-steps-list" class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-300 leading-relaxed font-light">
-          <!-- 動態載入 5 大步驟 -->
-        </ol>
-      </div>
-
-    </section>
+    
 
   </main>
 
@@ -899,8 +824,7 @@
         articlesData = window.__EMBEDDED_ARTICLES_DATA__;
         renderSeriesFilterButtons();
         renderFieldArticles();
-        renderStormSection();
-      }
+              }
       if (window.__EMBEDDED_REVIEWS_DATA__) {
         loadReviewsData();
       }
@@ -930,8 +854,7 @@
       if (articlesData) {
         renderSeriesFilterButtons();
         renderFieldArticles();
-        renderStormSection();
-      }
+              }
       loadReviewsData();
     }
 
@@ -1215,67 +1138,7 @@
       }).join('');
     }
 
-    // 渲染風暴燈號與官方監測站區塊
-    function renderStormSection() {
-      if (!articlesData || !articlesData.stormAlertConfig) return;
-      const cfg = articlesData.stormAlertConfig;
-      const isEn = currentLang === 'en';
 
-      const levelsGrid = document.getElementById('storm-levels-grid');
-      if (levelsGrid && cfg.stormLevels) {
-        levelsGrid.innerHTML = cfg.stormLevels.map(lvl => {
-          const name = isEn ? lvl.nameEn : lvl.nameZh;
-          const wind = isEn ? lvl.windSpeedEn : lvl.windSpeedZh;
-          const badge = isEn ? lvl.statusBadgeEn : lvl.statusBadgeZh;
-          const advice = isEn ? lvl.adviceEn : lvl.adviceZh;
-          const color = lvl.colorHex || '#22C55E';
-          return `
-            <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-5 rounded-none flex flex-col justify-between space-y-4">
-              <div class="space-y-2">
-                <div class="flex items-center justify-between">
-                  <span class="text-xs font-mono font-bold uppercase tracking-wider" style="color: ${color}">
-                    ${lvl.code}
-                  </span>
-                  <span class="text-[10px] font-mono px-2 py-0.5 border" style="color: ${color}; border-color: ${color}40; background: ${color}15">
-                    ${badge}
-                  </span>
-                </div>
-                <h4 class="text-sm font-bold text-white">${name}</h4>
-                <p class="text-xs font-mono text-slate-300">${wind}</p>
-              </div>
-              <p class="text-xs text-slate-400 font-light leading-relaxed pt-2 border-t border-white/10">
-                ${advice}
-              </p>
-            </div>
-          `;
-        }).join('');
-      }
-
-      const portalsGrid = document.getElementById('official-portals-grid');
-      if (portalsGrid && cfg.officialPortals) {
-        portalsGrid.innerHTML = cfg.officialPortals.map(p => {
-          const name = isEn ? p.nameEn : p.nameZh;
-          const role = isEn ? p.roleEn : p.roleZh;
-          const desc = isEn ? p.descEn : p.descZh;
-          return `
-            <a href="${p.url}" target="_blank" rel="noopener noreferrer"
-               class="bg-white/[0.03] hover:bg-white/[0.06] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 p-5 rounded-none transition-all duration-300 block space-y-3 group">
-              <div class="flex items-center justify-between">
-                <span class="text-xs font-mono text-cyan-400 group-hover:text-cyan-300 uppercase tracking-wider">${p.nameEn}</span>
-                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-cyan-400 transition-colors"></i>
-              </div>
-              <h4 class="text-sm font-bold text-white group-hover:text-cyan-200 transition-colors">${name}</h4>
-              <p class="text-xs font-mono text-slate-400">${role}</p>
-              <p class="text-xs text-slate-300 font-light leading-relaxed pt-2 border-t border-white/10">${desc}</p>
-            </a>
-          `;
-        }).join('');
-      }
-
-      if (window.lucide && typeof window.lucide.createIcons === 'function') {
-        window.lucide.createIcons();
-      }
-    }
 
     // 渲染雜誌閱讀器彈窗
     function openArticleReader(articleId) {
@@ -1450,8 +1313,7 @@
 
       // 重新渲染動態卡片
       renderFieldArticles();
-      renderStormSection();
-      loadReviewsData();
+            loadReviewsData();
 
       // 若閱讀器處於開啟狀態，同步更新內文
       const modal = document.getElementById('article-reader-modal');
