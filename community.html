@@ -434,15 +434,26 @@
       if (secSafety) secSafety.classList.remove('hidden');
       if (secRoad) secRoad.classList.remove('hidden');
 
+      const scrollToSection = (el) => {
+        if (!el) return;
+        const navHeight = 90;
+        const elementPosition = el.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - navHeight;
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      };
+
       if (tab === 'photos') {
         if (btnPhotos) btnPhotos.className = "p-4 text-left transition-all border-2 border-cyan-400 bg-cyan-500/20 text-white shadow-[0_0_15px_rgba(34,211,238,0.2)] cursor-pointer group";
-        if (secPhotos) secPhotos.scrollIntoView({ behavior: 'smooth' });
+        scrollToSection(secPhotos);
       } else if (tab === 'safety') {
         if (btnSafety) btnSafety.className = "p-4 text-left transition-all border-2 border-teal-400 bg-teal-500/20 text-white shadow-[0_0_15px_rgba(45,212,191,0.2)] cursor-pointer group";
-        if (secSafety) secSafety.scrollIntoView({ behavior: 'smooth' });
+        scrollToSection(secSafety);
       } else if (tab === 'road') {
         if (btnRoad) btnRoad.className = "p-4 text-left transition-all border-2 border-amber-400 bg-amber-500/20 text-white shadow-[0_0_15px_rgba(245,158,11,0.2)] cursor-pointer group";
-        if (secRoad) secRoad.scrollIntoView({ behavior: 'smooth' });
+        scrollToSection(secRoad);
       }
     }
 
