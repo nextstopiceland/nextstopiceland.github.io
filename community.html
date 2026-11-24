@@ -638,7 +638,8 @@
 
       toggleUploadModal();
       renderCommunityPhotos();
-      alert('上傳成功！感謝您為全球車友提供第一手現場照片與實況。');
+      // 上傳成功後自動跳轉至解鎖專屬感謝頁與全島攝影機
+      window.location.href = 'thank-you.html';
     }
 
     // 載入深評 (Verified Reviews)
