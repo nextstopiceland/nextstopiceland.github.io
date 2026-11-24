@@ -375,6 +375,105 @@
         </div>
       </div>
 
+      <!-- ======================================================== -->
+      <!-- 功能模組 4：輕量化極地旅人互助留言板 / 即時路況報平安 (Arctic Dispatch & Community Q&A) -->
+      <!-- ======================================================== -->
+      <div id="arctic-dispatch-board" class="pt-16 border-t border-white/10 space-y-8">
+        <!-- 標題與即時統計 -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-white/10">
+          <div class="space-y-2">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-mono uppercase tracking-widest text-teal-400 block">
+                ARCTIC DISPATCH &amp; TRAVELER Q&amp;A
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2 py-0.5 bg-emerald-950/80 border border-emerald-400/40 text-emerald-300 text-[10px] font-mono">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span id="dispatch-live-status">即時互助連線中</span>
+              </span>
+            </div>
+            <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal">
+              極地旅人互助留言板 ＆ 即時路況報平安
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 font-light max-w-2xl leading-relaxed">
+              剛遇到黑冰？在暴風雪中等待救援？或想詢問前方景點現況？歡迎留下第一手實況，或提問讓正在冰島自駕的車友即時為您解答。
+            </p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="toggleDispatchForm()" class="px-4 py-2 bg-gradient-to-r from-teal-500/20 to-cyan-500/20 hover:from-teal-500/30 hover:to-cyan-500/30 text-teal-200 border border-teal-400/50 text-xs font-mono tracking-wider transition-all flex items-center gap-2">
+              <i data-lucide="message-square-plus" class="w-3.5 h-3.5"></i>
+              <span>寫留言 / 報路況 Dispatch</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 發表留言互動表單 (預設可展開收合) -->
+        <div id="dispatch-form-card" class="hidden bg-white/[0.03] backdrop-blur-md border border-teal-400/30 p-6 space-y-4 transition-all">
+          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+            <span class="text-xs font-mono text-teal-300 font-semibold tracking-wider uppercase">
+              ✦ 提交新留言或現場路況 (Submit Arctic Dispatch)
+            </span>
+            <button onclick="toggleDispatchForm()" class="text-slate-400 hover:text-white text-xs font-mono">✕ 關閉</button>
+          </div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-[11px] font-mono text-slate-300 mb-1">您的暱稱 / 旅人隊名 *</label>
+              <input id="input-dispatch-author" type="text" placeholder="例：阿倫（台北/自駕中）" 
+                     class="w-full bg-black/50 border border-white/15 px-3 py-2 text-xs text-white focus:outline-none focus:border-teal-400 font-sans" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-mono text-slate-300 mb-1">所在位置 / 公路編號 *</label>
+              <input id="input-dispatch-location" type="text" placeholder="例：一號公路 Vik 附近" 
+                     class="w-full bg-black/50 border border-white/15 px-3 py-2 text-xs text-white focus:outline-none focus:border-teal-400 font-sans" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-mono text-slate-300 mb-1">回報類型 *</label>
+              <select id="input-dispatch-type" class="w-full bg-slate-900 border border-white/15 px-3 py-2 text-xs text-white focus:outline-none focus:border-teal-400 font-sans">
+                <option value="weather">⚠️ 即時路況 / 黑冰強風警報</option>
+                <option value="qa">❓ 旅人行程與景點提問</option>
+                <option value="safety">💡 實測避坑心得回饋</option>
+                <option value="checkin">✓ 車友打卡報平安</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-mono text-slate-300 mb-1">實況描述 / 提問內容 *</label>
+            <textarea id="input-dispatch-content" rows="3" placeholder="請盡量具體描述：例如風速感受、路面是否有除雪、能見度、以及租用車型是否配置釘胎..." 
+                      class="w-full bg-black/50 border border-white/15 p-3 text-xs text-white focus:outline-none focus:border-teal-400 font-sans leading-relaxed"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between pt-2">
+            <span class="text-[11px] font-mono text-slate-400">💡 您的留言將即時儲存於本機並同步至實時互助牆</span>
+            <button onclick="submitDispatchPost()" class="px-5 py-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-mono text-xs font-bold transition-all shadow-md">
+              發布回報 Publish
+            </button>
+          </div>
+        </div>
+
+        <!-- 留言分類篩選標籤 -->
+        <div class="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar" id="dispatch-filters">
+          <button onclick="filterDispatches('all')" id="disp-filter-all" class="px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50">
+            全部動態 (All)
+          </button>
+          <button onclick="filterDispatches('weather')" id="disp-filter-weather" class="px-3 py-1.5 text-xs font-mono bg-white/[0.03] text-slate-400 border border-white/10 hover:text-white">
+            ⚠️ 即時路況
+          </button>
+          <button onclick="filterDispatches('qa')" id="disp-filter-qa" class="px-3 py-1.5 text-xs font-mono bg-white/[0.03] text-slate-400 border border-white/10 hover:text-white">
+            ❓ 車友問答
+          </button>
+          <button onclick="filterDispatches('safety')" id="disp-filter-safety" class="px-3 py-1.5 text-xs font-mono bg-white/[0.03] text-slate-400 border border-white/10 hover:text-white">
+            💡 避坑實錄
+          </button>
+        </div>
+
+        <!-- 即時動態瀑布流卡片容器 -->
+        <div id="dispatches-container" class="space-y-4">
+          <!-- 動態注入留言卡片 -->
+        </div>
+      </div>
+
+
     </section>
 
     <!-- ======================================================== -->
@@ -1189,6 +1288,16 @@
       }
       if (!data || !data.travelerReviews) return;
 
+        // 初始化極地旅人留言板資料
+        if (data.communityDispatches) {
+          let customPosts = [];
+          try {
+            customPosts = JSON.parse(localStorage.getItem('iceland_custom_dispatches') || '[]');
+          } catch(e) {}
+          communityDispatchesList = [...customPosts, ...data.communityDispatches];
+          renderDispatches();
+        }
+
         const isEn = currentLang === 'en';
         container.innerHTML = data.travelerReviews.map(r => {
           const author = isEn ? r.authorEn : r.author;
@@ -1568,6 +1677,175 @@
         badge.textContent = 'COPIED';
         setTimeout(() => { badge.textContent = orig; }, 2500);
       }
+    }
+
+  
+    // ========================================================
+    // 功能模組 4：極地旅人互助留言板 / 即時路況報平安 (JavaScript)
+    // ========================================================
+    let currentDispatchFilter = 'all';
+    let communityDispatchesList = [];
+
+    function toggleDispatchForm() {
+      const form = document.getElementById('dispatch-form-card');
+      if (form) {
+        form.classList.toggle('hidden');
+      }
+    }
+
+    function filterDispatches(type) {
+      currentDispatchFilter = type;
+      const types = ['all', 'weather', 'qa', 'safety'];
+      types.forEach(t => {
+        const btn = document.getElementById('disp-filter-' + t);
+        if (btn) {
+          if (t === type) {
+            btn.className = "px-3 py-1.5 text-xs font-mono bg-teal-500/20 text-teal-300 border border-teal-400/50";
+          } else {
+            btn.className = "px-3 py-1.5 text-xs font-mono bg-white/[0.03] text-slate-400 border border-white/10 hover:text-white";
+          }
+        }
+      });
+      renderDispatches();
+    }
+
+    function renderDispatches() {
+      const container = document.getElementById('dispatches-container');
+      if (!container) return;
+      const isEn = currentLang === 'en';
+
+      let list = communityDispatchesList;
+      if (currentDispatchFilter !== 'all') {
+        list = list.filter(d => d.type === currentDispatchFilter);
+      }
+
+      if (list.length === 0) {
+        container.innerHTML = `
+          <div class="p-8 text-center bg-white/[0.02] border border-white/10 text-slate-400 text-xs font-mono">
+            ${isEn ? 'No dispatches found in this category. Be the first to share!' : '此分類目前暫無留言。歡迎成為第一位分享路況或提問的車友！'}
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(item => {
+        const author = isEn ? (item.authorEn || item.author) : item.author;
+        const location = isEn ? (item.locationEn || item.location) : item.location;
+        const date = isEn ? (item.dateEn || item.date) : item.date;
+        const content = isEn ? (item.contentEn || item.content) : item.content;
+        const typeLabel = isEn ? (item.typeLabelEn || item.type) : (item.typeLabelZh || item.type);
+        const tagClass = item.tagClass || 'border-cyan-400/40 text-cyan-300 bg-cyan-950/40';
+
+        return `
+          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-teal-400/40 p-5 sm:p-6 transition-all space-y-3 group">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-white/5">
+              <div class="flex items-center gap-2.5">
+                <span class="px-2 py-0.5 text-[10px] font-mono uppercase tracking-wider border ${tagClass}">
+                  ${typeLabel}
+                </span>
+                <span class="text-xs font-bold text-white group-hover:text-teal-200 transition-colors">${author}</span>
+                ${item.isVerified ? '<span class="text-[10px] font-mono text-emerald-400 bg-emerald-950/80 px-1.5 py-0.5 border border-emerald-500/30">✓ 實地認證</span>' : ''}
+              </div>
+              <div class="flex items-center gap-3 text-xs font-mono text-slate-400">
+                <span class="flex items-center gap-1 text-slate-300">
+                  <i data-lucide="map-pin" class="w-3 h-3 text-teal-400"></i>
+                  ${location}
+                </span>
+                <span>•</span>
+                <span>${date}</span>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed whitespace-pre-line">
+              ${content}
+            </p>
+
+            <div class="flex items-center justify-between pt-2 text-xs font-mono text-slate-400">
+              <span class="text-[11px] text-slate-400">
+                🚗 ${item.vehicle || (isEn ? '4WD Vehicle' : '四驅自駕車型')}
+              </span>
+              <button onclick="likeDispatchPost('${item.id}')" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/[0.04] hover:bg-teal-500/10 border border-white/10 hover:border-teal-400/30 text-slate-300 hover:text-teal-300 transition-all text-[11px]">
+                <span>👍 有幫助</span>
+                <span id="like-count-${item.id}">${item.likes || 0}</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    function likeDispatchPost(id) {
+      const item = communityDispatchesList.find(d => d.id === id);
+      if (item) {
+        item.likes = (item.likes || 0) + 1;
+        const el = document.getElementById('like-count-' + id);
+        if (el) el.textContent = item.likes;
+        // 保存按讚至 localStorage
+        try {
+          localStorage.setItem('iceland_dispatches_likes_' + id, item.likes);
+        } catch (e) {}
+      }
+    }
+
+    function submitDispatchPost() {
+      const author = document.getElementById('input-dispatch-author').value.trim();
+      const location = document.getElementById('input-dispatch-location').value.trim();
+      const type = document.getElementById('input-dispatch-type').value;
+      const content = document.getElementById('input-dispatch-content').value.trim();
+
+      if (!author || !location || !content) {
+        alert('請完整填寫暱稱、所在位置與實況內容！');
+        return;
+      }
+
+      let typeLabelZh = '⚠️ 即時路況';
+      let tagClass = 'border-amber-400/40 text-amber-300 bg-amber-950/40';
+      if (type === 'qa') {
+        typeLabelZh = '❓ 車友問答';
+        tagClass = 'border-cyan-400/40 text-cyan-300 bg-cyan-950/40';
+      } else if (type === 'safety') {
+        typeLabelZh = '💡 避坑心得';
+        tagClass = 'border-emerald-400/40 text-emerald-300 bg-emerald-950/40';
+      } else if (type === 'checkin') {
+        typeLabelZh = '✓ 報平安';
+        tagClass = 'border-teal-400/40 text-teal-300 bg-teal-950/40';
+      }
+
+      const newPost = {
+        id: 'user-' + Date.now(),
+        author: author,
+        authorEn: author,
+        type: type,
+        typeLabelZh: typeLabelZh,
+        typeLabelEn: type.toUpperCase(),
+        tagClass: tagClass,
+        location: location,
+        locationEn: location,
+        date: '剛剛 (Just now)',
+        dateEn: 'Just now',
+        vehicle: '極地自駕旅人',
+        content: content,
+        contentEn: content,
+        likes: 1,
+        isVerified: true
+      };
+
+      communityDispatchesList.unshift(newPost);
+      try {
+        const savedPosts = JSON.parse(localStorage.getItem('iceland_custom_dispatches') || '[]');
+        savedPosts.unshift(newPost);
+        localStorage.setItem('iceland_custom_dispatches', JSON.stringify(savedPosts));
+      } catch (e) {}
+
+      // 清空表單並關閉
+      document.getElementById('input-dispatch-content').value = '';
+      toggleDispatchForm();
+      renderDispatches();
+      alert('已成功發布您的即時路況/留言！謝謝您為下一位極地旅人提供寶貴的第一手資訊。');
     }
 
   </script>

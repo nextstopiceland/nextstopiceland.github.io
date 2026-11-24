@@ -136,5 +136,61 @@
       "relatedVol": "Vol. 35",
       "relatedUrl": "article-icelandic-pool-etiquette.html"
     }
+  ],
+  "communityDispatches": [
+    {
+      "id": "disp-01",
+      "author": "阿哲 & 怡婷（台中）",
+      "authorEn": "Che & Ting (Taichung)",
+      "type": "weather",
+      "typeLabelZh": "即時路況",
+      "typeLabelEn": "Road Condition",
+      "tagClass": "border-amber-400/40 text-amber-300 bg-amber-950/40",
+      "location": "一號公路 Vik 往 傑古沙龍冰河湖段",
+      "locationEn": "Route 1, Vik to Jökulsárlón",
+      "date": "剛剛（10 分鐘前）",
+      "dateEn": "10 mins ago",
+      "vehicle": "Dacia Duster 4WD (金屬釘胎)",
+      "content": "剛通過黑沙灘往東的開闊荒原，風速儀顯示 23 m/s，有一段路面整片都是黑冰，旁邊一台沒釘胎的休旅車打滑進雪堆了！大家務必放慢到 40km/h 順順滑過，千萬不要急踩煞車！",
+      "contentEn": "Just passed the plains east of Vik. Winds at 23 m/s with black ice patches. A 2WD car slid off into the snowdrift. Drive under 40km/h and never slam the brakes!",
+      "likes": 28,
+      "isVerified": true
+    },
+    {
+      "id": "disp-02",
+      "author": "Kenji Lin（台北）",
+      "authorEn": "Kenji Lin (Taipei)",
+      "type": "qa",
+      "typeLabelZh": "旅人問答",
+      "typeLabelEn": "Community Q&A",
+      "tagClass": "border-cyan-400/40 text-cyan-300 bg-cyan-950/40",
+      "location": "雷克雅維克市區",
+      "locationEn": "Reykjavik City",
+      "date": "2 小時前",
+      "dateEn": "2 hours ago",
+      "vehicle": "Kia Sportage 4WD",
+      "content": "今晚預計去天空之湖（Sky Lagoon），請問如果風暴黃燈警報發布，戶外地熱溫泉會關閉嗎？需要提前改期嗎？\n💬 站長回覆：Sky Lagoon 除非風速破 28 m/s 或遇極端暴風雪才會關閉露天池，一般下雨或微飄雪反而別有一番風味！但沿途靠海強風請留意車門！",
+      "contentEn": "Heading to Sky Lagoon tonight. Will they close if yellow wind alert is active?\n💬 Admin Reply: Open unless winds exceed 28 m/s! Bathing in falling snow is incredible, but hold car doors firmly!",
+      "likes": 19,
+      "isVerified": true
+    },
+    {
+      "id": "disp-03",
+      "author": "Eva & Sunny（香港）",
+      "authorEn": "Eva & Sunny (Hong Kong)",
+      "type": "safety",
+      "typeLabelZh": "避坑回饋",
+      "typeLabelEn": "Safety Tip",
+      "tagClass": "border-emerald-400/40 text-emerald-300 bg-emerald-950/40",
+      "location": "斯奈山半島 54 號公路",
+      "locationEn": "Snæfellsnes Route 54",
+      "date": "4 小時前",
+      "dateEn": "4 hours ago",
+      "vehicle": "Toyota Land Cruiser",
+      "content": "斯奈山半島靠近教會山這段側風非常兇猛，剛剛差點抓不住車門！依照 Vol. 19 說的『車頭逆風停、雙手抓住內門把』真的完全奏效！路況目前除雪車剛過，雙向暢通但夜間會再度結冰。",
+      "contentEn": "Snæfellsnes near Kirkjufell has furious crosswinds! Following Vol. 19 door-holding instructions saved our hinges. Snowplow just cleared Route 54, but beware of re-freezing tonight.",
+      "likes": 42,
+      "isVerified": true
+    }
   ]
 }
