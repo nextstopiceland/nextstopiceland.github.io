@@ -236,7 +236,7 @@
     </section>
 
     <!-- 區塊二：原汁原味避坑實測深評 (VERIFIED DEEP REVIEWS) -->
-    <section class="space-y-8 pt-8 border-t border-white/10 hidden" id="safety-reviews-section">
+    <section class="space-y-8 pt-8 border-t border-white/10" id="safety-reviews-section">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
         <div class="space-y-1.5">
           <div class="flex items-center gap-2">
@@ -260,7 +260,7 @@
     </section>
 
     <!-- 區塊三：即時路況報平安 ＆ 車友問答 (LIVE DISPATCH & Q&A) -->
-    <section id="live-road-section" class="space-y-8 pt-8 border-t border-white/10 hidden">
+    <section id="live-road-section" class="space-y-8 pt-8 border-t border-white/10">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
         <div class="space-y-1">
           <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block">LIVE ROAD DISPATCH</span>
@@ -429,29 +429,20 @@
         }
       });
 
-      // 隱藏所有專區，僅顯示點擊的該專區
-      if (secPhotos) secPhotos.classList.add('hidden');
-      if (secSafety) secSafety.classList.add('hidden');
-      if (secRoad) secRoad.classList.add('hidden');
+      // 確保所有專區皆正常顯示，不論點擊哪個都保證內容完整存在
+      if (secPhotos) secPhotos.classList.remove('hidden');
+      if (secSafety) secSafety.classList.remove('hidden');
+      if (secRoad) secRoad.classList.remove('hidden');
 
       if (tab === 'photos') {
         if (btnPhotos) btnPhotos.className = "p-4 text-left transition-all border-2 border-cyan-400 bg-cyan-500/20 text-white shadow-[0_0_15px_rgba(34,211,238,0.2)] cursor-pointer group";
-        if (secPhotos) {
-          secPhotos.classList.remove('hidden');
-          secPhotos.scrollIntoView({ behavior: 'smooth' });
-        }
+        if (secPhotos) secPhotos.scrollIntoView({ behavior: 'smooth' });
       } else if (tab === 'safety') {
         if (btnSafety) btnSafety.className = "p-4 text-left transition-all border-2 border-teal-400 bg-teal-500/20 text-white shadow-[0_0_15px_rgba(45,212,191,0.2)] cursor-pointer group";
-        if (secSafety) {
-          secSafety.classList.remove('hidden');
-          secSafety.scrollIntoView({ behavior: 'smooth' });
-        }
+        if (secSafety) secSafety.scrollIntoView({ behavior: 'smooth' });
       } else if (tab === 'road') {
         if (btnRoad) btnRoad.className = "p-4 text-left transition-all border-2 border-amber-400 bg-amber-500/20 text-white shadow-[0_0_15px_rgba(245,158,11,0.2)] cursor-pointer group";
-        if (secRoad) {
-          secRoad.classList.remove('hidden');
-          secRoad.scrollIntoView({ behavior: 'smooth' });
-        }
+        if (secRoad) secRoad.scrollIntoView({ behavior: 'smooth' });
       }
     }
 
