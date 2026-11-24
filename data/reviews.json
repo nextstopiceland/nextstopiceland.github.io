@@ -192,5 +192,261 @@
       "likes": 42,
       "isVerified": true
     }
+  ],
+  "countriesList": [
+    {
+      "code": "TW",
+      "nameZh": "台灣",
+      "nameEn": "Taiwan",
+      "flag": "🇹🇼"
+    },
+    {
+      "code": "HK",
+      "nameZh": "香港",
+      "nameEn": "Hong Kong",
+      "flag": "🇭🇰"
+    },
+    {
+      "code": "MO",
+      "nameZh": "澳門",
+      "nameEn": "Macau",
+      "flag": "🇲🇴"
+    },
+    {
+      "code": "SG",
+      "nameZh": "新加坡",
+      "nameEn": "Singapore",
+      "flag": "🇸🇬"
+    },
+    {
+      "code": "MY",
+      "nameZh": "馬來西亞",
+      "nameEn": "Malaysia",
+      "flag": "🇲🇾"
+    },
+    {
+      "code": "JP",
+      "nameZh": "日本",
+      "nameEn": "Japan",
+      "flag": "🇯🇵"
+    },
+    {
+      "code": "KR",
+      "nameZh": "韓國",
+      "nameEn": "South Korea",
+      "flag": "🇰🇷"
+    },
+    {
+      "code": "CN",
+      "nameZh": "中國",
+      "nameEn": "China",
+      "flag": "🇨🇳"
+    },
+    {
+      "code": "US",
+      "nameZh": "美國",
+      "nameEn": "United States",
+      "flag": "🇺🇸"
+    },
+    {
+      "code": "CA",
+      "nameZh": "加拿大",
+      "nameEn": "Canada",
+      "flag": "🇨🇦"
+    },
+    {
+      "code": "UK",
+      "nameZh": "英國",
+      "nameEn": "United Kingdom",
+      "flag": "🇬🇧"
+    },
+    {
+      "code": "AU",
+      "nameZh": "澳洲",
+      "nameEn": "Australia",
+      "flag": "🇦🇺"
+    },
+    {
+      "code": "NZ",
+      "nameZh": "紐西蘭",
+      "nameEn": "New Zealand",
+      "flag": "🇳🇿"
+    },
+    {
+      "code": "DE",
+      "nameZh": "德國",
+      "nameEn": "Germany",
+      "flag": "🇩🇪"
+    },
+    {
+      "code": "FR",
+      "nameZh": "法國",
+      "nameEn": "France",
+      "flag": "🇫🇷"
+    },
+    {
+      "code": "NL",
+      "nameZh": "荷蘭",
+      "nameEn": "Netherlands",
+      "flag": "🇳🇱"
+    },
+    {
+      "code": "CH",
+      "nameZh": "瑞士",
+      "nameEn": "Switzerland",
+      "flag": "🇨🇭"
+    },
+    {
+      "code": "AT",
+      "nameZh": "奧地利",
+      "nameEn": "Austria",
+      "flag": "🇦🇹"
+    },
+    {
+      "code": "IT",
+      "nameZh": "義大利",
+      "nameEn": "Italy",
+      "flag": "🇮🇹"
+    },
+    {
+      "code": "ES",
+      "nameZh": "西班牙",
+      "nameEn": "Spain",
+      "flag": "🇪🇸"
+    },
+    {
+      "code": "SE",
+      "nameZh": "瑞典",
+      "nameEn": "Sweden",
+      "flag": "🇸🇪"
+    },
+    {
+      "code": "NO",
+      "nameZh": "挪威",
+      "nameEn": "Norway",
+      "flag": "🇳🇴"
+    },
+    {
+      "code": "DK",
+      "nameZh": "丹麥",
+      "nameEn": "Denmark",
+      "flag": "🇩🇰"
+    },
+    {
+      "code": "FI",
+      "nameZh": "芬蘭",
+      "nameEn": "Finland",
+      "flag": "🇫🇮"
+    },
+    {
+      "code": "IS",
+      "nameZh": "冰島在地",
+      "nameEn": "Iceland Local",
+      "flag": "🇮🇸"
+    },
+    {
+      "code": "OTHER",
+      "nameZh": "其他國家",
+      "nameEn": "Other Country",
+      "flag": "🌍"
+    }
+  ],
+  "communityPhotos": [
+    {
+      "id": "photo-01",
+      "author": "Kenji & Kelly",
+      "countryCode": "TW",
+      "countryName": "台灣 (Taiwan)",
+      "countryFlag": "🇹🇼",
+      "location": "Vik 黑沙灘停車場 (Reynisfjara)",
+      "date": "10 分鐘前 (剛上傳)",
+      "vehicle": "Toyota RAV4 4WD (金屬釘胎)",
+      "type": "safety",
+      "tag": "車門防風避坑",
+      "photoUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=85",
+      "content": "剛到黑沙灘！風速儀顯示 26 m/s，旁邊車門被吹反折的慘劇真的在眼前發生！好在我們照著指南嚴格『車頭逆風停、雙手死扣門把』，平安順利！",
+      "likes": 64,
+      "isVerified": true
+    },
+    {
+      "id": "photo-02",
+      "author": "Alexandre Dupont",
+      "countryCode": "FR",
+      "countryName": "法國 (France)",
+      "countryFlag": "🇫🇷",
+      "location": "傑古沙龍冰河湖 (Jökulsárlón)",
+      "date": "1 小時前",
+      "vehicle": "Land Cruiser 4WD",
+      "type": "weather",
+      "tag": "冰河湖日落實況",
+      "photoUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=85",
+      "content": "Diamond Beach waves are intense today. Sunset light reflecting off blue ice blocks is pure magic. Keep a safe distance from rogue waves!",
+      "likes": 52,
+      "isVerified": true
+    },
+    {
+      "id": "photo-03",
+      "author": "Eva & Marcus",
+      "countryCode": "HK",
+      "countryName": "香港 (Hong Kong)",
+      "countryFlag": "🇭🇰",
+      "location": "斯奈山半島 教會山 (Kirkjufell)",
+      "date": "3 小時前",
+      "vehicle": "Dacia Duster 4WD",
+      "type": "aurora",
+      "tag": "極光爆發實況",
+      "photoUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1200&q=85",
+      "content": "昨晚半夜兩點 KP 4.5 突發！教會山上空整個綠紫光狂舞跳動超過半小時，零下 4 度在木屋熱水池邊泡邊看，此生無憾！",
+      "likes": 88,
+      "isVerified": true
+    },
+    {
+      "id": "photo-04",
+      "author": "David & Sarah Miller",
+      "countryCode": "US",
+      "countryName": "美國 (USA)",
+      "countryFlag": "🇺🇸",
+      "location": "天空之湖 (Sky Lagoon)",
+      "date": "5 小時前",
+      "vehicle": "Kia Sportage 4WD",
+      "type": "spa",
+      "tag": "地熱水療實測",
+      "photoUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85",
+      "content": "The 7-step ritual facing the cold North Atlantic ocean was top tier. Definitely book the Pure Pass around sunset time for the ultimate vibe.",
+      "likes": 39,
+      "isVerified": true
+    },
+    {
+      "id": "photo-05",
+      "author": "Tan Wei Ming",
+      "countryCode": "SG",
+      "countryName": "新加坡 (Singapore)",
+      "countryFlag": "🇸🇬",
+      "location": "小豬超市 自炊採買 (Bónus Self-Catering)",
+      "date": "昨天",
+      "vehicle": "Campervan 露營車",
+      "type": "dining",
+      "tag": "自炊省錢神清單",
+      "photoUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85",
+      "content": "Icelandic lamb chops from Bónus are unbelievably tender with zero gamey smell! Paired with Skyr yogurt, saved over 40,000 ISK on dining today.",
+      "likes": 45,
+      "isVerified": true
+    },
+    {
+      "id": "photo-06",
+      "author": "Sven Lindqvist",
+      "countryCode": "SE",
+      "countryName": "瑞典 (Sweden)",
+      "countryFlag": "🇸🇪",
+      "location": "米湖溫泉 (Mývatn Nature Baths)",
+      "date": "昨天",
+      "vehicle": "Subaru Outback AWD",
+      "type": "road",
+      "tag": "北部一號路況",
+      "photoUrl": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1200&q=85",
+      "content": "Pass between Akureyri and Mývatn had packed snow and severe icing. Studded winter tires are mandatory! Do not attempt in 2WD compacts.",
+      "likes": 57,
+      "isVerified": true
+    }
   ]
 }
