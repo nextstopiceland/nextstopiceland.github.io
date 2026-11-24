@@ -1289,60 +1289,57 @@
       }
       if (!data || !data.travelerReviews) return;
 
-        // 初始化極地旅人留言板資料
-        if (data.communityDispatches) {
-          let customPosts = [];
-          try {
-            customPosts = JSON.parse(localStorage.getItem('iceland_custom_dispatches') || '[]');
-          } catch(e) {}
-          communityDispatchesList = [...customPosts, ...data.communityDispatches];
-          renderDispatches();
-        }
+      // 初始化極地旅人留言板資料
+      if (data.communityDispatches) {
+        let customPosts = [];
+        try {
+          customPosts = JSON.parse(localStorage.getItem('iceland_custom_dispatches') || '[]');
+        } catch(e) {}
+        communityDispatchesList = [...customPosts, ...data.communityDispatches];
+        renderDispatches();
+      }
 
-        const isEn = currentLang === 'en';
-        container.innerHTML = data.travelerReviews.map(r => {
-          const author = isEn ? r.authorEn : r.author;
-          const tripDate = isEn ? r.tripDateEn : r.tripDateZh;
-          const vehicle = isEn ? r.vehicleEn : r.vehicleZh;
-          const tag = isEn ? r.tagEn : r.tagZh;
-          const quote = isEn ? r.quoteEn : r.quoteZh;
+      const isEn = currentLang === 'en';
+      container.innerHTML = data.travelerReviews.map(r => {
+        const author = isEn ? r.authorEn : r.author;
+        const tripDate = isEn ? r.tripDateEn : r.tripDateZh;
+        const vehicle = isEn ? r.vehicleEn : r.vehicleZh;
+        const tag = isEn ? r.tagEn : r.tagZh;
+        const quote = isEn ? r.quoteEn : r.quoteZh;
 
-          return `
-            <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 p-6 rounded-none flex flex-col justify-between space-y-4 transition-all duration-300 group">
-              <div class="space-y-3">
-                <div class="flex items-center justify-between">
-                  <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase tracking-wider">
-                    ${tag}
-                  </span>
-                  <div class="flex items-center text-amber-300 text-xs">
-                    ★★★★★
-                  </div>
+        return `
+          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 p-6 rounded-none flex flex-col justify-between space-y-4 transition-all duration-300 group">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase tracking-wider">
+                  ${tag}
+                </span>
+                <div class="flex items-center text-amber-300 text-xs">
+                  ★★★★★
                 </div>
-                <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed tracking-wide italic">
-                  "${quote}"
-                </p>
               </div>
+              <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed tracking-wide italic">
+                "${quote}"
+              </p>
+            </div>
 
-              <div class="pt-4 border-t border-white/10 space-y-2">
-                <div class="flex items-center justify-between">
-                  <div>
-                    <h4 class="text-xs font-bold text-white group-hover:text-cyan-200 transition-colors">${author}</h4>
-                    <p class="text-[10px] font-mono text-slate-400">${tripDate}</p>
-                  </div>
-                  <a href="${r.relatedUrl}" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4 decoration-cyan-400/40">
-                    ${r.relatedVol}
-                  </a>
+            <div class="pt-4 border-t border-white/10 space-y-2">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h4 class="text-xs font-bold text-white group-hover:text-cyan-200 transition-colors">${author}</h4>
+                  <p class="text-[10px] font-mono text-slate-400">${tripDate}</p>
                 </div>
-                <div class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
-                  🚗 ${vehicle}
-                </div>
+                <a href="${r.relatedUrl}" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4 decoration-cyan-400/40">
+                  ${r.relatedVol}
+                </a>
+              </div>
+              <div class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
+                🚗 ${vehicle}
               </div>
             </div>
-          `;
-        }).join('');
-      } catch (err) {
-        console.error('Failed to load ./data/reviews.json:', err);
-      }
+          </div>
+        `;
+      }).join('');
     }
 
     // 渲染風暴燈號與官方監測站區塊
