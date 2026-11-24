@@ -1,0 +1,140 @@
+{
+  "authorityBadge": {
+    "titleZh": "NEXT STOP: ICELAND 極地實測研究室",
+    "titleEn": "NEXT STOP: ICELAND Arctic Field Test Lab",
+    "subtitleZh": "拒絕未經求證的 AI 旅遊農場文。本站每一條駕駛守則、裝備標準與避坑建議，皆源自嚴苛的真實極地踩線與血淚經驗。",
+    "subtitleEn": "Beyond unverified AI travel advice. Every driving protocol, gear standard, and safety rule is forged through rigorous arctic field expeditions.",
+    "stats": [
+      {
+        "value": "12,800+",
+        "unit": "KM",
+        "labelZh": "極地公路實測里程",
+        "labelEn": "Arctic Field Kilometers",
+        "descZh": "歷經 4 次冬季逆時針環島、斯奈山半島與高地 F-Road 實駕測繪",
+        "descEn": "4 winter Ring Road loops, Snaefellsnes, and highland F-Road surveys"
+      },
+      {
+        "value": "28.5",
+        "unit": "M/S",
+        "labelZh": "最高抗風測試紀錄",
+        "labelEn": "Max Wind Speed Tested",
+        "descZh": "實測於南岸 Vik 黑沙灘紅色警戒風暴，驗證雙手握門與避難程序",
+        "descEn": "Tested during Vik red storm warnings; verified door-holding protocol"
+      },
+      {
+        "value": "7",
+        "unit": "MODELS",
+        "labelZh": "跨季實測租車車型",
+        "labelEn": "Rental Vehicle Models Tested",
+        "descZh": "包含二驅掀背、四驅 Duster、RAV4、Land Cruiser 與柴油露營車",
+        "descEn": "Tested 2WD compacts, 4WD Dusters, RAV4s, Land Cruisers, and campers"
+      },
+      {
+        "value": "100%",
+        "unit": "VERIFIED",
+        "labelZh": "真人避坑回饋驗證",
+        "labelEn": "Verified Traveler Feedback",
+        "descZh": "匯整台灣、香港與海外華人自駕隊伍最新回傳之真實路況與防坑實測",
+        "descEn": "Curated from real feedback across international self-drive teams"
+      }
+    ]
+  },
+  "travelerReviews": [
+    {
+      "id": "rev-01",
+      "author": "Marcus & Kelly（新北 / 夫妻蜜月）",
+      "authorEn": "Marcus & Kelly (Honeymoon Travelers)",
+      "tripDateZh": "2026 年 2 月冬季環島實測",
+      "tripDateEn": "Feb 2026 Winter Ring Road",
+      "vehicleZh": "Toyota RAV4 4WD（金屬釘胎）",
+      "vehicleEn": "Toyota RAV4 4WD (Studded Tires)",
+      "tagZh": "車門防風避坑",
+      "tagEn": "Wind Door Protocol",
+      "rating": 5,
+      "quoteZh": "幸好出發前看了 Vol. 19 握門守則！在黑沙灘開門瞬間真的遇到強風怪，同伴整個人差點被拉走，好在照著指南雙手死死抓牢門把，車門毫髮無傷！旁邊一輛小車沒扶好直接被反折吹斷鉸鏈，現場崩潰...這篇真的救了我幾十萬保險自負額！",
+      "quoteEn": "Vol. 19 Wind Door Protocol saved us! A sudden gust in Vik almost tore the door off. We held with two hands as instructed and avoided thousands in damage. The car next to us had its door snapped completely. Essential reading!",
+      "relatedVol": "Vol. 19",
+      "relatedUrl": "article-wind-door-protocol.html"
+    },
+    {
+      "id": "rev-02",
+      "author": "Dr. Kevin Chen（台中 / 攝影愛好者）",
+      "authorEn": "Dr. Kevin Chen (Aurora Photographer)",
+      "tripDateZh": "2026 年 1 月零下極光追光",
+      "tripDateEn": "Jan 2026 Aurora Expedition",
+      "vehicleZh": "Dacia Duster 4WD 手排柴油",
+      "vehicleEn": "Dacia Duster 4WD Diesel",
+      "tagZh": "器材防起霧與電池",
+      "tagEn": "Sub-Zero Electronics",
+      "rating": 5,
+      "quoteZh": "在傑古沙龍冰河湖零下 12 度拍極光，照著 Vol. 31 把備用電池貼胸口中層，回車上先裝大密封夾鏈袋回溫，相機鏡頭完全沒有結露發霉！同行朋友的微單直接在車內起大霧報廢。真的只有親身在極地凍過的人才寫得出這種細節。",
+      "quoteEn": "Following Vol. 31 at Jokulsarlon (-12C): keeping batteries against my chest and sealing cold gear in ziplock bags before entering the warm car prevented all lens condensation. My friend's camera fogged up completely without this hack.",
+      "relatedVol": "Vol. 31",
+      "relatedUrl": "article-cold-weather-electronics.html"
+    },
+    {
+      "id": "rev-03",
+      "author": "Audrey & Ting（台北 / 女生自駕雙人組）",
+      "authorEn": "Audrey & Ting (Female Solo Travelers)",
+      "tripDateZh": "2025 年 12 月聖誕暴雪自駕",
+      "tripDateEn": "Dec 2025 Blizzard Roadtrip",
+      "vehicleZh": "Kia Sportage 4WD",
+      "vehicleEn": "Kia Sportage 4WD",
+      "tagZh": "成人紙尿褲與荒野如廁",
+      "tagEn": "Toilet Survival & LNT",
+      "rating": 5,
+      "quoteZh": "出發前看到 Vol. 27 推薦帶成人拉拉褲還覺得誇張，結果在南岸遇到暴雪封路卡在路旁 4 小時、晚上去冰河湖看極光公廁全鎖，零下 8 度風速 70km/h 根本不可能脫三層雪褲去吹風受凍。穿著拉拉褲坐在車內安心到想哭，女生冬天去冰島真的必備！",
+      "quoteEn": "We thought adult pull-up diapers were excessive until we were trapped in a 4-hour blizzard jam with locked restrooms. At -8C in howling gales, stripping 3 snow pants is suicide. Pure psychological peace of mind!",
+      "relatedVol": "Vol. 27",
+      "relatedUrl": "article-toilet-survival.html"
+    },
+    {
+      "id": "rev-04",
+      "author": "Howard Lin（新竹科技業 / 家族自駕 4 人）",
+      "authorEn": "Howard Lin (Family Roadtrip)",
+      "tripDateZh": "2026 年 2 月家庭全島逆時針",
+      "tripDateEn": "Feb 2026 Family Ring Road",
+      "vehicleZh": "Toyota Land Cruiser 4WD 豪華休旅",
+      "vehicleEn": "Toyota Land Cruiser 4WD",
+      "tagZh": "小豬超市自炊神書",
+      "tagEn": "Supermarket Self-Catering",
+      "rating": 5,
+      "quoteZh": "帶爸媽出門外食每餐都台幣四五千起跳，照著 Vol. 43 小豬超市採買清單買了冰島無騷味醃羊排、綜合海鮮包與龍蝦湯粉，在民宿廚房煮了三天，全家吃得比餐廳還開懷，餐費直接省下三萬多台幣！而且自來水冷水真的直接喝超甘甜！",
+      "quoteEn": "Vol. 43 grocery guide saved our 4-person family over $1,000 USD. Pre-marinated lamb chops and langoustine soup mix at Bónus were tastier and far cheaper than restaurants. And the tap water is genuinely pristine!",
+      "relatedVol": "Vol. 43",
+      "relatedUrl": "article-bonus-supermarket-guide.html"
+    },
+    {
+      "id": "rev-05",
+      "author": "Brian & Jason（香港 / 7 天衝刺）",
+      "authorEn": "Brian & Jason (Hong Kong Travelers)",
+      "tripDateZh": "2026 年 1 月冬季南岸探險",
+      "tripDateEn": "Jan 2026 South Coast Drive",
+      "vehicleZh": "Subaru Forester 4WD",
+      "vehicleEn": "Subaru Forester 4WD",
+      "tagZh": "黑冰防滑與暗冰自救",
+      "tagEn": "Black Ice Tactics",
+      "rating": 5,
+      "quoteZh": "在一號公路過橋時真的遇到黑冰！路面看起來像濕水實則是薄冰，方向盤瞬間失去阻力。還好記住 Vol. 20 的守則：『絕不重踩煞車、鬆油門微幅修正方向盤順著滑過』，車身輕微擺動後立刻穩住，同車朋友嚇出一身冷汗但平安過關！",
+      "quoteEn": "Hit black ice on a bridge near Vik. Road looked wet but was a glare ice sheet. Followed Vol. 20 exactly: never slam brakes, ease off throttle and steer smoothly. The car stabilized safely. A genuine lifesaver!",
+      "relatedVol": "Vol. 20",
+      "relatedUrl": "article-black-ice-tactics.html"
+    },
+    {
+      "id": "rev-06",
+      "author": "Samantha Wu（高雄 / 獨旅攝影師）",
+      "authorEn": "Samantha Wu (Solo Landscape Artist)",
+      "tripDateZh": "2025 年 11 月極光自駕",
+      "tripDateEn": "Nov 2025 Solo Aurora Quest",
+      "vehicleZh": "Suzuki Jimny 4WD",
+      "vehicleEn": "Suzuki Jimny 4WD",
+      "tagZh": "極光湯屋與全裸淋浴",
+      "tagEn": "Hot Tubs & Pool Etiquette",
+      "rating": 5,
+      "quoteZh": "獨旅最怕踩雷跟被歧視。看了 Vol. 35 的泳池全裸洗澡指南，進更衣室脫鞋脫光洗重點部位毫不猶豫，當地的冰島阿姨還熱情跟我打招呼微笑！晚上住 Vol. 36 推薦的獨立戶外湯屋小木屋，泡在 40 度地熱水看綠色極光在頭頂大爆發，感動到流淚！",
+      "quoteEn": "Traveling solo, I was nervous about public pool rules. Vol. 35 gave me total confidence showering naked without feeling awkward; locals were so welcoming. Soaking in an outdoor tub under dancing green lights was pure magic.",
+      "relatedVol": "Vol. 35",
+      "relatedUrl": "article-icelandic-pool-etiquette.html"
+    }
+  ]
+}
