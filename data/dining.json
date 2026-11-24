@@ -700,7 +700,8 @@
       "flavorEn": "Free-roaming Icelandic lamb simmered with rutabaga root, sweet carrots, onions, herbs and rolled oats. Incredibly tender with clean broth.",
       "orderTipZh": "許多傳統公路加油站或咖啡廳提供「免費續碗（Free Refill）」，搭配黃金奶油抹歐式硬麵包是極致享受。",
       "orderTipEn": "Many rural cafes and gas stations offer free soup refills with crusty sourdough and Icelandic butter.",
-      "priceRange": "$$"
+      "priceRange": "$$",
+      "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "humarsupa-lobster-soup",
@@ -712,7 +713,8 @@
       "flavorEn": "Rich lobster bisque made from North Atlantic langoustine shells simmered in heavy cream, brandy, butter and warm spices.",
       "orderTipZh": "東南角赫本（Höfn）是冰島龍蝦之都，當地品嚐鮮度最高；沾浸剛出爐麵包連一滴湯汁都不浪費。",
       "orderTipEn": "Höfn in southeast Iceland is the langoustine capital. Always mop up every drop with complimentary warm bread.",
-      "priceRange": "$$$"
+      "priceRange": "$$$",
+      "imageUrl": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "skyr-yogurt",
@@ -724,7 +726,8 @@
       "flavorEn": "Thick cultured dairy crafted since Viking times. Technically an ultra-soft cheese, virtually fat-free and packed with protein.",
       "orderTipZh": "超市（如 Bónus）購買最划算（約 200-300 ISK），推薦香草（Vanilla）、烤蘋果肉桂或野生藍莓口味，早餐出發必備。",
       "orderTipEn": "Grab from Bónus supermarkets (200-300 ISK); vanilla, baked apple cinnamon, or bilberry are top road-trip favorites.",
-      "priceRange": "$"
+      "priceRange": "$",
+      "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
     },
     {
       "id": "hakarl-brennivin",
@@ -736,7 +739,8 @@
       "flavorEn": "Greenland shark cured and air-dried for months, packing a pungent ammonia punch. Paired with an icy shot of caraway-infused Brennivín.",
       "orderTipZh": "各大市集、跳蚤市場 Kolaportið 或雷克雅維克傳統餐館皆有微型一口份量；咀嚼 3 秒後一口乾下黑死酒才算完成儀式！",
       "orderTipEn": "Order tasting cube sampler at Kolaportið flea market or traditional pubs. Chew twice, breathe through mouth, and down the Brennivín!",
-      "priceRange": "$$"
+      "priceRange": "$$",
+      "imageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80"
     }
   ],
   "budgetTips": [

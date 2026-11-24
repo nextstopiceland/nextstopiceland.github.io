@@ -231,7 +231,7 @@
           <span>↓</span>
         </a>
         <a href="#iconic-dishes-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnDishes">4 大必吃特色料理</span>
+          <span data-i18n="navBtnDishes">冰島必吃特色料理</span>
         </a>
         <a href="#budget-tips-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 rounded-none font-semibold border border-white/20 transition-all">
           <span data-i18n="navBtnTips">環島省錢自炊守則</span>
@@ -328,15 +328,15 @@
       <div id="dining-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
-    <!-- 區塊 2: 冰島 4 大必吃特色料理圖鑑 (#iconic-dishes-section) -->
+    <!-- 區塊 2: 冰島必吃特色料理 (#iconic-dishes-section) -->
     <section id="iconic-dishes-section" class="scroll-mt-24">
       <div class="mb-8 pb-4 border-b border-white/10">
-        <span class="text-xs font-mono uppercase tracking-widest text-teal-400 block mb-1">02 / Iconic Arctic Gastronomy</span>
+        <span class="text-xs font-mono uppercase tracking-widest text-teal-400 block mb-1">Iconic Arctic Gastronomy</span>
         <h2 class="text-xl md:text-2xl font-medium text-white" data-i18n="dishesHeading">
-          冰島 4 大必吃特色料理圖鑑
+          冰島必吃特色料理
         </h2>
         <p class="text-xs sm:text-sm text-slate-400 mt-1" data-i18n="dishesSubHeading">
-          從維京千年發酵智慧到冰川融水滋養的純淨海陸珍味，解析四道不可錯過的冰島靈魂代表菜色。
+          從維京千年發酵智慧到冰川融水滋養的純淨海陸珍味，精選不可錯過的冰島靈魂代表料理。
         </p>
       </div>
 
@@ -636,7 +636,7 @@
         blizzardBtn: '⚠️ 路況警報',
         heroSubtitle: '從野生海鮮到地熱烘焙，品味北歐純淨極地之味。',
         navBtnRestaurants: '精選餐廳矩陣',
-        navBtnDishes: '4 大必吃特色料理',
+        navBtnDishes: '冰島必吃特色料理',
         navBtnTips: '環島省錢自炊守則',
         restaurantsHeading: '冰島餐廳咖啡',
         searchPlaceholder: '搜尋餐廳、龍蝦、肉桂捲、吃到飽...',
@@ -668,8 +668,8 @@
         catCafe: '精品咖啡與烘焙',
         catBuffet: '飯店早午餐／吃到飽',
         // Dishes & Tips
-        dishesHeading: '冰島 4 大必吃特色料理圖鑑',
-        dishesSubHeading: '從維京千年發酵智慧到冰川融水滋養的純淨海陸珍味，解析四道不可錯過的冰島靈魂代表菜色。',
+        dishesHeading: '冰島必吃特色料理',
+        dishesSubHeading: '從維京千年發酵智慧到冰川融水滋養的純淨海陸珍味，精選不可錯過的冰島靈魂代表料理。',
         flavorLabel: '風味描述',
         orderTipLabel: '點餐實戰技巧',
         tipsHeading: '環島省錢自炊守則與在地用餐文化',
@@ -694,7 +694,7 @@
         blizzardBtn: '⚠️ Road Alert',
         heroSubtitle: 'From wild coastal seafood to geothermal baking, savor pure Arctic flavors.',
         navBtnRestaurants: 'Curated Restaurants',
-        navBtnDishes: '4 Iconic Dishes',
+        navBtnDishes: 'Iconic Dishes',
         navBtnTips: 'Budget Grocery Rules',
         restaurantsHeading: 'Iceland Restaurants & Cafés',
         searchPlaceholder: 'Search restaurants, langoustine, cinnamon bun, buffet...',
@@ -726,8 +726,8 @@
         catCafe: 'Artisan Café & Bakery',
         catBuffet: 'Hotel Buffet & Brunch',
         // Dishes & Tips
-        dishesHeading: '4 Iconic Arctic Dishes',
-        dishesSubHeading: 'From Viking preservation traditions to clean ocean delicacies, master the 4 must-try Icelandic staples.',
+        dishesHeading: 'Must-Try Icelandic Cuisine',
+        dishesSubHeading: 'From Viking preservation traditions to clean ocean delicacies, master the iconic must-try Icelandic cuisine.',
         flavorLabel: 'Flavor Profile',
         orderTipLabel: 'Ordering Strategy',
         tipsHeading: 'Ring Road Budget & Supermarket Survival',
@@ -1031,36 +1031,45 @@
         const tip = getT(dish, 'orderTip');
         const price = dish.priceRange || '$$';
 
+        const img = dish.imageUrl || dish.image || 'https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80';
+
         return `
-          <div class="glass-dark rounded-none border border-white/10 hover:border-teal-400/50 p-5 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between gap-2">
-                <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-teal-500/20 text-teal-300 border border-teal-500/30 uppercase">
+          <div class="glass-dark rounded-none border border-white/10 hover:border-teal-400/50 overflow-hidden transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
+            <!-- 料理代表照片 -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900 border-b border-white/10">
+              <img src="${img}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/30"></div>
+              <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between pointer-events-none">
+                <span class="px-2 py-0.5 rounded-none text-[10px] font-mono font-bold bg-slate-950/80 backdrop-blur-md text-teal-300 border border-teal-500/30 uppercase tracking-wider">
                   DISH 0${idx + 1}
                 </span>
-                <span class="text-xs font-mono text-amber-300 font-bold">${price}</span>
+                <span class="px-2 py-0.5 rounded-none text-[11px] font-mono bg-slate-950/80 backdrop-blur-md text-amber-300 font-bold border border-amber-500/30">${price}</span>
               </div>
-
-              <div>
-                <span class="text-[10px] font-mono text-slate-400 block mb-1 uppercase tracking-wider">${badge}</span>
-                <h3 class="text-base font-bold text-white group-hover:text-teal-300 transition-colors leading-snug">
-                  ${name}
-                </h3>
-              </div>
-
-              <!-- 風味描述 -->
-              <div class="space-y-1 text-xs">
-                <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block font-bold">${t.flavorLabel}</span>
-                <p class="text-slate-300 leading-relaxed font-light">
-                  ${flavor}
-                </p>
+              <div class="absolute bottom-2 left-3 right-3 pointer-events-none">
+                <span class="text-[10px] font-mono text-teal-300 uppercase tracking-wider block font-semibold drop-shadow">${badge}</span>
               </div>
             </div>
 
-            <!-- 點餐實戰技巧 -->
-            <div class="mt-4 pt-3 border-t border-white/10 text-[11px] text-teal-200/90 bg-teal-950/20 p-2.5 rounded-none border border-teal-500/20 leading-relaxed">
-              <strong class="text-teal-300 block mb-0.5">${t.orderTipLabel}:</strong>
-              <span>${tip}</span>
+            <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <h3 class="text-base font-bold text-white group-hover:text-teal-300 transition-colors leading-snug">
+                  ${name}
+                </h3>
+
+                <!-- 風味描述 -->
+                <div class="space-y-1 text-xs">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-slate-400 block font-bold">${t.flavorLabel}</span>
+                  <p class="text-slate-300 leading-relaxed font-light text-[12px]">
+                    ${flavor}
+                  </p>
+                </div>
+              </div>
+
+              <!-- 點餐實戰技巧 -->
+              <div class="pt-3 border-t border-white/10 text-[11px] text-teal-200/90 bg-teal-950/20 p-2.5 rounded-none border border-teal-500/20 leading-relaxed">
+                <strong class="text-teal-300 block mb-0.5">${t.orderTipLabel}:</strong>
+                <span>${tip}</span>
+              </div>
             </div>
           </div>
         `;
