@@ -90,7 +90,7 @@
               </span>
             </div>
             <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal">
-              讀者實測回饋 ＆ 車友避坑留言
+              真實分享＋讀者留言<br/><span class="text-lg sm:text-xl text-cyan-200/90 font-sans font-light italic">Authentic Stories &amp; Reader Comments</span>
             </h3>
             <p class="text-xs sm:text-sm text-slate-300 font-light">
               曾遭遇相同狀況？或對本文內容有任何實戰疑問？歡迎分享您的第一手極地經驗。
