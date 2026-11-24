@@ -15,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="./js/static-data.js"></script>
+  <script src="./js/comments-module.js"></script>
   <script src="./js/affiliate-router.js"></script>
   <script src="./js/favorites.js"></script>
   <script src="./js/live-weather-aurora.js"></script>
@@ -1548,7 +1549,14 @@
 
         <!-- 官方合作推薦橫幅 -->
         ${affiliateBannerHtml}
+
+        <!-- 彈窗閱讀器專屬留言與車友回饋區塊 -->
+        <div id="modal-article-comments-root" class="mt-12 pt-8 border-t border-white/10"></div>
       `;
+
+      if (window.initArcticComments) {
+        window.initArcticComments('modal-article-comments-root', art.id);
+      }
 
       document.getElementById('article-reader-modal').classList.remove('hidden');
       document.body.style.overflow = 'hidden';
