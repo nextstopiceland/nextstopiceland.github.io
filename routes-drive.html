@@ -235,27 +235,63 @@
         5 至 14 天全島經典路書、車型挑選與極地暴風雪保命守則。
       </p>
 
-      <!-- 快速跳轉錨點 -->
-      <div class="flex flex-wrap justify-center gap-3 mt-8">
-        <a href="#routes-section" class="px-5 py-2.5 text-xs tracking-wider rounded-none bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-[#0E2439] font-bold shadow-lg transition-all flex items-center gap-2">
-          <span data-i18n="navBtnRoutes">行程天數計劃</span>
-          <span>↓</span>
+      <!-- 快速跳轉現代圖標卡牌 (上面ICON、下面文字，擺脫死板按鈕) -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-8 w-full max-w-5xl mx-auto">
+        
+        <!-- 1. 行程天數計劃 -->
+        <a href="#routes-section" class="group p-3.5 rounded-none bg-gradient-to-b from-cyan-500/15 to-cyan-950/40 hover:from-cyan-500/25 hover:to-cyan-900/50 border border-cyan-400/50 hover:border-cyan-300 transition-all duration-300 flex flex-col items-center justify-center text-center shadow-lg hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-cyan-400/20 flex items-center justify-center text-cyan-300 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="map" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-bold text-white group-hover:text-cyan-200 tracking-wide" data-i18n="navBtnRoutes">行程天數計劃</span>
+          <span class="text-[10px] font-mono text-cyan-400/80 mt-0.5">5–14日路書</span>
         </a>
-        <a href="#vehicles-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 text-xs tracking-wider rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnVehicles">主力租車圖鑑</span>
+
+        <!-- 2. 主力租車圖鑑 -->
+        <a href="#vehicles-section" class="group p-3.5 rounded-none bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/40 transition-all duration-300 flex flex-col items-center justify-center text-center backdrop-blur-md hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-cyan-400 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="car" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-medium text-slate-200 group-hover:text-white tracking-wide" data-i18n="navBtnVehicles">主力租車圖鑑</span>
+          <span class="text-[10px] font-mono text-slate-400 mt-0.5">4WD / 露營車</span>
         </a>
-        <a href="#insurance-safety-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 text-xs tracking-wider rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnInsurance">保險與生存SOP</span>
+
+        <!-- 3. 保險與生存SOP -->
+        <a href="#insurance-safety-section" class="group p-3.5 rounded-none bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/40 transition-all duration-300 flex flex-col items-center justify-center text-center backdrop-blur-md hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-amber-400 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="shield-alert" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-medium text-slate-200 group-hover:text-white tracking-wide" data-i18n="navBtnInsurance">保險與生存SOP</span>
+          <span class="text-[10px] font-mono text-slate-400 mt-0.5">零自負額/沙塵</span>
         </a>
-        <a href="#shelters-rest-stops-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 text-xs tracking-wider rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnShelters">補給與避難雷達</span>
+
+        <!-- 4. 補給與避難雷達 -->
+        <a href="#shelters-rest-stops-section" class="group p-3.5 rounded-none bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/40 transition-all duration-300 flex flex-col items-center justify-center text-center backdrop-blur-md hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-emerald-400 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="fuel" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-medium text-slate-200 group-hover:text-white tracking-wide" data-i18n="navBtnShelters">補給與避難雷達</span>
+          <span class="text-[10px] font-mono text-slate-400 mt-0.5">小豬超市/加油</span>
         </a>
-        <a href="#transit-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 text-xs tracking-wider rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnTransit">不開車與巴士指南</span>
+
+        <!-- 5. 不開車與巴士指南 -->
+        <a href="#transit-section" class="group p-3.5 rounded-none bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/40 transition-all duration-300 flex flex-col items-center justify-center text-center backdrop-blur-md hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-sky-400 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="bus" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-medium text-slate-200 group-hover:text-white tracking-wide" data-i18n="navBtnTransit">不開車與巴士指南</span>
+          <span class="text-[10px] font-mono text-slate-400 mt-0.5">無車族接駁</span>
         </a>
-        <a href="#flights-kef-arrival-section" class="glass-frosted hover:bg-white/20 text-white px-5 py-2.5 text-xs tracking-wider rounded-none font-semibold border border-white/20 transition-all">
-          <span data-i18n="navBtnFlights">航班與落地指南</span>
+
+        <!-- 6. 航班與落地指南 -->
+        <a href="#flights-kef-arrival-section" class="group p-3.5 rounded-none bg-white/[0.04] hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/40 transition-all duration-300 flex flex-col items-center justify-center text-center backdrop-blur-md hover:-translate-y-0.5">
+          <div class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-indigo-400 group-hover:text-white group-hover:scale-110 transition-transform mb-2">
+            <i data-lucide="plane-landing" class="w-4 h-4"></i>
+          </div>
+          <span class="text-xs font-medium text-slate-200 group-hover:text-white tracking-wide" data-i18n="navBtnFlights">航班與落地指南</span>
+          <span class="text-[10px] font-mono text-slate-400 mt-0.5">KEF 機場/取車</span>
         </a>
+
       </div>
     </div>
   </section>
