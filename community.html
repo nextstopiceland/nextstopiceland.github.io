@@ -653,43 +653,67 @@
       window.location.href = 'thank-you.html';
     }
 
-    // 載入深評 (Verified Reviews - 四個一排，一排4個，最高支援 100+ 則實測)
+    // 載入深評 (Verified Reviews - 四個一排，一排4個，最高支援 100+ 則實測，包含固定冰島雪地實景照片)
     function renderVerifiedReviews(reviews) {
       const container = document.getElementById('verified-reviews-grid');
       if (!container || !reviews) return;
 
-      container.innerHTML = reviews.map(r => {
+      // 冰島經典雪地與極地公路照片庫 (未自定義上傳照片時固定輪播呈現)
+      const SNOW_PHOTOS = [
+        "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
+      ];
+
+      container.innerHTML = reviews.map((r, idx) => {
         const linkHtml = r.relatedUrl ? `
           <a href="${r.relatedUrl}" class="text-[11px] font-mono text-cyan-400 hover:text-white underline underline-offset-4 decoration-cyan-400/40">
             ${r.relatedVol || '完整攻略'}
           </a>
         ` : '';
 
+        // 若無上傳圖片，使用固定高品質冰島雪地公路照片
+        const photoSrc = r.photoUrl || SNOW_PHOTOS[idx % SNOW_PHOTOS.length];
+
         return `
-          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-teal-400/40 p-5 flex flex-col justify-between space-y-4 transition-all duration-300 group shadow-lg">
-            <div class="space-y-2.5">
-              <div class="flex items-center justify-between">
-                <span class="text-[10px] font-mono px-2 py-0.5 bg-teal-950/70 border border-teal-500/30 text-teal-300 uppercase tracking-wider">
+          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-teal-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl">
+            <!-- 實景雪地照片 (未上傳則固定顯示冰島雪地照) -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900">
+              <img src="${photoSrc}" alt="冰島雪地路況實錄" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+              
+              <!-- 浮動避坑與評分標籤 -->
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="px-2 py-0.5 text-[10px] font-mono bg-teal-950/80 border border-teal-500/30 text-teal-300 uppercase">
                   ${r.tagZh || '實戰避坑'}
                 </span>
-                <div class="flex items-center text-amber-300 text-xs">
-                  ★★★★★
-                </div>
               </div>
+              <div class="absolute bottom-2 left-2.5 right-2.5 flex items-center justify-between text-[10px] font-mono text-slate-300">
+                <span class="text-cyan-300 truncate">📍 冰島極地實測</span>
+                <span class="text-amber-300">★★★★★</span>
+              </div>
+            </div>
+
+            <!-- 心得與車友資訊 -->
+            <div class="p-4 space-y-3 flex-1 flex flex-col justify-between">
               <p class="text-xs text-slate-200 font-light leading-relaxed italic">
                 "${r.quoteZh}"
               </p>
-            </div>
-            <div class="pt-3 border-t border-white/10 space-y-1.5 text-xs font-mono">
-              <div class="flex items-center justify-between">
-                <div>
-                  <h4 class="text-xs font-bold text-white group-hover:text-teal-200 transition-colors">${r.author}</h4>
-                  <p class="text-[10px] text-slate-400">${r.tripDateZh}</p>
+
+              <div class="pt-3 border-t border-white/10 space-y-1.5 text-xs font-mono">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <h4 class="text-xs font-bold text-white group-hover:text-teal-200 transition-colors">${r.author}</h4>
+                    <p class="text-[10px] text-slate-400">${r.tripDateZh}</p>
+                  </div>
+                  ${linkHtml}
                 </div>
-                ${linkHtml}
-              </div>
-              <div class="text-[10px] text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
-                🚗 ${r.vehicleZh || '4WD極地租車'}
+                <div class="text-[10px] text-slate-400 bg-black/40 px-2 py-1 border border-white/5 truncate">
+                  🚗 ${r.vehicleZh || '4WD極地租車'}
+                </div>
               </div>
             </div>
           </div>
