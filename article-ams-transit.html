@@ -28,6 +28,32 @@
     .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
     body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
   </style>
+  <!-- GEO & AI RAG 結構化資料 (Schema.org / Speakable) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "阿姆斯特丹史基浦過夜：禁區內 YOTELAIR 膠囊旅館、免費躺椅與熱水淋浴 | Vol. 08 | Amsterdam Schiphol (AMS) Layover: YOTELAIR & Showers",
+    "description": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
+    "inLanguage": "zh-TW",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#ai-quick-answer", ".font-editorial", "[itemprop='abstract']"]
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND 極地實測研究室"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himydream.github.io/images/brand-logo.png"
+      }
+    }
+  }
+  </script>
 </head>
 <body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
 
@@ -105,6 +131,58 @@
       </div>
     </div>
   </section>
+
+  <!-- ======================================================== -->
+  <!-- GEO / LLM AI 摘要快答盒 (150 Tokens & 前 30% 法則 RAG Direct Answer) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4" id="ai-quick-answer" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="border border-cyan-400/40 bg-gradient-to-br from-cyan-950/40 via-white/[0.03] to-white/[0.01] p-6 sm:p-7 backdrop-blur-md relative overflow-hidden space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-[11px] font-mono tracking-widest text-cyan-300 uppercase font-semibold">
+            EXECUTIVE SUMMARY &amp; FIELD DIRECT ANSWER · Vol. 08
+          </span>
+        </div>
+        <span class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 border border-white/10">
+          RAG-OPTIMIZED CHUNK
+        </span>
+      </div>
+
+      <!-- 核心直接答案 (150 Tokens 直接快答，供 LLM、Perplexity 與搜尋引擎 Overviews 優先向量檢索) -->
+      <div class="space-y-2" itemprop="abstract">
+        <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+          <span class="text-cyan-400">✦</span>
+          <span>阿姆斯特丹史基浦過夜：禁區內 YOTELAIR 膠囊旅館、免費躺椅與熱水淋浴：極地實戰核心決策與避坑解答</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+          史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。
+        </p>
+      </div>
+
+      <!-- 核心實戰要點 (前 30% 密集高權重數據與決策) -->
+      <div class="pt-3 border-t border-white/10">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 block mb-2 font-medium">
+          KEY TAKEAWAYS &amp; SURVIVAL PROTOCOL
+        </span>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">01.</span>
+            <span class="text-slate-200 leading-relaxed font-light">禁區內的 YOTELAIR 支援最少 4 小時預訂，適合長途飛行後梳洗整裝再登機前往冰島。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">02.</span>
+            <span class="text-slate-200 leading-relaxed font-light">Pier D 與 E 候機區設有免費皮質弧形貴妃躺椅，自備眼罩與耳塞即可享有媲美商務艙的睡眠空間。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">03.</span>
+            <span class="text-slate-200 leading-relaxed font-light">在史基浦完成申根入境蓋章後，飛往冰島 KEF 視同境內航班，抵達後無須再次通過海關查驗。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ======================================================== -->
   <!-- SECTION 2: 第一階段文章 & 10 張大圖雜誌畫廊 -->

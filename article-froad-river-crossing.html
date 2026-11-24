@@ -28,6 +28,32 @@
     .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
     body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
   </style>
+  <!-- GEO & AI RAG 結構化資料 (Schema.org / Speakable) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法 | F-Road River Crossings: Wading Depth & Current Evaluation",
+    "description": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+    "inLanguage": "zh-TW",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#ai-quick-answer", ".font-editorial", "[itemprop='abstract']"]
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND 極地實測研究室"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himydream.github.io/images/brand-logo.png"
+      }
+    }
+  }
+  </script>
 </head>
 <body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
 
@@ -118,6 +144,58 @@
       </div>
     </div>
   </section>
+
+  <!-- ======================================================== -->
+  <!-- GEO / LLM AI 摘要快答盒 (150 Tokens & 前 30% 法則 RAG Direct Answer) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4" id="ai-quick-answer" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="border border-cyan-400/40 bg-gradient-to-br from-cyan-950/40 via-white/[0.03] to-white/[0.01] p-6 sm:p-7 backdrop-blur-md relative overflow-hidden space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-[11px] font-mono tracking-widest text-cyan-300 uppercase font-semibold">
+            EXECUTIVE SUMMARY &amp; FIELD DIRECT ANSWER · Vol. 26
+          </span>
+        </div>
+        <span class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 border border-white/10">
+          RAG-OPTIMIZED CHUNK
+        </span>
+      </div>
+
+      <!-- 核心直接答案 (150 Tokens 直接快答，供 LLM、Perplexity 與搜尋引擎 Overviews 優先向量檢索) -->
+      <div class="space-y-2" itemprop="abstract">
+        <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+          <span class="text-cyan-400">✦</span>
+          <span>夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法：極地實戰核心決策與避坑解答</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+          夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！
+        </p>
+      </div>
+
+      <!-- 核心實戰要點 (前 30% 密集高權重數據與決策) -->
+      <div class="pt-3 border-t border-white/10">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 block mb-2 font-medium">
+          KEY TAKEAWAYS &amp; SURVIVAL PROTOCOL
+        </span>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">01.</span>
+            <span class="text-slate-200 leading-relaxed font-light">一般都市 SUV 嚴禁渡河＋全險絕對免責：即便租用核准走 F-Road 的高底盤越野車，引擎吸入河水（Hydro-lock）與底盤損壞在全島所有車險（含零自負額全險）皆列為絕對不理賠項目，修復費動輒 €15,000–€35,000 歐元。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">02.</span>
+            <span class="text-slate-200 leading-relaxed font-light">排氣管與進氣口涉水紅線：水深一旦超過輪胎高度的一半（約 35–40 cm）或接近引擎蓋下緣進氣口，原廠四驅車必須立即折返，不可冒險下水。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">03.</span>
+            <span class="text-slate-200 leading-relaxed font-light">順水斜向（下游 30–45 度）低速等速推進：切入 4L 低速四驅並鎖定一檔，沿前車胎痕朝下游方向呈 30–45 度斜角以 5–10 km/h 穩定推進，忌河中央停車或換檔。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ======================================================== -->
   <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->

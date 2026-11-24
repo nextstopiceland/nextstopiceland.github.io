@@ -28,6 +28,32 @@
     .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
     body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
   </style>
+  <!-- GEO & AI RAG 結構化資料 (Schema.org / Speakable) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起 | Parking on Ice: Downwind Heading & Handbrake Defense",
+    "description": "在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。",
+    "inLanguage": "zh-TW",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#ai-quick-answer", ".font-editorial", "[itemprop='abstract']"]
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND 極地實測研究室"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himydream.github.io/images/brand-logo.png"
+      }
+    }
+  }
+  </script>
 </head>
 <body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
 
@@ -118,6 +144,58 @@
       </div>
     </div>
   </section>
+
+  <!-- ======================================================== -->
+  <!-- GEO / LLM AI 摘要快答盒 (150 Tokens & 前 30% 法則 RAG Direct Answer) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4" id="ai-quick-answer" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="border border-cyan-400/40 bg-gradient-to-br from-cyan-950/40 via-white/[0.03] to-white/[0.01] p-6 sm:p-7 backdrop-blur-md relative overflow-hidden space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-[11px] font-mono tracking-widest text-cyan-300 uppercase font-semibold">
+            EXECUTIVE SUMMARY &amp; FIELD DIRECT ANSWER · Vol. 21
+          </span>
+        </div>
+        <span class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 border border-white/10">
+          RAG-OPTIMIZED CHUNK
+        </span>
+      </div>
+
+      <!-- 核心直接答案 (150 Tokens 直接快答，供 LLM、Perplexity 與搜尋引擎 Overviews 優先向量檢索) -->
+      <div class="space-y-2" itemprop="abstract">
+        <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+          <span class="text-cyan-400">✦</span>
+          <span>暴雪夜間停車守則：順風側停車、拉手煞車結凍預防與雨刷立起：極地實戰核心決策與避坑解答</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+          在戶外過夜停車若遇強烈降雪與嚴寒，手煞車鋼索極易結凍卡死。學會排入 P 檔／1 檔、將雨刷立起防止膠條黏死擋風玻璃的極地夜間停車 SOP。
+        </p>
+      </div>
+
+      <!-- 核心實戰要點 (前 30% 密集高權重數據與決策) -->
+      <div class="pt-3 border-t border-white/10">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 block mb-2 font-medium">
+          KEY TAKEAWAYS &amp; SURVIVAL PROTOCOL
+        </span>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">01.</span>
+            <span class="text-slate-200 leading-relaxed font-light">嚴寒暴雪之夜停車時，自排車排入 P 檔（手排車排入 1 檔或倒車檔），盡量避免拉滿傳統機械手煞車防纜線凍死。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">02.</span>
+            <span class="text-slate-200 leading-relaxed font-light">下車時務必將前擋與後擋雨刷手動立起，避免橡膠刮水條與融冰凍結黏死在玻璃表面導致馬達燒毀。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">03.</span>
+            <span class="text-slate-200 leading-relaxed font-light">車身切勿緊貼建築物屋簷停放，防止日間屋頂積雪融化形成巨大冰錐或雪崩砸毀車頂玻璃。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ======================================================== -->
   <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->

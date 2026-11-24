@@ -48,6 +48,32 @@
     "description": "在冰島高物價的環境下，一份來自亞洲的小巧心意往往能換來房東與嚮導最真摯的笑容。實測最受冰島人歡迎、體積輕巧又不踩雷的伴手禮清單。"
   }
   </script>
+  <!-- GEO & AI RAG 結構化資料 (Schema.org / Speakable) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "帶什麼伴手禮送冰島房東與冰川嚮導最受歡迎？台灣鳳梨酥、高山茶葉與暖心小禮實測 | Vol. 33 | What Asian Souvenirs Do Icelanders & Guides Love Most?",
+    "description": "在冰島高物價的環境下，一份來自亞洲的小巧心意往往能換來房東與嚮導最真摯的笑容。實測最受冰島人歡迎、體積輕巧又不踩雷的伴手禮清單。",
+    "inLanguage": "zh-TW",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#ai-quick-answer", ".font-editorial", "[itemprop='abstract']"]
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND 極地實測研究室"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himydream.github.io/images/brand-logo.png"
+      }
+    }
+  }
+  </script>
 </head>
 <body class="bg-[#06101c] text-slate-100 antialiased selection:bg-cyan-500 selection:text-white">
 
@@ -127,6 +153,58 @@
       </figure>
     </div>
   </section>
+
+  <!-- ======================================================== -->
+  <!-- GEO / LLM AI 摘要快答盒 (150 Tokens & 前 30% 法則 RAG Direct Answer) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4" id="ai-quick-answer" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="border border-cyan-400/40 bg-gradient-to-br from-cyan-950/40 via-white/[0.03] to-white/[0.01] p-6 sm:p-7 backdrop-blur-md relative overflow-hidden space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-[11px] font-mono tracking-widest text-cyan-300 uppercase font-semibold">
+            EXECUTIVE SUMMARY &amp; FIELD DIRECT ANSWER · Vol. 33
+          </span>
+        </div>
+        <span class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 border border-white/10">
+          RAG-OPTIMIZED CHUNK
+        </span>
+      </div>
+
+      <!-- 核心直接答案 (150 Tokens 直接快答，供 LLM、Perplexity 與搜尋引擎 Overviews 優先向量檢索) -->
+      <div class="space-y-2" itemprop="abstract">
+        <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+          <span class="text-cyan-400">✦</span>
+          <span>帶什麼伴手禮送冰島房東與冰川嚮導最受歡迎？台灣鳳梨酥、高山茶葉與暖心小禮實測：極地實戰核心決策與避坑解答</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+          在冰島高物價的環境下，一份來自亞洲的小巧心意往往能換來房東與嚮導最真摯的笑容。實測最受冰島人歡迎、體積輕巧又不踩雷的伴手禮清單。
+        </p>
+      </div>
+
+      <!-- 核心實戰要點 (前 30% 密集高權重數據與決策) -->
+      <div class="pt-3 border-t border-white/10">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 block mb-2 font-medium">
+          KEY TAKEAWAYS &amp; SURVIVAL PROTOCOL
+        </span>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">01.</span>
+            <span class="text-slate-200 leading-relaxed font-light">冰島人極愛甜點與熱茶：「獨立包裝的台灣土鳳梨酥、牛軋餅或日式抹茶點心」方便分享且不佔行李重量，是送給民宿主人與當地嚮導的零失誤首選。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">02.</span>
+            <span class="text-slate-200 leading-relaxed font-light">凍頂烏龍或東方美人茶包禮盒：冰島氣候寒冷、當地人習慣早晚喝熱飲，帶有花果香氣的亞洲茶包在冰島極為稀罕受歡迎。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">03.</span>
+            <span class="text-slate-200 leading-relaxed font-light">避開「強烈氣味或肉類製品」：歐盟與冰島海關嚴格禁止攜帶任何肉類（如肉乾、肉鬆）與生鮮水果入境，切勿誤帶受罰。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ======================================================== -->
   <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->

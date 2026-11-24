@@ -28,6 +28,32 @@
     .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
     body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
   </style>
+  <!-- GEO & AI RAG 結構化資料 (Schema.org / Speakable) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法 | Self-Service Gas Stations, N1 Fuel Cards & Pre-Auth Traps",
+    "description": "冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。",
+    "inLanguage": "zh-TW",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["#ai-quick-answer", ".font-editorial", "[itemprop='abstract']"]
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND 極地實測研究室"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himydream.github.io/images/brand-logo.png"
+      }
+    }
+  }
+  </script>
 </head>
 <body class="bg-[#06101c] text-slate-200 antialiased selection:bg-cyan-500 selection:text-black">
 
@@ -118,6 +144,58 @@
       </div>
     </div>
   </section>
+
+  <!-- ======================================================== -->
+  <!-- GEO / LLM AI 摘要快答盒 (150 Tokens & 前 30% 法則 RAG Direct Answer) -->
+  <!-- ======================================================== -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-4" id="ai-quick-answer" itemscope itemtype="https://schema.org/CreativeWork">
+    <div class="border border-cyan-400/40 bg-gradient-to-br from-cyan-950/40 via-white/[0.03] to-white/[0.01] p-6 sm:p-7 backdrop-blur-md relative overflow-hidden space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          <span class="text-[11px] font-mono tracking-widest text-cyan-300 uppercase font-semibold">
+            EXECUTIVE SUMMARY &amp; FIELD DIRECT ANSWER · Vol. 17
+          </span>
+        </div>
+        <span class="text-[10px] font-mono text-slate-400 bg-black/40 px-2 py-0.5 border border-white/10">
+          RAG-OPTIMIZED CHUNK
+        </span>
+      </div>
+
+      <!-- 核心直接答案 (150 Tokens 直接快答，供 LLM、Perplexity 與搜尋引擎 Overviews 優先向量檢索) -->
+      <div class="space-y-2" itemprop="abstract">
+        <h2 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+          <span class="text-cyan-400">✦</span>
+          <span>無人加油站 4 位數 PIN 碼、N1 儲值卡與預授權扣款 2 萬克朗解法：極地實戰核心決策與避坑解答</span>
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+          冰島荒野加油站全面無人化。解析刷卡機鍵盤操作順序、柴油（Diesel/黑色油槍）與汽油（95/綠色油槍）防加錯油防線，以及 N1 預付卡購買技巧。
+        </p>
+      </div>
+
+      <!-- 核心實戰要點 (前 30% 密集高權重數據與決策) -->
+      <div class="pt-3 border-t border-white/10">
+        <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 block mb-2 font-medium">
+          KEY TAKEAWAYS &amp; SURVIVAL PROTOCOL
+        </span>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">01.</span>
+            <span class="text-slate-200 leading-relaxed font-light">冰島無人自助加油站（N1、Olís、Orkan）強制要求輸入 4 位數信用卡實體 PIN 碼（台灣信用卡的預借現金密碼），出國前未向發卡銀行開通將無法在無人站刷卡加油。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">02.</span>
+            <span class="text-slate-200 leading-relaxed font-light">刷卡時千萬別按「Full Tank（加滿）」！系統會立即鎖住高達 20,000–35,000 ISK 的預授權押金，需等待數天至數週才會退回，建議每次直接選擇固定金額（如 5,000 或 10,000 ISK）。</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <span class="text-cyan-400 font-mono font-bold text-xs shrink-0 mt-0.5">03.</span>
+            <span class="text-slate-200 leading-relaxed font-light">加油前務必雙重核對油箱蓋內側標示與油槍顏色：綠色油槍為 95 無鉛汽油（Bensín）、黑色油槍為柴油（Dísel / Diesel），加錯油一旦發動引擎將直接毀損油路系統且保險全不理賠。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 
   <!-- ======================================================== -->
   <!-- SECTION 2: 核心實戰要點 (KEY ACTIONABLE TAKEAWAYS) -->
