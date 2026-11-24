@@ -928,15 +928,15 @@
     let searchQuery = '';
 
     const SERIES_METADATA = [
-      { id: 'all', nameZh: '全部特刊 All (50)', nameEn: 'All Issues (50)' },
-      { id: 'series-1', nameZh: 'Series 1 行前籌備', nameEn: 'Series 1 Pre-Trip' },
-      { id: 'series-2', nameZh: 'Series 2 歐洲轉機', nameEn: 'Series 2 Layover' },
-      { id: 'series-3', nameZh: 'Series 3 租車新手', nameEn: 'Series 3 Car Rental' },
-      { id: 'series-4', nameZh: 'Series 4 暴風救援', nameEn: 'Series 4 Winter SAR' },
-      { id: 'series-5', nameZh: 'Series 5 極地如廁', nameEn: 'Series 5 Restroom & Gear' },
-      { id: 'series-6', nameZh: 'Series 6 民宿廚房', nameEn: 'Series 6 Culture & Stays' },
-      { id: 'series-7', nameZh: 'Series 7 野溪溫泉', nameEn: 'Series 7 Hot Springs' },
-      { id: 'series-8', nameZh: 'Series 8 小豬超市', nameEn: 'Series 8 Supermarket & Loop' }
+      { id: 'all', nameZh: '全部', nameEn: 'All' },
+      { id: 'series-1', nameZh: '行前籌備', nameEn: 'Pre-Trip' },
+      { id: 'series-2', nameZh: '歐洲轉機', nameEn: 'Layover' },
+      { id: 'series-3', nameZh: '租車新手', nameEn: 'Car Rental' },
+      { id: 'series-4', nameZh: '暴風救援', nameEn: 'Winter SAR' },
+      { id: 'series-5', nameZh: '極地如廁', nameEn: 'Restroom' },
+      { id: 'series-6', nameZh: '民宿廚房', nameEn: 'Kitchen' },
+      { id: 'series-7', nameZh: '野溪溫泉', nameEn: 'Hot Springs' },
+      { id: 'series-8', nameZh: '小豬超市', nameEn: 'Supermarket' }
     ];
 
     const i18nDictionary = {
@@ -1041,11 +1041,11 @@
         const isActive = currentSeriesFilter === s.id;
         const label = isEn ? s.nameEn : s.nameZh;
         const activeClass = isActive 
-          ? 'bg-cyan-500/20 text-cyan-300 border-cyan-400/60 shadow-sm font-semibold'
-          : 'bg-white/[0.03] text-slate-400 border-white/10 hover:border-white/20 hover:text-white';
+          ? 'text-cyan-300 font-bold underline underline-offset-8 decoration-cyan-400 decoration-2'
+          : 'text-slate-400 hover:text-white';
         return `
           <button onclick="setSeriesFilter('${s.id}')"
-                  class="px-3.5 py-1.5 rounded-none text-xs font-mono tracking-wider transition-all border whitespace-nowrap shrink-0 ${activeClass}">
+                  class="px-3 py-1.5 text-xs font-mono tracking-wider transition-all whitespace-nowrap shrink-0 cursor-pointer ${activeClass}">
             ${label}
           </button>
         `;
