@@ -80,7 +80,7 @@
     iconGroup.appendChild(commLink);
     iconGroup.appendChild(favLink);
 
-    navRight.insertBefore(iconGroup, navRight.firstChild);
+    navRight.appendChild(iconGroup);
   }
 
   function injectArticleFavoriteButton() {
