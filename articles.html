@@ -1055,6 +1055,69 @@
       lucide.createIcons();
     }
 
+
+    // 渲染風暴燈號與官方監測站區塊
+    function renderStormSection() {
+      if (!articlesData || !articlesData.stormAlertConfig) return;
+      const cfg = articlesData.stormAlertConfig;
+      const isEn = currentLang === 'en';
+
+      const levelsGrid = document.getElementById('storm-levels-grid');
+      if (levelsGrid && cfg.stormLevels) {
+        levelsGrid.innerHTML = cfg.stormLevels.map(lvl => {
+          const name = isEn ? lvl.nameEn : lvl.nameZh;
+          const wind = isEn ? lvl.windSpeedEn : lvl.windSpeedZh;
+          const badge = isEn ? lvl.statusBadgeEn : lvl.statusBadgeZh;
+          const advice = isEn ? lvl.adviceEn : lvl.adviceZh;
+          const color = lvl.colorHex || '#22C55E';
+          return `
+            <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-5 rounded-none flex flex-col justify-between space-y-4">
+              <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-mono font-bold uppercase tracking-wider" style="color: ${color}">
+                    ${lvl.code}
+                  </span>
+                  <span class="text-[10px] font-mono px-2 py-0.5 border" style="color: ${color}; border-color: ${color}40; background: ${color}15">
+                    ${badge}
+                  </span>
+                </div>
+                <h4 class="text-sm font-bold text-white">${name}</h4>
+                <p class="text-xs font-mono text-slate-300">${wind}</p>
+              </div>
+              <p class="text-xs text-slate-400 font-light leading-relaxed pt-2 border-t border-white/10">
+                ${advice}
+              </p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const portalsGrid = document.getElementById('official-portals-grid');
+      if (portalsGrid && cfg.officialPortals) {
+        portalsGrid.innerHTML = cfg.officialPortals.map(p => {
+          const name = isEn ? p.nameEn : p.nameZh;
+          const role = isEn ? p.roleEn : p.roleZh;
+          const desc = isEn ? p.descEn : p.descZh;
+          return `
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer"
+               class="bg-white/[0.03] hover:bg-white/[0.06] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 p-5 rounded-none transition-all duration-300 block space-y-3 group">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-mono text-cyan-400 group-hover:text-cyan-300 uppercase tracking-wider">${p.nameEn}</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-slate-500 group-hover:text-cyan-400 transition-colors"></i>
+              </div>
+              <h4 class="text-sm font-bold text-white group-hover:text-cyan-200 transition-colors">${name}</h4>
+              <p class="text-xs font-mono text-slate-400">${role}</p>
+              <p class="text-xs text-slate-300 font-light leading-relaxed pt-2 border-t border-white/10">${desc}</p>
+            </a>
+          `;
+        }).join('');
+      }
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
     // 渲染雜誌閱讀器彈窗
     function openArticleReader(articleId) {
       if (!articlesData || !articlesData.fieldArticles) return;
