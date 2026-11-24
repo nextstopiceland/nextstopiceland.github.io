@@ -259,7 +259,7 @@
     </section>
 
     <!-- 區塊三：即時路況報平安 ＆ 車友問答 (LIVE DISPATCH & Q&A) -->
-    <section class="space-y-8 pt-8 border-t border-white/10" id="live-road-section" class="space-y-8 pt-8 border-t border-white/10 hidden">
+    <section id="live-road-section" class="space-y-8 pt-8 border-t border-white/10 hidden">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
         <div class="space-y-1">
           <span class="text-xs font-mono uppercase tracking-widest text-amber-400 block">LIVE ROAD DISPATCH</span>
@@ -720,10 +720,21 @@
       }).join('');
     }
 
-    // 初始化頁面數據
-    document.addEventListener('DOMContentLoaded', () => {
+    // 初始化頁面數據 (強固降級：嵌入資料優先，若未取到則非同步 fetch，並具備即時執行與事件監聽雙重防護)
+    async function initCommunityData() {
       let data = window.__EMBEDDED_REVIEWS_DATA__ || null;
-      
+
+      if (!data) {
+        try {
+          const res = await fetch('./data/reviews.json');
+          if (res.ok) {
+            data = await res.json();
+          }
+        } catch(e) {
+          console.warn('Fetch reviews.json failed:', e);
+        }
+      }
+
       // 合併預設照片 + 本機自定義上傳
       let customPhotos = [];
       try {
@@ -791,8 +802,16 @@
         }
       }
 
-      lucide.createIcons();
-    });
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initCommunityData);
+    } else {
+      initCommunityData();
+    }
   </script>
 
   <!-- ======================================================== -->
