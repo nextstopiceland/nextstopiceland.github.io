@@ -227,27 +227,27 @@
     {
       "id": "glacier-ice-climbing",
       "localUrl": "glaciers-spas.html#glacier-tours-section",
-      "titleEn": "Glacier & Ice Climbing",
-      "titleZh": "冰川健行與垂直攀冰",
-      "subtitleEn": "Elite guides, crampons & crevasse explore at Sólheimajökull.",
-      "subtitleZh": "配戴專業冰爪與冰斧，挑戰索爾黑馬冰川攀冰，住宿推薦海拉。",
-      "badgeEn": "Certified Guides",
-      "badgeZh": "官方證照",
+      "titleEn": "Glacier Walk & Ice Climbing",
+      "titleZh": "冰川健行與冰壁攀登",
+      "subtitleEn": "Certified alpine guides, crampons & crevasse explorations on Sólheimajökull.",
+      "subtitleZh": "冰島最值得體驗 No.1！持證高山嚮導全程英文安全帶領，穿戴專業冰爪踏上萬年冰原。",
+      "badgeEn": "Must-Do #1 • Alpine Guides",
+      "badgeZh": "一生必訪首選 • 持證嚮導",
       "accentColor": "cyan",
       "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80",
-      "alt": "Ice Climbing",
+      "alt": "Ice Climbing & Glacier Walk",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "索爾黑馬冰川攀冰",
-          "en": "Sólheimajökull",
+          "zh": "索爾黑馬冰川健行",
+          "en": "Sólheimajökull Glacier Hike",
           "kwZh": "索爾黑馬 冰川攀冰",
           "kwEn": "Solheimajokull Glacier Hike"
         },
         {
           "type": "hotel",
-          "zh": "海拉",
-          "en": "Hella",
+          "zh": "海拉住宿",
+          "en": "Hella Stay",
           "kwZh": "海拉",
           "kwEn": "Hella"
         }
@@ -256,27 +256,27 @@
     {
       "id": "aurora-expeditions",
       "localUrl": "aurora.html#aurora-radar-section",
-      "titleEn": "Aurora Expeditions",
-      "titleZh": "極地夜獵與極光巡禮",
-      "subtitleEn": "Superjeep wilderness chase departing from Reykjavík hotels.",
-      "subtitleZh": "搭乘重裝超級吉普遠離光害夜尋極光，出發點雷克雅維克。",
-      "badgeEn": "Nightly Hunting",
-      "badgeZh": "夜間追光",
+      "titleEn": "Aurora Superjeep Hunt",
+      "titleZh": "極夜獵光與超級吉普巡禮",
+      "subtitleEn": "Heavy-duty 4x4 Superjeep chase into dark wilderness beyond city lights.",
+      "subtitleZh": "搭乘重裝大腳超級吉普避開光害，專業獵光嚮導即時判讀雲圖，追逐極光夜空。",
+      "badgeEn": "Nightly Aurora Chase",
+      "badgeZh": "夜間極光追獵",
       "accentColor": "emerald",
       "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=80",
-      "alt": "Aurora Cabin",
+      "alt": "Aurora Superjeep Chase",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "夜尋極光",
-          "en": "Superjeep wilderness chase",
+          "zh": "超級吉普追極光",
+          "en": "Superjeep Aurora Chase",
           "kwZh": "雷克雅維克 極光",
           "kwEn": "Reykjavik Northern Lights Tour"
         },
         {
           "type": "hotel",
-          "zh": "雷克雅維克",
-          "en": "Reykjavík",
+          "zh": "雷克雅維克住宿",
+          "en": "Reykjavík Lodges",
           "kwZh": "雷克雅維克",
           "kwEn": "Reykjavik"
         }
@@ -285,27 +285,27 @@
     {
       "id": "wellness-spa",
       "localUrl": "glaciers-spas.html#luxury-lagoons",
-      "titleEn": "Wellness & Geothermal Spas",
-      "titleZh": "頂級地熱溫泉水療體驗",
-      "subtitleEn": "Sky Lagoon ocean infinity pool & Blue Lagoon silica mineral waters.",
-      "subtitleZh": "沈浸天空之湖無邊際海景與藍湖溫泉經典白矽泥滋養。",
-      "badgeEn": "7-Step Ritual",
-      "badgeZh": "七步儀式",
+      "titleEn": "Geothermal Ocean & Blue Lagoons",
+      "titleZh": "大西洋地熱海景與藍湖溫泉",
+      "subtitleEn": "Infinity edge ocean views at Sky Lagoon & iconic mineral silica soak at Blue Lagoon.",
+      "subtitleZh": "懸崖無邊際大西洋落日 Sky Lagoon 七步水療儀式，結合藍湖白矽泥極致滋養。",
+      "badgeEn": "7-Step Ocean Ritual",
+      "badgeZh": "無邊際海景 • 七步儀式",
       "accentColor": "teal",
       "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=800&q=80",
-      "alt": "Geothermal Spa",
+      "alt": "Sky Lagoon and Blue Lagoon",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "天空之湖",
-          "en": "Sky Lagoon",
+          "zh": "天空之湖 Sky Lagoon",
+          "en": "Sky Lagoon Pure Pass",
           "kwZh": "天空之湖 溫泉",
           "kwEn": "Sky Lagoon Iceland"
         },
         {
           "type": "activity",
-          "zh": "藍湖溫泉",
-          "en": "Blue Lagoon",
+          "zh": "藍湖地熱溫泉",
+          "en": "Blue Lagoon Mineral Spa",
           "kwZh": "藍湖 溫泉",
           "kwEn": "Blue Lagoon Iceland"
         }
@@ -314,27 +314,27 @@
     {
       "id": "arctic-ocean-f-roads",
       "localUrl": "routes-drive.html#vehicle-guide",
-      "titleEn": "Highland F-Roads & 4x4",
+      "titleEn": "Highland F-Roads & 4x4 Expedition",
       "titleZh": "內陸高地越野與 F-Road 自駕",
-      "subtitleEn": "Rent a 4x4 campervan or SUV and road-trip through Akureyri.",
-      "subtitleZh": "預訂冰島四驅 SUV自駕探索野性高地，北部重鎮首選阿克雷里。",
-      "badgeEn": "Modified 4x4",
-      "badgeZh": "四驅高地",
+      "subtitleEn": "Command true 4WD capability across basalt lava deserts and northern fjord circuits.",
+      "subtitleZh": "租乘特裝 4x4 SUV 深入火山黑沙與峽灣秘境，自駕玩家公認最震撼的極地公路壯遊。",
+      "badgeEn": "4x4 Highland Adventure",
+      "badgeZh": "越野高地 • 四驅探險",
       "accentColor": "amber",
       "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
-      "alt": "Superjeep Arctic",
+      "alt": "Highland F-Roads 4x4 Expedition",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "冰島四驅 SUV自駕",
-          "en": "4x4 campervan or SUV",
+          "zh": "冰島 4x4 四驅自駕",
+          "en": "Iceland 4x4 SUV Rental",
           "kwZh": "冰島 自駕 租車",
           "kwEn": "Iceland Self Drive Package"
         },
         {
           "type": "hotel",
-          "zh": "阿克雷里",
-          "en": "Akureyri",
+          "zh": "北部阿克雷里",
+          "en": "Akureyri North",
           "kwZh": "阿克雷里",
           "kwEn": "Akureyri"
         }
