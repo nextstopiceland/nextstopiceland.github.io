@@ -747,23 +747,135 @@
 
       <!-- 4 大可切換 SOP 應急分頁籤 (Tabs) -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono">
-        <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
+        <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer">
           <span class="block font-bold">1. 風暴燈號</span>
-          <span class="text-[10px] text-slate-400 block truncate font-sans">路況與燈號</span>
+          <span class="text-[10px] text-cyan-200 block truncate font-sans">路況與燈號</span>
         </button>
         <button id="sos-tab-btn-2" type="button" onclick="switchSosTab(2)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
           <span class="block font-bold">2. 車輛設定</span>
           <span class="text-[10px] text-slate-400 block truncate font-sans">暴風雪設定</span>
         </button>
-        <button id="sos-tab-btn-3" type="button" onclick="switchSosTab(3)" class="p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer">
+        <button id="sos-tab-btn-3" type="button" onclick="switchSosTab(3)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
           <span class="block font-bold">3. 保暖 SOP</span>
-          <span class="text-[10px] text-cyan-200 block truncate font-sans">受困車內防護</span>
+          <span class="text-[10px] text-slate-400 block truncate font-sans">受困車內防護</span>
         </button>
         <button id="sos-tab-btn-4" type="button" onclick="switchSosTab(4)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
           <span class="block font-bold">4. 脫困救援</span>
           <span class="text-[10px] text-slate-400 block truncate font-sans">陷車自救及求救</span>
         </button>
       </div>
+
+      <!-- TAB 1: 路況與風暴燈號 -->
+      <div id="sos-tab-panel-1" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">STORM ALERT LEVELS</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">四級風暴燈號判定標準</h4>
+          </div>
+          <span class="text-[10px] font-mono text-slate-400">Road.is & Vedur.is</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+          <!-- 綠燈 -->
+          <div class="p-3 bg-emerald-950/30 border border-emerald-500/30 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-emerald-400 font-mono">🟢 綠燈 (&lt;14 m/s)</span>
+              <span class="text-[10px] text-emerald-300/80 font-mono">NORMAL</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">全島柏油主線暢行。請留意背風轉角處瞬間微風切，維持正常行車速限。</p>
+          </div>
+
+          <!-- 黃燈 -->
+          <div class="p-3 bg-amber-950/30 border border-amber-500/30 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-amber-400 font-mono">🟡 黃燈 (15–20 m/s)</span>
+              <span class="text-[10px] text-amber-300/80 font-mono">ALERT</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">強烈側風特警！下車推開車門務必兩手緊握防吹折；高頂車與露營車請主動減速。</p>
+          </div>
+
+          <!-- 橙燈 -->
+          <div class="p-3 bg-orange-950/30 border border-orange-500/40 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-orange-400 font-mono">🟠 橙燈 (21–28 m/s)</span>
+              <span class="text-[10px] text-orange-300/80 font-mono">WARNING</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">嚴重風暴威脅！露營車、拖車全面禁行。能見度受限，非必要請立即就近尋找小鎮避風。</p>
+          </div>
+
+          <!-- 紅燈 -->
+          <div class="p-3 bg-red-950/40 border border-red-500/50 rounded-none space-y-1">
+            <div class="flex items-center justify-between">
+              <span class="font-bold text-red-400 font-mono">🔴 紅燈 (&gt;29 m/s)</span>
+              <span class="text-[10px] text-red-300/80 font-mono">DANGER</span>
+            </div>
+            <p class="text-[11px] text-slate-300 leading-relaxed font-light">極端暴風雪！Road.is 標記紅色全線封閉，全島人員強制留置室內，絕對嚴禁上路。</p>
+          </div>
+        </div>
+
+        <!-- 3 條文內底線超連結 -->
+        <div class="pt-2 border-t border-white/10 flex flex-wrap items-center gap-4 text-xs">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">OFFICIAL CHANNELS:</span>
+          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>Road.is 即時路況</span>
+            
+          </a>
+          <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>Vedur.is 氣象風速</span>
+            
+          </a>
+          <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
+            <span>SafeTravel.is 報備</span>
+            
+          </a>
+        </div>
+      </div>
+
+      <!-- TAB 2: 暴風雪車輛設定 -->
+      <div id="sos-tab-panel-2" class="space-y-4 hidden">
+        <div class="flex items-center justify-between pb-2 border-b border-white/10">
+          <div>
+            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">VEHICLE COCKPIT PROTOCOL</span>
+            <h4 class="text-sm font-bold text-white mt-0.5">暴風雪極端駕駛：4 項關鍵車內操作</h4>
+          </div>
+          <span class="text-[10px] font-mono text-cyan-400">COCKPIT SOP</span>
+        </div>
+
+        <div class="space-y-2.5 text-xs">
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">01</span>
+            <div>
+              <strong class="text-white block font-medium">照明設定：開啟近光燈與前後霧燈，嚴禁開啟遠光燈</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">遠光燈會照射漫天雪花產生漫反射白色盲區（Whiteout），使前方完全失真。僅可使用近光燈與穿透力強的前後霧燈。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">02</span>
+            <div>
+              <strong class="text-white block font-medium">前擋除霧：風量最大 ＋ A/C 除濕 ＋ 車外循環</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿切入內循環，否則車內乘客呼吸水氣會瞬間在冰冷前擋凝結成白霜。務必開啟 A/C 壓縮機強制乾燥。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">03</span>
+            <div>
+              <strong class="text-white block font-medium">傳動系統：切入 4WD Lock，善用低速檔（L / 1–2 檔）引擎煞車</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">在黑冰或積雪長下坡切勿重踩煞車防車輪鎖死打滑，切換手排/低速檔位以變速箱阻力平緩減速。</p>
+            </div>
+          </div>
+
+          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
+            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">04</span>
+            <div>
+              <strong class="text-white block font-medium">能見度歸零應急：順風側緩慢靠邊臨停，保持雙黃燈警示</strong>
+              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿在車道正中央急煞驟停防追撞；車頭順風停靠避免強風逆灌引擎室，開啟雙黃燈並保持警覺。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- TAB 3: 受困車內保暖 SOP -->
       <div id="sos-tab-panel-3" class="space-y-4 hidden">
         <div class="flex items-center justify-between pb-2 border-b border-white/10">
@@ -865,7 +977,6 @@
           </div>
         </div>
       </div>
-
       <!-- 底部關閉按鈕 -->
       <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
         <span class="font-mono text-[11px]">SAFE TRAVEL ICELAND PROTOCOL</span>
