@@ -595,10 +595,10 @@
     {
       "id": "klook-skaftafell-glacier-walk",
       "category": "glacier-hike",
-      "titleZh": "Klook 亞洲精選：瓦特納冰原斯卡夫塔山冰川徒步 3 小時（即買即用）",
-      "titleEn": "Vatnajökull Skaftafell Glacier Hike (Klook Deal)",
-      "highlightsZh": "星際效應曼恩星球拍攝地、亞洲旅客滿意度超高、安全繩索與專業冰爪保障",
-      "highlightsEn": "Interstellar filming location, high customer rating among Asian travelers, safety gear included.",
+      "titleZh": "亞洲精選：瓦特納冰原斯卡夫塔山冰川徒步 3 小時（繁中介面・持證英文嚮導）",
+      "titleEn": "Vatnajökull Skaftafell Glacier Hike (Asia Choice • Certified English Guide)",
+      "highlightsZh": "星際效應曼恩星球取景地、繁中線上客服支援、持證高山英文嚮導與專業冰爪保障",
+      "highlightsEn": "Interstellar filming location, Chinese booking support, certified English glacier guide & pro safety gear.",
       "difficultyZh": "初~中級 / 3 小時",
       "difficultyEn": "Easy-Mod / 3 Hours",
       "difficultyLevel": "medium",
@@ -611,11 +611,11 @@
       "seasonEn": "Year-Round",
       "seasonType": "year-round",
       "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
-      "badgeZh": "Klook 萬人好評",
-      "badgeEn": "Top Rated on Klook",
-      "bookingUrl": "https://www.klook.com/zh-TW/search/result/?query=%E6%96%AF%E5%8D%A1%E5%A4%AB%E5%A1%94%E5%B1%B1%E5%86%B0%E5%B7%9D%E5%81%A5%E8%A1%8C",
-      "partnerUrl": "https://www.klook.com/zh-TW/search/result/?query=%E6%96%AF%E5%8D%A1%E5%A4%AB%E5%A1%94%E5%B1%B1%E5%86%B0%E5%B7%9D%E5%81%A5%E8%A1%8C",
-      "partnerPlatform": "Klook"
+      "badgeZh": "亞洲旅客精選",
+      "badgeEn": "Asian Travelers Pick",
+      "bookingUrl": "https://tw.trip.com/things-to-do/detail/22864380/?Allianceid=15214&sid=1209576",
+      "partnerUrl": "https://tw.trip.com/things-to-do/detail/22864380/?Allianceid=15214&sid=1209576",
+      "partnerPlatform": "Trip.com"
     },
     {
       "id": "solheimajokull-advanced-ice-climb",
