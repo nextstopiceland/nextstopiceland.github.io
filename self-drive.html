@@ -28,7 +28,7 @@
               border: 'rgba(255, 255, 255, 0.12)',
               cyan: '#38BDF8',
               teal: '#2DD4BF',
-              aurora: '#34D399',
+              aurora: '極光',
               gold: '#FBBF24',
               navy: '#0E2439'
             }
@@ -126,14 +126,14 @@
         </div>
       </a>
 
-      <!-- 中央主選單 (Desktop，自駕指南設為 Active 狀態) -->
-      <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
-        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white">冰島探險</a>
-        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white">追極光</a>
-        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川與溫泉</a>
-        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item text-cyan-300 font-semibold">路線與自駕</a>
-        <a href="dining.html" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
-        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white">冰島紀錄文章</a>
+            <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
+        <a href="flights.html" data-i18n="flights" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item text-cyan-300 font-semibold whitespace-nowrap">自駕</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
       </div>
 
       <!-- 右側功能區: 警報按鈕 + 語言切換 + 手機漢堡 -->
@@ -177,13 +177,13 @@
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
     </div>
-    <div class="flex flex-col gap-6 py-8 text-lg font-medium">
-      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors">冰島探險</a>
-      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors">追極光</a>
-      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors">冰川與溫泉</a>
-      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="text-cyan-400 font-bold transition-colors">路線與自駕</a>
-      <a href="dining.html" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-cyan-400 transition-colors">全島餐廳</a>
-      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors">冰島紀錄文章</a>
+        <div class="flex flex-col gap-6 py-8 text-lg font-medium">
+      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors whitespace-nowrap">探險</a>
+      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors whitespace-nowrap">極光</a>
+      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors whitespace-nowrap">冰川和溫泉</a>
+      <a href="flights.html" onclick="toggleMobileMenu()" data-i18n="flights" class="hover:text-cyan-400 transition-colors whitespace-nowrap">機票</a>
+      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="text-cyan-400 font-semibold whitespace-nowrap">自駕</a>
+      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors whitespace-nowrap">Blog</a>
     </div>
     <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
       <button onclick="openSosModal(); toggleMobileMenu();" class="w-full py-3 rounded-full bg-red-600/30 border border-red-500/50 text-red-200 font-semibold flex items-center justify-center gap-2">
@@ -637,13 +637,14 @@
       zh: {
         alertLabel: '⚠️ 路況速報',
         alertTicker: 'Umferdin.is 即時路況提醒：南岸強風陣風達 25m/s，開關車門請雙手抓緊 ｜ 冬季全島強烈建議配備 4WD 釘胎 ｜ 出發前務必登錄 SafeTravel.is',
-        expeditions: '冰島探險',
-        aurora: '追極光',
-        glacier: '冰川與溫泉',
-        selfDrive: '路線與自駕',
+        expeditions: '探險',
+        flights: '機票',
+        aurora: '極光',
+        glacier: '冰川和溫泉',
+        selfDrive: '自駕',
         dining: '全島餐廳',
-        articles: '冰島紀錄文章',
-        blizzardBtn: '⚠️ 暴風雪警報',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ 路況',
         heroTitle: '冰島自駕全攻略 Iceland Self-Drive Guide',
         heroSubtitle: '從 1 號環島公路、四季選車與保險組合，到即時風速監控、避雷交通守則與出發前安全清單，助你從容駕馭冰與火的極致國度。',
         navBtnTools: '即時路況工具箱',
@@ -706,12 +707,14 @@
         alertLabel: '⚠️ Road Alert',
         alertTicker: 'Umferdin.is live notice: South Coast gusts up to 25m/s, hold doors with both hands | 4WD studded tires strictly recommended in winter | Register on SafeTravel.is',
         expeditions: 'Expeditions',
-        aurora: 'Aurora Hunting',
+        flights: 'Flights',
+        flights: '機票',
+        aurora: 'Aurora',
         glacier: 'Glaciers & Spas',
-        selfDrive: 'Routes & Drive',
+        selfDrive: 'Drive',
         dining: 'Dining & Food',
-        articles: 'Field Articles',
-        blizzardBtn: '⚠️ Blizzard Alert',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ Alerts',
         heroTitle: 'Iceland Self-Drive Guide',
         heroSubtitle: 'Master Route 1 Ring Road, seasonal 4WD car selection, gravel & sandstorm insurances, real-time wind trackers, and vital traffic survival rules.',
         navBtnTools: 'Live Road Tools',

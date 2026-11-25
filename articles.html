@@ -32,7 +32,7 @@
               border: 'rgba(255, 255, 255, 0.12)',
               cyan: '#38BDF8',
               teal: '#2DD4BF',
-              aurora: '#34D399',
+              aurora: '極光',
               gold: '#FBBF24',
               navy: '#0E2439'
             }
@@ -135,14 +135,14 @@
         </div>
       </a>
 
-      <!-- 中央主選單 (Desktop) - 6 大純文字選單，當前頁面高亮 -->
-      <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
-        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white">冰島探險</a>
-        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white">追極光</a>
-        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川與溫泉</a>
-        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white">路線與自駕</a>
-        <a href="dining.html" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
-        <a href="articles.html" data-i18n="articles" class="nav-glow-item nav-active text-cyan-300 font-semibold">冰島紀錄文章</a>
+            <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
+        <a href="flights.html" data-i18n="flights" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item text-cyan-300 font-semibold whitespace-nowrap">Blog</a>
       </div>
 
             <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
@@ -150,7 +150,7 @@
         <!-- 路況警報膠囊 -->
         <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+          <span data-i18n="blizzardBtn">⚠️ 路況</span>
         </button>
 
         <!-- 雙語切換按鈕膠囊 -->
@@ -850,13 +850,14 @@
         footerLinkWeather: '天氣和路況',
         alertLabel: '⚠️ 雜誌特刊',
         alertTicker: '北歐極地特刊：Vol. 01 申根順遊 ｜ Vol. 14 二驅還是四驅 ｜ Vol. 15 鋼釘雪胎 ｜ Vol. 16 高地涉水 ｜ Vol. 17 無人加油站 ｜ Vol. 18 還車驗收 ｜ Vol. 19 雙手握門 ｜ Vol. 20 暗冰防滑 ｜ Vol. 21 暴雪停車 ｜ Vol. 23 深雪脫困 ｜ Vol. 24 防一氧化碳 ｜ Vol. 26 高地渡河 ｜ Vol. 27 荒野如廁 ｜ Vol. 28 無痕如廁 ｜ Vol. 29 冰川鞋規 ｜ Vol. 30 洋蔥穿搭 ｜ Vol. 31 低溫器材 ｜ Vol. 32 廚房禮儀 ｜ Vol. 33 伴手禮 ｜ Vol. 34 冰島語言 ｜ Vol. 35 泳池裸洗 ｜ Vol. 36 極光湯屋 ｜ Vol. 37 飯店早餐 ｜ Vol. 38 野溪溫泉 ｜ Vol. 39 水療對決 ｜ Vol. 40 桑拿住宿 ｜ Vol. 41 冬季泡湯 ｜ Vol. 42 秘境溫泉 ｜ Vol. 43 超市神書 ｜ Vol. 50 雙季對決',
-        expeditions: '冰島探險',
-        aurora: '追極光',
-        glacier: '冰川與溫泉',
-        selfDrive: '路線與自駕',
+        expeditions: '探險',
+        flights: '機票',
+        aurora: '極光',
+        glacier: '冰川和溫泉',
+        selfDrive: '自駕',
         dining: '全島餐廳',
-        articles: '冰島紀錄文章',
-        blizzardBtn: '⚠️ 路況警報',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ 路況',
         heroSubtitle: '從零下 10 度洋蔥式穿搭法則、小豬與黃笑臉超市自炊神書，到雷克雅維克 24 小時漫步地圖與暴風雪受困退改紀行。一本寫給極地旅人的實戰生存指南。',
         articlesHeading: 'Field Notes <span class="italic font-normal">&amp;</span> Arctic Chronicles',
         articlesSubHeading: '冰島極地探險深度實戰專刊：深度走訪冒險冰島紀錄',
@@ -885,12 +886,14 @@
         alertLabel: '⚠️ Field Journal',
         alertTicker: 'Nordic Special Issues: Vol. 01 Schengen | Vol. 14 2WD vs 4WD | Vol. 15 Studded Tires | Vol. 16 F-Roads | Vol. 17 Gas Stations | Vol. 18 Car Return | Vol. 19 Wind Door | Vol. 20 Black Ice | Vol. 21 Overnight Parking | Vol. 23 Deep Powder | Vol. 24 Carbon Monoxide | Vol. 26 River Fording | Vol. 27 Toilet Survival | Vol. 28 Leave No Trace | Vol. 29 Glacier Boots | Vol. 30 3-Layer Dress | Vol. 31 Electronics | Vol. 32 Kitchen Etiquette | Vol. 33 Souvenirs | Vol. 34 Language | Vol. 35 Pool Etiquette | Vol. 36 Hot Tub Cabins | Vol. 37 Hotel Breakfast | Vol. 38 Wild Springs | Vol. 39 Spa Duel | Vol. 40 Sauna Hotels | Vol. 41 Winter Soaking | Vol. 42 Secret Lagoon | Vol. 43 Supermarket Guide | Vol. 50 Seasonal Duel',
         expeditions: 'Expeditions',
-        aurora: 'Aurora Hunting',
+        flights: 'Flights',
+        flights: '機票',
+        aurora: 'Aurora',
         glacier: 'Glaciers & Spas',
-        selfDrive: 'Routes & Drive',
+        selfDrive: 'Drive',
         dining: 'Dining Guide',
-        articles: 'Field Articles',
-        blizzardBtn: '⚠️ Road Alert',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ Alerts',
         heroSubtitle: 'From sub-zero 3-layer tactics and budget supermarket gourmet to 24-hour urban walks and blizzard survival field notes. An indispensable journal for Arctic explorers.',
         articlesHeading: 'Field Notes <span class="italic font-normal">&amp;</span> Arctic Chronicles',
         articlesSubHeading: '50 In-Depth Arctic Field Expeditions: firsthand trials, routing strategies, and extreme weather response protocols. Features series filtering, keyword search, and reader mode.',

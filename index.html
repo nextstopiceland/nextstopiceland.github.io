@@ -29,7 +29,7 @@
               border: 'rgba(255, 255, 255, 0.12)',
               cyan: '#38BDF8',
               teal: '#2DD4BF',
-              aurora: '#34D399',
+              aurora: '極光',
               gold: '#FBBF24',
               navy: '#0E2439'
             }
@@ -209,14 +209,14 @@
         </div>
       </a>
 
-      <!-- 中央主選單 (Desktop) -->
-      <div class="hidden lg:flex items-center gap-8 text-sm font-medium tracking-wide text-slate-300">
-        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white">冰島探險</a>
-        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white">追極光</a>
-        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white">冰川與溫泉</a>
-        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white">路線與自駕</a>
-        <a href="dining.html" data-i18n="dining" class="nav-glow-item hover:text-white">全島餐廳</a>
-        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white">冰島紀錄文章</a>
+            <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
+        <a href="flights.html" data-i18n="flights" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
       </div>
 
       <!-- 右側功能區: 警報按鈕 + 語言切換 + 手機漢堡 -->
@@ -224,7 +224,7 @@
         <!-- 暴風雪/路況警報膠囊 -->
         <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+          <span data-i18n="blizzardBtn">⚠️ 路況</span>
         </button>
 
         <!-- 雙語切換按鈕膠囊 -->
@@ -259,13 +259,13 @@
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
     </div>
-    <div class="flex flex-col gap-6 py-8 text-lg font-medium">
-      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors">冰島探險</a>
-      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors">追極光</a>
-      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors">冰川與溫泉</a>
-      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors">路線與自駕</a>
-      <a href="dining.html" onclick="toggleMobileMenu()" data-i18n="dining" class="hover:text-cyan-400 transition-colors">全島餐廳</a>
-      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors">冰島紀錄文章</a>
+        <div class="flex flex-col gap-6 py-8 text-lg font-medium">
+      <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors whitespace-nowrap">探險</a>
+      <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors whitespace-nowrap">極光</a>
+      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors whitespace-nowrap">冰川和溫泉</a>
+      <a href="flights.html" onclick="toggleMobileMenu()" data-i18n="flights" class="hover:text-cyan-400 transition-colors whitespace-nowrap">機票</a>
+      <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors whitespace-nowrap">自駕</a>
+      <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors whitespace-nowrap">Blog</a>
     </div>
     <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
       <button onclick="openSosModal(); toggleMobileMenu();" class="w-full py-3 rounded-full bg-red-600/30 border border-red-500/50 text-red-200 font-semibold flex items-center justify-center gap-2">
@@ -1262,13 +1262,14 @@
         footerLinkWeather: '天氣和路況',
         alertLabel: '⚠️ 路況速報',
         alertTicker: 'Road.is & SafeTravel.is: 南岸維克 (Vík) 路段強風特警 42m/s ｜ 瓦特納冰川段局部黑冰 ｜ 今夜極光指數 KP 4.8 活躍',
-        expeditions: '冰島探險',
-        aurora: '追極光',
-        glacier: '冰川與溫泉',
-        selfDrive: '路線與自駕',
+        expeditions: '探險',
+        flights: '機票',
+        aurora: '極光',
+        glacier: '冰川和溫泉',
+        selfDrive: '自駕',
         dining: '全島餐廳',
-        articles: '冰島紀錄文章',
-        blizzardBtn: '⚠️ 路況警報',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ 路況',
         bookingDestLabel: 'Destinations',
         bookingDateLabel: 'Details (Dates & Explorers)',
         checkBtn: 'Check Availability',
@@ -1311,12 +1312,14 @@
         alertLabel: '⚠️ Road Alert',
         alertTicker: 'Road.is & SafeTravel.is: Severe wind warning at Vík 42m/s | Black ice at Vatnajökull sector | Aurora KP 4.8 tonight',
         expeditions: 'Expeditions',
-        aurora: 'Aurora Hunting',
+        flights: 'Flights',
+        flights: '機票',
+        aurora: 'Aurora',
         glacier: 'Glaciers & Spas',
-        selfDrive: 'Routes & Drive',
+        selfDrive: 'Drive',
         dining: 'Dining & Food',
-        articles: 'Field Articles',
-        blizzardBtn: '⚠️ Road Alert',
+        articles: 'Blog',
+        blizzardBtn: '⚠️ Alerts',
         bookingDestLabel: 'Destinations',
         bookingDateLabel: 'Details (Dates & Explorers)',
         checkBtn: 'Check Availability',
