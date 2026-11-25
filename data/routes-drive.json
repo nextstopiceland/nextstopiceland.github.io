@@ -298,7 +298,7 @@
       "riverCrossingStatusEn": "✕ River crossing void all insurances",
       "recommendedSeasonZh": "5月中旬至9月（全島無雪季最佳）",
       "recommendedSeasonEn": "Mid-May to September (Snow-free)",
-      "estDailyEur": "€45 – €75 / 日 (約 NT$1,550 – $2,600)",
+      "estDailyEur": "€45 – €75 / 日",
       "priceEurMin": 45,
       "priceEurMax": 75,
       "bestForZh": "夏季1號公路柏油路面、黃金圈一日遊、單人或雙人情侶背包預算旅行",
@@ -306,7 +306,8 @@
       "warningsZh": "嚴禁冬季雪季或結冰時段行駛！底盤低、無雪釘，一旦遭遇路面暗冰或積雪極易打滑落溝，拖車起跳價約 €1,500 起。",
       "warningsEn": "Never drive in winter snow/ice. Low clearance and lack of studded tires make it vulnerable to black ice.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80"
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80",
+      "estDailyEurEn": "€45 – €75 / day"
     },
     {
       "id": "vehicle-4wd-suv",
@@ -328,7 +329,7 @@
       "riverCrossingStatusEn": "✕ River crossing strictly forbidden",
       "recommendedSeasonZh": "全年皆宜（冬季 10月至4月強制配備金屬鋼釘雪胎）",
       "recommendedSeasonEn": "Year-round (Metal-studded winter tires mandated in winter)",
-      "estDailyEur": "€85 – €145 / 日 (約 NT$2,900 – $5,000)",
+      "estDailyEur": "€85 – €145 / 日",
       "priceEurMin": 85,
       "priceEurMax": 145,
       "bestForZh": "冰島 80% 旅客最優解！冬日追極光、南岸與斯奈山自駕、小家庭 2-4 人行李空間充裕",
@@ -336,7 +337,8 @@
       "warningsZh": "底盤離地高於小轎車，但仍非重型越野車，遇暴風雪新積雪深度超過 15 公分時仍可能托底，應放慢車速穩行。",
       "warningsEn": "Higher clearance than sedans, but caution required in blizzards with >15cm fresh snow.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80"
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80",
+      "estDailyEurEn": "€85 – €145 / day"
     },
     {
       "id": "vehicle-heavy-4x4-expedition",
@@ -358,7 +360,7 @@
       "riverCrossingStatusEn": "✓ Moderate river-crossing capability with high intake snorkel",
       "recommendedSeasonZh": "6月底至9月初（高地開放期）及深冬極端風雪季",
       "recommendedSeasonEn": "Late June to early Sept (Highland open) & deep winter blizzards",
-      "estDailyEur": "€160 – €290 / 日 (約 NT$5,500 – $10,000)",
+      "estDailyEur": "€160 – €290 / 日",
       "priceEurMin": 160,
       "priceEurMax": 290,
       "bestForZh": "深入蘭曼納勞卡 (F208)、索斯莫克 (Þórsmörk)、阿斯恰火山、深冬極地追光遠征",
@@ -366,7 +368,8 @@
       "warningsZh": "雖然車體強悍，但租車合約皆明文排除「渡河進水損壞」，涉水前務必下車踏勘水深、順水流斜向前進，切勿盲目衝水。",
       "warningsEn": "River water damage is excluded from standard insurance. Always wade and inspect depth before crossing.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80",
+      "estDailyEurEn": "€160 – €290 / day"
     },
     {
       "id": "vehicle-7-9-seater-van",
@@ -388,7 +391,7 @@
       "riverCrossingStatusEn": "✕ River crossing strictly forbidden",
       "recommendedSeasonZh": "全年皆宜（冬季標配金屬雪釘胎＋加熱後視鏡）",
       "recommendedSeasonEn": "Year-round with winter studded tires & heated mirrors",
-      "estDailyEur": "€140 – €230 / 日 (約 NT$4,800 – $7,900)",
+      "estDailyEur": "€140 – €230 / 日",
       "priceEurMin": 140,
       "priceEurMax": 230,
       "bestForZh": "5-8人好友出遊、三代同堂家庭，全車大行李箱免拆裝，一人平均分攤僅 €20/天極致划算",
@@ -396,7 +399,8 @@
       "warningsZh": "車身寬且長，倒車與維克鎮狹窄停車場需格外小心，遇冰島側風強烈時應雙手握緊方向盤並降速行駛。",
       "warningsEn": "Longer wheelbase and higher crosswind profile. Hold steering wheel with both hands in gusts.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80"
+      "image": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+      "estDailyEurEn": "€140 – €230 / day"
     },
     {
       "id": "vehicle-4x4-rooftop-tent",
@@ -418,7 +422,7 @@
       "riverCrossingStatusEn": "✕ River crossing forbidden; standard insurance exclusions apply",
       "recommendedSeasonZh": "6月至9月夏季最佳（氣溫適宜車頂帳露營，全島營地全面開放）",
       "recommendedSeasonEn": "June to September (Ideal summer temperatures for rooftop camping)",
-      "estDailyEur": "€95 – €160 / 日 (約 NT,250 – ,500)",
+      "estDailyEur": "€95 – €160 / 日",
       "priceEurMin": 95,
       "priceEurMax": 160,
       "bestForZh": "喜愛戶外輕量探險、想深入高地 F-Road 又擔心大露營車笨重難開的年輕背包情侶與攝影師",
@@ -426,7 +430,8 @@
       "warningsZh": "車頂帳受風面較大，遇 15 m/s 以上強陣風不可展開搭建；夜宿依法仍必須進入合法露營地，嚴禁隨意路邊野營。",
       "warningsEn": "Never open tent in winds >15 m/s. Overnight camping strictly restricted to official campsites.",
       "rentalUrl": "https://www.campervanplanet.com/iceland-rv-rental",
-      "image": "https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1000&q=80"
+      "image": "https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1000&q=80",
+      "estDailyEurEn": "€95 – €160 / day"
     },
     {
       "id": "vehicle-family-luxury-motorhome",
@@ -448,7 +453,7 @@
       "riverCrossingStatusEn": "✕ Strictly forbidden to ford any rivers or deep water",
       "recommendedSeasonZh": "5月至10月（車載供暖熱水系統完善；深冬大雪時受風面極大需特別謹慎）",
       "recommendedSeasonEn": "May to October (Central heating & water systems optimal)",
-      "estDailyEur": "€220 – €390 / 日 (約 NT,500 – ,500)",
+      "estDailyEur": "€220 – €390 / 日",
       "priceEurMin": 220,
       "priceEurMax": 390,
       "bestForZh": "帶長輩、小孩的三代同堂家庭，或 4-6 位朋友包車分攤旅費，重視隱私與洗澡如廁便利性的頂級玩家",
@@ -456,7 +461,8 @@
       "warningsZh": "車身長度達 6-7 公尺且受風面積龐大，遇黃色/紅色強風警報（>17 m/s）必須立即停止行駛靠邊避風；倒車請務必派副駕下車引導。",
       "warningsEn": "High crosswind sensitivity due to size. Pull over when wind >17 m/s. Always use a spotter when reversing.",
       "rentalUrl": "https://www.campervanplanet.com/iceland-rv-rental",
-      "image": "https://images.unsplash.com/photo-1571863533956-01c88e79957e?auto=format&fit=crop&w=1000&q=80"
+      "image": "https://images.unsplash.com/photo-1571863533956-01c88e79957e?auto=format&fit=crop&w=1000&q=80",
+      "estDailyEurEn": "€220 – €390 / day"
     }
   ],
   "insurances": [
