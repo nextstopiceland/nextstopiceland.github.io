@@ -8,8 +8,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=600&q=80",
       "alt": "Ice Cave Tours",
-      "url": "https://www.getyourguide.com/s/?q=Iceland+Crystal+Blue+Ice+Cave+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "glaciers-spas.html#ice-caves",
+      "isExternal": false,
       "accentColor": "cyan"
     },
     {
@@ -20,8 +20,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1506494491502-7563f654329e?auto=format&fit=crop&w=600&q=80",
       "alt": "Iceland Winter Self-Drive Snowy Road",
-      "url": "https://www.getyourguide.com/s/?q=Iceland+Self+Drive+Package&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "routes-drive.html",
+      "isExternal": false,
       "accentColor": "cyan"
     },
     {
@@ -32,8 +32,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
       "alt": "Winter Tours & Packages",
-      "url": "https://www.getyourguide.com/s/?q=Iceland+Winter+Multi+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "expeditions.html",
+      "isExternal": false,
       "accentColor": "cyan"
     },
     {
@@ -44,8 +44,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=600&q=80",
       "alt": "Northern Lights Tours",
-      "url": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "aurora.html",
+      "isExternal": false,
       "accentColor": "emerald"
     },
     {
@@ -56,8 +56,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=600&q=80",
       "alt": "Glacier Lagoon Tours",
-      "url": "https://www.getyourguide.com/s/?q=Jokulsarlon+Glacier+Lagoon+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "glaciers-spas.html#glacier-tours-section",
+      "isExternal": false,
       "accentColor": "cyan"
     },
     {
@@ -68,8 +68,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=600&q=80",
       "alt": "Blue Lagoon Geothermal Spa",
-      "url": "https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland+Transfer+Ticket&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "article-blue-lagoon-vs-sky-lagoon.html",
+      "isExternal": false,
       "accentColor": "teal"
     },
     {
@@ -80,8 +80,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=600&q=80",
       "alt": "Ring Road Tours",
-      "url": "https://www.getyourguide.com/s/?q=Iceland+Ring+Road+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "article-ring-road-clockwise-vs-counter.html",
+      "isExternal": false,
       "accentColor": "cyan"
     },
     {
@@ -92,8 +92,8 @@
       ],
       "imageUrl": "https://images.unsplash.com/photo-1642760421906-a748c1a45907?auto=format&fit=crop&w=600&q=80",
       "alt": "Golden Circle Gullfoss Waterfall & Geysir",
-      "url": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-      "isExternal": true,
+      "url": "routes-drive.html#route-golden-circle-classic",
+      "isExternal": false,
       "accentColor": "cyan"
     }
   ],
