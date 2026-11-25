@@ -62,6 +62,42 @@ const TRIP_GLACIER_LINKS = {
 const TRIP_ICELAND_ALL_URL = "https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576";
 
 // Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
+// 冰島極地探索 8 大自然奇觀專屬分潤直達連結（無日期、帶入專屬分潤參數）
+const ARCTIC_EXPEDITION_LINKS = {
+  gullfossGeysir: {
+    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E9%BB%83%E9%87%91%E5%9C%88%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+  },
+  seljalandsfossWaterfall: {
+    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E5%8D%97%E5%B2%B8%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+  },
+  skogafossWaterfall: {
+    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%93%A6%E7%89%B9%E7%B4%8D%E5%86%B0%E5%8E%9F%20Skaftafell&Allianceid=15214&sid=1209576",
+    hotel: "https://www.booking.com/searchresults.html?ss=Skogar%2C+Iceland&label=iceland_travel"
+  },
+  reynisfjaraBlackBeach: {
+    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B6%AD%E5%85%8B%E9%BB%91%E6%B2%99%E7%81%98&Allianceid=15214&sid=1209576",
+    hotel: "https://www.booking.com/searchresults.html?ss=Vik%2C+Iceland&label=iceland_travel"
+  },
+  jokulsarlonDiamondBeach: {
+    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%82%91%E5%8F%A4%E6%B2%99%E9%BE%8D%E5%86%B0%E6%B2%B3%E6%B9%96&Allianceid=15214&sid=1209576",
+    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%82%91%E5%8F%A4%E6%B2%99%E9%BE%8D%E5%86%B0%E6%B2%B3%E6%B9%96%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+  },
+  fagradalsfjallVolcano: {
+    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+  },
+  vestmannaeyjarVolcanoIsland: {
+    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    hotel: "https://www.booking.com/searchresults.html?ss=Hella%2C+Iceland&label=iceland_travel"
+  },
+  dettifossDiamondCircle: {
+    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=OP5GPUI&utm_medium=online_publisher",
+    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E9%98%BF%E5%85%8B%E9%9B%B7%E9%87%8C%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+  }
+};
+
 // Booking.com 4 大極光旅宿專屬直達分潤搜尋連結
 const BOOKING_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://www.booking.com/searchresults.html?ss=Panorama+Glass+Lodge%2C+Hella%2C+Iceland&label=iceland_travel",
@@ -313,6 +349,7 @@ if (typeof window !== 'undefined') {
   window.TRIP_AFFILIATE_QUERY = TRIP_AFFILIATE_QUERY;
   window.TRIP_GLACIER_LINKS = TRIP_GLACIER_LINKS;
   window.TRIP_ICELAND_ALL_URL = TRIP_ICELAND_ALL_URL;
+  window.ARCTIC_EXPEDITION_LINKS = ARCTIC_EXPEDITION_LINKS;
   window.BOOKING_AURORA_LODGE_LINKS = BOOKING_AURORA_LODGE_LINKS;
   window.TRIP_AURORA_LODGE_LINKS = TRIP_AURORA_LODGE_LINKS;
   window.getAffiliateUrl = getAffiliateUrl;
@@ -323,6 +360,7 @@ if (typeof window !== 'undefined') {
     CONFIG: AFFILIATE_CONFIG,
     TRIP_GLACIER_LINKS: TRIP_GLACIER_LINKS,
     TRIP_ICELAND_ALL_URL: TRIP_ICELAND_ALL_URL,
+    ARCTIC_EXPEDITION_LINKS: ARCTIC_EXPEDITION_LINKS,
     BOOKING_AURORA_LODGE_LINKS: BOOKING_AURORA_LODGE_LINKS,
     TRIP_AURORA_LODGE_LINKS: TRIP_AURORA_LODGE_LINKS,
     getUrl: getAffiliateUrl,
@@ -346,6 +384,7 @@ if (typeof module !== 'undefined' && module.exports) {
     TRIP_AFFILIATE_QUERY,
     TRIP_GLACIER_LINKS,
     TRIP_ICELAND_ALL_URL,
+    ARCTIC_EXPEDITION_LINKS,
     BOOKING_AURORA_LODGE_LINKS,
     TRIP_AURORA_LODGE_LINKS,
     getAffiliateUrl,

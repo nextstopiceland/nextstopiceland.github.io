@@ -1510,6 +1510,9 @@
         // 生成文內超連結 (In-Text Affiliate Links)
         const linksHtml = (item.inlineKeywords || []).map(kw => {
           const label = isEn ? kw.en : kw.zh;
+          if (kw.url) {
+            return `<a href="${kw.url}" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">${label}</a>`;
+          }
           return renderInlineLink(label, kw.type, kw.kwEn, kw.kwZh, { lang: currentLang, theme: 'dark' });
         }).join(' • ');
 
