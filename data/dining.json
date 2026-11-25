@@ -761,7 +761,7 @@
       "orderTipZh": "許多傳統公路加油站或咖啡廳提供「免費續碗（Free Refill）」，搭配黃金奶油抹歐式硬麵包是極致享受。",
       "orderTipEn": "Many rural cafes and gas stations offer free soup refills with crusty sourdough and Icelandic butter.",
       "priceRange": "$$",
-      "imageUrl": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "images/dining/kjotsupa-lamb-soup.png"
     },
     {
       "id": "humarsupa-lobster-soup",
@@ -774,7 +774,7 @@
       "orderTipZh": "東南角赫本（Höfn）是冰島龍蝦之都，當地品嚐鮮度最高；沾浸剛出爐麵包連一滴湯汁都不浪費。",
       "orderTipEn": "Höfn in southeast Iceland is the langoustine capital. Always mop up every drop with complimentary warm bread.",
       "priceRange": "$$$",
-      "imageUrl": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "images/dining/humarsupa-lobster-soup.png"
     },
     {
       "id": "skyr-yogurt",
@@ -787,7 +787,7 @@
       "orderTipZh": "超市（如 Bónus）購買最划算（約 200-300 ISK），推薦香草（Vanilla）、烤蘋果肉桂或野生藍莓口味，早餐出發必備。",
       "orderTipEn": "Grab from Bónus supermarkets (200-300 ISK); vanilla, baked apple cinnamon, or bilberry are top road-trip favorites.",
       "priceRange": "$",
-      "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "images/dining/skyr-yogurt.png"
     },
     {
       "id": "hakarl-brennivin",
@@ -800,7 +800,7 @@
       "orderTipZh": "各大市集、跳蚤市場 Kolaportið 或雷克雅維克傳統餐館皆有微型一口份量；咀嚼 3 秒後一口乾下黑死酒才算完成儀式！",
       "orderTipEn": "Order tasting cube sampler at Kolaportið flea market or traditional pubs. Chew twice, breathe through mouth, and down the Brennivín!",
       "priceRange": "$$",
-      "imageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "images/dining/hakarl-brennivin.png"
     }
   ],
   "budgetTips": [
@@ -813,7 +813,7 @@
       "contentZh": "冰島外食每餐人均約 3,000 - 6,000 ISK（約 700 - 1,400 台幣）。自駕者請善用全島連鎖超市：最便宜首選『小粉紅豬（Bónus）』，其次為蔬果肉品齊全的『Krónan』；千萬避免 24 小時營業的 10-11 超市（定價高出 30-50%）。採買必備：Skyr 優格、冷凍熟小蝦仁、義大利麵、切片火腿與吐司，搭配氣炸鍋或青旅廚房可大幅節省開銷。",
       "contentEn": "Eating out costs 3,000 - 6,000 ISK per person per meal. Cut costs drastically by stocking up at pink pig 'Bónus' and fresh-produce 'Krónan'. Strictly avoid '10-11' convenience stores where prices are marked up 30-50%. Essential cart items: Skyr, frozen cooked prawns, pasta, cured ham, and loaf bread.",
       "icon": "shopping-cart",
-      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
+      "imageUrl": "images/dining/bonus-kronan-supermarket.png"
     },
     {
       "id": "tap-water-coffee-refill",
