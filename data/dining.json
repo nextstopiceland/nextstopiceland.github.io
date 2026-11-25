@@ -459,6 +459,29 @@
         "lng": -23.2595
       },
       "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "plan-b-burger-reykjavik",
+      "nameZh": "Plan B Smassburger 經典雙層酥脆壓烤牛肉漢堡與羊肉漢堡",
+      "nameEn": "Plan B Smassburger",
+      "region": "reykjavik",
+      "regionNameZh": "雷克雅維克市區",
+      "regionNameEn": "Downtown Reykjavík",
+      "category": "street-food",
+      "categoryZh": "平價街頭美食與漢堡",
+      "categoryEn": "Burgers & Casual Dining",
+      "priceLevel": "$$",
+      "specialtyZh": "美式高溫壓烤雙層牛肉漢堡（Smassburger，邊緣極度酥脆焦香！）、冰島小羔羊起司漢堡（Lamb Smass）、香脆美式炸雞與濃郁奶昔",
+      "specialtyEn": "Crispy lace-edged smashed beef burgers, signature Plan B sauce, unique Icelandic Lamb Smass, PFC fried chicken & thick shakes",
+      "openingHoursZh": "每日 11:00 - 21:00（市中心店週日休，東區店每日營業）",
+      "openingHoursEn": "Daily 11:00 - 21:00 (Suðurlandsbraut open daily; Skólavörðustígur closed Sundays)",
+      "reservationTipZh": "不需預約，隨到隨點；店內出餐迅速，亦支援外帶或車上享用，自駕出發前外帶超方便。",
+      "reservationTipEn": "Casual counter service, no reservations needed. Quick dine-in or takeaway.",
+      "coordinates": {
+        "lat": 64.1425,
+        "lng": -21.8906
+      },
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
     }
   ],
   "cafes": [
@@ -609,19 +632,19 @@
       }
     },
     {
-      "id": "vox-brasserie-hilton-nordica",
-      "nameZh": "VOX Brasserie 冰島生蠔、熟成冷肉與頂級週日早午餐",
-      "nameEn": "VOX Brasserie",
-      "regionZh": "雷克雅維克商務金融區",
-      "regionEn": "Suðurlandsbraut, Reykjavík",
-      "buffetTypeZh": "週六～週日經典北歐早午餐盛宴（The Famous VOX Weekend Brunch）",
-      "buffetTypeEn": "Legendary Weekend Nordic Gourmet Brunch Buffet",
-      "priceRangeEur": "€55 - €75 / person",
-      "targetAudienceZh": "全冰島最富盛名的五星早午餐之一！融合新鮮生蠔、慢烤熟成肉、手作生魚片與頂級法式甜點塔，極受本地家庭聚會追捧（強烈建議提早訂位）。",
-      "targetAudienceEn": "Iceland's most iconic luxury weekend brunch: fresh oysters, gravlax, house-cured meats, and a towering pastry selection.",
+      "id": "plan-b-burger-reykjavik",
+      "nameZh": "Plan B Smassburger 經典雙層酥脆壓烤牛肉漢堡與羊肉漢堡",
+      "nameEn": "Plan B Smassburger",
+      "regionZh": "雷克雅維克市區（Suðurlandsbraut 4 ＆ 市中心）",
+      "regionEn": "Suðurlandsbraut 4 & Skólavörðustígur 8, Reykjavík",
+      "buffetTypeZh": "美式爆汁 Smash Burger ＆ 冰島小羔羊起司漢堡套餐",
+      "buffetTypeEn": "Signature Smashed Beef & Icelandic Lamb Burgers, Fries & Shakes",
+      "priceRangeEur": "€16 - €24 / person",
+      "targetAudienceZh": "雷克雅維克最夯美式 Smash Burger 名店！鐵板高溫壓烤出邊緣極致焦脆爆汁肉排、濃郁切達起司、特製 Plan B 秘醬，還有限定冰島小羔羊肉堡（Lamb Smass），自駕快速補充熱量絕佳首選。",
+      "targetAudienceEn": "Reykjavík's premier smashed burger spot. Ultra-crispy lace-edged beef patties, melted cheddar, signature sauce, and unique Icelandic Lamb Smass burgers with crispy fries.",
       "coordinates": {
-        "lat": 64.1378,
-        "lng": -21.8845
+        "lat": 64.1425,
+        "lng": -21.8906
       }
     },
     {
