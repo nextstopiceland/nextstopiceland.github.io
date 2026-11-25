@@ -206,71 +206,63 @@
     </section>
 
     <!-- ======================================================== -->
-    <!-- 2. 冰川雪霧白亮色區塊 1：今日道路封閉與施工警報 (ROAD CLOSURES) -->
+    <!-- 2. 極夜深海藍區塊 1：今日道路封閉與施工警報 (ROAD CLOSURES) -->
     <!-- ======================================================== -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#f4f7fa] text-[#06101c]">
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#06101c] text-white border-t border-white/10">
       <div class="max-w-7xl mx-auto space-y-8">
         
-        <!-- 區塊標題 -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-300">
-          <div class="space-y-1">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-800 font-semibold">VEGAGERÐIN OFFICIAL BULLETINS</span>
-              <span class="px-2 py-0.5 bg-amber-100 border border-amber-300 text-amber-900 text-[10px] font-mono">今日重點管制</span>
-            </div>
-            <h2 class="font-editorial text-3xl sm:text-4xl text-[#06101c] font-normal">
-              Today's Road Closures &amp; Advisories
-            </h2>
-            <p class="text-xs sm:text-sm text-slate-600 font-sans italic">
-              出發前請先查看最新道路施工、季節性封閉與強風管制狀態
-            </p>
-          </div>
-          <div class="text-xs font-mono text-slate-500">
-            即時來源：Umferdin.is 冰島公路管理局
-          </div>
+        <!-- 區塊標題 (置中) -->
+        <div class="pb-6 border-b border-white/10 text-center space-y-2">
+          <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">VEGAGERÐIN OFFICIAL BULLETINS</span>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-white font-normal tracking-[0.03em]">
+            Today's Road Closures &amp; Advisories
+          </h2>
+          <p class="text-xs sm:text-sm text-cyan-200/80 font-sans italic max-w-2xl mx-auto">
+            出發前請先查看最新道路施工、季節性封閉與強風管制狀態
+          </p>
         </div>
 
-        <!-- 雙欄純白直角卡片 -->
+        <!-- 雙欄深海藍半透明磨砂卡片 -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <!-- 卡片 1: 道路施工與橋樑限速 -->
-          <div class="bg-white border border-slate-200 p-6 rounded-none space-y-4 shadow-sm">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-amber-400/40 p-6 rounded-none space-y-4 shadow-xl transition-all">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 bg-amber-50 border border-amber-300 text-amber-800 font-mono text-xs font-semibold uppercase">
+              <span class="px-2.5 py-1 bg-amber-950/80 border border-amber-500/40 text-amber-300 font-mono text-xs font-semibold uppercase">
                 ⚠️ 道路施工與限速 (Road Works)
               </span>
-              <span class="text-xs font-mono text-slate-500">1 號公路 (Hringvegur)</span>
+              <span class="text-xs font-mono text-slate-400">1 號公路 (Hringvegur)</span>
             </div>
-            <h3 class="font-editorial text-2xl text-[#06101c] font-normal">
+            <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal">
               南岸橋樑與厄爾富薩（Ölfusá）維修工區
             </h3>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans font-light">
               環島公路 1 號於塞爾福斯（Selfoss）厄爾富薩橋及南岸局部單線橋樑進行路面重整與伸縮縫檢查，工區速限降至 30–50 km/h。對向車輛請嚴格遵守單線通車號誌與先到先過原則，遇強陣風時嚴禁超車。
             </p>
-            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
-              <span class="text-slate-500">建議行車時速：30 km/h</span>
-              <a href="https://maps.google.com/?q=Selfoss+Olfusa+Bridge+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+            <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+              <span class="text-amber-300/90">建議行車時速：30 km/h</span>
+              <a href="https://maps.google.com/?q=Selfoss+Olfusa+Bridge+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                 在 Google 地圖上查看位置
               </a>
             </div>
           </div>
 
           <!-- 卡片 2: 季節性封閉與高地管制 -->
-          <div class="bg-white border border-slate-200 p-6 rounded-none space-y-4 shadow-sm">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-rose-400/40 p-6 rounded-none space-y-4 shadow-xl transition-all">
             <div class="flex items-center justify-between">
-              <span class="px-2.5 py-1 bg-rose-50 border border-rose-300 text-rose-800 font-mono text-xs font-semibold uppercase">
+              <span class="px-2.5 py-1 bg-rose-950/80 border border-rose-500/40 text-rose-300 font-mono text-xs font-semibold uppercase">
                 ⛔ 季節性全面封閉 (Impassable / Closed)
               </span>
-              <span class="text-xs font-mono text-rose-700 font-bold">冬季嚴禁駛入</span>
+              <span class="text-xs font-mono text-rose-400 font-bold">冬季嚴禁駛入</span>
             </div>
-            <h3 class="font-editorial text-2xl text-[#06101c] font-normal">
+            <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal">
               內陸高地 F-Roads 全線 ＆ 東部隘口山路
             </h3>
-            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed font-sans font-light">
               全島內陸高地（F-Roads，包括 F208、F26、F35 等）進入冬季深積雪冰封期，全線處於「無法通行（Ófært / Impassable）」狀態。東部峽灣 Öxi（939 號）及 Breiðdalsheiði（95 號）隘口隨時實施管制，一般四驅或普通租車強行駛入將喪失保險效力並面臨重額救援罰款。
             </p>
-            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
-              <span class="text-rose-700">救援收費自負 300,000+ ISK</span>
-              <a href="https://maps.google.com/?q=Oxi+Pass+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+            <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+              <span class="text-rose-400">救援收費自負 300,000+ ISK</span>
+              <a href="https://maps.google.com/?q=Oxi+Pass+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                 在 Google 地圖上查看位置
               </a>
             </div>
@@ -278,19 +270,19 @@
         </div>
 
         <!-- 官方三大入口連結列 -->
-        <div class="p-6 bg-white border border-slate-200 rounded-none flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div class="p-6 bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div class="space-y-0.5">
-            <span class="text-xs font-mono uppercase tracking-widest text-slate-500 font-semibold">OFFICIAL ARCTIC ROAD NETWORKS</span>
-            <p class="text-sm font-bold text-[#06101c]">冰島官方行車與氣象權威通報系統</p>
+            <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">OFFICIAL ARCTIC ROAD NETWORKS</span>
+            <p class="text-sm font-bold text-white">冰島官方行車與氣象權威通報系統</p>
           </div>
           <div class="flex items-center gap-6 flex-wrap text-xs font-mono">
-            <a href="https://umferdin.is/en" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+            <a href="https://umferdin.is/en" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
               Road.is 冰島公路局全島即時封路與積雪地圖
             </a>
-            <a href="https://en.vedur.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+            <a href="https://en.vedur.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
               Vedur.is 冰島氣象局暴風雪預警
             </a>
-            <a href="https://safetravel.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+            <a href="https://safetravel.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
               SafeTravel.is 官方安全警報與路線報備
             </a>
           </div>
@@ -300,52 +292,53 @@
     </section>
 
     <!-- ======================================================== -->
-    <!-- 3. 冰川雪霧白亮色區塊 2：即時路況相機快照 (LIVE ROAD WEBCAMS) -->
+    <!-- 3. 極夜深海藍區塊 2：即時路況相機快照 (LIVE ROAD WEBCAMS) -->
     <!-- ======================================================== -->
-    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#f4f7fa] text-[#06101c] border-t border-slate-300">
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#06101c] text-white border-t border-white/10">
       <div class="max-w-7xl mx-auto space-y-8">
         
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-300">
-          <div class="space-y-1">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-800 font-semibold">VEGAGERÐIN TRAFFIC WEBCAMS</span>
-              <span class="px-2 py-0.5 bg-emerald-100 border border-emerald-300 text-emerald-900 text-[10px] font-mono">每 10-15 分鐘快照</span>
-            </div>
-            <h2 class="font-editorial text-3xl sm:text-4xl text-[#06101c] font-normal">
-              Live Road Webcams
-            </h2>
-            <p class="text-xs sm:text-sm text-slate-600 font-sans italic">
-              冰島公路局 Vegagerðin 現場實景攝影機，直觀判斷山口路面結冰與能見度
-            </p>
+        <!-- 區塊標題 (置中) -->
+        <div class="pb-6 border-b border-white/10 text-center space-y-2">
+          <div class="flex items-center justify-center gap-2">
+            <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 font-semibold">VEGAGERÐIN TRAFFIC WEBCAMS</span>
+            <span class="px-2 py-0.5 bg-emerald-950/80 border border-emerald-500/30 text-emerald-300 text-[10px] font-mono">每 10-15 分鐘快照</span>
           </div>
-          <button onclick="refreshWebcams()" class="px-3.5 py-1.5 border border-slate-300 bg-white hover:bg-slate-50 text-xs font-mono text-slate-700 transition-colors flex items-center gap-1.5 cursor-pointer">
-            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-slate-500"></i>
-            <span>刷新相機畫面</span>
-          </button>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-white font-normal tracking-[0.03em]">
+            Live Road Webcams
+          </h2>
+          <p class="text-xs sm:text-sm text-cyan-200/80 font-sans italic max-w-2xl mx-auto">
+            冰島公路局 Vegagerðin 現場實景攝影機，直觀判斷山口路面結冰與能見度
+          </p>
+          <div class="pt-2 flex justify-center">
+            <button onclick="refreshWebcams()" class="px-3.5 py-1.5 border border-white/15 bg-white/5 hover:bg-white/10 text-xs font-mono text-cyan-300 transition-colors flex items-center gap-1.5 cursor-pointer">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-cyan-400"></i>
+              <span>刷新相機畫面</span>
+            </button>
+          </div>
         </div>
 
-        <!-- 4 欄純白直角卡片網格 -->
+        <!-- 4 欄深海藍半透明直角卡片網格 -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           
           <!-- Webcam 1: Hellisheiði -->
-          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
-            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 rounded-none overflow-hidden flex flex-col justify-between shadow-xl transition-all">
+            <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
               <img id="webcam-img-1" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hellisheidi_1.jpg" alt="Hellisheiði Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80';">
-              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                 LIVE CAM 01
               </div>
             </div>
-            <div class="p-4 space-y-2">
-              <div class="space-y-0.5">
-                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH-WEST PASS · 379M</span>
-                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Hellisheiði · 地獄之子山口</h4>
+            <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+              <div class="space-y-1">
+                <span class="text-[10px] font-mono uppercase text-slate-400 block">SOUTH-WEST PASS · 379M</span>
+                <h4 class="font-editorial text-xl text-white font-normal">Hellisheiði · 地獄之子山口</h4>
+                <p class="text-xs text-slate-300 leading-normal font-sans font-light">
+                  雷克雅維克通往南岸必經高地風口，冬季常有暴雪強風與黑冰封路。
+                </p>
               </div>
-              <p class="text-xs text-slate-600 leading-normal">
-                雷克雅維克通往南岸必經高地風口，冬季常有暴雪強風與黑冰封路。
-              </p>
-              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
                 <span class="text-slate-400">剛剛同步更新</span>
-                <a href="https://maps.google.com/?q=Hellisheidi+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                <a href="https://maps.google.com/?q=Hellisheidi+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                   在 Google 地圖上查看
                 </a>
               </div>
@@ -353,24 +346,24 @@
           </div>
 
           <!-- Webcam 2: Reynisfjall -->
-          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
-            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 rounded-none overflow-hidden flex flex-col justify-between shadow-xl transition-all">
+            <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
               <img id="webcam-img-2" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/reynisfjall_1.jpg" alt="Reynisfjall Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80';">
-              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                 LIVE CAM 02
               </div>
             </div>
-            <div class="p-4 space-y-2">
-              <div class="space-y-0.5">
-                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH COAST · VÍK</span>
-                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Reynisfjall · 雷尼斯山 / 維克</h4>
+            <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+              <div class="space-y-1">
+                <span class="text-[10px] font-mono uppercase text-slate-400 block">SOUTH COAST · VÍK</span>
+                <h4 class="font-editorial text-xl text-white font-normal">Reynisfjall · 雷尼斯山 / 維克</h4>
+                <p class="text-xs text-slate-300 leading-normal font-sans font-light">
+                  南岸黑沙灘迎風面關鍵觀測點，經常測得超過 35 m/s 的瞬間毀滅性陣風。
+                </p>
               </div>
-              <p class="text-xs text-slate-600 leading-normal">
-                南岸黑沙灘迎風面關鍵觀測點，經常測得超過 35 m/s 的瞬間毀滅性陣風。
-              </p>
-              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
                 <span class="text-slate-400">剛剛同步更新</span>
-                <a href="https://maps.google.com/?q=Reynisfjara+Vik+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                <a href="https://maps.google.com/?q=Reynisfjara+Vik+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                   在 Google 地圖上查看
                 </a>
               </div>
@@ -378,24 +371,24 @@
           </div>
 
           <!-- Webcam 3: Skaftafell -->
-          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
-            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 rounded-none overflow-hidden flex flex-col justify-between shadow-xl transition-all">
+            <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
               <img id="webcam-img-3" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/skaftafell_1.jpg" alt="Skaftafell Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80';">
-              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                 LIVE CAM 03
               </div>
             </div>
-            <div class="p-4 space-y-2">
-              <div class="space-y-0.5">
-                <span class="text-[10px] font-mono uppercase text-slate-500 block">VATNAJÖKULL OUTPOST</span>
-                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Skaftafell · 瓦特納冰原前哨</h4>
+            <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+              <div class="space-y-1">
+                <span class="text-[10px] font-mono uppercase text-slate-400 block">VATNAJÖKULL OUTPOST</span>
+                <h4 class="font-editorial text-xl text-white font-normal">Skaftafell · 瓦特納冰原前哨</h4>
+                <p class="text-xs text-slate-300 leading-normal font-sans font-light">
+                  前往冰川健行與傑古沙龍冰河湖前哨站，冬季沙塵與路面積雪即時畫面。
+                </p>
               </div>
-              <p class="text-xs text-slate-600 leading-normal">
-                前往冰川健行與傑古沙龍冰河湖前哨站，冬季沙塵與路面積雪即時畫面。
-              </p>
-              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
                 <span class="text-slate-400">剛剛同步更新</span>
-                <a href="https://maps.google.com/?q=Skaftafell+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                <a href="https://maps.google.com/?q=Skaftafell+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                   在 Google 地圖上查看
                 </a>
               </div>
@@ -403,24 +396,24 @@
           </div>
 
           <!-- Webcam 4: Höfn -->
-          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
-            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 rounded-none overflow-hidden flex flex-col justify-between shadow-xl transition-all">
+            <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
               <img id="webcam-img-4" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hofn_1.jpg" alt="Höfn Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80';">
-              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                 LIVE CAM 04
               </div>
             </div>
-            <div class="p-4 space-y-2">
-              <div class="space-y-0.5">
-                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH-EAST COAST</span>
-                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Höfn · 霍芬東南冰島</h4>
+            <div class="p-4 space-y-2 flex-1 flex flex-col justify-between">
+              <div class="space-y-1">
+                <span class="text-[10px] font-mono uppercase text-slate-400 block">SOUTH-EAST COAST</span>
+                <h4 class="font-editorial text-xl text-white font-normal">Höfn · 霍芬東南冰島</h4>
+                <p class="text-xs text-slate-300 leading-normal font-sans font-light">
+                  1 號公路東南段轉折點，通往東部峽灣前必備路面視野與海風強度檢測。
+                </p>
               </div>
-              <p class="text-xs text-slate-600 leading-normal">
-                1 號公路東南段轉折點，通往東部峽灣前必備路面視野與海風強度檢測。
-              </p>
-              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono">
                 <span class="text-slate-400">剛剛同步更新</span>
-                <a href="https://maps.google.com/?q=Hofn+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                <a href="https://maps.google.com/?q=Hofn+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/40 transition-colors">
                   在 Google 地圖上查看
                 </a>
               </div>
