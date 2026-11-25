@@ -7,7 +7,7 @@
       "cityEn": "Taipei",
       "countryZh": "台灣",
       "countryEn": "Taiwan",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=TPE&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "AMS",
         "FRA",
@@ -22,7 +22,7 @@
       "cityEn": "Hong Kong",
       "countryZh": "香港",
       "countryEn": "Hong Kong",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=HKG&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=HKG&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "LHR",
         "HEL",
@@ -37,7 +37,7 @@
       "cityEn": "Tokyo",
       "countryZh": "日本",
       "countryEn": "Japan",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=TYO&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=TYO&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "HEL",
         "CPH",
@@ -52,7 +52,7 @@
       "cityEn": "Seoul",
       "countryZh": "韓國",
       "countryEn": "South Korea",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=ICN&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=ICN&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "HEL",
         "FRA",
@@ -67,7 +67,7 @@
       "cityEn": "Singapore",
       "countryZh": "新加坡",
       "countryEn": "Singapore",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=SIN&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=SIN&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "LHR",
         "HEL",
@@ -82,7 +82,7 @@
       "cityEn": "Kuala Lumpur",
       "countryZh": "馬來西亞",
       "countryEn": "Malaysia",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=KUL&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=KUL&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "LHR",
         "AMS",
@@ -96,7 +96,7 @@
       "cityEn": "London",
       "countryZh": "英國",
       "countryEn": "UK",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=LON&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=LON&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "Direct / 直飛 3h10m"
       ]
@@ -108,7 +108,7 @@
       "cityEn": "New York",
       "countryZh": "美國",
       "countryEn": "USA",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=NYC&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=NYC&acity=REK&Allianceid=15214&sid=1209576",
       "recommendedGateways": [
         "Direct / 直飛 5h40m"
       ]
@@ -131,7 +131,7 @@
       "bestForOriginsEn": "Hong Kong, Singapore, Kuala Lumpur, Taipei (via connection)",
       "airlinesZh": "英國航空 (BA)、冰島航空 (Icelandair)、易捷航空 (easyJet)",
       "airlinesEn": "British Airways, Icelandair, easyJet",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=LON&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=LON&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "全歐洲飛冰島班次最密集樞紐，機票選擇最多，但切記留意同城不同機場（如 LHR 希斯洛 與 LGW 蓋威克）地面接駁巨額耗時風險。",
       "highlightEn": "Highest flight frequency to Iceland with great deals, but be mindful of airport switches between Heathrow (LHR) and Gatwick (LGW)."
     },
@@ -151,7 +151,7 @@
       "bestForOriginsEn": "Taipei (direct flights via CI / BR / KLM), Hong Kong, Singapore",
       "airlinesZh": "冰島航空 (Icelandair)、荷蘭皇家航空 (KLM)、泛航航空 (Transavia)",
       "airlinesEn": "Icelandair, KLM, Transavia",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=AMS&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=AMS&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "台灣出發最熱門單次轉機樞紐，單一航廈動線流暢，長途直飛銜接冰島航空行李直掛成功率極高。",
       "highlightEn": "Top one-stop transit choice from Taiwan with direct long-haul flights into a single-terminal streamlined layout."
     },
@@ -171,7 +171,7 @@
       "bestForOriginsEn": "Taipei (direct flights via China Airlines), Tokyo, Seoul, Singapore",
       "airlinesZh": "漢莎航空 (Lufthansa)、冰島航空 (Icelandair)",
       "airlinesEn": "Lufthansa, Icelandair",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=FRA&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=FRA&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "星空聯盟（Star Alliance）聯程票黃金搭檔，漢莎與冰島航空行李直掛與遇延誤改簽保障最完善。",
       "highlightEn": "Premier Star Alliance connection point. Lufthansa and Icelandair interline provides optimal baggage check-through and rebooking."
     },
@@ -191,7 +191,7 @@
       "bestForOriginsEn": "Tokyo (direct SAS flights), Bangkok, Singapore, Hong Kong",
       "airlinesZh": "北歐航空 (SAS)、冰島航空 (Icelandair)、挪威穿梭航空 (Norwegian)",
       "airlinesEn": "SAS, Icelandair, Norwegian",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=CPH&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=CPH&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "北歐雙國雙城順遊完美中繼站，機場直通地鐵 15 分鐘進市區，非常適合安排半日快閃丹麥童話小鎮。",
       "highlightEn": "Ideal for multi-destination Nordic travel. Metro connects CPH directly to downtown Copenhagen in 15 minutes."
     },
@@ -211,7 +211,7 @@
       "bestForOriginsEn": "Taipei (direct flights via EVA Air), Hong Kong, Seoul, Tokyo",
       "airlinesZh": "冰島航空 (Icelandair)、法國航空 (Air France)、PLAY Airlines",
       "airlinesEn": "Icelandair, Air France, PLAY Airlines",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=PAR&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=PAR&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "長榮航空直飛巴黎班次穩定，可安排花都法式浪漫順遊，但戴高樂機場腹地巨大，轉機請務必拉長安全餘裕。",
       "highlightEn": "Consistent direct long-haul flights from Asia with chance to explore Paris, but allow ample buffer for terminal transit."
     },
@@ -231,7 +231,7 @@
       "bestForOriginsEn": "Tokyo, Osaka, Seoul, Hong Kong, Singapore (shortest Great Circle route between Asia and Europe)",
       "airlinesZh": "芬蘭航空 (Finnair)、冰島航空 (Icelandair)",
       "airlinesEn": "Finnair, Icelandair",
-      "tripUrl": "https://tw.trip.com/flights/?Allianceid=15214&sid=1209576showfarefirst?dcity=HEL&acity=REK&Allianceid=15214&sid=1209576",
+      "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=HEL&acity=REK&Allianceid=15214&sid=1209576",
       "highlightZh": "地理位置優勢最明顯的極圈大圓航線樞紐，寰宇一家（Oneworld）忠誠飛行常客首選，轉機時間全歐最短最舒適。",
       "highlightEn": "Shortest Great Circle flight path between East Asia and Europe; premier hub for Oneworld travelers."
     }

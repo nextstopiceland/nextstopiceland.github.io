@@ -1,101 +1,44 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" class="scroll-smooth">
+<html lang="zh-TW" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>NEXT STOP: ICELAND | 冰島機票與轉機樞紐全指南</title>
-  <meta name="description" content="飛往冰島 KEF 國際機場航線全指南：歐洲 6 大轉機樞紐、申根入境蓋章時間、冰島航空免費 Stopover 與聯程票防坑守則。">
-  <link rel="manifest" href="./manifest.json">
-  <meta name="theme-color" content="#06090e">
-  <!-- Tailwind CSS CDN & Lucide Icons & Google Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>冰島機票與轉機樞紐攻略 | Flights to Iceland & European Transit Gateways - NEXT STOP: ICELAND</title>
+  <meta name="description" content="冰島機票比價與歐洲六大轉機樞紐指南。亞洲經倫敦、巴黎、阿姆斯特丹、法蘭克福、哥本哈根、赫爾辛基轉機飛雷克雅維克（KEF），冰島航空與廉航對照，以及凱夫拉維克機場落地接駁。">
+  <link rel="canonical" href="https://himydream.github.io/flights.html">
   <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="./js/affiliate-router.js"></script>
-  <script src="./js/live-weather-aurora.js"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            arctic: {
-              black: '#05070B',
-              dark: '#0B111A',
-              card: 'rgba(15, 23, 42, 0.75)',
-              border: 'rgba(255, 255, 255, 0.12)',
-              cyan: '#38BDF8',
-              teal: '#2DD4BF',
-              aurora: '極光',
-              gold: '#FBBF24',
-              navy: '#0E2439'
-            }
-          },
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif']
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="js/affiliate-router.js"></script>
   <style>
-    .font-editorial {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-    }
-    body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
-    }
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
     .glass-dark {
-      background: rgba(11, 17, 26, 0.88);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      background: rgba(6, 16, 28, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
     }
-    .glass-frosted {
-      background: rgba(255, 255, 255, 0.12);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-    }
-    .glass-alert {
-      background: rgba(239, 68, 68, 0.15);
+    .glass-card {
+      background: rgba(255, 255, 255, 0.04);
       backdrop-filter: blur(12px);
-      border: 1px solid rgba(239, 68, 68, 0.35);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
     .nav-glow-item {
       position: relative;
+      transition: all 0.3s ease;
     }
-    .nav-glow-item::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 50%;
-      width: 0%;
-      height: 2px;
-      background: linear-gradient(90deg, #38BDF8, #34D399);
-      box-shadow: 0 0 10px #38BDF8;
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      transform: translateX(-50%);
-    }
-    .nav-glow-item:hover::after {
-      width: 100%;
-    }
-    @keyframes alertGlow {
-      0%, 100% { box-shadow: 0 0 8px rgba(245, 158, 11, 0.4); }
-      50% { box-shadow: 0 0 20px rgba(239, 68, 68, 0.8); }
-    }
-    .animate-pulse-glow {
-      animation: alertGlow 2.5s infinite;
+    .nav-glow-item:hover {
+      text-shadow: 0 0 10px rgba(103, 232, 249, 0.6);
     }
   </style>
-  <script src="./js/favorites.js"></script>
 </head>
-<body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
+<body class="bg-[#06101c] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative overflow-x-hidden flex flex-col justify-between">
 
   <!-- ======================================================== -->
-  <!-- 0. TOP NOTIFICATION ALERT STRIP -->
+  <!-- 0. TOP NOTIFICATION / MARQUEE ALERT STRIP -->
   <!-- ======================================================== -->
   <div id="top-alert-strip" class="relative z-50 bg-gradient-to-r from-red-950/80 via-amber-950/70 to-slate-950/90 border-b border-amber-500/20 text-xs text-amber-200/90 px-4 py-1.5 flex items-center justify-between">
     <div class="flex items-center gap-2 overflow-hidden mx-auto">
@@ -107,7 +50,7 @@
         <span data-i18n="alertTicker">KEF 機場冬季暴風雪運行標準：若遇側風大雪請密切查核航班動態 ｜ 歐洲申根轉機建議預留至少 2.5 小時</span>
       </div>
     </div>
-    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1" title="關閉">
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉">
       <i data-lucide="x" class="w-3.5 h-3.5"></i>
     </button>
   </div>
@@ -117,29 +60,29 @@
   <!-- ======================================================== -->
   <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      
-      <!-- LOGO -->
+
+      <!-- LOGO: 純文字無外框幾何與冰山折線 -->
       <a href="index.html" class="flex items-center gap-3 group shrink-0 focus:outline-none">
         <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
         <div class="flex flex-col">
           <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
             NEXT STOP: ICELAND
           </span>
-          <span class="text-[9px] tracking-[0.25em] text-slate-400 font-medium">NORDIC ARCTIC EXPEDITIONS</span>
+          <span class="text-[9px] tracking-[0.25em] text-cyan-400 font-mono font-medium">FLIGHTS &amp; GATEWAYS</span>
         </div>
       </a>
 
-            <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
       <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
         <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
         <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
         <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
-        <a href="flights.html" data-i18n="flights" class="nav-glow-item text-cyan-300 font-semibold whitespace-nowrap">機票</a>
+        <a href="flights.html" data-i18n="flights" class="nav-glow-item text-cyan-300 font-semibold whitespace-nowrap">機票與轉機</a>
         <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
         <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
       </div>
 
-            <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
+      <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
       <div class="flex items-center gap-3">
         <!-- 路況警報膠囊 -->
         <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
@@ -152,142 +95,516 @@
           <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
           <span id="lang-text">EN</span>
         </button>
+
         <!-- 留言板 ICON ＋ 愛心收藏 ICON (置於翻譯按鈕右側) -->
         <div id="nav-quick-icons" class="flex items-center gap-2 shrink-0">
-          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-full border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
+          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-none border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
             <svg class="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </a>
-          <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
+          <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-none border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
             <span class="text-sm text-rose-400">♥</span>
-            <span class="fav-nav-count px-1 py-0.2 rounded-full bg-rose-500/20 text-[10px]">0</span>
+            <span class="fav-nav-count px-1 py-0.2 rounded-none bg-rose-500/20 text-[10px]">0</span>
           </a>
         </div>
 
-        <!-- 手機端漢堡按鈕 -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+        <!-- 手機漢堡按鈕 -->
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
+
     </nav>
   </header>
 
-  <!-- 手機抽屜選單 -->
-  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-300 flex flex-col p-6 lg:hidden">
+  <!-- 手機側邊抽屜導覽 (Mobile Drawer) -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col p-6">
     <div class="flex items-center justify-between pb-6 border-b border-white/10">
       <span class="text-sm font-bold tracking-widest text-cyan-300">NEXT STOP: ICELAND</span>
       <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-white">
         <i data-lucide="x" class="w-6 h-6"></i>
       </button>
     </div>
-        <div class="flex flex-col gap-6 py-8 text-lg font-medium">
+    <div class="flex flex-col gap-6 py-8 text-lg font-medium">
       <a href="expeditions.html" onclick="toggleMobileMenu()" data-i18n="expeditions" class="hover:text-cyan-400 transition-colors whitespace-nowrap">探險</a>
       <a href="aurora.html" onclick="toggleMobileMenu()" data-i18n="aurora" class="hover:text-cyan-400 transition-colors whitespace-nowrap">極光</a>
       <a href="glaciers-spas.html" onclick="toggleMobileMenu()" data-i18n="glacier" class="hover:text-cyan-400 transition-colors whitespace-nowrap">冰川和溫泉</a>
-      <a href="flights.html" onclick="toggleMobileMenu()" data-i18n="flights" class="text-cyan-400 font-semibold whitespace-nowrap">機票</a>
+      <a href="flights.html" onclick="toggleMobileMenu()" data-i18n="flights" class="text-cyan-400 font-semibold whitespace-nowrap">機票與轉機</a>
       <a href="routes-drive.html" onclick="toggleMobileMenu()" data-i18n="selfDrive" class="hover:text-cyan-400 transition-colors whitespace-nowrap">自駕</a>
       <a href="articles.html" onclick="toggleMobileMenu()" data-i18n="articles" class="hover:text-cyan-400 transition-colors whitespace-nowrap">Blog</a>
     </div>
+    <div class="mt-auto space-y-4 pt-6 border-t border-white/10">
+      <button onclick="openSosModal(); toggleMobileMenu();" class="w-full py-3 rounded-none bg-red-600/30 border border-red-500/50 text-red-200 font-semibold flex items-center justify-center gap-2">
+        <i data-lucide="phone-call" class="w-4 h-4"></i>
+        <span>直撥 112 緊急救援 / SOS</span>
+      </button>
+      <div class="text-center text-xs text-slate-500">Offline-Ready Arctic PWA</div>
+    </div>
   </div>
 
-  <!-- ======================================================== -->
-  <!-- 2. HERO BANNER & QUICK ORIGIN CAPSULES -->
-  <!-- ======================================================== -->
-  <section class="relative min-h-[75vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
-    <!-- 背景大圖 -->
-    <div class="absolute inset-0 z-0">
-      <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=2400&q=85" 
-           alt="Flights to Iceland" 
-           class="w-full h-full object-cover object-center scale-105 transform animate-fade-in transition-all duration-1000">
-      <div class="absolute inset-0 bg-gradient-to-b from-[#081827]/45 via-[#06090e]/35 to-[#05070B]"></div>
-    </div>
+  <main class="flex-1">
 
-    <div class="relative z-10 max-w-5xl mx-auto w-full text-center flex flex-col items-center">
-      <span class="text-xs font-mono uppercase tracking-widest text-cyan-300 block mb-3">
-        FLIGHT PROTOCOL & GATEWAYS • 冰島機票全指南
-      </span>
-      <h1 class="font-editorial text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-normal tracking-[0.04em] leading-[1.2] text-white drop-shadow-2xl">
-        Gateways to the Arctic<br class="hidden sm:inline"/>
-        <span class="italic font-normal text-cyan-200">Flight Routes to Iceland</span>
-      </h1>
-
-      <p class="mt-3 font-sans font-light text-xs sm:text-sm tracking-[0.2em] text-white/75 leading-relaxed max-w-2xl mx-auto drop-shadow" data-i18n="heroSubtitle">
-        亞洲出發六大歐美黃金轉機樞紐與機票避坑指南。
-      </p>
-
-      <!-- 快速出發地快選膠囊列 -->
-      <div class="mt-10 w-full max-w-4xl bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-8 text-slate-200 shadow-2xl border border-white/10 text-left">
-        <div class="flex items-center justify-between pb-3 border-b border-white/10">
-          <span class="text-xs font-mono font-bold text-cyan-300 uppercase tracking-wider">
-            QUICK ORIGIN SELECTOR • 亞洲與全球熱門出發地直達查價
-          </span>
-          <span class="text-[11px] font-mono text-slate-400">Trip.com Live Integration</span>
-        </div>
-        <p class="text-xs text-slate-300 mt-2 mb-4">
-          點擊下方出發城市，即時開啟官方機票搜尋頁，獲取飛往冰島雷克雅維克（KEF）之最優票價與轉機組合：
-        </p>
-        <div id="quick-origins-container" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+    <!-- ======================================================== -->
+    <!-- 2. HERO BANNER & 互動雙引擎機票搜尋控制台 -->
+    <!-- ======================================================== -->
+    <section class="relative min-h-[82vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
+      <!-- 背景大圖 -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=2400&q=85"
+             alt="Flights to Iceland"
+             class="w-full h-full object-cover object-center scale-105 transform transition-all duration-1000">
+        <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/65 via-[#06101c]/80 to-[#06101c]"></div>
       </div>
-    </div>
-  </section>
 
-  <!-- ======================================================== -->
-  <!-- 3. TRANSIT GATEWAYS 區塊 (6 大黃金轉機樞紐圖鑑) -->
-  <!-- ======================================================== -->
-  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
-    <div class="mb-10 text-center max-w-2xl mx-auto">
-      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400">TRANSIT HUBS</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1">
-        6 大飛往冰島 KEF 的黃金轉機樞紐
-      </h2>
-      <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light">
-        航程時長、申根第一入境國蓋章注意、最短轉機緩衝時間與精選航司全覽。
-      </p>
-    </div>
+      <div class="relative z-10 max-w-5xl mx-auto w-full text-center flex flex-col items-center">
+        <!-- 統一精品大標排版：英文在上，中文在下 -->
+        <div class="space-y-2 mb-8">
+          <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+            FLIGHT SEARCH &amp; EUROPEAN TRANSIT
+          </span>
+          <h1 class="font-editorial text-3xl sm:text-5xl md:text-6xl font-normal leading-tight text-white tracking-[0.03em]">
+            Flights to Iceland &amp; European Transit Gateways
+          </h1>
+          <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic max-w-3xl mx-auto leading-relaxed pt-1" data-i18n="heroSub">
+            亞洲經歐洲六大樞紐轉機攻略、歐洲線機票比價與凱夫拉維克機場（KEF）落地接駁
+          </p>
+        </div>
 
-    <!-- 6 大樞紐直角卡片網格 -->
-    <div id="transit-gateways-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-  </section>
+        <!-- 互動雙引擎機票搜尋控制台 -->
+        <div class="w-full max-w-4xl bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-8 text-slate-200 shadow-2xl border border-white/10 text-left">
+          <!-- 頂部引擎模式切換 Tabs -->
+          <div class="flex items-center gap-2 border-b border-white/10 pb-4 mb-6">
+            <button id="engine-mode-a-btn" onclick="setFlightEngineMode('A')" class="px-4 py-2 text-xs sm:text-sm font-mono font-bold border transition-colors bg-cyan-950/60 border-cyan-400 text-cyan-300">
+              ✈ 模式 A：亞洲出發飛往冰島（Trip.com 引擎）
+            </button>
+            <button id="engine-mode-b-btn" onclick="setFlightEngineMode('B')" class="px-4 py-2 text-xs sm:text-sm font-mono font-medium border transition-colors bg-white/5 border-white/10 text-slate-400 hover:text-white">
+              🌍 模式 B：歐洲線與歐美出發（Expedia 歐美引擎）
+            </button>
+          </div>
 
-  <!-- ======================================================== -->
-  <!-- 4. ICELAND AIRLINES 區塊 (冰島兩大本土航空對照) -->
-  <!-- ======================================================== -->
-  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
-    <div class="mb-10 text-center max-w-2xl mx-auto">
-      <span class="text-xs font-mono uppercase tracking-widest text-teal-400">AIRLINE COMPARISON</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1">
-        冰島兩大本土航空深度對照
-      </h2>
-      <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light">
-        Icelandair 冰島航空（傳統旗艦） vs. PLAY Airlines（超低廉航）選票策略。
-      </p>
-    </div>
+          <!-- 模式 A：亞洲出發快選面板 -->
+          <div id="panel-mode-a" class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-300 uppercase tracking-wider block">
+                亞洲主要出發機場（熱門航點直達比價）
+              </span>
+              <span class="text-[10px] font-mono text-slate-400">Allianceid=15214&amp;sid=1209576 Verified</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              <button onclick="selectOriginCode('TPE', this)" class="origin-capsule active-capsule px-3 py-2 text-xs font-mono text-center border bg-cyan-950/80 border-cyan-400 text-cyan-200 hover:border-cyan-300 transition-all">
+                <span class="block font-bold">台北 TPE</span>
+                <span class="text-[10px] text-slate-400">經 AMS/FRA</span>
+              </button>
+              <button onclick="selectOriginCode('HKG', this)" class="origin-capsule px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300 hover:border-white/30 transition-all">
+                <span class="block font-bold">香港 HKG</span>
+                <span class="text-[10px] text-slate-400">經 LHR/HEL</span>
+              </button>
+              <button onclick="selectOriginCode('TYO', this)" class="origin-capsule px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300 hover:border-white/30 transition-all">
+                <span class="block font-bold">東京 TYO</span>
+                <span class="text-[10px] text-slate-400">經 HEL/CPH</span>
+              </button>
+              <button onclick="selectOriginCode('ICN', this)" class="origin-capsule px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300 hover:border-white/30 transition-all">
+                <span class="block font-bold">首爾 ICN</span>
+                <span class="text-[10px] text-slate-400">經 HEL/FRA</span>
+              </button>
+              <button onclick="selectOriginCode('SIN', this)" class="origin-capsule px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300 hover:border-white/30 transition-all">
+                <span class="block font-bold">新加坡 SIN</span>
+                <span class="text-[10px] text-slate-400">經 LHR/HEL</span>
+              </button>
+              <button onclick="selectOriginCode('KUL', this)" class="origin-capsule px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300 hover:border-white/30 transition-all">
+                <span class="block font-bold">吉隆坡 KUL</span>
+                <span class="text-[10px] text-slate-400">經 LHR/AMS</span>
+              </button>
+            </div>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <p class="text-xs text-slate-400">
+                目的地：<strong class="text-white">冰島雷克雅維克凱夫拉維克國際機場（KEF / REK）</strong>，不綁死日期隨時查價。
+              </p>
+              <a id="btn-search-flight-a" href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=REK&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-2.5 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs tracking-wider uppercase transition-colors text-center">
+                搜尋亞洲直達與轉機機票
+              </a>
+            </div>
+          </div>
 
-    <div id="airlines-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8"></div>
-  </section>
+          <!-- 模式 B：歐洲線與歐美出發面板 -->
+          <div id="panel-mode-b" class="hidden space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-300 uppercase tracking-wider block">
+                歐洲主要樞紐與門戶城市（Expedia 官方直連通道）
+              </span>
+              <span class="text-[10px] font-mono text-slate-400">Expedia Global Flight Search</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">倫敦 LON</span>
+                <span class="text-[10px] text-slate-400">3h10m 直飛</span>
+              </div>
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">阿姆斯特丹 AMS</span>
+                <span class="text-[10px] text-slate-400">3h15m 直飛</span>
+              </div>
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">法蘭克福 FRA</span>
+                <span class="text-[10px] text-slate-400">3h35m 直飛</span>
+              </div>
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">哥本哈根 CPH</span>
+                <span class="text-[10px] text-slate-400">3h15m 直飛</span>
+              </div>
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">巴黎 PAR</span>
+                <span class="text-[10px] text-slate-400">3h35m 直飛</span>
+              </div>
+              <div class="px-3 py-2 text-xs font-mono text-center border bg-white/5 border-white/10 text-slate-300">
+                <span class="block font-bold">赫爾辛基 HEL</span>
+                <span class="text-[10px] text-slate-400">3h45m 直飛</span>
+              </div>
+            </div>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <p class="text-xs text-slate-400">
+                適合已在歐洲、在歐美自訂多行程，或預計購買歐洲廉航段飛冰島之旅客。
+              </p>
+              <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-2.5 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs tracking-wider uppercase transition-colors text-center">
+                前往 Expedia 比價歐洲段機票
+              </a>
+            </div>
+          </div>
+        </div>
 
-  <!-- ======================================================== -->
-  <!-- 5. BOOKING TIPS 區塊 (亞洲旅客購票 3 大防坑守則) -->
-  <!-- ======================================================== -->
-  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
-    <div class="mb-10 text-center max-w-2xl mx-auto">
-      <span class="text-xs font-mono uppercase tracking-widest text-amber-400">SURVIVAL PROTOCOL</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1">
-        亞洲旅客購票 3 大防坑守則
-      </h2>
-      <p class="text-xs sm:text-sm text-slate-400 mt-2 font-light">
-        一本票聯程保障、申根區排隊緩衝時間、與同城跨機場（LHR/LGW）地雷拆解。
-      </p>
-    </div>
+      </div>
+    </section>
 
-    <div id="booking-tips-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
-  </section>
+    <!-- ======================================================== -->
+    <!-- 3. TRANSIT GATEWAYS 區塊 (歐洲六大黃金轉機樞紐矩陣) -->
+    <!-- ======================================================== -->
+    <section id="transit-hubs" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+          EUROPEAN TRANSIT MATRIX
+        </span>
+        <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]">
+          European Transit Gateways to Iceland
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="hubsSub">
+          歐洲六大黃金轉機樞紐：航程時長、申根入境蓋章規範與雙段比價
+        </p>
+      </div>
+
+      <!-- 6 大樞紐等高磨砂卡片網格 (grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Hub 1: 倫敦 London -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">01 / UK HUB</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h10m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">倫敦 London (LHR / LGW)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              全歐洲飛冰島班次最密集的門戶！<strong class="text-white">英國非申根區</strong>，抵達冰島 KEF 時方進行申根入境蓋章。需格外注意避免跨機場轉機（如希斯洛 LHR 轉蓋威克 LGW 需至少 6 小時）。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：冰島航空 (Icelandair)、英國航空 (BA)、easyJet</div>
+              <div>⏱ 建議緩衝：同機場建議 3–4 小時以上</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=LON&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛倫敦 (LON) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢倫敦飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Hub 2: 阿姆斯特丹 Amsterdam -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">02 / NETHERLANDS</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h15m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">阿姆斯特丹 Amsterdam (AMS)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              荷蘭皇家航空（KLM）與中華航空大本營。單一巨型航廈動線簡單，在史基浦機場入境申根區並蓋章，飛抵冰島為境內國內線通道直接取行李。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：KLM 荷航、冰島航空 (Icelandair)、泛航 Transavia</div>
+              <div>⏱ 建議緩衝：申根海關常排長龍，建議預留 2.5–3 小時</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=AMS&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛阿姆斯特丹 (AMS) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢阿姆斯特丹飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Hub 3: 法蘭克福 Frankfurt -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">03 / GERMANY</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h35m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">法蘭克福 Frankfurt (FRA)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              德國漢莎航空（Lufthansa）大本營，星空聯盟（長榮、新航、泰航）轉機樞紐。在法蘭克福入境申根區，德鐵或歐洲各國旅客在此轉銜接極其便利。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：漢莎航空 (Lufthansa)、冰島航空 (Icelandair)</div>
+              <div>⏱ 建議緩衝：第一航廈步行距離遠，建議預留 2.5 小時以上</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=FRA&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛法蘭克福 (FRA) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢法蘭克福飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Hub 4: 哥本哈根 Copenhagen -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">04 / DENMARK</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h15m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">哥本哈根 Copenhagen (CPH)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              北歐航空（SAS）重要樞紐。與冰島歷史深厚，班次極為穩定。凱斯楚普機場動線精煉，被譽為全歐洲效率最高的轉機門戶之一。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：SAS 北歐航空、冰島航空 (Icelandair)、PLAY</div>
+              <div>⏱ 建議緩衝：效率高，申根境內轉機預留 2 小時即可</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=CPH&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛哥本哈根 (CPH) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢哥本哈根飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Hub 5: 巴黎 Paris -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">05 / FRANCE</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h35m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">巴黎 Paris (CDG / ORY)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              長榮航空直飛巴黎戴高樂（CDG）。銜接法航（Air France）或冰航飛雷克雅維克。特別提醒非申根飛抵 2E 轉 2F 時務必走管制區空側通道，切勿跟著人流出關。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：法國航空 (Air France)、冰島航空 (Icelandair)、PLAY</div>
+              <div>⏱ 建議緩衝：航廈龐大，建議預留 2.5–3.5 小時以上</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=PAR&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛巴黎 (PAR) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢巴黎飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Hub 6: 赫爾辛基 Helsinki -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono font-bold text-cyan-300">06 / FINLAND</span>
+              <span class="text-[10px] font-mono px-2 py-0.5 bg-white/5 border border-white/10 text-slate-300">直飛 3h45m</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-white">赫爾辛基 Helsinki (HEL)</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              芬蘭航空（Finnair）走北極航線自東亞直飛耗時最短的黃金捷徑！萬塔機場全航廈相連步行距離極短，出入境動線流暢，也是極少數擁有機場桑拿的舒適門戶。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400 space-y-1">
+              <div>✈ 主要航司：芬蘭航空 (Finnair)、冰島航空 (Icelandair)</div>
+              <div>⏱ 建議緩衝：動線超快，申根轉機 1.5–2 小時即可</div>
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=HEL&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Trip.com 查詢亞洲飛赫爾辛基 (HEL) 機票
+            </a>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Expedia 查詢赫爾辛基飛冰島 KEF 機票
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 4. ICELAND AIRLINES 區塊 (冰島兩大國籍航空深度對決) -->
+    <!-- ======================================================== -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.25em] text-teal-400 block font-semibold">
+          NATIONAL CARRIER COMPARISON
+        </span>
+        <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]">
+          Icelandair vs. PLAY Airlines
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="airlinesSub">
+          冰島傳統國籍旗艦航空與新興超低廉航選票策略
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Airline 1: Icelandair -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-8 rounded-none space-y-6 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-400 font-bold uppercase">FLAGSHIP FULL-SERVICE</span>
+              <span class="text-xs font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/40 text-cyan-300">中停 7 天不加價</span>
+            </div>
+            <h3 class="font-editorial text-3xl text-white">Icelandair 冰島航空</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              自 1937 年創立的冰島旗艦傳統航空。歐美航點涵蓋全歐主要大城與北美超過 15 個門戶。具備著名的「冰島中停計劃（Icelandair Stopover）」，往返歐洲與北美途中可免費在冰島停留最多 7 天，機票價格不變。
+            </p>
+            <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2">
+              <li class="flex items-start gap-2">✓ 票價大多包含隨身與手提行李，座位寬敞舒適</li>
+              <li class="flex items-start gap-2">✓ 支援聯程一本票行李直掛（若與天合或星空協議）</li>
+              <li class="flex items-start gap-2">✓ 航班延誤或極端暴風雪退改簽保障體系完備</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              前往 Expedia 比價歐洲線與冰島航空機票
+            </a>
+          </div>
+        </div>
+
+        <!-- Airline 2: PLAY Airlines -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-8 rounded-none space-y-6 flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-rose-400 font-bold uppercase">ULTRA LOW-COST CARRIER</span>
+              <span class="text-xs font-mono px-2 py-0.5 bg-rose-950/60 border border-rose-400/40 text-rose-300">極致價格競爭力</span>
+            </div>
+            <h3 class="font-editorial text-3xl text-white">PLAY Airlines</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              2021 年起飛的新一代超低成本航空，機隊全面採用嶄新空中巴士 A320neo/A321neo。航點密集串聯倫敦、巴黎、哥本哈根、阿姆斯特丹、柏林等歐洲大城。票價通常為全市場最低，但所有服務皆為加購制。
+            </p>
+            <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2">
+              <li class="flex items-start gap-2">⚠ 基礎票價僅包含座位與小型個人隨身包（放在前方座下）</li>
+              <li class="flex items-start gap-2">⚠ 登機箱與 20kg 託運行李需全數付費加購，現場補買價格極高</li>
+              <li class="flex items-start gap-2">⚠ 不提供一本票直掛服務，轉機需自行領取行李重新安檢</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              前往 Expedia 比價歐洲線與 PLAY 廉航機票
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 5. KEF AIRPORT FIRST MILE (機場落地第一哩路接駁) -->
+    <!-- ======================================================== -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+      <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+          KEF GROUND LOGISTICS
+        </span>
+        <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]">
+          Arrival &amp; First-Mile Connections at KEF
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="transitSub">
+          凱夫拉維克國際機場（KEF）落地第一哩路：租車自駕、機場巴士與極地網卡
+        </p>
+      </div>
+
+      <!-- 3 張等高落地接駁卡 (grid-cols-1 md:grid-cols-3 gap-6) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Card 1: 租車自駕 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">01 / AIRPORT CAR RENTAL</span>
+            <h3 class="font-editorial text-2xl text-white">4x4 機場租車取車</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              下機取行李後直接於航廈內或免費接駁車至周邊租車中心。冬季環島強烈建議預訂高底盤 4WD 越野休旅車，並加保全險以抗碎石與極端強風。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
+              💡 推薦：比價全島 30+ 家租車商，確認防風門險與黑冰輪胎配置。
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10">
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              DiscoverCars 冰島 KEF 機場 4x4 租車比價
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: 機場巴士 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">02 / AIRPORT SHUTTLE</span>
+            <h3 class="font-editorial text-2xl text-white">Flybus 機場直達快線</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              不租車的首選！Flybus 與全天抵達航班時刻緊密連動，出航廈門口即上車，45 分鐘直達雷克雅維克市區 BSI 轉運總站或指定飯店站牌。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
+              💡 推薦：提早於線上預訂電子車票，抵達時掃描 QR Code 即可上車。
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10">
+            <a href="https://www.getyourguide.com/s/?q=Keflavik+Airport+Flybus+Transfer&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              GetYourGuide 預訂 Flybus 機場巴士直達市區
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: 跨國網卡 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
+          <div class="space-y-3">
+            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">03 / ARCTIC CONNECTIVITY</span>
+            <h3 class="font-editorial text-2xl text-white">極地高速 eSIM 網卡</h3>
+            <p class="text-xs text-slate-300 leading-relaxed font-light">
+              極地自駕查閱 Road.is 即時路況與 Vedur.is 氣象風速之保命關鍵！支援歐洲多國與冰島全境 5G/4G 漫遊，免換實體卡秒速啟動。
+            </p>
+            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
+              💡 推薦：出發前掃描 QR Code 安裝，落地歐洲或冰島立即連線。
+            </div>
+          </div>
+          <div class="pt-5 mt-4 border-t border-white/10">
+            <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Yesim 歐洲申根區與冰島高速 eSIM 網卡
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
 
   <!-- ======================================================== -->
   <!-- 6. 全域頁尾 FOOTER & SOS PANEL -->
   <!-- ======================================================== -->
-    <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
+  <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-10 items-start">
-      
+
       <!-- 第一欄：品牌專區與旅行資訊 (TRAVEL INFORMATION) -->
       <div class="space-y-6 md:col-span-1">
         <!-- 品牌識別 -->
@@ -308,453 +625,230 @@
             </p>
           </div>
           <div class="pt-1 text-cyan-300 tracking-wider text-[11px] font-mono">
-            Reykjavík • Akureyri • Vík • Höfn
+            <span>Official Guide &amp; Field Knowledge Base</span>
           </div>
         </div>
 
-        <!-- 旅行資訊導航清單 (TRAVEL INFORMATION) -->
-        <div class="pt-5 border-t border-white/10 space-y-3">
+        <!-- 頁尾第一欄：旅行資訊 (TRAVEL INFORMATION) 10 個站內超連結 -->
+        <div class="pt-4 border-t border-white/10 space-y-3">
           <div>
-            <h4 class="font-editorial text-sm sm:text-base text-white font-normal tracking-[0.03em]">
+            <span class="font-editorial text-base sm:text-lg text-white block tracking-wider uppercase" data-i18n="footerTravelInfoTitle">
               TRAVEL INFORMATION
-            </h4>
-            <span class="text-[11px] font-sans text-cyan-300/80 font-light block" data-i18n="footerTravelInfoTitle">
+            </span>
+            <span class="text-[11px] text-cyan-200/80 font-sans font-light italic block mt-0.5" data-i18n="footerTravelInfoSub">
               旅行資訊
             </span>
           </div>
-          <ul class="space-y-2 text-xs text-slate-300 font-sans">
+          <ul class="space-y-2 text-xs font-sans">
             <li>
-              <a href="expeditions.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkNature">冰島的自然風光</a>
+              <a href="expeditions.html" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkNature">
+                冰島的自然風光
+              </a>
             </li>
             <li>
-              <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkEssentials">旅行資訊</a>
+              <a href="routes-drive.html" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkEssentials">
+                旅行資訊
+              </a>
             </li>
             <li>
-              <a href="dining.html#reykjavik" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指南</a>
+              <a href="dining.html#reykjavik" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkReykjavik">
+                雷克雅未克指南
+              </a>
             </li>
             <li>
-              <a href="articles.html?series=series-6" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkHistory">歷史與文化</a>
+              <a href="articles.html?series=series-6" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkHistory">
+                歷史與文化
+              </a>
             </li>
             <li>
-              <a href="dining.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkMusic">冰島音樂與藝文</a>
+              <a href="dining.html" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkMusic">
+                冰島音樂與藝文
+              </a>
             </li>
             <li>
-              <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkAurora">北極光資訊</a>
+              <a href="aurora.html" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkAurora">
+                北極光資訊
+              </a>
             </li>
             <li>
-              <a href="routes-drive.html#itineraries" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkRoutes">冰島精選路線</a>
+              <a href="routes-drive.html#itineraries" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkRoutes">
+                冰島精選路線
+              </a>
             </li>
             <li>
-              <a href="articles.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkArticles">行程安排與文章</a>
+              <a href="articles.html" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkArticles">
+                行程安排與文章
+              </a>
             </li>
             <li>
-              <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
+              <a href="aurora.html#forecast-map" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkForecast">
+                北極光預報
+              </a>
             </li>
             <li>
-              <a href="routes-drive.html#road-safety" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+              <a href="routes-drive.html#road-safety" class="text-slate-300 hover:text-white underline underline-offset-4 decoration-white/20 hover:decoration-cyan-400 transition-colors" data-i18n="footerLinkWeather">
+                天氣和路況
+              </a>
             </li>
           </ul>
         </div>
       </div>
 
-      <!-- 官方權威安全連線 -->
-      <div class="space-y-3.5">
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="officialLinks">冰島官方權威連線</h4>
-        <ul class="space-y-2.5 text-xs text-slate-400 font-sans">
+      <!-- 第二欄：極地自駕與探險專題 (Expeditions & Driving) -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-400" data-i18n="footerCol2Title">極地探險與自駕</h4>
+        <ul class="space-y-2 text-xs text-slate-300">
+          <li><a href="glaciers-spas.html#glaciers-section" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkGlaciers">冰川攀登與藍冰洞</a></li>
+          <li><a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkSelfDrive">一號公路環島自駕路書</a></li>
+          <li><a href="aurora.html#aurora-hotspots" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkAuroraSpots">全島 8 大極光觀測地標</a></li>
+          <li><a href="routes-drive.html#f-roads" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkFRoads">中央高地 F-Road 涉水規範</a></li>
+          <li><a href="glaciers-spas.html#hot-springs-section" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkHotSprings">頂級地熱溫泉水療評比</a></li>
+          <li><a href="dining.html" class="hover:text-cyan-300 underline underline-offset-4 transition-colors" data-i18n="footerLinkDining">雷克雅維克美食地圖</a></li>
+        </ul>
+      </div>
+
+      <!-- 第三欄：極地救援與即時數據 (Real-time Operations) -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-400" data-i18n="footerCol3Title">官方即時監測</h4>
+        <ul class="space-y-2 text-xs text-slate-300">
           <li>
-            <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
-              <i data-lucide="shield" class="w-3.5 h-3.5 text-red-400 shrink-0"></i>
-              <span>SafeTravel.is (官方安全警示)</span>
+            <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 underline underline-offset-4 transition-colors">
+              Vedur.is 冰島氣象局 (風速/雲層)
             </a>
           </li>
           <li>
-            <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
-              <i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
-              <span>Road.is (即時道路封閉狀態)</span>
+            <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 underline underline-offset-4 transition-colors">
+              Road.is 即時路況與封路燈號
             </a>
           </li>
           <li>
-            <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
-              <i data-lucide="cloud-snow" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
-              <span>Vedur.is (氣象局極光雲層預測)</span>
+            <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 underline underline-offset-4 transition-colors">
+              SafeTravel.is 官方安全警報
+            </a>
+          </li>
+          <li>
+            <a href="javascript:void(0)" onclick="openSosModal()" class="text-amber-400 hover:text-amber-300 font-semibold underline underline-offset-4 transition-colors">
+              112 極地緊急救援行動指南
             </a>
           </li>
         </ul>
       </div>
 
-      <!-- 應急求救工具與即時座標 -->
-      <div class="space-y-3.5">
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="emergencyTools">緊急求救與座標</h4>
-        <div class="space-y-2.5 font-sans">
-          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors cursor-pointer group">
-            <span class="flex items-center gap-1.5 truncate">
-              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
-              <span id="footer-gps-coords" class="truncate font-mono">64.1466° N, 21.9426° W</span>
-            </span>
-            <span id="copy-badge" class="text-[10px] text-cyan-400 font-mono shrink-0 ml-1">點擊複製</span>
-          </button>
-          <div class="flex items-center justify-between text-[10px] font-mono px-0.5">
-            <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
-            <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-2">重新定位 ↺</a>
+      <!-- 第四欄：法律合規、免責聲明與聯絡資訊 (Legal & Contact) -->
+      <div class="space-y-4">
+        <h4 class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-400" data-i18n="footerCol4Title">合規聲明與聯絡</h4>
+        <div class="space-y-2 text-xs text-slate-400 leading-relaxed font-light">
+          <p data-i18n="footerAffiliateNotice">
+            本站包含官方聯盟分潤夥伴（Trip.com, Booking.com, GetYourGuide, DiscoverCars, Yesim）。透過本站連結預訂，您無須支付任何額外費用，並能支持我們持續維護即時路況安全系統。
+          </p>
+          <div class="pt-2 flex flex-col gap-1.5 font-mono text-[11px]">
+            <a href="privacy-terms.html" class="text-slate-300 hover:text-white underline underline-offset-4 transition-colors" data-i18n="footerPrivacyLink">
+              隱私權政策與使用條款
+            </a>
+            <a href="mailto:himydream.studio0220@gmail.com" class="text-cyan-300 hover:text-white underline underline-offset-4 transition-colors">
+              聯繫諮詢：himydream.studio0220@gmail.com
+            </a>
           </div>
-          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
-            🚨 直撥 112 (冰島唯一緊急救援專線)
-          </a>
-        </div>
-      </div>
-
-      <!-- 商務合作與權威聯絡 (與全站排版齊平對齊，統一專業字級) -->
-      <div class="space-y-3.5">
-        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200 font-sans">
-          Brand Partnerships &amp; Inquiries
-        </h4>
-        <p class="text-xs text-slate-400 leading-relaxed font-light font-sans">
-          Welcoming collaborations with Icelandic tour operators, car rental agencies, and boutique hotels.
-        </p>
-        <div class="pt-1">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=himydream.studio0220@gmail.com&su=Brand%20Partnership%20-%20Next%20Stop%20Iceland" target="_blank" rel="noopener noreferrer" 
-             class="inline-flex items-center gap-1 text-xs font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
-            <span>Inquire for Partnerships</span>
-          </a>
         </div>
       </div>
 
     </div>
 
-    <div class="mt-12 pt-6 border-t border-white/10 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans">
-      <div class="flex flex-wrap items-center gap-3">
+    <!-- 版權聲明底欄 -->
+    <div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
+      <div>
         <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
-        <span class="text-slate-700">|</span>
-        <a href="mailto:himydream.studio0220@gmail.com" class="text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1.5 transition-colors">
-          <i data-lucide="mail" class="w-3.5 h-3.5 text-cyan-400"></i>
-          <span>聯繫我們：himydream.studio0220@gmail.com</span>
-        </a>
-        <span class="text-slate-700">|</span>
-        <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
       </div>
-      <span class="text-[11px] font-mono text-slate-500">Designed with Nordic Arctic Luxury Aesthetic</span>
+      <div class="flex items-center gap-6">
+        <span>Powered by Nordic Field Research Unit</span>
+        <span>Version 2.6.4</span>
+      </div>
     </div>
   </footer>
 
-  <!-- SOS 應急彈窗 -->
-    <!-- ======================================================== -->
-  <!-- 冰島官方路況警報 & 緊急救援彈窗 (Storm Alert & SOS Modal) -->
   <!-- ======================================================== -->
-  <div id="sos-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="handleSosBackdropClick(event)">
-    <div id="sos-modal-box" class="relative w-full max-w-2xl bg-[#090D14] border border-amber-500/40 shadow-2xl p-5 sm:p-7 rounded-none max-h-[92vh] overflow-y-auto space-y-5 my-auto" onclick="event.stopPropagation()">
-      
-      <!-- 彈窗頂部標題列（英文在上、中文小字在下） -->
-      <div class="flex items-center justify-between pb-3 border-b border-white/10">
-        <div class="flex items-center gap-2.5">
-          <span class="p-2 rounded-none bg-amber-500/20 text-amber-400 border border-amber-500/40">
-            <i data-lucide="shield-alert" class="w-5 h-5"></i>
-          </span>
+  <!-- 7. SOS 暴風雪救援與車輛脫困彈出視窗 (MODAL) -->
+  <!-- ======================================================== -->
+  <div id="sos-modal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="bg-[#08121e] border-2 border-red-500/80 rounded-none max-w-2xl w-full p-6 sm:p-8 space-y-6 text-slate-200 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+
+      <!-- 視窗標題 -->
+      <div class="flex items-start justify-between pb-4 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-none bg-red-500/20 border border-red-500/50 flex items-center justify-center text-red-400 shrink-0">
+            <i data-lucide="shield-alert" class="w-6 h-6"></i>
+          </div>
           <div>
-            <h3 class="text-sm sm:text-base font-semibold text-white tracking-wide">ARCTIC SAFETY & BLIZZARD PROTOCOL</h3>
-            <p class="text-xs text-amber-300/90 mt-0.5 tracking-wider font-light">冰島官方路況警報 ＆ 緊急救援應急手冊</p>
+            <h3 class="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
+              <span>冰島極地緊急救援指南</span>
+              <span class="text-xs font-mono px-2 py-0.5 bg-red-500/30 text-red-300 border border-red-400/40">112 EMERGENCY</span>
+            </h3>
+            <p class="text-xs text-slate-400 font-mono mt-0.5">ARCTIC SAFETY &amp; VEHICLE RESCUE SOP</p>
           </div>
         </div>
-        <button onclick="closeSosModal()" class="text-slate-400 hover:text-white p-1.5 transition-colors cursor-pointer" title="關閉">
+        <button onclick="closeSosModal()" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <!-- 4 大可切換 SOP 應急分頁籤 (Tabs) -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-mono">
-        <button id="sos-tab-btn-1" type="button" onclick="switchSosTab(1)" class="p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer">
-          <span class="block font-bold">1. 風暴燈號</span>
-          <span class="text-[10px] text-cyan-200 block truncate font-sans">路況與燈號</span>
-        </button>
-        <button id="sos-tab-btn-2" type="button" onclick="switchSosTab(2)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
-          <span class="block font-bold">2. 車輛設定</span>
-          <span class="text-[10px] text-slate-400 block truncate font-sans">暴風雪設定</span>
-        </button>
-        <button id="sos-tab-btn-3" type="button" onclick="switchSosTab(3)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
-          <span class="block font-bold">3. 保暖 SOP</span>
-          <span class="text-[10px] text-slate-400 block truncate font-sans">受困車內防護</span>
-        </button>
-        <button id="sos-tab-btn-4" type="button" onclick="switchSosTab(4)" class="p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer">
-          <span class="block font-bold">4. 脫困救援</span>
-          <span class="text-[10px] text-slate-400 block truncate font-sans">陷車自救及求救</span>
-        </button>
-      </div>
-
-      <!-- TAB 1: 路況與風暴燈號 -->
-      <div id="sos-tab-panel-1" class="space-y-4">
-        <div class="flex items-center justify-between pb-2 border-b border-white/10">
-          <div>
-            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">STORM ALERT LEVELS</span>
-            <h4 class="text-sm font-bold text-white mt-0.5">四級風暴燈號判定標準</h4>
-          </div>
-          <span class="text-[10px] font-mono text-slate-400">Road.is & Vedur.is</span>
+      <!-- 核心救援步驟 -->
+      <div class="space-y-4 text-xs sm:text-sm">
+        <div class="p-3.5 bg-red-950/30 border border-red-500/40 rounded-none space-y-1.5">
+          <span class="font-bold text-red-300 text-xs sm:text-sm block">⚠️ 暴風雪或受困雪地保命鐵律：</span>
+          <p class="text-slate-300 leading-relaxed text-xs">
+            1. <strong>絕對不要離開車輛徒步求救！</strong>極地低溫與能見度歸零（Whiteout）會在 15 分鐘內造成致命失溫或迷途。<br>
+            2. 定時檢查排氣管積雪，避免一氧化碳中毒；車內保留一扇車窗微開縫隙。<br>
+            3. 每小時僅發動引擎暖氣 10-15 分鐘以節省燃油。
+          </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-          <!-- 綠燈 -->
-          <div class="p-3 bg-emerald-950/30 border border-emerald-500/30 rounded-none space-y-1">
-            <div class="flex items-center justify-between">
-              <span class="font-bold text-emerald-400 font-mono">🟢 綠燈 (&lt;14 m/s)</span>
-              <span class="text-[10px] text-emerald-300/80 font-mono">NORMAL</span>
+        <div class="space-y-2">
+          <span class="font-bold text-cyan-300 text-xs sm:text-sm block">雪地打滑陷車自救 4 步驟：</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <div class="p-2.5 bg-white/5 border border-white/10 rounded-none">
+              <strong class="text-white block mb-0.5">1. 關閉 ESP 防滑系統</strong>
+              <span class="text-slate-400 text-[11px]">關閉循跡防滑以允許輪胎高轉速旋轉排雪。</span>
             </div>
-            <p class="text-[11px] text-slate-300 leading-relaxed font-light">全島柏油主線暢行。請留意背風轉角處瞬間微風切，維持正常行車速限。</p>
-          </div>
-
-          <!-- 黃燈 -->
-          <div class="p-3 bg-amber-950/30 border border-amber-500/30 rounded-none space-y-1">
-            <div class="flex items-center justify-between">
-              <span class="font-bold text-amber-400 font-mono">🟡 黃燈 (15–20 m/s)</span>
-              <span class="text-[10px] text-amber-300/80 font-mono">ALERT</span>
+            <div class="p-2.5 bg-white/5 border border-white/10 rounded-none">
+              <strong class="text-white block mb-0.5">2. 切換 4WD LOW 低速四驅</strong>
+              <span class="text-slate-400 text-[11px]">鎖定中央差速器，提供最大抓地扭力。</span>
             </div>
-            <p class="text-[11px] text-slate-300 leading-relaxed font-light">強烈側風特警！下車推開車門務必兩手緊握防吹折；高頂車與露營車請主動減速。</p>
-          </div>
-
-          <!-- 橙燈 -->
-          <div class="p-3 bg-orange-950/30 border border-orange-500/40 rounded-none space-y-1">
-            <div class="flex items-center justify-between">
-              <span class="font-bold text-orange-400 font-mono">🟠 橙燈 (21–28 m/s)</span>
-              <span class="text-[10px] text-orange-300/80 font-mono">WARNING</span>
+            <div class="p-2.5 bg-white/5 border border-white/10 rounded-none">
+              <strong class="text-white block mb-0.5">3. 腳踏墊墊在驅動輪下方</strong>
+              <span class="text-slate-400 text-[11px]">若輪胎空轉，將車內橡膠腳踏墊塞入輪胎受力面。</span>
             </div>
-            <p class="text-[11px] text-slate-300 leading-relaxed font-light">嚴重風暴威脅！露營車、拖車全面禁行。能見度受限，非必要請立即就近尋找小鎮避風。</p>
-          </div>
-
-          <!-- 紅燈 -->
-          <div class="p-3 bg-red-950/40 border border-red-500/50 rounded-none space-y-1">
-            <div class="flex items-center justify-between">
-              <span class="font-bold text-red-400 font-mono">🔴 紅燈 (&gt;29 m/s)</span>
-              <span class="text-[10px] text-red-300/80 font-mono">DANGER</span>
+            <div class="p-2.5 bg-white/5 border border-white/10 rounded-none">
+              <strong class="text-white block mb-0.5">4. 前後輕踩油門「鐘擺晃動」</strong>
+              <span class="text-slate-400 text-[11px]">利用車身慣性擺盪前後脫困，切勿死踩油門。</span>
             </div>
-            <p class="text-[11px] text-slate-300 leading-relaxed font-light">極端暴風雪！Road.is 標記紅色全線封閉，全島人員強制留置室內，絕對嚴禁上路。</p>
           </div>
         </div>
 
-        <!-- 3 條文內底線超連結 -->
-        <div class="pt-2 border-t border-white/10 flex flex-wrap items-center gap-4 text-xs">
-          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">OFFICIAL CHANNELS:</span>
-          <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
-            <span>Road.is 即時路況</span>
-            
+        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+          <a href="tel:112" class="flex-1 py-3 bg-red-600 hover:bg-red-500 text-white font-bold text-center text-xs tracking-wider uppercase transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            <span>直撥 112 冰島官方救援電話</span>
           </a>
-          <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
-            <span>Vedur.is 氣象風速</span>
-            
-          </a>
-          <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-cyan-300 underline decoration-cyan-400/40 underline-offset-4 hover:text-white transition-colors">
-            <span>SafeTravel.is 報備</span>
-            
-          </a>
+          <button onclick="copyCurrentGps()" class="flex-1 py-3 bg-cyan-600/30 hover:bg-cyan-600/40 border border-cyan-400/50 text-cyan-200 font-bold text-center text-xs tracking-wider uppercase transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span id="modal-gps-text">複製雷克雅維克 GPS 座標</span>
+          </button>
         </div>
-      </div>
-
-      <!-- TAB 2: 暴風雪車輛設定 -->
-      <div id="sos-tab-panel-2" class="space-y-4 hidden">
-        <div class="flex items-center justify-between pb-2 border-b border-white/10">
-          <div>
-            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">VEHICLE COCKPIT PROTOCOL</span>
-            <h4 class="text-sm font-bold text-white mt-0.5">暴風雪極端駕駛：4 項關鍵車內操作</h4>
-          </div>
-          <span class="text-[10px] font-mono text-cyan-400">COCKPIT SOP</span>
-        </div>
-
-        <div class="space-y-2.5 text-xs">
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
-            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">01</span>
-            <div>
-              <strong class="text-white block font-medium">照明設定：開啟近光燈與前後霧燈，嚴禁開啟遠光燈</strong>
-              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">遠光燈會照射漫天雪花產生漫反射白色盲區（Whiteout），使前方完全失真。僅可使用近光燈與穿透力強的前後霧燈。</p>
-            </div>
-          </div>
-
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
-            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">02</span>
-            <div>
-              <strong class="text-white block font-medium">前擋除霧：風量最大 ＋ A/C 除濕 ＋ 車外循環</strong>
-              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿切入內循環，否則車內乘客呼吸水氣會瞬間在冰冷前擋凝結成白霜。務必開啟 A/C 壓縮機強制乾燥。</p>
-            </div>
-          </div>
-
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
-            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">03</span>
-            <div>
-              <strong class="text-white block font-medium">傳動系統：切入 4WD Lock，善用低速檔（L / 1–2 檔）引擎煞車</strong>
-              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">在黑冰或積雪長下坡切勿重踩煞車防車輪鎖死打滑，切換手排/低速檔位以變速箱阻力平緩減速。</p>
-            </div>
-          </div>
-
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex items-start gap-3">
-            <span class="px-2 py-0.5 rounded-none font-mono font-bold bg-cyan-500/20 text-cyan-300 text-xs shrink-0 mt-0.5">04</span>
-            <div>
-              <strong class="text-white block font-medium">能見度歸零應急：順風側緩慢靠邊臨停，保持雙黃燈警示</strong>
-              <p class="text-[11px] text-slate-300 mt-1 leading-relaxed font-light">切勿在車道正中央急煞驟停防追撞；車頭順風停靠避免強風逆灌引擎室，開啟雙黃燈並保持警覺。</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 3: 受困車內保暖 SOP -->
-      <div id="sos-tab-panel-3" class="space-y-4 hidden">
-        <div class="flex items-center justify-between pb-2 border-b border-white/10">
-          <div>
-            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">CABIN WARMTH & SURVIVAL</span>
-            <h4 class="text-sm font-bold text-white mt-0.5">受困車內保暖與一氧化碳防範 SOP</h4>
-          </div>
-          <span class="text-[10px] font-mono text-red-400 font-bold">LIFE SAFETY</span>
-        </div>
-
-        <div class="space-y-2.5 text-xs">
-          <!-- 守則 1 -->
-          <div class="p-3.5 bg-red-950/40 border border-red-500/40 rounded-none space-y-1">
-            <strong class="text-red-300 font-bold flex items-center gap-1.5 text-xs">
-              <i data-lucide="alert-octagon" class="w-4 h-4 text-red-400 shrink-0"></i>
-              <span>第一鐵則：絕對留在車內，切勿擅自徒步離開車廂！</span>
-            </strong>
-            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
-              在極地暴風雪中，離車 5 公尺即可失去方向感。零下低溫與 30m/s 強風可在 15 分鐘內引發致命失溫休克。車體是您唯一的生命屏障。
-            </p>
-          </div>
-
-          <!-- 守則 2 -->
-          <div class="p-3.5 bg-amber-950/30 border border-amber-500/40 rounded-none space-y-1">
-            <strong class="text-amber-300 font-bold flex items-center gap-1.5 text-xs">
-              <i data-lucide="wind" class="w-4 h-4 text-amber-400 shrink-0"></i>
-              <span>防範一氧化碳中毒：每 20 分鐘清理排氣管積雪，側窗留細縫！</span>
-            </strong>
-            <p class="text-[11px] text-slate-200 leading-relaxed font-light">
-              積雪若封堵排氣尾管，致命無味的一氧化碳氣體將迅速滲入座艙。發動暖氣時，必須定時下車挖通排氣管周邊積雪，並將背風面車窗搖下約 0.5 公分保持空氣流通。
-            </p>
-          </div>
-
-          <!-- 守則 3 -->
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none space-y-1">
-            <strong class="text-white font-medium block">燃油控管循環：暖車運轉 15 分鐘 ➔ 熄火保溫 30 分鐘</strong>
-            <p class="text-[11px] text-slate-300 leading-relaxed font-light">
-              切勿持續不間斷運轉引擎以節省燃油。採循環供暖，並立即穿妥美麗諾羊毛底層、羽絨衣帽與急救鋁箔保溫毯，避免體溫散失。
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- TAB 4: 陷車自救與 112 求救 -->
-      <div id="sos-tab-panel-4" class="space-y-4 hidden">
-        <div class="flex items-center justify-between pb-2 border-b border-white/10">
-          <div>
-            <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-400">UNSTUCK & EMERGENCY SOS</span>
-            <h4 class="text-sm font-bold text-white mt-0.5">雪地陷車自救 SOP ＆ 112 報案通道</h4>
-          </div>
-          <span class="text-[10px] font-mono text-cyan-400">RESCUE 112</span>
-        </div>
-
-        <!-- 脫困步驟 (冰島在地實戰 6 步驟) -->
-        <div class="p-3.5 bg-cyan-950/30 border border-cyan-500/30 rounded-none space-y-2.5">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold text-cyan-300 font-mono flex items-center gap-1.5">
-              <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-cyan-400"></i>
-              雪地打滑陷車自救實戰 6 步驟 (Arctic Unstuck SOP)
-            </span>
-            <span class="text-[10px] font-mono text-amber-400 border border-amber-500/30 px-1.5 py-0.5 bg-amber-500/10">切忌原地猛踩油門空轉</span>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
-            <!-- 步驟 1 -->
-            <div class="p-2.5 bg-black/50 border border-white/10 rounded-none hover:border-cyan-500/40 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">STEP 01</span>
-                <span class="font-bold text-white text-[11px]">方向盤回正與下車勘查</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">打歪的前輪會形成極大推雪阻力！先將方向盤轉正，下車檢查四輪陷深與底盤是否已被厚雪托底懸空。</p>
-            </div>
-            <!-- 步驟 2 -->
-            <div class="p-2.5 bg-black/50 border border-cyan-500/30 bg-cyan-950/20 rounded-none hover:border-cyan-400 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-amber-500/20 text-amber-300 border border-amber-500/40">STEP 02</span>
-                <span class="font-bold text-amber-300 text-[11px]">鏟除前後輪與底盤積雪</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">用雪鏟將四輪前後各挖出約 1 公尺斜坡滾動軌道；重點務必「掏空底盤正下方緊壓的硬雪」，讓輪胎重新受重著地。</p>
-            </div>
-            <!-- 步驟 3 -->
-            <div class="p-2.5 bg-black/50 border border-white/10 rounded-none hover:border-cyan-500/40 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">STEP 03</span>
-                <span class="font-bold text-white text-[11px]">關閉防滑循跡 (ESC / ESP OFF)</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">按下儀表板或中控的 ESP/TCS OFF 鈕。關閉車身防滑，防止電腦偵測到打滑瞬間強制切斷引擎供油而動彈不得。</p>
-            </div>
-            <!-- 步驟 4 -->
-            <div class="p-2.5 bg-black/50 border border-white/10 rounded-none hover:border-cyan-500/40 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">STEP 04</span>
-                <span class="font-bold text-white text-[11px]">鋪設橡膠腳踏墊與玄武岩礫</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">取下車內厚橡膠腳踏墊（粗糙面朝上），深塞入驅動輪前進方向的接地處；亦可拾取路旁粗黑沙礫與火山石鋪於輪下提供抓地力。</p>
-            </div>
-            <!-- 步驟 5 -->
-            <div class="p-2.5 bg-black/50 border border-white/10 rounded-none hover:border-cyan-500/40 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">STEP 05</span>
-                <span class="font-bold text-white text-[11px]">D / R 檔規律微幅擺盪脫困</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">切入手排 2 檔或低速檔，輕踩油門在前進與倒車間建立規律節奏的「前後鐘擺動能」，趁擺盪最高點一鼓作氣衝出雪坑。</p>
-            </div>
-            <!-- 步驟 6 -->
-            <div class="p-2.5 bg-black/50 border border-cyan-500/30 bg-cyan-950/20 rounded-none hover:border-cyan-400 transition-colors">
-              <div class="flex items-center gap-1.5 mb-1">
-                <span class="font-mono text-[10px] font-bold px-1 py-0.2 bg-amber-500/20 text-amber-300 border border-amber-500/40">STEP 06</span>
-                <span class="font-bold text-amber-300 text-[11px]">招呼路人安全協力推車</span>
-              </div>
-              <p class="text-[11px] text-slate-300 leading-relaxed">冰島駕駛見狀皆願拔刀相助！請助手推在後保桿結構處（切勿推車門板），與駕駛「倒數 1-2-3」配合油門同步推動突破阻力。</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- 112 求救與 GPS 座標一鍵複製 -->
-        <div class="space-y-2.5 pt-1">
-          <div class="p-3 bg-white/5 border border-white/10 rounded-none flex flex-col sm:flex-row items-center justify-between gap-3">
-            <div class="text-left w-full sm:w-auto">
-              <div class="flex items-center gap-2">
-                <span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider block">CURRENT GPS FIX:</span>
-                <span id="modal-gps-status-badge" class="text-[10px] font-mono px-1.5 py-0.5 rounded-none bg-amber-500/20 text-amber-300 border border-amber-500/30">點擊授權即時 GPS</span>
-              </div>
-              <span id="modal-gps-coords" class="font-mono text-xs text-white block mt-0.5">64.1466° N, 21.9426° W (Reykjavík Hub)</span>
-              <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="inline-block text-[10px] text-cyan-400 hover:underline mt-0.5 font-mono">重新定位 ↺ (Refresh GPS)</a>
-            </div>
-            <button onclick="copyCurrentGps()" class="w-full sm:w-auto px-4 py-2 rounded-none bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/40 text-xs font-mono font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer">
-              <i data-lucide="copy" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span id="modal-gps-text">一鍵複製當前 GPS 座標</span>
-            </button>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            <a href="tel:112" class="p-3 rounded-none bg-red-600 hover:bg-red-500 text-white text-xs font-mono font-bold tracking-wider flex items-center justify-center gap-2 shadow-lg transition-all">
-              <i data-lucide="phone-call" class="w-4 h-4"></i>
-              <span>直撥 112 緊急救援（免費）</span>
-            </a>
-            <a href="sms:112" class="p-3 rounded-none bg-white/10 hover:bg-white/20 border border-white/20 text-slate-200 text-xs font-mono font-bold flex items-center justify-center gap-2 transition-all">
-              <i data-lucide="message-square" class="w-4 h-4 text-cyan-400"></i>
-              <span>112 SMS 簡訊通報（微弱訊號適用）</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 底部關閉按鈕 -->
-      <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
-        <span class="font-mono text-[11px]">SAFE TRAVEL ICELAND PROTOCOL</span>
-        <button onclick="closeSosModal()" class="px-4 py-1.5 rounded-none bg-white/10 hover:bg-white/20 text-white font-medium transition-colors cursor-pointer">
-          關閉視窗 (Close)
-        </button>
       </div>
 
     </div>
   </div>
 
   <!-- ======================================================== -->
-  <!-- 7. JAVASCRIPT LOGIC -->
+  <!-- 8. JAVASCRIPT LOGIC -->
   <!-- ======================================================== -->
   <script>
     let currentLang = 'zh';
-    let flightsData = null;
 
     const i18nDictionary = {
       zh: {
         footerTravelInfoTitle: '旅行資訊',
+        footerTravelInfoSub: '旅行資訊',
         footerLinkNature: '冰島的自然風光',
         footerLinkEssentials: '旅行資訊',
         footerLinkReykjavik: '雷克雅未克指南',
@@ -768,16 +862,21 @@
         alertLabel: '⚠️ 飛行速報',
         alertTicker: 'KEF 機場冬季暴風雪運行標準：若遇側風大雪請密切查核航班動態 ｜ 歐洲申根轉機建議預留至少 2.5 小時',
         expeditions: '探險',
-        flights: '機票',
+        flights: '機票與轉機',
         aurora: '極光',
         glacier: '冰川和溫泉',
         selfDrive: '自駕',
         dining: '全島餐廳',
         articles: 'Blog',
-        blizzardBtn: '⚠️ 路況'
+        blizzardBtn: '⚠️ 路況',
+        heroSub: '亞洲經歐洲六大樞紐轉機攻略、歐洲線機票比價與凱夫拉維克機場（KEF）落地接駁',
+        hubsSub: '歐洲六大黃金轉機樞紐：航程時長、申根入境蓋章規範與雙段比價',
+        airlinesSub: '冰島傳統國籍旗艦航空與新興超低廉航選票策略',
+        transitSub: '凱夫拉維克國際機場（KEF）落地第一哩路：租車自駕、機場巴士與極地網卡'
       },
       en: {
         footerTravelInfoTitle: 'Travel Information',
+        footerTravelInfoSub: 'Travel Information',
         footerLinkNature: 'Nature & Landscapes',
         footerLinkEssentials: 'Travel Essentials',
         footerLinkReykjavik: 'Reykjavík Guide',
@@ -791,347 +890,107 @@
         alertLabel: '⚠️ Flight Alert',
         alertTicker: 'KEF Winter Blizzard Standard: Check live flight status during gales | Allow 2.5h+ for Schengen transfers',
         expeditions: 'Expeditions',
-        flights: 'Flights',
-        flights: '機票',
+        flights: 'Flights & Transit',
         aurora: 'Aurora',
         glacier: 'Glaciers & Spas',
         selfDrive: 'Drive',
         dining: 'Dining & Food',
         articles: 'Blog',
-        blizzardBtn: '⚠️ Alerts'
+        blizzardBtn: '⚠️ Alerts',
+        heroSub: 'Asian & Global Gateways via Europe, Airline Comparison, and KEF Ground Transit',
+        hubsSub: '6 Golden European Gateways: Flight times, Schengen border control, and dual-booking',
+        airlinesSub: 'Icelandair Flagship vs. PLAY Airlines Low-Cost Strategy',
+        transitSub: 'KEF Airport Arrival: 4x4 Car Rental, Flybus Transfers & Mobile eSIM'
       }
     };
 
-    function renderQuickOrigins(origins) {
-      const container = document.getElementById('quick-origins-container');
-      if (!container || !Array.isArray(origins)) return;
+    function setFlightEngineMode(mode) {
+      const btnA = document.getElementById('engine-mode-a-btn');
+      const btnB = document.getElementById('engine-mode-b-btn');
+      const panelA = document.getElementById('panel-mode-a');
+      const panelB = document.getElementById('panel-mode-b');
 
-      const isEn = currentLang === 'en';
-      container.innerHTML = origins.map(orig => {
-        const cityName = isEn ? orig.cityEn : orig.cityZh;
-        const country = isEn ? orig.countryEn : orig.countryZh;
-        const link = typeof renderInlineLink === 'function'
-          ? renderInlineLink(`${orig.code} ${cityName}`, 'flight', orig.code, orig.cityZh, { lang: currentLang })
-          : `<a href="${orig.tripUrl}" target="_blank" rel="noopener noreferrer" class="font-bold text-cyan-300 hover:text-white underline decoration-cyan-400/50 underline-offset-4">${orig.code} ${cityName}</a>`;
-
-        return `
-          <div class="p-3 bg-white/[0.03] border border-white/10 rounded-none flex flex-col justify-between hover:border-cyan-400/50 transition-colors">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono font-bold text-cyan-300">${orig.code}</span>
-              <span class="text-[10px] text-slate-400 font-mono">${country}</span>
-            </div>
-            <div class="mt-2 text-xs font-semibold text-white">
-              ${link}
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function renderTransitGateways(gateways) {
-      const container = document.getElementById('transit-gateways-grid');
-      if (!container || !Array.isArray(gateways)) return;
-
-      const isEn = currentLang === 'en';
-      container.innerHTML = gateways.map((gw, idx) => {
-        const cityName = isEn ? gw.cityEn : gw.cityZh;
-        const duration = isEn ? gw.flightDurationEn : gw.flightDurationZh;
-        const minBuffer = isEn ? gw.minTransitTimeEn : gw.minTransitTimeZh;
-        const schengen = isEn ? gw.schengenNoticeEn : gw.schengenNoticeZh;
-        const origins = isEn ? gw.bestForOriginsEn : gw.bestForOriginsZh;
-        const airlines = isEn ? gw.airlinesEn : gw.airlinesZh;
-        const highlight = isEn ? gw.highlightEn : gw.highlightZh;
-
-        const flightLink = typeof renderInlineLink === 'function'
-          ? renderInlineLink(isEn ? `Check ${gw.code} ➔ KEF Flights` : `查詢 ${gw.code} ➔ KEF 機票比價`, 'flight', gw.code, gw.cityZh, { lang: currentLang })
-          : `<a href="${gw.tripUrl}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-cyan-300 underline">機票比價</a>`;
-
-        return `
-          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-            <div>
-              <div class="flex items-center justify-between pb-3 border-b border-white/10">
-                <div class="flex items-center gap-2">
-                  <span class="text-xs font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-400/40 px-2 py-0.5">${gw.code}</span>
-                  <h3 class="text-lg font-bold text-white">${cityName}</h3>
-                </div>
-                <span class="text-xs font-mono text-slate-400">${duration}</span>
-              </div>
-
-              <div class="mt-4 space-y-3 text-xs">
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase">${isEn ? 'Min. Transit Buffer' : '建議轉機緩衝'}</span>
-                  <span class="font-bold text-white">${minBuffer}</span>
-                </div>
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase">${isEn ? 'Schengen Border Status' : '申根入境海關'}</span>
-                  <p class="text-slate-300 leading-relaxed">${schengen}</p>
-                </div>
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase">${isEn ? 'Best For Origins' : '適合出發城市'}</span>
-                  <span class="text-slate-300">${origins}</span>
-                </div>
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase">${isEn ? 'Operating Airlines' : '主力執飛航空'}</span>
-                  <span class="text-slate-300 font-mono text-[11px]">${airlines}</span>
-                </div>
-                <div class="p-3 bg-white/[0.03] border-l-2 border-cyan-400 text-[11px] text-slate-300 leading-relaxed font-light">
-                  ${highlight}
-                </div>
-              </div>
-            </div>
-
-            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-              <span class="text-[11px] text-slate-400 font-mono">Trip.com Fare Live</span>
-              ${flightLink}
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function renderAirlines(airlines) {
-      const container = document.getElementById('airlines-grid');
-      if (!container || !Array.isArray(airlines)) return;
-
-      const isEn = currentLang === 'en';
-      container.innerHTML = airlines.map(al => {
-        const name = isEn ? al.nameEn : al.nameZh;
-        const type = isEn ? al.carrierTypeEn : al.carrierTypeZh;
-        const stopover = isEn ? al.stopoverPolicyEn : al.stopoverPolicyZh;
-        const baggage = isEn ? al.baggagePolicyEn : al.baggagePolicyZh;
-        const weather = isEn ? al.weatherProtectionEn : al.weatherProtectionZh;
-        const verdict = isEn ? al.verdictEn : al.verdictZh;
-
-        const isIcelandair = al.id === 'icelandair';
-        const badgeColor = isIcelandair ? 'bg-sky-500/20 text-cyan-300 border border-cyan-400/40' : 'bg-red-500/20 text-red-300 border border-red-400/40';
-
-        return `
-          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 sm:p-8 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-            <div>
-              <div class="flex items-center justify-between pb-4 border-b border-white/10">
-                <div>
-                  <span class="text-[10px] font-mono font-bold uppercase px-2 py-0.5 ${badgeColor}">${type}</span>
-                  <h3 class="text-2xl font-serif font-bold text-white mt-2">${name}</h3>
-                </div>
-              </div>
-
-              <div class="mt-6 space-y-4 text-xs">
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase font-bold text-cyan-300">
-                    ${isEn ? 'Stopover Policy' : 'Stopover 中停免機票差額政策'}
-                  </span>
-                  <p class="text-slate-200 leading-relaxed font-medium mt-0.5">${stopover}</p>
-                </div>
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase font-bold text-cyan-300">
-                    ${isEn ? 'Baggage Allowance' : '行李額度與客艙規格'}
-                  </span>
-                  <p class="text-slate-300 leading-relaxed mt-0.5">${baggage}</p>
-                </div>
-                <div>
-                  <span class="text-slate-400 block font-mono text-[10px] uppercase font-bold text-cyan-300">
-                    ${isEn ? 'Winter Blizzard Rebooking' : '冬季暴風雪改簽保障'}
-                  </span>
-                  <p class="text-slate-300 leading-relaxed mt-0.5">${weather}</p>
-                </div>
-                <div class="p-3.5 bg-white/[0.03] border-l-2 border-cyan-400 text-xs text-slate-300 leading-relaxed">
-                  <strong class="font-bold text-white">${isEn ? 'Expert Verdict: ' : '專家建議：'}</strong>
-                  ${verdict}
-                </div>
-              </div>
-            </div>
-
-            <div class="mt-8 pt-4 border-t border-white/10">
-              <a href="https://tw.trip.com/flights/?Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" 
-                 class="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-300 hover:text-cyan-200 underline decoration-cyan-400/60 underline-offset-4">
-                <span>${isEn ? `Search ${name} Flights on Trip.com` : `在 Trip.com 查詢 ${name} 即時航班`}</span>
-              </a>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function renderBookingTips(tips) {
-      const container = document.getElementById('booking-tips-grid');
-      if (!container || !Array.isArray(tips)) return;
-
-      const isEn = currentLang === 'en';
-      container.innerHTML = tips.map(tip => {
-        const title = isEn ? tip.titleEn : tip.titleZh;
-        const badge = isEn ? tip.badgeEn : tip.badgeZh;
-        const content = isEn ? tip.contentEn : tip.contentZh;
-        const action = isEn ? tip.actionTipEn : tip.actionTipZh;
-
-        return `
-          <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-            <div>
-              <div class="flex items-center justify-between pb-3 border-b border-white/10">
-                <span class="text-[10px] font-mono font-bold uppercase bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5">${badge}</span>
-              </div>
-              <h3 class="text-base font-bold text-white mt-3 leading-snug">${title}</h3>
-              <p class="text-xs text-slate-300 mt-3 leading-relaxed font-light">${content}</p>
-            </div>
-            <div class="mt-6 pt-3 border-t border-white/10 text-[11px] text-cyan-300 font-medium">
-              <strong class="text-cyan-200 font-bold">${isEn ? 'Action: ' : '避坑指引：'}</strong>
-              ${action}
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    async function loadFlightsData() {
-      try {
-        const res = await fetch('./data/flights.json');
-        if (res.ok) {
-          flightsData = await res.json();
-          renderAll();
-        } else {
-          console.error('Failed to load ./data/flights.json:', res.status);
-        }
-      } catch (err) {
-        console.error('Error fetching flights.json:', err);
+      if (mode === 'A') {
+        btnA.className = 'px-4 py-2 text-xs sm:text-sm font-mono font-bold border transition-colors bg-cyan-950/60 border-cyan-400 text-cyan-300';
+        btnB.className = 'px-4 py-2 text-xs sm:text-sm font-mono font-medium border transition-colors bg-white/5 border-white/10 text-slate-400 hover:text-white';
+        panelA.classList.remove('hidden');
+        panelB.classList.add('hidden');
+      } else {
+        btnB.className = 'px-4 py-2 text-xs sm:text-sm font-mono font-bold border transition-colors bg-cyan-950/60 border-cyan-400 text-cyan-300';
+        btnA.className = 'px-4 py-2 text-xs sm:text-sm font-mono font-medium border transition-colors bg-white/5 border-white/10 text-slate-400 hover:text-white';
+        panelB.classList.remove('hidden');
+        panelA.classList.add('hidden');
       }
     }
 
-    function renderAll() {
-      if (!flightsData) return;
-      renderQuickOrigins(flightsData.quickOrigins);
-      renderTransitGateways(flightsData.transitGateways);
-      renderAirlines(flightsData.icelandAirlines);
-      renderBookingTips(flightsData.flightBookingTips);
-      if (typeof bindAffiliateTextLinks === 'function') {
-        bindAffiliateTextLinks();
+    function selectOriginCode(code, el) {
+      document.querySelectorAll('.origin-capsule').forEach(btn => {
+        btn.classList.remove('bg-cyan-950/80', 'border-cyan-400', 'text-cyan-200');
+        btn.classList.add('bg-white/5', 'border-white/10', 'text-slate-300');
+      });
+      el.classList.remove('bg-white/5', 'border-white/10', 'text-slate-300');
+      el.classList.add('bg-cyan-950/80', 'border-cyan-400', 'text-cyan-200');
+
+      const searchBtn = document.getElementById('btn-search-flight-a');
+      if (searchBtn) {
+        searchBtn.href = `https://tw.trip.com/flights/showfarefirst?dcity=${code}&acity=REK&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576`;
       }
-      lucide.createIcons();
     }
 
     function toggleLanguage() {
       currentLang = currentLang === 'zh' ? 'en' : 'zh';
-      document.getElementById('lang-text').textContent = currentLang === 'zh' ? 'EN' : '中文';
-      
+      const langText = document.getElementById('lang-text');
+      if (langText) langText.textContent = currentLang === 'zh' ? 'EN' : '中文';
+
+      const dict = i18nDictionary[currentLang];
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
-        if (i18nDictionary[currentLang] && i18nDictionary[currentLang][key]) {
-          el.textContent = i18nDictionary[currentLang][key];
+        if (dict && dict[key]) {
+          el.textContent = dict[key];
         }
       });
-
-      renderAll();
     }
 
     function toggleMobileMenu() {
       const drawer = document.getElementById('mobile-drawer');
-      drawer.classList.toggle('translate-x-full');
-    }
-
-    function openSosModal() {
-      document.getElementById('sos-modal').classList.remove('hidden');
-      document.getElementById('sos-modal').classList.add('flex');
-    }
-    function closeSosModal() {
-      document.getElementById('sos-modal').classList.add('hidden');
-      document.getElementById('sos-modal').classList.remove('flex');
-    }
-
-    // 初始化載入
-    loadFlightsData();
-  
-    // ========================================================
-    // 冰島官方路況警報 & SOS 彈窗核心互動函式 (全站統一升級)
-    // ========================================================
-    let currentSosTab = 1;
-    function switchSosTab(idx) {
-      currentSosTab = idx;
-      for (let i = 1; i <= 4; i++) {
-        const btn = document.getElementById('sos-tab-btn-' + i);
-        const panel = document.getElementById('sos-tab-panel-' + i);
-        if (btn) {
-          if (i === idx) {
-            btn.className = "p-2 sm:p-2.5 text-left rounded-none border-2 border-cyan-400 bg-cyan-500/25 text-white shadow-sm transition-all cursor-pointer";
-            const sub = btn.querySelector('span:last-child');
-            if (sub) sub.className = "text-[10px] text-cyan-200 block truncate font-sans";
-          } else {
-            btn.className = "p-2 sm:p-2.5 text-left rounded-none border border-white/15 bg-white/5 text-slate-400 hover:text-slate-200 hover:border-white/30 transition-all cursor-pointer";
-            const sub = btn.querySelector('span:last-child');
-            if (sub) sub.className = "text-[10px] text-slate-400 block truncate font-sans";
-          }
-        }
-        if (panel) {
-          if (i === idx) {
-            panel.classList.remove('hidden');
-          } else {
-            panel.classList.add('hidden');
-          }
-        }
-      }
-      if (window.lucide && typeof window.lucide.createIcons === 'function') {
-        window.lucide.createIcons();
+      if (drawer) {
+        drawer.classList.toggle('translate-x-full');
       }
     }
 
     function openSosModal() {
       const modal = document.getElementById('sos-modal');
-      if (!modal) return;
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-      switchSosTab(currentSosTab || 1);
-      if (window.lucide && typeof window.lucide.createIcons === 'function') {
-        window.lucide.createIcons();
+      if (modal) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
       }
     }
 
     function closeSosModal() {
       const modal = document.getElementById('sos-modal');
-      if (!modal) return;
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    function handleSosBackdropClick(e) {
-      if (e.target.id === 'sos-modal') {
-        closeSosModal();
+      if (modal) {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
       }
     }
 
-        function copyCurrentGps() {
-      if (typeof window.copyCurrentGps === 'function' && window.copyCurrentGps !== copyCurrentGps) {
-        window.copyCurrentGps();
-        return;
-      }
-      const coords = (window.arcticLiveState && window.arcticLiveState.gpsCoords) || "64.1466° N, 21.9426° W";
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(coords).then(() => {
-          const btn = document.getElementById('modal-gps-text');
-          if (btn) btn.textContent = '✓ 已複製座標，可直接通報 112';
-          const badge = document.getElementById('copy-badge');
-          if (badge) badge.textContent = '✓ 已複製！';
-          setTimeout(() => {
-            if (btn) btn.textContent = '一鍵複製當前 GPS 座標';
-            if (badge) badge.textContent = '點擊複製';
-          }, 2500);
-        });
-      }
+    function copyCurrentGps() {
+      const coords = "64.1466° N, 21.9426° W (Reykjavík Hub)";
+      navigator.clipboard.writeText(coords).then(() => {
+        const btnText = document.getElementById('modal-gps-text');
+        if (btnText) {
+          const orig = btnText.textContent;
+          btnText.textContent = '已成功複製 GPS 座標！';
+          setTimeout(() => { btnText.textContent = orig; }, 2500);
+        }
+      });
     }
 
-    function showGpsFeedback(msg) {
-      const el = document.getElementById('modal-gps-text');
-      const badge = document.getElementById('copy-badge');
-      if (el) {
-        const orig = el.textContent;
-        el.textContent = '✓ ' + msg;
-        setTimeout(() => { el.textContent = orig; }, 2500);
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        lucide.createIcons();
       }
-      if (badge) {
-        const orig = badge.textContent;
-        badge.textContent = 'COPIED';
-        setTimeout(() => { badge.textContent = orig; }, 2500);
-      }
-    }
-
+    });
   </script>
 </body>
 </html>
