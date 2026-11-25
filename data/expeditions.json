@@ -225,118 +225,234 @@
   ],
   "experiences": [
     {
-      "id": "glacier-ice-climbing",
-      "localUrl": "glaciers-spas.html#glacier-tours-section",
-      "titleEn": "Glacier Walk & Ice Climbing",
-      "titleZh": "冰川健行與冰壁攀登",
-      "subtitleEn": "Certified alpine guides, crampons & crevasse explorations on Sólheimajökull.",
-      "subtitleZh": "冰島最值得體驗 No.1！持證高山嚮導全程英文安全帶領，穿戴專業冰爪踏上萬年冰原。",
-      "badgeEn": "Must-Do #1 • Alpine Guides",
-      "badgeZh": "一生必訪首選 • 持證嚮導",
+      "id": "gullfoss-geysir",
+      "titleZh": "黃金瀑布與史托克間歇噴泉",
+      "titleEn": "Gullfoss Waterfall & Strokkur Geyser",
+      "subtitleZh": "冰島最磅礴雙層峽谷瀑布與每 6–10 分鐘直衝 30 米的地熱地表奇觀。",
+      "subtitleEn": "Iconic tiered cataract cascading into a rugged canyon beside active geothermal geysers.",
+      "badgeZh": "金圈必訪地標",
+      "badgeEn": "Golden Circle Icon",
       "accentColor": "cyan",
-      "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80",
-      "alt": "Ice Climbing & Glacier Walk",
+      "imageUrl": "https://images.unsplash.com/photo-1642760421906-a748c1a45907?auto=format&fit=crop&w=800&q=80",
+      "alt": "Gullfoss Waterfall & Strokkur Geyser",
+      "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "索爾黑馬冰川健行",
-          "en": "Sólheimajökull Glacier Hike",
-          "kwZh": "索爾黑馬 冰川攀冰",
-          "kwEn": "Solheimajokull Glacier Hike"
+          "zh": "黃金圈一日遊",
+          "en": "Golden Circle Tour",
+          "kwZh": "黃金圈 一日遊",
+          "kwEn": "Golden Circle Classic Tour"
+        },
+        {
+          "type": "charter",
+          "zh": "包車專車遊",
+          "en": "Private Driver Charter",
+          "kwZh": "冰島 私人包車",
+          "kwEn": "Iceland Private Driver Charter"
+        }
+      ]
+    },
+    {
+      "id": "seljalandsfoss-waterfall",
+      "titleZh": "塞里雅蘭水簾洞瀑布",
+      "titleEn": "Seljalandsfoss Behind-the-Falls",
+      "subtitleZh": "全球唯一可步入瀑布水幕後方的秘境，夕陽穿透水霧宛如金色珠簾。",
+      "subtitleEn": "Rare waterfall allowing adventurers to walk fully behind a thundering 60-meter curtain.",
+      "badgeZh": "水簾洞秘境",
+      "badgeEn": "Walk Behind Falls",
+      "accentColor": "emerald",
+      "imageUrl": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80",
+      "alt": "Seljalandsfoss Waterfall",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "南岸瀑布一日遊",
+          "en": "South Coast Waterfall Tour",
+          "kwZh": "冰島南岸 一日遊",
+          "kwEn": "South Coast Tour Iceland"
+        },
+        {
+          "type": "charter",
+          "zh": "南岸專車包車",
+          "en": "South Coast Private Tour",
+          "kwZh": "冰島 私人包車",
+          "kwEn": "Iceland Private Driver Charter"
+        }
+      ]
+    },
+    {
+      "id": "skogafoss-waterfall",
+      "titleZh": "斯科加彩虹巨瀑布",
+      "titleEn": "Skógafoss Thunderous Rainbow Fall",
+      "subtitleZh": "寬達 25 米、落差 60 米的純白水幕，晴日雙彩虹恆常騰空，氣勢震懾人心。",
+      "subtitleEn": "Towering 60m vertical torrent framed by emerald cliffs and permanent vivid rainbows.",
+      "badgeZh": "雙彩虹巨瀑",
+      "badgeEn": "Rainbow Giant Fall",
+      "accentColor": "teal",
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
+      "alt": "Skógafoss Rainbow Fall",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "南岸經典巡禮",
+          "en": "South Coast Day Tour",
+          "kwZh": "冰島南岸 一日遊",
+          "kwEn": "South Coast Tour Iceland"
         },
         {
           "type": "hotel",
-          "zh": "海拉住宿",
-          "en": "Hella Stay",
+          "zh": "斯科加周邊住宿",
+          "en": "Skogar Stays",
+          "kwZh": "斯科加",
+          "kwEn": "Skogar"
+        }
+      ]
+    },
+    {
+      "id": "reynisfjara-black-beach",
+      "titleZh": "維克黑沙灘與玄武岩石柱群",
+      "titleEn": "Reynisfjara Black Sand & Basalt Stacks",
+      "subtitleZh": "北大西洋巨浪拍擊玄武岩風琴石壁，地球盡頭的暗黑哥德地質史詩。",
+      "subtitleEn": "Towering sea stacks and hexagonal basalt columns meeting stormy Atlantic breakers.",
+      "badgeZh": "世界十大最美海灘",
+      "badgeEn": "Top 10 Wild Beach",
+      "accentColor": "amber",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "alt": "Reynisfjara Black Sand Beach",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "黑沙灘一日遊",
+          "en": "Black Beach Guided Tour",
+          "kwZh": "維克 黑沙灘 一日遊",
+          "kwEn": "Reynisfjara Black Sand Beach Tour"
+        },
+        {
+          "type": "hotel",
+          "zh": "維克小鎮住宿",
+          "en": "Vík Hub Lodges",
+          "kwZh": "維克",
+          "kwEn": "Vik"
+        }
+      ]
+    },
+    {
+      "id": "jokulsarlon-diamond-beach",
+      "titleZh": "傑古沙龍冰河湖與鑽石黑沙灘",
+      "titleEn": "Jökulsárlón & Diamond Beach",
+      "subtitleZh": "萬年幽藍浮冰緩緩漂向大西洋，碎裂如億萬璀璨鑽石散落黑色海岸。",
+      "subtitleEn": "Centuries-old glacial icebergs glistening like diamonds on pitch-black volcanic sands.",
+      "badgeZh": "千年藍冰奇蹟",
+      "badgeEn": "Glacial Diamond Wonder",
+      "accentColor": "cyan",
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=800&q=80",
+      "alt": "Jökulsárlón & Diamond Beach",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "冰河湖快艇巡航",
+          "en": "Zodiac Lagoon Cruise",
+          "kwZh": "傑古沙龍 冰河湖 快艇",
+          "kwEn": "Jokulsarlon Glacier Lagoon Boat Tour"
+        },
+        {
+          "type": "charter",
+          "zh": "冰河湖專車包車",
+          "en": "Private Lagoon Charter",
+          "kwZh": "冰島 私人包車",
+          "kwEn": "Iceland Private Driver Charter"
+        }
+      ]
+    },
+    {
+      "id": "fagradalsfjall-volcano",
+      "titleZh": "法格拉達爾火山與新生地熱熔岩",
+      "titleEn": "Fagradalsfjall Active Volcano Field",
+      "subtitleZh": "親腳踏上地球最新誕生冷卻的黑色玄武熔岩石海，見證地心原始脈動。",
+      "subtitleEn": "Walk among newly formed cooling basalt fissures and smoking lunar rift valleys.",
+      "badgeZh": "新生火山熔岩",
+      "badgeEn": "Active Basalt Fissure",
+      "accentColor": "amber",
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+      "alt": "Fagradalsfjall Volcano Lava Field",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "火山徒步一日遊",
+          "en": "Volcano Trekking Tour",
+          "kwZh": "法格拉達爾 火山健行",
+          "kwEn": "Fagradalsfjall Volcano Hike"
+        },
+        {
+          "type": "charter",
+          "zh": "雷克雅內斯包車",
+          "en": "Reykjanes Private Charter",
+          "kwZh": "冰島 私人包車",
+          "kwEn": "Iceland Private Driver Charter"
+        }
+      ]
+    },
+    {
+      "id": "vestmannaeyjar-volcano-island",
+      "titleZh": "西曼群島火山島與海鸚海崖",
+      "titleEn": "Vestmannaeyjar Volcanic Islands",
+      "subtitleZh": "北大西洋上的龐貝城！搭乘渡輪直達火山噴發島嶼，俯瞰百萬海鸚築巢。",
+      "subtitleEn": "Atlantic Pompeii islands forged by volcanic eruptions with sheer puffin sea cliffs.",
+      "badgeZh": "火山孤島傳奇",
+      "badgeEn": "Offshore Volcano Isle",
+      "accentColor": "emerald",
+      "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80",
+      "alt": "Vestmannaeyjar Volcanic Islands",
+      "localUrl": "routes-drive.html#routes-section",
+      "inlineKeywords": [
+        {
+          "type": "activity",
+          "zh": "西曼島一日遊渡輪",
+          "en": "Vestmannaeyjar Tour",
+          "kwZh": "西曼群島 冰島",
+          "kwEn": "Westman Islands Iceland Tour"
+        },
+        {
+          "type": "hotel",
+          "zh": "南岸沿途住宿",
+          "en": "South Shore Stays",
           "kwZh": "海拉",
           "kwEn": "Hella"
         }
       ]
     },
     {
-      "id": "aurora-expeditions",
-      "localUrl": "aurora.html#aurora-radar-section",
-      "titleEn": "Aurora Superjeep Hunt",
-      "titleZh": "極夜獵光與超級吉普巡禮",
-      "subtitleEn": "Heavy-duty 4x4 Superjeep chase into dark wilderness beyond city lights.",
-      "subtitleZh": "搭乘重裝大腳超級吉普避開光害，專業獵光嚮導即時判讀雲圖，追逐極光夜空。",
-      "badgeEn": "Nightly Aurora Chase",
-      "badgeZh": "夜間極光追獵",
-      "accentColor": "emerald",
-      "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=80",
-      "alt": "Aurora Superjeep Chase",
+      "id": "dettifoss-diamond-circle",
+      "titleZh": "黛提瀑布與北部鑽石圈荒原",
+      "titleEn": "Dettifoss & Diamond Circle Canyons",
+      "subtitleZh": "全歐洲水量最大最震撼的灰白巨瀑，《普羅米修斯》電影開場異星取景地。",
+      "subtitleEn": "Europe’s most powerful cataract roaring through massive glaciated volcanic gorges.",
+      "badgeZh": "歐洲水量第一狂瀑",
+      "badgeEn": "Most Powerful Cataract",
+      "accentColor": "cyan",
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80",
+      "alt": "Dettifoss Waterfall Diamond Circle",
+      "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
         {
           "type": "activity",
-          "zh": "超級吉普追極光",
-          "en": "Superjeep Aurora Chase",
-          "kwZh": "雷克雅維克 極光",
-          "kwEn": "Reykjavik Northern Lights Tour"
+          "zh": "鑽石圈一日遊",
+          "en": "Diamond Circle Tour",
+          "kwZh": "鑽石圈 冰島",
+          "kwEn": "Diamond Circle Iceland Tour"
         },
         {
-          "type": "hotel",
-          "zh": "雷克雅維克住宿",
-          "en": "Reykjavík Lodges",
-          "kwZh": "雷克雅維克",
-          "kwEn": "Reykjavik"
-        }
-      ]
-    },
-    {
-      "id": "wellness-spa",
-      "localUrl": "glaciers-spas.html#luxury-lagoons",
-      "titleEn": "Geothermal Ocean & Blue Lagoons",
-      "titleZh": "大西洋地熱海景與藍湖溫泉",
-      "subtitleEn": "Infinity edge ocean views at Sky Lagoon & iconic mineral silica soak at Blue Lagoon.",
-      "subtitleZh": "懸崖無邊際大西洋落日 Sky Lagoon 七步水療儀式，結合藍湖白矽泥極致滋養。",
-      "badgeEn": "7-Step Ocean Ritual",
-      "badgeZh": "無邊際海景 • 七步儀式",
-      "accentColor": "teal",
-      "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=800&q=80",
-      "alt": "Sky Lagoon and Blue Lagoon",
-      "inlineKeywords": [
-        {
-          "type": "activity",
-          "zh": "天空之湖 Sky Lagoon",
-          "en": "Sky Lagoon Pure Pass",
-          "kwZh": "天空之湖 溫泉",
-          "kwEn": "Sky Lagoon Iceland"
-        },
-        {
-          "type": "activity",
-          "zh": "藍湖地熱溫泉",
-          "en": "Blue Lagoon Mineral Spa",
-          "kwZh": "藍湖 溫泉",
-          "kwEn": "Blue Lagoon Iceland"
-        }
-      ]
-    },
-    {
-      "id": "arctic-ocean-f-roads",
-      "localUrl": "routes-drive.html#vehicle-guide",
-      "titleEn": "Highland F-Roads & 4x4 Expedition",
-      "titleZh": "內陸高地越野與 F-Road 自駕",
-      "subtitleEn": "Command true 4WD capability across basalt lava deserts and northern fjord circuits.",
-      "subtitleZh": "租乘特裝 4x4 SUV 深入火山黑沙與峽灣秘境，自駕玩家公認最震撼的極地公路壯遊。",
-      "badgeEn": "4x4 Highland Adventure",
-      "badgeZh": "越野高地 • 四驅探險",
-      "accentColor": "amber",
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
-      "alt": "Highland F-Roads 4x4 Expedition",
-      "inlineKeywords": [
-        {
-          "type": "activity",
-          "zh": "冰島 4x4 四驅自駕",
-          "en": "Iceland 4x4 SUV Rental",
-          "kwZh": "冰島 自駕 租車",
-          "kwEn": "Iceland Self Drive Package"
-        },
-        {
-          "type": "hotel",
-          "zh": "北部阿克雷里",
-          "en": "Akureyri North",
-          "kwZh": "阿克雷里",
-          "kwEn": "Akureyri"
+          "type": "charter",
+          "zh": "北部阿克雷里包車",
+          "en": "North Iceland Private Tour",
+          "kwZh": "冰島 私人包車",
+          "kwEn": "Iceland Private Driver Charter"
         }
       ]
     }
