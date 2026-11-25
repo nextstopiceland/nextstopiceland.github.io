@@ -521,7 +521,16 @@
     <!-- ======================================================== -->
     <!-- 5. KEF AIRPORT FIRST MILE (機場落地第一哩路接駁) -->
     <!-- ======================================================== -->
-    <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-white/10">
+    <section class="relative py-24 px-4 sm:px-6 lg:px-8 border-t border-white/10 overflow-hidden">
+      <!-- 沉浸式冰島極地機場公路背景圖與深海藍漸層遮罩 -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=2400&q=85"
+             alt="KEF Airport Ground Logistics & Winter Highway"
+             class="w-full h-full object-cover object-center filter brightness-50 contrast-110">
+        <div class="absolute inset-0 bg-gradient-to-b from-[#06101c] via-[#06101c]/80 to-[#06101c]"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto">
       <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
         <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
           KEF GROUND LOGISTICS
@@ -594,6 +603,7 @@
           </div>
         </div>
 
+      </div>
       </div>
     </section>
 
