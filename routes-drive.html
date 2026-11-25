@@ -2313,29 +2313,31 @@
                   </span>
                 </div>
 
-                <!-- F-Road 與 涉水法規規格 -->
-                <div class="space-y-1.5 text-[11px]">
-                  <div class="p-2 rounded-lg ${fRoadBadgeClass} border font-mono leading-tight">
-                    ${fRoad}
+                <!-- 規格法規與行駛限制 (無繁雜外框，極簡純淨清單) -->
+                <div class="space-y-1 text-xs font-mono">
+                  <div class="flex items-start gap-1.5 text-slate-300 leading-relaxed">
+                    <span class="shrink-0 mt-0.5 text-cyan-400 font-bold">•</span>
+                    <span>${fRoad}</span>
                   </div>
-                  <div class="p-2 rounded-lg bg-white/5 border border-white/10 text-slate-300 font-mono leading-tight">
-                    ${river}
+                  <div class="flex items-start gap-1.5 text-slate-400 leading-relaxed">
+                    <span class="shrink-0 mt-0.5 text-slate-500">•</span>
+                    <span>${river}</span>
                   </div>
                 </div>
 
-                <!-- 適合對象與季節 -->
-                <div class="space-y-2 text-xs text-slate-300 pt-2.5 border-t border-white/10">
-                  <div>
-                    <strong class="text-cyan-400 font-mono text-[10px] uppercase block">適合季節：</strong>
-                    <span class="font-light text-slate-300">${season}</span>
+                <!-- 適合對象、季節與極地提醒 (無內嵌厚框，簡練優雅排列) -->
+                <div class="space-y-1.5 text-xs text-slate-300 pt-2.5 border-t border-white/10">
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-cyan-400 font-mono text-[11px] shrink-0">適合季節：</span>
+                    <span class="font-light text-slate-300 truncate">${season}</span>
                   </div>
-                  <div>
-                    <strong class="text-teal-400 font-mono text-[10px] uppercase block">最佳對象：</strong>
-                    <span class="font-light text-slate-300">${bestFor}</span>
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-teal-400 font-mono text-[11px] shrink-0">最佳對象：</span>
+                    <span class="font-light text-slate-300 line-clamp-1">${bestFor}</span>
                   </div>
-                  <div class="p-2.5 rounded-lg bg-amber-950/30 border border-amber-500/20 text-[11px] text-amber-200/90 leading-relaxed">
-                    <strong class="text-amber-300 block mb-0.5 font-mono">極地生存提醒：</strong>
-                    <span>${warnings}</span>
+                  <div class="pt-1 text-[11px] text-amber-300/90 leading-relaxed flex items-start gap-1.5">
+                    <span class="font-mono text-amber-400 shrink-0">⚠️ 提醒：</span>
+                    <span class="font-light text-slate-300 line-clamp-2">${warnings}</span>
                   </div>
                 </div>
               </div>
