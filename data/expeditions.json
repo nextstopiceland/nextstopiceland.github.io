@@ -6,7 +6,7 @@
         "Ice Cave",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/ice-cave-tours.png",
       "alt": "Ice Cave Tours",
       "url": "glaciers-spas.html#ice-caves",
       "isExternal": false,
@@ -18,7 +18,7 @@
         "Self-Drive",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1506494491502-7563f654329e?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/self-drive-tours.png",
       "alt": "Iceland Winter Self-Drive Snowy Road",
       "url": "routes-drive.html",
       "isExternal": false,
@@ -30,7 +30,7 @@
         "Winter Tours",
         "& Packages"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/winter-tours-packages.png",
       "alt": "Winter Tours & Packages",
       "url": "expeditions.html",
       "isExternal": false,
@@ -42,7 +42,7 @@
         "Northern",
         "Lights Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/northern-lights-tours.png",
       "alt": "Northern Lights Tours",
       "url": "aurora.html",
       "isExternal": false,
@@ -54,7 +54,7 @@
         "Glacier Lagoon",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/glacier-lagoon-tours.png",
       "alt": "Glacier Lagoon Tours",
       "url": "glaciers-spas.html#glacier-tours-section",
       "isExternal": false,
@@ -66,7 +66,7 @@
         "Blue Lagoon",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1707319110895-da61ef9a4dee?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/blue-lagoon-tours.png",
       "alt": "Blue Lagoon Geothermal Spa",
       "url": "article-blue-lagoon-vs-sky-lagoon.html",
       "isExternal": false,
@@ -78,7 +78,7 @@
         "Ring Road",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/ring-road-tours.png",
       "alt": "Ring Road Tours",
       "url": "article-ring-road-clockwise-vs-counter.html",
       "isExternal": false,
@@ -90,7 +90,7 @@
         "Golden Circle",
         "Tours"
       ],
-      "imageUrl": "https://images.unsplash.com/photo-1642760421906-a748c1a45907?auto=format&fit=crop&w=600&q=80",
+      "imageUrl": "images/top-things/golden-circle-tours.png",
       "alt": "Golden Circle Gullfoss Waterfall & Geysir",
       "url": "routes-drive.html#route-golden-circle-classic",
       "isExternal": false,
