@@ -1359,9 +1359,10 @@
         const lightPol = isEn ? item.lightPollutionEn : item.lightPollutionZh;
         const photoTips = isEn ? item.photoTipsEn : item.photoTipsZh;
         const fg = isEn ? item.recommendedForegroundEn : item.recommendedForegroundZh;
-        const copyBtnText = isEn ? 'Copy GPS' : '複製 GPS';
-        const coordsStr = `${item.coordinates.lat}, ${item.coordinates.lng}`;
-        const mapUrl = `https://www.google.com/maps/search/?api=1&query=${item.coordinates.lat},${item.coordinates.lng}`;
+        const parkingFee = isEn ? (item.parkingFeeEn || 'Check on site') : (item.parkingFeeZh || '現場確認');
+        const toiletFee = isEn ? (item.toiletFeeEn || 'Check on site') : (item.toiletFeeZh || '現場確認');
+        const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.nameEn + ' Iceland')}`;
+        const parkingMapUrl = item.parkingMapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.nameEn + ' Parking Iceland')}`;
 
         const weather = landmarkWeatherMap[item.id];
         let weatherBadge = '';
@@ -1395,7 +1396,13 @@
 
               <div class="p-6 space-y-3">
                 <div>
-                  <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">${name}</h3>
+                  <div class="flex items-start justify-between gap-2">
+                    <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">
+                      <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-4 decoration-emerald-400/60" title="${isEn ? 'Open in Google Maps' : '在 Google Maps 中開啟'}">
+                        ${name}
+                      </a>
+                    </h3>
+                  </div>
                   <p class="text-[11px] font-mono text-slate-400 mt-0.5">${subName}</p>
                 </div>
 
@@ -1403,23 +1410,42 @@
                   ${photoTips}
                 </p>
 
+                <!-- 攝影環境與前景特徵 -->
                 <div class="space-y-1 text-[11px] font-mono text-slate-400 border-t border-white/10 pt-2.5">
                   <div class="text-slate-300 truncate">✓ ${lightPol}</div>
                   <div class="text-slate-300 truncate">✓ ${fg}</div>
                 </div>
+
+                <!-- 停車場與設施費用資訊 (免累/收費、廁所費用) -->
+                <div class="pt-3 border-t border-white/10 space-y-1.5 text-xs font-mono">
+                  <div class="flex items-start gap-1.5 text-slate-300">
+                    <span class="text-emerald-400 shrink-0">🅿️</span>
+                    <span class="leading-relaxed">
+                      <strong class="text-white">${isEn ? 'Parking:' : '停車：'}</strong> ${parkingFee}
+                    </span>
+                  </div>
+                  <div class="flex items-start gap-1.5 text-slate-300">
+                    <span class="text-cyan-400 shrink-0">🚻</span>
+                    <span class="leading-relaxed">
+                      <strong class="text-white">${isEn ? 'Restrooms:' : '洗手間：'}</strong> ${toiletFee}
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
 
+            <!-- 底部 Google Maps 直達連結區（地標位置＆停車場位置） -->
             <div class="px-6 pb-6 pt-0">
-              <div class="pt-3.5 border-t border-white/10 flex items-center justify-between gap-2 text-xs">
-                <button onclick="copySpecificCoords('${coordsStr}', this)"
-                        class="text-xs font-mono text-slate-300 hover:text-emerald-300 transition-colors inline-flex items-center gap-1 cursor-pointer">
-                  <i data-lucide="copy" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  <span class="btn-copy-label">${copyBtnText}</span>
-                </button>
+              <div class="pt-3.5 border-t border-white/10 flex items-center justify-between gap-3 text-xs font-mono">
                 <a href="${mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="text-xs font-medium text-emerald-300 hover:text-white underline underline-offset-4 decoration-emerald-400/50 hover:decoration-white transition-colors">
-                  Map
+                   class="text-xs font-medium text-emerald-300 hover:text-white underline underline-offset-4 decoration-emerald-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0"></i>
+                  <span>${isEn ? 'Google Map Landmark' : 'Google 地圖導航'}</span>
+                </a>
+                <a href="${parkingMapUrl}" target="_blank" rel="noopener noreferrer"
+                   class="text-xs font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
+                  <i data-lucide="parking-square" class="w-3.5 h-3.5 shrink-0"></i>
+                  <span>${isEn ? 'Parking Map' : '停車場導航'}</span>
                 </a>
               </div>
             </div>

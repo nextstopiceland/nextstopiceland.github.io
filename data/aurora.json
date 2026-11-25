@@ -65,7 +65,12 @@
       "photoTipsEn": "Compose with luminous floating icebergs in the foreground. On calm nights, long exposures reveal stunning dual-reflection auroras on still waters.",
       "recommendedForegroundZh": "千姿百態的浮冰群、鑽石沙灘黑沙與海浪冰塊",
       "recommendedForegroundEn": "Calved icebergs, still tidal channels, and Diamond Beach shoreline blocks",
-      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "收費 1,000 ISK / 車（Parka.is 車牌自動辨識）",
+      "parkingFeeEn": "Paid 1,000 ISK / vehicle (via Parka.is app)",
+      "toiletFeeZh": "遊客中心旁洗手間免費（已包含於停車費中）",
+      "toiletFeeEn": "Restrooms free on-site (included with parking)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Jokulsarlon+Parking"
     },
     {
       "id": "kirkjufell",
@@ -85,7 +90,12 @@
       "photoTipsEn": "Frame from the upper tier of Kirkjufellsfoss waterfall to combine the cascading stream, iconic conical peak, and dancing green ribbons overhead.",
       "recommendedForegroundZh": "雙層瀑布水流、草帽山尖錐山形",
       "recommendedForegroundEn": "Kirkjufellsfoss cascades and the iconic mountain cone silhouette",
-      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "收費 1,000 ISK / 車（現場自助繳費機 / Parka.is）",
+      "parkingFeeEn": "Paid 1,000 ISK / vehicle (via Parka.is / kiosk)",
+      "toiletFeeZh": "收費約 200–300 ISK（需刷卡進場，夜間可能關閉）",
+      "toiletFeeEn": "Restrooms ~200-300 ISK (card payment, closes late)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Kirkjufellsfoss+Parking"
     },
     {
       "id": "thingvellir",
@@ -105,7 +115,12 @@
       "photoTipsEn": "Conveniently close to Reykjavík with vast open horizons over Lake Þingvallavatn. Frame tectonic fault lines and historic church wooden structures.",
       "recommendedForegroundZh": "板塊大裂谷峭壁、湖水鏡面、傳統古教堂",
       "recommendedForegroundEn": "Tectonic rift cliffs, serene lake shoreline, and historical church silhouettes",
-      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "收費 1,000 ISK / 日（P1/P2/P5 通用，Parka.is）",
+      "parkingFeeEn": "Paid 1,000 ISK / day (All lots P1-P5 via Parka.is)",
+      "toiletFeeZh": "遊客中心洗手間免費開放（已含於入園停車費中）",
+      "toiletFeeEn": "Visitor Center restrooms free (included with parking)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Thingvellir+P1+Parking"
     },
     {
       "id": "reynisfjara",
@@ -125,7 +140,12 @@
       "photoTipsEn": "Align the dramatic Reynisdrangar basalt sea needles against the northern auroral arc. Strictly maintain safe distance from sneaker waves.",
       "recommendedForegroundZh": "海中玄武岩海蝕柱群、六角柱玄武岩石壁、黑色砂礫紋理",
       "recommendedForegroundEn": "Reynisdrangar sea stacks, hexagonal basalt columns, and reflective wet black volcanic sand",
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "收費 1,000 ISK / 車（全天候車牌自動辨識 / Parka.is）",
+      "parkingFeeEn": "Paid 1,000 ISK / vehicle (Automated camera / Parka.is)",
+      "toiletFeeZh": "黑沙灘餐廳旁洗手間 200 ISK（現場感應刷卡）",
+      "toiletFeeEn": "Restrooms 200 ISK at Black Beach Restaurant (Credit Card)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Reynisfjara+Parking"
     },
     {
       "id": "budir-snaefellsnes",
@@ -145,7 +165,12 @@
       "photoTipsEn": "An isolated jet-black timber church set in an ancient volcanic lava field. The stark contrast between the illuminated aurora crest and black structure creates an iconic Nordic aesthetic.",
       "recommendedForegroundZh": "黑色木造教堂主體、木質柵欄、熔岩地熱苔原",
       "recommendedForegroundEn": "Iconic black timber chapel, rustic cemetery fence, and sprawling moss-covered lava fields",
-      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "免費停車（黑教堂旁碎石停車區，無門票費）",
+      "parkingFeeEn": "Free parking (Gravel lot by church, no entrance fee)",
+      "toiletFeeZh": "無公廁（若於鄰近 Hotel Búðir 用餐可使用洗手間）",
+      "toiletFeeEn": "No public restrooms (Available for Hotel Búðir guests)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Budakirkja+Parking"
     },
     {
       "id": "godafoss",
@@ -165,7 +190,12 @@
       "photoTipsEn": "Set up along the western rim overlooking the 30-meter curved horseshoe cascade. Frame the icy canyon plunge with dancing northern lights arching across the northern horizon.",
       "recommendedForegroundZh": "半弧形瀑布奔流、冬季晶瑩冰柱、玄武岩峽谷雪景",
       "recommendedForegroundEn": "Curving horseshoe waterfall, winter ice formations, and snowy canyon rock faces",
-      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+      "imageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80",
+      "parkingFeeZh": "免費停車（東岸景觀台與西岸加油站停車場均免費）",
+      "parkingFeeEn": "Free parking (Both East & West bank viewing lots)",
+      "toiletFeeZh": "西岸 N1 加油站與遊客休息站設有洗手間（免費或約 200 ISK）",
+      "toiletFeeEn": "Restrooms at West Bank N1 service stop (Free or ~200 ISK)",
+      "parkingMapUrl": "https://www.google.com/maps/search/?api=1&query=Godafoss+Parking"
     }
   ],
   "cameraSettings": [
