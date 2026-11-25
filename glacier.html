@@ -1576,17 +1576,34 @@
             </div>
           </div>
 
-          <!-- 8 大冰山分級篩選按鈕（位於地圖定位與 Google Maps 之下，不顯示數量與全部行程） -->
-          <div class="flex flex-wrap items-center gap-2 pt-1">
-            <button type="button" onclick="filterGlacierTours('beginner')" id="gtour-filter-beginner" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500/20 transition-all cursor-pointer">
-              🟢 初學者友善
-            </button>
-            <button type="button" onclick="filterGlacierTours('intermediate')" id="gtour-filter-intermediate" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-cyan-300 border border-cyan-500/30 hover:bg-cyan-500/20 transition-all cursor-pointer">
-              🔵 中級進階
-            </button>
-            <button type="button" onclick="filterGlacierTours('advanced')" id="gtour-filter-advanced" class="px-3 py-1 text-[11px] font-mono bg-white/5 text-amber-300 border border-amber-500/30 hover:bg-amber-500/20 transition-all cursor-pointer">
-              🟠 高級挑戰
-            </button>
+          <!-- 冰山專屬唯一定位難度徽章（依當前冰山所屬精準顯示單一標籤，不再三者並列） -->
+          <div class="flex items-center gap-2 pt-1">
+            ${(() => {
+              const glacierLevels = ['beginner', 'beginner', 'beginner', 'intermediate', 'advanced', 'intermediate', 'advanced', 'advanced'];
+              const curLvl = glacierLevels[idx] || 'beginner';
+              if (curLvl === 'advanced') {
+                return `
+                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-400/50 shadow-[0_0_12px_rgba(245,158,11,0.25)]">
+                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                    <span>🟠 ${isEn ? 'Advanced / Technical Challenge' : '高級挑戰'}</span>
+                  </div>
+                `;
+              } else if (curLvl === 'intermediate') {
+                return `
+                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-400/50 shadow-[0_0_12px_rgba(34,211,238,0.25)]">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    <span>🔵 ${isEn ? 'Intermediate Adventure' : '中級進階'}</span>
+                  </div>
+                `;
+              } else {
+                return `
+                  <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/50 shadow-[0_0_12px_rgba(52,211,153,0.25)]">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>🟢 ${isEn ? 'Beginner-Friendly' : '初學者友善'}</span>
+                  </div>
+                `;
+              }
+            })()}
           </div>
 
           <!-- 4 格核心資訊：車程距離 / 適合季節 / 冰川健行時間 / 集合點基地 -->
