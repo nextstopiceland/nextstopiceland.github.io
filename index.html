@@ -1389,6 +1389,9 @@
         const price = isEn ? item.priceEn : item.priceZh;
         const bookingUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(item.bookingQuery)}&aid=`;
         const hotelsUrl = 'https://hotels.tpk.lu/uK6ia0Jf';
+        const tripUrl = (typeof getTripHotelUrl === 'function') 
+          ? getTripHotelUrl(item.titleEn) 
+          : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}`;
 
         let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
         let badgeColor = "bg-cyan-950/80 text-cyan-300 border-cyan-400/40";
@@ -1449,8 +1452,8 @@
                 hotel.com預約
               </a>
               <span class="text-white/20 select-none">｜</span>
-              <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
-                 title="在 Booking.com 亞洲訂房：${title}"
+              <a href="${tripUrl}" target="_blank" rel="noopener noreferrer"
+                 title="在 Trip.com 亞洲訂房找房間：${title}"
                  class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
                 booking亞洲訂房
               </a>
