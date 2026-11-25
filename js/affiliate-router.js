@@ -10,9 +10,9 @@
 const AFFILIATE_LINKS = {
   campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
   discoverCars: "https://discovercars.tpk.lu/sUldB222",
-  hotels: "https://hotels.tpk.lu/uK6ia0Jf",
+  hotels: "https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel",
   expedia: "https://expedia.tpk.lu/64QomGwo",
-  viator: "https://viator.tpk.lu/j9gLhFjQ",
+  viator: "https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher",
   yesim: "https://yesim.tpk.lu/uMFlbh7Z",
   tripadvisor: "https://tripadvisor.tpk.lu/EaPQmZiF",
   kkday: "https://kkday.tpk.lu/SZ7kd8Gl"
@@ -188,7 +188,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   // 1. 【住宿、極光木屋與自炊公寓 (hotel / stay / cabin / cottage)】
   // 統一導向 Hotels.com 專屬分潤短鏈
   if (['hotel', 'stay', 'cabin', 'cottage', 'accommodation'].includes(t)) {
-    return 'https://hotels.tpk.lu/uK6ia0Jf';
+    return 'https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel';
   }
 
   // 2. 【露營車自駕與比價 (campervan / motorhome)】
@@ -239,7 +239,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
 
   // 3.2 【歐美包車 / 多日團 (charter / private-tour / viator)】
   if (['charter', 'private-tour', 'viator'].includes(t)) {
-    return 'https://viator.tpk.lu/j9gLhFjQ';
+    return 'https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher';
   }
 
   // 3.3 【國際 eSIM 網卡 (esim / sim)】

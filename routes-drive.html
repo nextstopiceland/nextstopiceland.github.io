@@ -931,7 +931,7 @@
                class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center">
               DiscoverCars 冰島權威租車與專車比價
             </a>
-            <a href="https://tw.trip.com/things-to-do/detail/search?keyword=%E5%86%B0%E5%B3%B6%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81" 
+            <a href="https://tw.trip.com/things-to-do/detail/search?keyword=%E5%86%B0%E5%B3%B6%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81&Allianceid=15214&sid=1209576" 
                target="_blank" rel="noopener noreferrer"
                class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center">
               Trip.com 機場專車接駁
@@ -2121,7 +2121,7 @@
                   // 1. 飯店連結（推薦 3 間住宿，點擊直接連上 Booking 查房分潤）
                   const hotelLinksHtml = dayHotels.slice(0, 3).map(h => {
                     const hName = isEn ? h.en : h.zh;
-                    const bUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}&aid=`;
+                    const bUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}&label=iceland_travel`;
                     return `<a href="${bUrl}" target="_blank" rel="noopener noreferrer" title="在 Booking.com 查房：${hName}" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
                   }).join('<span class="text-white/20 select-none">｜</span>');
 
@@ -2685,7 +2685,7 @@
                  class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center">
                 DiscoverCars 冰島權威租車與專車比價
               </a>
-              <a href="https://tw.trip.com/things-to-do/detail/search?keyword=%E5%86%B0%E5%B3%B6%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81" 
+              <a href="https://tw.trip.com/things-to-do/detail/search?keyword=%E5%86%B0%E5%B3%B6%E6%A9%9F%E5%A0%B4%E6%8E%A5%E9%80%81&Allianceid=15214&sid=1209576" 
                  target="_blank" rel="noopener noreferrer"
                  class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center">
                 Trip.com 機場專車接駁
