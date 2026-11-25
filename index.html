@@ -440,41 +440,34 @@
   <!-- ======================================================== -->
   <section id="expeditions" class="max-w-6xl mx-auto px-6 py-16">
     
-    <!-- 頂部標題與搜尋膠囊 -->
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+    <!-- 頂部標題與說明 -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
       <div>
-        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white tracking-tight">Destinations</h2>
-        <p class="mt-2 text-sm text-slate-400 max-w-xl" data-i18n="destSub">
-          Explore the world's most exclusive winter destinations from Alpine slopes to Arctic icefields.
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1.5">AURORA LODGES &amp; LUXURY STAYS</span>
+        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-white tracking-tight">極光小屋與頂級住宿精選</h2>
+        <p class="mt-2 text-sm text-slate-300 max-w-2xl font-light leading-relaxed">
+          一生必住的冰島全景玻璃屋與地熱野奢名宿。房間極為稀少，旺季多於半年前被全球旅人訂滿，強烈建議依房型提前鎖定席位。
         </p>
       </div>
 
-      <!-- 磨砂搜尋膠囊 (Search Pill) + 左右切換箭頭 -->
-      <div class="flex items-center gap-3 w-full md:w-auto">
-        <div class="relative flex-1 md:w-72">
-          <div class="glass-frosted rounded-full px-4 py-2 flex items-center gap-2 text-sm border border-white/20">
-            <i data-lucide="search" class="w-4 h-4 text-slate-400"></i>
-            <input type="text" placeholder="Search glaciers, fjords..." class="bg-transparent text-white placeholder-slate-400 text-xs focus:outline-none w-full">
-          </div>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <button id="dest-prev-btn" type="button" aria-label="Previous destinations" onclick="document.getElementById('destinations-grid').scrollBy({left: -420, behavior: 'smooth'})" class="w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-cyan-500/20 hover:border-cyan-400/60 text-white flex items-center justify-center transition-colors">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button id="dest-next-btn" type="button" aria-label="Next destinations" onclick="document.getElementById('destinations-grid').scrollBy({left: 420, behavior: 'smooth'})" class="w-9 h-9 rounded-full border border-white/20 bg-white/5 hover:bg-cyan-500/20 hover:border-cyan-400/60 text-white flex items-center justify-center transition-colors">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
-        </div>
+      <div class="shrink-0">
+        <a href="aurora.html" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-cyan-300 hover:text-white underline decoration-cyan-500/40 underline-offset-4 transition-colors">
+          <span>瀏覽全島 8 間極光旅宿 All Lodges ↗</span>
+        </a>
       </div>
     </div>
 
     <!-- 9 張垂直大卡片水平輪播 (Aspect Ratio 約 3:4，支援左右箭頭滑動) -->
     <div id="destinations-grid" class="flex gap-6 lg:gap-8 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2" style="scrollbar-width: none; -ms-overflow-style: none;"></div>
 
-    <!-- 底部導流連結: 極簡底線文字連結 -->
-    <div class="mt-8 flex justify-end">
-      <a href="expeditions.html" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-cyan-300 hover:text-white underline decoration-cyan-500/40 underline-offset-4 transition-colors">
-        <span>探索全部探險目的地 Explore all destinations</span>
+    <!-- 底部預約提示 -->
+    <div class="mt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 pt-4 border-t border-white/10 gap-3 font-mono">
+      <span class="flex items-center gap-1.5 text-amber-300/90">
+        <i data-lucide="clock" class="w-4 h-4 text-amber-400 shrink-0"></i>
+        <span>極光玻璃屋建議至少提早 4 至 9 個月預訂（多數提供免費取消方案）</span>
+      </span>
+      <a href="aurora.html" class="text-cyan-300 hover:text-white underline underline-offset-4 font-semibold transition-colors">
+        查看即時極光率與空房 ↗
       </a>
     </div>
 
@@ -1369,87 +1362,155 @@
       }).join('');
     }
 
-    function renderDestinations(destinations) {
+    // 渲染極光小屋與高級住宿三間推薦（帶提前預約週期警示與 Booking 直連）
+    function renderDestinations() {
       const container = document.getElementById('destinations-grid');
-      if (!container || !Array.isArray(destinations)) return;
-
-      const colorClasses = {
-        cyan: {
-          borderHover: 'hover:border-cyan-400/40',
-          titleHover: 'group-hover:text-cyan-300',
-          priceColor: 'text-cyan-400'
-        },
-        emerald: {
-          borderHover: 'hover:border-emerald-400/40',
-          titleHover: 'group-hover:text-emerald-300',
-          priceColor: 'text-emerald-400'
-        },
-        blue: {
-          borderHover: 'hover:border-blue-400/40',
-          titleHover: 'group-hover:text-blue-300',
-          priceColor: 'text-blue-300'
-        }
-      };
+      if (!container) return;
 
       const isEn = currentLang === 'en';
-      const extraDestinations = [
-        { titleZh: '藍冰洞與瓦特納冰原', titleEn: 'Crystal Ice Caves & Vatnajökull', badgeZh: '冬季限定', badgeEn: 'WINTER ONLY', priceTextZh: '每人 €165 起', priceTextEn: 'From €165', accentColor: 'cyan', imageUrl: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=900&q=80', alt: 'Crystal Ice Caves', localUrl: 'glaciers-spas.html', inlineKeywords: [{ en: 'Ice Cave Tour', zh: '藍冰洞探險', type: 'activity', kwEn: 'Vatnajokull Ice Cave', kwZh: '瓦特納藍冰洞' }] },
-        { titleZh: '黃金圈地熱與間歇泉', titleEn: 'Golden Circle & Geysir', badgeZh: '經典必訪', badgeEn: 'CLASSIC', priceTextZh: '每人 €75 起', priceTextEn: 'From €75', accentColor: 'emerald', badgeStyle: 'emerald', imageUrl: 'https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=900&q=80', alt: 'Golden Circle', localUrl: 'expeditions.html', inlineKeywords: [{ en: 'Golden Circle', zh: '黃金圈一日遊', type: 'activity', kwEn: 'Golden Circle Iceland', kwZh: '冰島黃金圈' }] },
-        { titleZh: '維克黑沙灘與玄武岩', titleEn: 'Reynisfjara Black Sand Beach', badgeZh: '南岸奇景', badgeEn: 'SOUTH COAST', priceTextZh: '每人 €89 起', priceTextEn: 'From €89', accentColor: 'blue', imageUrl: 'https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=80', alt: 'Black Sand Beach', localUrl: 'routes-drive.html', inlineKeywords: [{ en: 'South Coast', zh: '南岸黑沙灘', type: 'activity', kwEn: 'South Coast Iceland', kwZh: '冰島南岸' }] },
-        { titleZh: '藍湖與天空之湖溫泉', titleEn: 'Blue Lagoon & Sky Lagoon', badgeZh: '極地溫泉', badgeEn: 'GEOTHERMAL', priceTextZh: '每人 €85 起', priceTextEn: 'From €85', accentColor: 'cyan', imageUrl: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80', alt: 'Blue Lagoon', localUrl: 'glaciers-spas.html', inlineKeywords: [{ en: 'Blue Lagoon', zh: '藍湖溫泉門票', type: 'spa', kwEn: 'Blue Lagoon Iceland', kwZh: '冰島藍湖溫泉' }] },
-        { titleZh: '斯奈山半島與教會山', titleEn: 'Snæfellsnes & Kirkjufell', badgeZh: '冰島縮影', badgeEn: 'PENINSULA', priceTextZh: '每人 €110 起', priceTextEn: 'From €110', accentColor: 'emerald', badgeStyle: 'emerald', imageUrl: 'https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80', alt: 'Kirkjufell', localUrl: 'routes-drive.html', inlineKeywords: [{ en: 'Snaefellsnes', zh: '斯奈山半島', type: 'activity', kwEn: 'Snaefellsnes Peninsula', kwZh: '斯奈山半島' }] },
-        { titleZh: '胡薩維克賞鯨與米湖', titleEn: 'Húsavík Whale Watching & Mývatn', badgeZh: '北部鑽石圈', badgeEn: 'NORTH ICELAND', priceTextZh: '每人 €95 起', priceTextEn: 'From €95', accentColor: 'blue', imageUrl: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=900&q=80', alt: 'Husavik Whale Watching', localUrl: 'aurora.html', inlineKeywords: [{ en: 'Whale Watching', zh: '胡薩維克賞鯨', type: 'activity', kwEn: 'Husavik Whale Watching', kwZh: '胡薩維克賞鯨' }] }
+
+      const topLodges = [
+        {
+          id: 'panorama-glass-lodge',
+          titleZh: 'Panorama Glass Lodge',
+          titleEn: 'Panorama Glass Lodge',
+          badgeZh: '全景玻璃屋首選',
+          badgeEn: 'GLASS LODGE',
+          subZh: '海拉 (Hella) • 直面海克拉活火山',
+          subEn: 'Hella • Facing Hekla Volcano',
+          advanceZh: '需提早 6 至 9 個月前預約',
+          advanceEn: 'Book 6–9 months in advance',
+          bookingQuery: 'Panorama Glass Lodge Iceland',
+          imageUrl: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1000&q=80',
+          priceZh: '€550 起 / 晚',
+          priceEn: 'From €550 / night',
+          accentColor: 'cyan',
+          rating: '★ 4.96 極光率',
+          descZh: '三面全景落地玻璃穹頂，躺臥羊毛大床仰望綠光流轉，附 39°C 戶外私密地熱溫泉木桶。',
+          descEn: 'Panoramic glass ceiling overlooking Arctic skies with outdoor private thermal hot tub.'
+        },
+        {
+          id: 'the-retreat-blue-lagoon',
+          titleZh: 'The Retreat at Blue Lagoon',
+          titleEn: 'The Retreat at Blue Lagoon',
+          badgeZh: '頂級五星奢華',
+          badgeEn: '5★ LUXURY SUITE',
+          subZh: '格林達維克 • 私密藍湖溫泉水門',
+          subEn: 'Grindavík • Private Geothermal Lagoon',
+          advanceZh: '需提早 4 至 6 個月前預約',
+          advanceEn: 'Book 4–6 months in advance',
+          bookingQuery: 'The Retreat at Blue Lagoon Iceland',
+          imageUrl: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80',
+          priceZh: '€1,200 起 / 晚',
+          priceEn: 'From €1,200 / night',
+          accentColor: 'emerald',
+          rating: '★ 4.98 地標奢宿',
+          descZh: '冰島唯一超五星隱世酒店！套房推門直通專屬私密藍湖溫泉水道，尊享火山地熱水療儀式。',
+          descEn: 'Direct private access into serene Blue Lagoon mineral waters with luxury spa treatments.'
+        },
+        {
+          id: 'torfhus-retreat',
+          titleZh: 'Torfhús Retreat',
+          titleEn: 'Torfhús Retreat',
+          badgeZh: '維京草皮屋獨立溫泉',
+          badgeEn: 'TURF VILLA & SPA',
+          subZh: '塞爾福斯 (Selfoss) • 冰島黃金圈核心',
+          subEn: 'Selfoss • Golden Circle Heart',
+          advanceZh: '需提早 3 至 5 個月前預約',
+          advanceEn: 'Book 3–5 months in advance',
+          bookingQuery: 'Torfhus Retreat Selfoss',
+          imageUrl: 'https://images.unsplash.com/photo-1507034589631-9433cc6bc453?auto=format&fit=crop&w=1000&q=80',
+          priceZh: '€600 起 / 晚',
+          priceEn: 'From €600 / night',
+          accentColor: 'amber',
+          rating: '★ 4.95 零光害',
+          descZh: '致敬維京傳統草皮屋頂設計，每棟獨立別墅均砌有玄武岩戶外地熱溫泉池，開門即望極光。',
+          descEn: 'Authentic turf-roofed chalets each featuring a private outdoor basalt geothermal plunge pool.'
+        }
       ];
-      const allDestinations = destinations.length >= 9 ? destinations.slice(0, 9) : [...destinations, ...extraDestinations].slice(0, 9);
 
-      container.innerHTML = allDestinations.map(item => {
-        const theme = colorClasses[item.accentColor] || colorClasses.cyan;
-        const title = isEn ? (item.titleEn || item.title) : (item.titleZh || item.title);
-        const badge = isEn ? (item.badgeEn || item.badge) : (item.badgeZh || item.badge);
-        const price = isEn ? (item.priceTextEn || item.priceText) : (item.priceTextZh || item.priceText);
-        const localTarget = item.localUrl || 'expeditions.html';
+      container.className = "grid grid-cols-1 md:grid-cols-3 gap-6";
 
-        const badgeClasses = item.badgeStyle === 'emerald'
-          ? 'px-3 py-1 rounded-full text-[11px] font-semibold bg-emerald-500/20 backdrop-blur-md text-emerald-300 border border-emerald-500/30'
-          : 'px-3 py-1 rounded-full text-[11px] font-semibold bg-white/20 backdrop-blur-md text-white border border-white/30';
+      container.innerHTML = topLodges.map(item => {
+        const title = item.titleZh;
+        const badge = isEn ? item.badgeEn : item.badgeZh;
+        const sub = isEn ? item.subEn : item.subZh;
+        const advance = isEn ? item.advanceEn : item.advanceZh;
+        const desc = isEn ? item.descEn : item.descZh;
+        const price = isEn ? item.priceEn : item.priceZh;
+        const bookingUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(item.bookingQuery)}&aid=`;
 
-        // 生成文內超連結 (In-Text Affiliate Links)
-        const linksHtml = (item.inlineKeywords || []).map(kw => {
-          const label = isEn ? kw.en : kw.zh;
-          return renderInlineLink(label, kw.type, kw.kwEn, kw.kwZh, { lang: currentLang, theme: 'dark' });
-        }).join(' • ');
+        let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
+        let badgeColor = "bg-cyan-950/80 text-cyan-300 border-cyan-400/40";
+        let advanceBadge = "bg-cyan-500/20 text-cyan-300 border-cyan-400/40";
+        if (item.accentColor === 'emerald') {
+          borderClasses = "border-emerald-500/30 hover:border-emerald-400 hover:shadow-[0_10px_30px_rgba(16,185,129,0.25)]";
+          badgeColor = "bg-emerald-950/80 text-emerald-300 border-emerald-400/40";
+          advanceBadge = "bg-emerald-500/20 text-emerald-300 border-emerald-400/40";
+        } else if (item.accentColor === 'amber') {
+          borderClasses = "border-amber-500/30 hover:border-amber-400 hover:shadow-[0_10px_30px_rgba(245,158,11,0.25)]";
+          badgeColor = "bg-amber-950/80 text-amber-300 border-amber-400/40";
+          advanceBadge = "bg-amber-500/20 text-amber-300 border-amber-400/40";
+        }
 
         return `
-      <div class="group relative flex-shrink-0 w-[82%] sm:w-[46%] lg:w-[calc(33.333%-1.35rem)] snap-start rounded-3xl overflow-hidden aspect-[3/4] bg-slate-900 border border-white/10 ${theme.borderHover} transition-all duration-500 shadow-2xl flex flex-col justify-between p-6">
-        <img src="${item.imageUrl}" 
-             alt="${item.alt}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 pointer-events-none">
-        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent pointer-events-none"></div>
-        
-        <div class="relative z-10 flex items-center justify-between">
-          <span class="${badgeClasses}">${badge}</span>
-          <a href="${localTarget}" class="px-2.5 py-1 rounded-full text-[11px] bg-white/10 hover:bg-white/20 text-white font-mono backdrop-blur-md border border-white/20 transition-colors" title="${isEn ? 'View Guide' : '瀏覽專題指南'}">
-            ${isEn ? 'Guide' : '專題指南'}
-          </a>
-        </div>
+          <div class="group relative rounded-2xl overflow-hidden bg-[#070D16]/90 border ${borderClasses} transition-all duration-500 hover:-translate-y-1.5 flex flex-col justify-between backdrop-blur-xl">
+            <div>
+              <div class="relative w-full aspect-[16/10] overflow-hidden">
+                <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-95">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#070D16] via-transparent to-black/30"></div>
+                <div class="absolute top-3 left-3">
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold ${badgeColor} border backdrop-blur-md">
+                    ${badge}
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <span class="px-2 py-0.5 rounded-md text-[10px] font-mono bg-black/80 text-amber-300 border border-amber-400/30">
+                    ${item.rating}
+                  </span>
+                </div>
+                <div class="absolute bottom-2.5 left-3 text-[11px] text-slate-300 font-mono flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3 h-3 text-cyan-400"></i>
+                  <span>${sub}</span>
+                </div>
+              </div>
 
-        <div class="relative z-10 mt-auto">
-          <a href="${localTarget}" class="block">
-            <h3 class="text-xl font-bold text-white ${theme.titleHover} transition-colors">
-              ${title}
-            </h3>
-          </a>
-          <div class="text-xs text-slate-300 mt-2 font-light leading-relaxed">
-            ${linksHtml}
+              <div class="p-5 space-y-3">
+                <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                  ${title}
+                </h3>
+                
+                <p class="text-xs text-slate-300/80 leading-relaxed font-light">
+                  ${desc}
+                </p>
+
+                <!-- 關鍵亮點：提早預約週期醒目標籤 -->
+                <div class="p-2.5 rounded-none border ${advanceBadge} flex items-center gap-2 text-xs font-mono">
+                  <i data-lucide="calendar-clock" class="w-4 h-4 shrink-0"></i>
+                  <span class="font-bold tracking-wide">${advance}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-5 pt-3 border-t border-white/10 flex items-center justify-between bg-black/30">
+              <div>
+                <span class="text-[10px] text-slate-400 block font-mono">ESTIMATED</span>
+                <span class="text-sm font-extrabold text-white font-mono">${price}</span>
+              </div>
+              <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
+                 title="在 Booking.com 即時查房與預約：${title}"
+                 class="px-4 py-2 rounded-none bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-bold text-xs font-mono transition-all flex items-center gap-1.5 shadow-md group/btn">
+                <span>Booking 查房</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
+              </a>
+            </div>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between">
-            <span class="text-xs font-semibold ${theme.priceColor}">${price}</span>
-            <a href="${localTarget}" class="text-xs font-mono text-cyan-300 hover:text-white transition-colors">
-              ${isEn ? 'Explore section' : '進入專區'}
-            </a>
-          </div>
-        </div>
-      </div>`;
+        `;
       }).join('');
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
     }
 
     function renderExperiences(experiences) {
