@@ -436,9 +436,9 @@
   </section>
 
   <!-- ======================================================== -->
-  <!-- 3. DESTINATIONS 區塊 (還原截圖中段 3 張高縱深沉浸式大卡) -->
+  <!-- 3. TOP CURATED AURORA & GLASS LODGE STAYS (極光小屋與頂級住宿精選) -->
   <!-- ======================================================== -->
-  <section id="expeditions" class="max-w-5xl mx-auto px-6 py-16">
+  <section id="expeditions" class="max-w-6xl mx-auto px-6 py-16">
     
     <!-- 頂部標題與說明 -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
@@ -457,8 +457,8 @@
       </div>
     </div>
 
-    <!-- 9 張垂直大卡片水平輪播 (Aspect Ratio 約 3:4，支援左右箭頭滑動) -->
-    <div id="destinations-grid" class="flex gap-6 lg:gap-8 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2" style="scrollbar-width: none; -ms-overflow-style: none;"></div>
+    <!-- 4 張垂直大卡片網格 -->
+    <div id="destinations-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6"></div>
 
     <!-- 底部預約提示 -->
     <div class="mt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 pt-4 border-t border-white/10 gap-3 font-mono">
@@ -1311,7 +1311,7 @@
       }).join('');
     }
 
-    // 渲染極光小屋與高級住宿三間推薦（帶提前預約週期警示與 Booking 直連）
+    // 渲染極光小屋與高級住宿四間精選（帶提前預約週期警示、hotel.com 與 trip亞洲訂房直連）
     function renderDestinations() {
       const container = document.getElementById('destinations-grid');
       if (!container) return;
@@ -1323,14 +1323,14 @@
           id: 'panorama-glass-lodge',
           titleZh: 'Panorama Glass Lodge',
           titleEn: 'Panorama Glass Lodge',
-          badgeZh: '全景玻璃屋首選',
-          badgeEn: 'GLASS LODGE',
+          badgeZh: '極光屋推薦',
+          badgeEn: 'AURORA LODGE',
           subZh: '海拉 (Hella) • 直面火山',
           subEn: 'Hella • Facing Volcano',
           advanceZh: '需提早 6 至 9 個月前預約',
           advanceEn: 'Book 6–9 months in advance',
           bookingQuery: 'Panorama Glass Lodge Iceland',
-          imageUrl: 'images/lodges/panorama-glass-lodge.jpg',
+          imageUrl: 'images/lodges/Panorama-Glass-Lodge.png',
           accentColor: 'cyan',
           rating: '★ 4.96'
         },
@@ -1345,7 +1345,7 @@
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
           bookingQuery: 'The Retreat at Blue Lagoon Iceland',
-          imageUrl: 'images/lodges/the-retreat-blue-lagoon.jpg',
+          imageUrl: 'images/lodges/The-Retreat-at-Blue-Lagoon-Iceland.png',
           accentColor: 'emerald',
           rating: '★ 4.98'
         },
@@ -1360,13 +1360,28 @@
           advanceZh: '需提早 3 至 5 個月前預約',
           advanceEn: 'Book 3–5 months in advance',
           bookingQuery: 'Torfhus Retreat Selfoss',
-          imageUrl: 'images/lodges/torfhus-retreat.jpg',
+          imageUrl: 'images/lodges/Torfhús-Retreat.png',
           accentColor: 'amber',
           rating: '★ 4.95'
+        },
+        {
+          id: '5-million-star-bubble',
+          titleZh: '5 Million Star Bubble',
+          titleEn: '5 Million Star Bubble Hotel',
+          badgeZh: '500萬顆星透明泡泡',
+          badgeEn: '5 MILLION STAR BUBBLE',
+          subZh: '黃金圈與南岸 • 森林秘境',
+          subEn: 'Golden Circle & South Coast Forest',
+          advanceZh: '需提早 4 至 6 個月前預約',
+          advanceEn: 'Book 4–6 months in advance',
+          bookingQuery: '5 Million Star Bubble Hotel Iceland',
+          imageUrl: 'images/lodges/5-Million-Star-Bubble.png',
+          accentColor: 'purple',
+          rating: '★ 4.92'
         }
       ];
 
-      container.className = "grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6";
+      container.className = "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6";
 
       container.innerHTML = topLodges.map(item => {
         const title = item.titleZh;
@@ -1376,7 +1391,7 @@
         const hotelsUrl = "https://hotels.tpk.lu/uK6ia0Jf";
         const tripUrl = (typeof getTripHotelUrl === "function") 
           ? getTripHotelUrl(item.titleEn) 
-          : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}`;
+          : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}&Allianceid=15214&sid=1209576`;
 
         let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
         let badgeColor = "bg-black/75 text-cyan-300 border-cyan-400/40";
@@ -1389,6 +1404,10 @@
           borderClasses = "border-amber-500/30 hover:border-amber-400 hover:shadow-[0_10px_30px_rgba(245,158,11,0.25)]";
           badgeColor = "bg-black/75 text-amber-300 border-amber-400/40";
           advanceTextColor = "text-amber-300/90";
+        } else if (item.accentColor === "purple") {
+          borderClasses = "border-purple-500/30 hover:border-purple-400 hover:shadow-[0_10px_30px_rgba(168,85,247,0.25)]";
+          badgeColor = "bg-black/75 text-purple-300 border-purple-400/40";
+          advanceTextColor = "text-purple-300/90";
         }
 
         return `
@@ -1429,17 +1448,17 @@
                 <span class="tracking-wide">${advance}</span>
               </div>
 
-              <!-- 左右對齊分潤訂房文字連結 -->
+              <!-- 左右對齊分潤訂房文字連結（hotel.com ＆ trip亞洲） -->
               <div class="pt-2.5 border-t border-white/10 flex items-center justify-between font-mono text-xs">
                 <a href="${hotelsUrl}" target="_blank" rel="noopener noreferrer"
                    title="在 Hotels.com 預約：${title}"
                    class="text-rose-300 hover:text-white underline underline-offset-4 decoration-rose-400/50 hover:decoration-white transition-colors">
-                  hotel.com預約
+                  hotel.com
                 </a>
                 <a href="${tripUrl}" target="_blank" rel="noopener noreferrer"
                    title="在 Trip.com 亞洲訂房找房間：${title}"
                    class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
-                  booking亞洲訂房
+                  trip亞洲
                 </a>
               </div>
             </div>
