@@ -262,7 +262,6 @@
       <!-- 頂部區塊標題 -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/10">
         <div>
-          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">01 / Curated Gastronomy Atlas</span>
           <h2 class="text-xl md:text-2xl font-medium text-white" data-i18n="restaurantsHeading">
             冰島餐廳咖啡
           </h2>
@@ -283,19 +282,19 @@
       <div class="flex flex-wrap items-center gap-2 border-b border-white/10 pb-4">
         <button onclick="switchTab('all')" data-tab="all" 
                 class="tab-btn active px-4 py-2.5 rounded-none text-xs font-mono font-bold tracking-wider transition-all bg-cyan-400 text-[#0E2439] shadow-lg">
-          <span data-i18n="tabAll">全部 All (34)</span>
+          <span data-i18n="tabAll">全部 (34)</span>
         </button>
         <button onclick="switchTab('restaurants')" data-tab="restaurants" 
                 class="tab-btn px-4 py-2.5 rounded-none text-xs font-mono font-bold tracking-wider transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/15">
-          <span data-i18n="tabRestaurants">市區與環島餐廳 Restaurants (20)</span>
+          <span data-i18n="tabRestaurants">市區與環島餐廳 (20)</span>
         </button>
         <button onclick="switchTab('cafes')" data-tab="cafes" 
                 class="tab-btn px-4 py-2.5 rounded-none text-xs font-mono font-bold tracking-wider transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/15">
-          <span data-i18n="tabCafes">精品咖啡與烘焙 Cafés & Bakeries (8)</span>
+          <span data-i18n="tabCafes">精品咖啡與烘焙 (8)</span>
         </button>
         <button onclick="switchTab('buffets')" data-tab="buffets" 
                 class="tab-btn px-4 py-2.5 rounded-none text-xs font-mono font-bold tracking-wider transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/15">
-          <span data-i18n="tabBuffets">飯店早午餐與吃到飽 Buffets & Brunch (6)</span>
+          <span data-i18n="tabBuffets">飯店早午餐與吃到飽 (6)</span>
         </button>
       </div>
 
@@ -303,26 +302,26 @@
       <div id="region-filter-wrapper" class="flex flex-wrap items-center gap-1.5 p-3 bg-white/5 border border-white/10 rounded-none">
         <span class="text-[11px] font-mono text-cyan-400 mr-2 flex items-center gap-1 font-semibold uppercase tracking-wider">
           <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-          <span data-i18n="regionFilterLabel">地區快篩:</span>
+          <span data-i18n="regionFilterLabel">地區:</span>
         </span>
         <div id="filter-pills" class="flex flex-wrap items-center gap-1.5">
           <button onclick="filterRestaurants('all')" data-filter="all" class="filter-pill active px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-cyan-400 text-[#0E2439]">
-            <span data-i18n="filterAll">全部 All</span>
+            <span data-i18n="filterAll">全部</span>
           </button>
           <button onclick="filterRestaurants('reykjavik')" data-filter="reykjavik" class="filter-pill px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10">
-            <span data-i18n="filterReykjavik">雷克雅維克 Reykjavík (8)</span>
+            <span data-i18n="filterReykjavik">雷克雅維克</span>
           </button>
           <button onclick="filterRestaurants('golden-circle')" data-filter="golden-circle" class="filter-pill px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10">
-            <span data-i18n="filterGoldenCircle">黃金圈與藍湖 Golden Circle (3)</span>
+            <span data-i18n="filterGoldenCircle">黃金圈與藍湖</span>
           </button>
           <button onclick="filterRestaurants('south')" data-filter="south" class="filter-pill px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10">
-            <span data-i18n="filterSouth">南岸 South (5)</span>
+            <span data-i18n="filterSouth">南岸</span>
           </button>
           <button onclick="filterRestaurants('east')" data-filter="east" class="filter-pill px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10">
-            <span data-i18n="filterEast">東部 East (1)</span>
+            <span data-i18n="filterEast">東部</span>
           </button>
           <button onclick="filterRestaurants('north-west')" data-filter="north-west" class="filter-pill px-3 py-1 rounded-none text-xs font-mono font-semibold transition-all bg-white/5 hover:bg-white/15 text-slate-300 border border-white/10">
-            <span data-i18n="filterNorthWest">北部與斯奈山 North & West (3)</span>
+            <span data-i18n="filterNorthWest">北部與斯奈山</span>
           </button>
         </div>
       </div>
@@ -807,18 +806,18 @@
         noResultsText: '找不到相符的店家或菜色，請嘗試更換關鍵字或重設篩選條件。',
         resetSearchBtn: '重設搜尋 (Reset)',
         // Tabs
-        tabAll: '全部 All (34)',
-        tabRestaurants: '市區與環島餐廳 Restaurants (20)',
-        tabCafes: '精品咖啡與烘焙 Cafés & Bakeries (8)',
-        tabBuffets: '飯店早午餐與吃到飽 Buffets & Brunch (6)',
+        tabAll: '全部 (34)',
+        tabRestaurants: '市區與環島餐廳 (20)',
+        tabCafes: '精品咖啡與烘焙 (8)',
+        tabBuffets: '飯店早午餐與吃到飽 (6)',
         // Region Filters
-        regionFilterLabel: '地區快篩:',
-        filterAll: '全部 All',
-        filterReykjavik: '雷克雅維克 Reykjavík (8)',
-        filterGoldenCircle: '黃金圈與藍湖 Golden Circle (3)',
-        filterSouth: '南岸 South (5)',
-        filterEast: '東部 East (1)',
-        filterNorthWest: '北部與斯奈山 North & West (3)',
+        regionFilterLabel: '地區:',
+        filterAll: '全部',
+        filterReykjavik: '雷克雅維克',
+        filterGoldenCircle: '黃金圈與藍湖',
+        filterSouth: '南岸',
+        filterEast: '東部',
+        filterNorthWest: '北部與斯奈山',
         // Card Labels & Badges
         specialtyLabel: '招牌必點',
         cafeSpecialtyLabel: '招牌烘焙與咖啡特色',
@@ -865,18 +864,18 @@
         noResultsText: 'No matching culinary stops found. Please adjust your keywords or reset filters.',
         resetSearchBtn: 'Reset Search',
         // Tabs
-        tabAll: 'All Curated (34)',
+        tabAll: 'All (34)',
         tabRestaurants: 'Restaurants (20)',
         tabCafes: 'Cafés & Bakeries (8)',
         tabBuffets: 'Buffets & Brunch (6)',
         // Region Filters
-        regionFilterLabel: 'Region Filter:',
-        filterAll: 'All Regions',
-        filterReykjavik: 'Reykjavík (8)',
-        filterGoldenCircle: 'Golden Circle (3)',
-        filterSouth: 'South Coast (5)',
-        filterEast: 'Eastfjords (1)',
-        filterNorthWest: 'North & West (3)',
+        regionFilterLabel: 'Region:',
+        filterAll: 'All',
+        filterReykjavik: 'Reykjavík',
+        filterGoldenCircle: 'Golden Circle',
+        filterSouth: 'South Coast',
+        filterEast: 'Eastfjords',
+        filterNorthWest: 'North & West',
         // Card Labels & Badges
         specialtyLabel: 'Signature Dish',
         cafeSpecialtyLabel: 'Signature Pastry & Roast',
