@@ -8,6 +8,9 @@
 // 1. 全域分潤設定檔
 // 全域分潤直連對照表 (AFFILIATE_LINKS)
 const AFFILIATE_LINKS = {
+  goCampers: "https://www.gocampers.is/?ref=himydream",
+  goCarRental: "https://www.gocarrental.is/?ref=himydream",
+  goRentals: "https://www.gorentals.is/?ref=himydream",
   campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
   discoverCars: "https://discovercars.tpk.lu/sUldB222",
   hotels: "https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel",
@@ -29,9 +32,12 @@ const AFFILIATE_CONFIG = {
   // 3. DiscoverCars 官方租車與露營車聯盟變數（預留填入例如 "aff_id=XXXXXXX" 或 "a_aid=XXXXXXX"）
   discoverCarsAffId: "",
 
-  // 4. 露營車專屬歐美比價聯盟變數（預留填入 DiscoverCars 或 Motorhome Republic 專屬參數，例如 "aff_id=XXXXXXX"）
-  campervanAffParams: "",
-  campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
+  // 4. 露營車與租車專屬聯盟變數 (Go Campers / Go Car Rental / Go Rentals)
+  goCampers: "https://www.gocampers.is/?ref=himydream",
+  goCarRental: "https://www.gocarrental.is/?ref=himydream",
+  goRentals: "https://www.gorentals.is/?ref=himydream",
+  campervanAffParams: "ref=himydream",
+  campervanPlanet: "https://www.gocampers.is/?ref=himydream",
 
   // 5. RentalCover / 車險聯盟變數（預留填入 RentalCover Affiliate ID 或參數，例如 "aff_id=XXXXXXX"）
   rentalCoverAffParams: "",
@@ -191,9 +197,9 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return 'https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel';
   }
 
-  // 2. 【露營車自駕與比價 (campervan / motorhome)】
-  if (['campervan', 'motorhome'].includes(t)) {
-    return 'https://www.campervanplanet.com/iceland-rv-rental';
+  // 2. 【露營車自駕與專屬方案 (campervan / motorhome / camper / gocampers)】
+  if (['campervan', 'motorhome', 'camper', 'gocampers'].includes(t)) {
+    return 'https://www.gocampers.is/?ref=himydream';
   }
 
   // 3.5. 【車險與零自負額全險 (insurance / car-insurance / rentalcover)】
