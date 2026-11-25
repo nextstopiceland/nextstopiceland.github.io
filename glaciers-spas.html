@@ -2213,6 +2213,270 @@
       switchItineraryTab(daysStr);
     }
 
+    // 每日精準推薦住宿資料庫 (支援 5D/7D/10D/14D 每日精準推薦 1-2 間核心旅宿，帶獨立色系與 Booking 官方直跳搜尋分潤)
+    const DAILY_HOTELS_DB = {
+      "5": [
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "The Reykjavik EDITION", typeZh: "萬豪頂級五星港灣奢華", typeEn: "5★ Luxury Waterfront Design", price: "€380起", color: "amber", bookingQuery: "The Reykjavik EDITION" },
+            { name: "Canopy by Hilton Reykjavik", typeZh: "市中心極簡設計精品", typeEn: "City Center Boutique Hotel", price: "€220起", color: "cyan", bookingQuery: "Canopy by Hilton Reykjavik City Centre" }
+          ]
+        },
+        {
+          hubZh: "金圈 / 塞爾福斯", hubEn: "Golden Circle / Selfoss",
+          hotels: [
+            { name: "Torfhús Retreat", typeZh: "維京草皮頂地熱Villa", typeEn: "Viking Turf & Geothermal Spa", price: "€580起", color: "emerald", bookingQuery: "Torfhus Retreat Selfoss" },
+            { name: "Hotel Grimsborgir", typeZh: "金圈五星極光度假村", typeEn: "Golden Circle 5★ Aurora Resort", price: "€240起", color: "cyan", bookingQuery: "Hotel Grimsborgir Golden Circle" }
+          ]
+        },
+        {
+          hubZh: "維克黑沙灘 (Vík)", hubEn: "Vík í Mýrdal",
+          hotels: [
+            { name: "Hotel Vík í Mýrdal", typeZh: "黑沙灘旁現代極光設計", typeEn: "Modern Design by Black Beach", price: "€210起", color: "cyan", bookingQuery: "Hotel Vik i Myrdal" },
+            { name: "Hotel Kría", typeZh: "全景落地玻璃絕美山景", typeEn: "Panoramic Mountain View Suites", price: "€195起", color: "amber", bookingQuery: "Hotel Kria Vik" }
+          ]
+        },
+        {
+          hubZh: "雷克雅維克 / 藍湖", hubEn: "Reykjavík / Blue Lagoon",
+          hotels: [
+            { name: "The Retreat at Blue Lagoon", typeZh: "世界級私密藍湖溫泉套房", typeEn: "World-Class Private Lagoon Suites", price: "€1,200起", color: "emerald", bookingQuery: "The Retreat at Blue Lagoon Iceland" },
+            { name: "Exeter Hotel", typeZh: "舊港工業風設計精品潮宿", typeEn: "Old Harbor Industrial Chic Design", price: "€180起", color: "cyan", bookingQuery: "Exeter Hotel Reykjavik" }
+          ]
+        },
+        {
+          hubZh: "凱夫拉維克機場周邊", hubEn: "KEF Airport Hub",
+          hotels: [
+            { name: "Courtyard by Marriott KEF", typeZh: "機場舒適轉機首選", typeEn: "Airport Transit Comfort Hotel", price: "€160起", color: "cyan", bookingQuery: "Courtyard by Marriott Reykjavik Keflavik Airport" },
+            { name: "Hotel Berg", typeZh: "懸崖港灣景觀精品旅宿", typeEn: "Clifftop Harbor Boutique Hotel", price: "€175起", color: "amber", bookingQuery: "Hotel Berg by Keflavik Airport" }
+          ]
+        }
+      ],
+      "7": [
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "The Reykjavik EDITION", typeZh: "萬豪頂奢五星港灣地標", typeEn: "5★ Luxury Landmark Harbour", price: "€380起", color: "amber", bookingQuery: "The Reykjavik EDITION" },
+            { name: "Canopy by Hilton Reykjavik", typeZh: "步行街極簡美學精品", typeEn: "Laugavegur Boutique Design", price: "€220起", color: "cyan", bookingQuery: "Canopy by Hilton Reykjavik City Centre" }
+          ]
+        },
+        {
+          hubZh: "南部海拉 (Hella)", hubEn: "Hella / Rangárþing",
+          hotels: [
+            { name: "Panorama Glass Lodge", typeZh: "全景透明玻璃屋極光頂奢", typeEn: "Luxury Panoramic Glass Lodge", price: "€550起", color: "emerald", bookingQuery: "Panorama Glass Lodge Iceland" },
+            { name: "Hotel Rangá", typeZh: "觀星天文台四星極光木屋", typeEn: "4★ Observatory Riverfront Lodge", price: "€290起", color: "cyan", bookingQuery: "Hotel Ranga Hella" }
+          ]
+        },
+        {
+          hubZh: "維克黑沙灘 (Vík)", hubEn: "Vík í Mýrdal",
+          hotels: [
+            { name: "Hotel Vík í Mýrdal", typeZh: "玄武岩景觀設計旅店", typeEn: "Nordic Design by Basalt Columns", price: "€210起", color: "cyan", bookingQuery: "Hotel Vik i Myrdal" },
+            { name: "Hotel Kría", typeZh: "大片落地玻璃山景套房", typeEn: "Panoramic Mountain View Hotel", price: "€195起", color: "amber", bookingQuery: "Hotel Kria Vik" }
+          ]
+        },
+        {
+          hubZh: "斯卡夫塔山 / 冰河湖周邊", hubEn: "Skaftafell / Glacier Lagoon",
+          hotels: [
+            { name: "Fosshotel Glacier Lagoon", typeZh: "冰河湖首選四星設計飯店", typeEn: "4★ Premier Glacier Lagoon Hotel", price: "€260起", color: "cyan", bookingQuery: "Fosshotel Glacier Lagoon" },
+            { name: "Hótel Skaftafell", typeZh: "國家公園冰舌登山口首選", typeEn: "National Park Trailhead Base", price: "€185起", color: "amber", bookingQuery: "Hotel Skaftafell" }
+          ]
+        },
+        {
+          hubZh: "赫本龍蝦鎮 (Höfn)", hubEn: "Höfn í Hornafirði",
+          hotels: [
+            { name: "Hotel Höfn", typeZh: "港灣海景與冰舌全景", typeEn: "Harbor & Glacier Panoramic View", price: "€180起", color: "cyan", bookingQuery: "Hotel Höfn" },
+            { name: "Fosshotel Vatnajökull", typeZh: "遠眺冰帽壯闊荒原飯店", typeEn: "Vatnajökull Ice Cap View Hotel", price: "€195起", color: "amber", bookingQuery: "Fosshotel Vatnajokull" }
+          ]
+        },
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "Sand Hotel by Keahotels", typeZh: "購物街精緻法式烘焙精品", typeEn: "Boutique on Laugavegur", price: "€210起", color: "cyan", bookingQuery: "Sand Hotel by Keahotels Reykjavik" },
+            { name: "Ion City Hotel", typeZh: "當代北歐摩登時尚套房", typeEn: "Design Hotels Member Luxury", price: "€280起", color: "emerald", bookingQuery: "Ion City Hotel Reykjavik" }
+          ]
+        },
+        {
+          hubZh: "格林達維克 / 藍湖", hubEn: "Grindavík / Blue Lagoon",
+          hotels: [
+            { name: "The Retreat at Blue Lagoon", typeZh: "冰島唯一頂奢地熱隱世溫泉", typeEn: "5★ Luxury Private Geothermal Resort", price: "€1,200起", color: "emerald", bookingQuery: "The Retreat at Blue Lagoon Iceland" },
+            { name: "Northern Light Inn", typeZh: "藍湖旁溫馨極光觀景木屋", typeEn: "Aurora Viewing Inn by Blue Lagoon", price: "€220起", color: "cyan", bookingQuery: "Northern Light Inn Grindavik" }
+          ]
+        }
+      ],
+      "10": [
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "The Reykjavik EDITION", typeZh: "港灣五星奢華地標", typeEn: "5★ Waterfront Luxury Hotel", price: "€380起", color: "amber", bookingQuery: "The Reykjavik EDITION" },
+            { name: "Center Hotels Plaza", typeZh: "舊城廣場中央便利首選", typeEn: "Old Town Square Prime Location", price: "€170起", color: "cyan", bookingQuery: "Center Hotels Plaza Reykjavik" }
+          ]
+        },
+        {
+          hubZh: "金圈 / 塞爾福斯", hubEn: "Selfoss / Golden Circle",
+          hotels: [
+            { name: "Hotel South Coast", typeZh: "市鎮中心全新現代設計", typeEn: "Modern Central South Coast Hotel", price: "€160起", color: "cyan", bookingQuery: "Hotel South Coast Selfoss" },
+            { name: "360 Hotel & Thermal Baths", typeZh: "南岸 360 度地熱景觀溫泉", typeEn: "Boutique 360 View Thermal Hotel", price: "€350起", color: "emerald", bookingQuery: "360 Hotel and Thermal Baths Selfoss" }
+          ]
+        },
+        {
+          hubZh: "維克黑沙灘 (Vík)", hubEn: "Vík í Mýrdal",
+          hotels: [
+            { name: "Hotel Vík í Mýrdal", typeZh: "極簡北歐黑沙灘景觀", typeEn: "Nordic Black Sand Beach Hotel", price: "€210起", color: "cyan", bookingQuery: "Hotel Vik i Myrdal" },
+            { name: "Black Beach Suites", typeZh: "全景落地窗海景公寓式套房", typeEn: "Panoramic Sea View Studio Suites", price: "€240起", color: "emerald", bookingQuery: "Black Beach Suites Vik" }
+          ]
+        },
+        {
+          hubZh: "赫本 (Höfn)", hubEn: "Höfn í Hornafirði",
+          hotels: [
+            { name: "Fosshotel Vatnajökull", typeZh: "冰河湖東南大本營全景", typeEn: "Glacier Panorama Base Hotel", price: "€195起", color: "cyan", bookingQuery: "Fosshotel Vatnajokull" },
+            { name: "Hotel Höfn", typeZh: "港灣龍蝦名店旁景觀旅店", typeEn: "Harborside Lobster Hub Hotel", price: "€180起", color: "amber", bookingQuery: "Hotel Höfn" }
+          ]
+        },
+        {
+          hubZh: "埃伊爾斯塔濟 / 峽灣", hubEn: "Egilsstaðir / Fjords",
+          hotels: [
+            { name: "Hotel 1001 Nótt", typeZh: "湖畔私密戶外地熱溫泉木屋", typeEn: "Lakeside Private Hot Tub Retreat", price: "€230起", color: "emerald", bookingQuery: "Hotel 1001 Nott Egilsstadir" },
+            { name: "Lake Hotel Egilsstadir", typeZh: "傳統湖畔四星水療飯店", typeEn: "Historic 4★ Lakeside Spa Hotel", price: "€190起", color: "cyan", bookingQuery: "Lake Hotel Egilsstadir" }
+          ]
+        },
+        {
+          hubZh: "米湖地熱區 (Mývatn)", hubEn: "Lake Mývatn",
+          hotels: [
+            { name: "Fosshotel Mývatn", typeZh: "綠建築全景地熱湖景飯店", typeEn: "Eco Lakefront Design Hotel", price: "€220起", color: "cyan", bookingQuery: "Fosshotel Myvatn" },
+            { name: "Hotel Laxá", typeZh: "火山荒原極光無光害首選", typeEn: "Dark Sky Aurora Haven Hotel", price: "€175起", color: "amber", bookingQuery: "Hotel Laxa Myvatn" }
+          ]
+        },
+        {
+          hubZh: "阿克雷里 / 錫格呂菲厄澤", hubEn: "Akureyri / Siglufjörður",
+          hotels: [
+            { name: "Siglo Hotel by Keahotels", typeZh: "峽灣港邊無邊際地熱海泉", typeEn: "Harborfront Infinity Thermal Hotel", price: "€260起", color: "emerald", bookingQuery: "Siglo Hotel Siglufjordur" },
+            { name: "Hotel Kea by Keahotels", typeZh: "北部首都心臟經典地標", typeEn: "Historic Landmark in Akureyri Heart", price: "€165起", color: "cyan", bookingQuery: "Hotel Kea by Keahotels Akureyri" }
+          ]
+        },
+        {
+          hubZh: "西部博爾加內斯 (Borgarnes)", hubEn: "Borgarnes Hub",
+          hotels: [
+            { name: "B59 Hotel", typeZh: "現代峽灣奢華水療精品", typeEn: "Modern Luxury Fjord Spa Hotel", price: "€180起", color: "cyan", bookingQuery: "B59 Hotel Borgarnes" },
+            { name: "Hotel Hafnarfjall", typeZh: "峽灣山景獨立景觀木屋", typeEn: "Scenic Mountain Chalets", price: "€145起", color: "amber", bookingQuery: "Hotel Hafnarfjall Borgarnes" }
+          ]
+        },
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "Canopy by Hilton Reykjavik", typeZh: "市中心潮流文藝精品", typeEn: "City Center Cultural Boutique", price: "€220起", color: "cyan", bookingQuery: "Canopy by Hilton Reykjavik City Centre" },
+            { name: "Exeter Hotel", typeZh: "雷市碼頭海風工業風旅宿", typeEn: "Harbor Industrial Chic Hotel", price: "€180起", color: "amber", bookingQuery: "Exeter Hotel Reykjavik" }
+          ]
+        },
+        {
+          hubZh: "凱夫拉維克 / 藍湖", hubEn: "KEF / Blue Lagoon",
+          hotels: [
+            { name: "The Retreat at Blue Lagoon", typeZh: "終極夢幻藍湖隱世水療", typeEn: "Luxury Retreat Mineral Spa Suite", price: "€1,200起", color: "emerald", bookingQuery: "The Retreat at Blue Lagoon Iceland" },
+            { name: "Courtyard by Marriott KEF", typeZh: "登機前最舒適四星轉機宿", typeEn: "Convenient Airport Transit Hotel", price: "€160起", color: "cyan", bookingQuery: "Courtyard by Marriott Reykjavik Keflavik Airport" }
+          ]
+        }
+      ],
+      "14": [
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "The Reykjavik EDITION", typeZh: "五星港灣奢華景觀套房", typeEn: "5★ Luxury Waterfront Landmark", price: "€380起", color: "amber", bookingQuery: "The Reykjavik EDITION" },
+            { name: "Sand Hotel by Keahotels", typeZh: "精品主街人文雅緻風格", typeEn: "Elegant Boutique on Laugavegur", price: "€210起", color: "cyan", bookingQuery: "Sand Hotel by Keahotels Reykjavik" }
+          ]
+        },
+        {
+          hubZh: "海拉 / 朗格冰川周邊", hubEn: "Hella / Langjökull",
+          hotels: [
+            { name: "Panorama Glass Lodge", typeZh: "全景透明玻璃屋星空極光", typeEn: "Panoramic Glass Aurora Lodge", price: "€550起", color: "emerald", bookingQuery: "Panorama Glass Lodge Iceland" },
+            { name: "Hotel Rangá", typeZh: "河畔極光守望天文台名宿", typeEn: "Riverfront Aurora Observatory Hotel", price: "€290起", color: "cyan", bookingQuery: "Hotel Ranga Hella" }
+          ]
+        },
+        {
+          hubZh: "維克黑沙灘 (Vík)", hubEn: "Vík í Mýrdal",
+          hotels: [
+            { name: "Hotel Vík í Mýrdal", typeZh: "黑沙灘現代極簡設計", typeEn: "Modern Design by Black Beach", price: "€210起", color: "cyan", bookingQuery: "Hotel Vik i Myrdal" },
+            { name: "Black Beach Suites", typeZh: "獨立海景露台高級公寓", typeEn: "Oceanfront Luxury Studio Suites", price: "€240起", color: "emerald", bookingQuery: "Black Beach Suites Vik" }
+          ]
+        },
+        {
+          hubZh: "基爾丘拜亞爾恰伊斯圖爾", hubEn: "Kirkjubæjarklaustur",
+          hotels: [
+            { name: "Magma Hotel", typeZh: "苔原湖畔獨立極光小屋", typeEn: "Lakeside Moss Field Eco-Cabin", price: "€240起", color: "emerald", bookingQuery: "Magma Hotel Kirkjubaejarklaustur" },
+            { name: "Hotel Klaustur", typeZh: "峽谷前哨現代優雅飯店", typeEn: "Contemporary Canyon Base Hotel", price: "€165起", color: "cyan", bookingQuery: "Hotel Klaustur" }
+          ]
+        },
+        {
+          hubZh: "斯卡夫塔山 / 冰河湖畔", hubEn: "Skaftafell / Glacier Lagoon",
+          hotels: [
+            { name: "Fosshotel Glacier Lagoon", typeZh: "全景落地窗四星冰川飯店", typeEn: "4★ Panoramic Glacier Hotel", price: "€260起", color: "cyan", bookingQuery: "Fosshotel Glacier Lagoon" },
+            { name: "Hótel Skaftafell", typeZh: "國家公園健行大本營", typeEn: "National Park Trailhead Base", price: "€185起", color: "amber", bookingQuery: "Hotel Skaftafell" }
+          ]
+        },
+        {
+          hubZh: "赫本龍蝦港 (Höfn)", hubEn: "Höfn í Hornafirði",
+          hotels: [
+            { name: "Hotel Höfn", typeZh: "港灣海景海鮮餐廳旁", typeEn: "Harborfront Seafood Hub", price: "€180起", color: "cyan", bookingQuery: "Hotel Höfn" },
+            { name: "Fosshotel Vatnajökull", typeZh: "冰河全景遼闊視野", typeEn: "Vatnajökull Panoramic View Hotel", price: "€195起", color: "amber", bookingQuery: "Fosshotel Vatnajokull" }
+          ]
+        },
+        {
+          hubZh: "塞濟斯菲厄澤 / 東部峽灣", hubEn: "Seyðisfjörður / East Fjords",
+          hotels: [
+            { name: "Hotel Aldan", typeZh: "彩虹街百年木造藝術旅店", typeEn: "Historic Rainbow Street Hotel", price: "€195起", color: "amber", bookingQuery: "Hotel Aldan Seydisfjordur" },
+            { name: "Hotel 1001 Nótt", typeZh: "森林湖畔露天按摩池精品", typeEn: "Forest Lake Hot Tub Suites", price: "€230起", color: "emerald", bookingQuery: "Hotel 1001 Nott Egilsstadir" }
+          ]
+        },
+        {
+          hubZh: "米湖地熱溫泉區 (Mývatn)", hubEn: "Lake Mývatn",
+          hotels: [
+            { name: "Fosshotel Mývatn", typeZh: "地熱湖畔低調奢華綠建築", typeEn: "Lakefront Eco-Luxury Hotel", price: "€220起", color: "cyan", bookingQuery: "Fosshotel Myvatn" },
+            { name: "Vogafjós Farm Resort", typeZh: "特色牛棚餐廳地道農場木屋", typeEn: "Cowshed Farm & Aurora Cabins", price: "€180起", color: "amber", bookingQuery: "Vogafjos Farm Resort Myvatn" }
+          ]
+        },
+        {
+          hubZh: "阿克雷里市區 (Akureyri)", hubEn: "Akureyri Heart",
+          hotels: [
+            { name: "Hotel Kea by Keahotels", typeZh: "北部之都中心老牌四星", typeEn: "4★ Heritage Landmark Hotel", price: "€165起", color: "cyan", bookingQuery: "Hotel Kea by Keahotels Akureyri" },
+            { name: "Berjaya Akureyri Hotel", typeZh: "現代採光北歐壁爐旅宿", typeEn: "Modern Nordic Fireplace Lounge", price: "€155起", color: "amber", bookingQuery: "Berjaya Akureyri Hotel" }
+          ]
+        },
+        {
+          hubZh: "特羅拉半島 / 錫格呂菲厄澤", hubEn: "Tröllaskagi / Siglufjörður",
+          hotels: [
+            { name: "Siglo Hotel by Keahotels", typeZh: "海景露天溫泉峽灣名所", typeEn: "Harborside Thermal Geothermal Spa", price: "€260起", color: "emerald", bookingQuery: "Siglo Hotel Siglufjordur" },
+            { name: "Sóti Lodge", typeZh: "雪山峽谷戶外探險輕奢旅社", typeEn: "Mountain Fjord Adventure Lodge", price: "€185起", color: "cyan", bookingQuery: "Soti Lodge Trollaskagi" }
+          ]
+        },
+        {
+          hubZh: "胡薩費爾 / 溫泉谷 (Húsafell)", hubEn: "Húsafell / Deildartunguhver",
+          hotels: [
+            { name: "Hotel Husafell", typeZh: "國家地理地熱永續設計奢宿", typeEn: "National Geographic Unique Lodge", price: "€320起", color: "emerald", bookingQuery: "Hotel Husafell" },
+            { name: "Krauma Geothermal Resort", typeZh: "歐洲最大湧泉地熱水療住宿", typeEn: "Thermal Bath & Nature Lodging", price: "€190起", color: "cyan", bookingQuery: "Krauma Reykholt" }
+          ]
+        },
+        {
+          hubZh: "斯奈山半島 (Snæfellsnes)", hubEn: "Snæfellsnes Peninsula",
+          hotels: [
+            { name: "Hotel Búðir", typeZh: "黑教堂旁孤獨浪漫海邊飯店", typeEn: "Romantic Black Church Coastal Hotel", price: "€290起", color: "emerald", bookingQuery: "Hotel Budir Snaefellsnes" },
+            { name: "Fosshotel Hellnar", typeZh: "海蝕洞旁國家公園環保旅店", typeEn: "Eco-Hotel by Hellnar Cliffwalk", price: "€170起", color: "cyan", bookingQuery: "Fosshotel Hellnar" }
+          ]
+        },
+        {
+          hubZh: "雷克雅維克市區", hubEn: "Reykjavík Downtown",
+          hotels: [
+            { name: "The Reykjavik EDITION", typeZh: "冰島頂奢慶祝紀念夜首選", typeEn: "5★ Luxury Celebration Night", price: "€380起", color: "amber", bookingQuery: "The Reykjavik EDITION" },
+            { name: "Canopy by Hilton Reykjavik", typeZh: "市中心購物美食徒步圈", typeEn: "Laugavegur Shopping Boutique", price: "€220起", color: "cyan", bookingQuery: "Canopy by Hilton Reykjavik City Centre" }
+          ]
+        },
+        {
+          hubZh: "凱夫拉維克 / 藍湖", hubEn: "KEF / Blue Lagoon",
+          hotels: [
+            { name: "The Retreat at Blue Lagoon", typeZh: "五星極致私密藍湖水療完美收官", typeEn: "5★ Final Luxury Mineral Spa Farewell", price: "€1,200起", color: "emerald", bookingQuery: "The Retreat at Blue Lagoon Iceland" },
+            { name: "Courtyard by Marriott KEF", typeZh: "機場零壓力返程商務四星", typeEn: "Zero-Stress Airport Departure Hotel", price: "€160起", color: "cyan", bookingQuery: "Courtyard by Marriott Reykjavik Keflavik Airport" }
+          ]
+        }
+      ]
+    };
+
     function renderGlacierItinerary(daysStr = '7') {
       const container = document.getElementById('glacier-itinerary-display');
       if (!container) return;
@@ -2232,10 +2496,11 @@
       const pace = getT(item, 'pace');
       const glaciers = isEn ? (item.recommendedGlaciersEn || []) : (item.recommendedGlaciersZh || []);
       const routes = isEn ? (item.dailyRouteEn || []) : (item.dailyRouteZh || []);
-      const stayHubs = isEn ? (item.stayHubsEn || []) : (item.stayHubsZh || []);
+      const durationKey = String(item.durationDays);
+      const dailyHotelsList = DAILY_HOTELS_DB[durationKey] || [];
 
       // 針對 10D9N 與 14D13N 之季節警示
-      const isLoopExpedition = String(item.durationDays) === '10' || String(item.durationDays) === '14';
+      const isLoopExpedition = durationKey === '10' || durationKey === '14';
       const loopSeasonalNotice = isEn
         ? 'Full Island Loop — during winter (Nov–Mar), northern and eastern mountain passes experience severe blizzards and potential road closures. We recommend focusing on the South Coast or taking a domestic flight to Akureyri for northern auroras.'
         : '全島環島一圈；冬季（11–3月）北部與東部山區風雪大，建議冬季聚焦南岸或改搭國內線飛往阿克雷里探索北部極光。';
@@ -2282,7 +2547,6 @@
                     <a href="${href}" target="_blank" rel="noopener noreferrer"
                        class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white font-medium inline-flex items-center gap-1 transition-colors">
                       <span>❄️ ${g}</span>
-                      
                     </a>
                   `;
                 }).join('')}
@@ -2290,75 +2554,114 @@
             </div>
           </div>
 
-          <!-- 下半部：左邊每日路線摘要（純淨文內底線超連結，無外框膠囊），右邊住宿據點 -->
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div class="lg:col-span-8 space-y-3">
-              <div class="flex items-center justify-between mb-4">
-                <h4 class="text-sm font-bold text-white uppercase tracking-wider flex items-center gap-2">
-                  <i data-lucide="calendar-days" class="w-4 h-4 text-teal-400"></i>
-                  <span>${t.dailyRouteTitle}</span>
-                </h4>
-                <span class="text-[11px] font-mono text-cyan-300/80">
-                  ${isEn ? '⚡ Inline links direct to GetYourGuide' : '⚡ 藍色底線文字直連 GetYourGuide 官方合作平台預訂'}
-                </span>
+          <!-- 每日路線摘要與對應每晚推薦住宿卡片串（左側路線精華 + 右側精準推薦 1-2 間飯店） -->
+          <div class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-white/10 gap-2">
+              <div class="flex items-center gap-2">
+                <i data-lucide="calendar-days" class="w-4 h-4 text-teal-400"></i>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wider font-mono">${t.dailyRouteTitle} ＆ 建議每晚住宿</h4>
               </div>
-
-              <!-- 每日路線卡片列表：徹底移除右側藥丸按鈕 -->
-              <div class="space-y-2.5">
-                ${routes.map((r, i) => {
-                  const delimiter = (r.indexOf('：') !== -1) ? '：' : ':';
-                  const parts = r.split(delimiter);
-                  const dayTag = parts.length > 1 ? parts[0].trim() : (isEn ? `Day ${i+1}` : `D${i+1}`);
-                  const rawContent = parts.length > 1 ? parts.slice(1).join(delimiter).trim() : r.trim();
-                  
-                  // 將文字內景點轉為乾淨文內底線超連結 (帶 符號，無外框背景)
-                  const linkedContent = formatRouteTextWithTourLinks(rawContent, currentLang);
-
-                  return `
-                    <div class="p-3.5 sm:p-4 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 hover:border-cyan-400/30 transition-all flex items-start gap-3.5 text-xs text-slate-200">
-                      <span class="px-2.5 py-1 rounded-none font-mono font-bold bg-cyan-500/15 text-cyan-300 border border-cyan-400/30 shrink-0 mt-0.5">
-                        ${dayTag}
-                      </span>
-                      <div class="leading-relaxed text-slate-200 flex-1">
-                        ${linkedContent}
-                      </div>
-                    </div>
-                  `;
-                }).join('')}
+              <div class="flex items-center gap-4 text-[11px] font-mono">
+                <span class="text-cyan-300/80 flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-cyan-400 inline-block"></span>
+                  ${isEn ? 'Cyan: Design / Explorer Stays' : '青藍色：精品 / 探險景觀宿'}
+                </span>
+                <span class="text-amber-300/80 flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-amber-400 inline-block"></span>
+                  ${isEn ? 'Amber: Luxury / Landmark' : '金黃色：頂級地標奢宿'}
+                </span>
+                <span class="text-emerald-300/80 hidden sm:flex items-center gap-1">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+                  ${isEn ? 'Emerald: Geothermal / Glass Lodge' : '翡翠綠：溫泉水療 / 全景玻璃屋'}
+                </span>
               </div>
             </div>
 
-            <!-- 住宿據點建議與行程直達按鈕 -->
-            <div class="lg:col-span-4 glass-frosted rounded-none p-6 border border-white/15 space-y-4">
-              <h4 class="text-sm font-bold text-white uppercase tracking-wider flex items-center gap-2">
-                <i data-lucide="hotel" class="w-4 h-4 text-cyan-400"></i>
-                <span>${t.stayHubsTitle}</span>
-              </h4>
-              <p class="text-xs text-slate-300 leading-relaxed font-light">
-                ${currentLang === 'zh' 
-                  ? '冰島冰原周邊住宿極度搶手，特別是旺季與藍冰洞季節，建議提早 3 至 6 個月預訂以下核心城鎮：'
-                  : 'Accommodations near glacier hubs fill quickly. Book 3-6 months in advance across these strategic bases:'}
-              </p>
+            <!-- 每日卡片列表 -->
+            <div class="space-y-3">
+              ${routes.map((r, i) => {
+                const delimiter = (r.indexOf('：') !== -1) ? '：' : ':';
+                const parts = r.split(delimiter);
+                const dayTag = parts.length > 1 ? parts[0].trim() : (isEn ? `Day ${i+1}` : `D${i+1}`);
+                const rawContent = parts.length > 1 ? parts.slice(1).join(delimiter).trim() : r.trim();
+                
+                // 路線文字景點轉 GetYourGuide 官方合作平台超連結
+                const linkedContent = formatRouteTextWithTourLinks(rawContent, currentLang);
 
-              <div class="space-y-2 pt-2">
-                ${stayHubs.map(hub => {
-                  const bookingUrl = getHubBookingUrl(hub);
-                  return `
-                    <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
-                       title="${currentLang === 'en' ? 'Search hotel bases in ' + hub : '搜尋 ' + hub + ' 推薦飯店與住宿'}"
-                       class="p-3 rounded-none bg-black/40 hover:bg-cyan-950/40 border border-white/10 hover:border-cyan-400/50 text-xs text-slate-200 hover:text-white flex items-center justify-between transition-all group shadow-sm">
-                      <span class="flex items-center gap-2">
-                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
-                        <span class="font-mono text-cyan-300 group-hover:text-cyan-200">${hub}</span>
+                // 取出該日對應的建議住宿資料
+                const dayHotelData = dailyHotelsList[i] || null;
+                const hubName = dayHotelData ? (isEn ? dayHotelData.hubEn : dayHotelData.hubZh) : (isEn ? 'Nearby Hub' : '當日周邊據點');
+                const hotels = dayHotelData ? (dayHotelData.hotels || []) : [];
+
+                return `
+                  <div class="p-3.5 sm:p-4 rounded-none bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-cyan-400/40 transition-all grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-center">
+                    
+                    <!-- 左側 7 欄：每日行程景點與活動摘要 -->
+                    <div class="lg:col-span-7 flex items-start gap-3">
+                      <span class="px-2.5 py-1 rounded-none font-mono font-bold bg-cyan-500/15 text-cyan-300 border border-cyan-400/40 shrink-0 text-xs">
+                        ${dayTag}
                       </span>
-                      <span class="text-[11px] text-slate-400 group-hover:text-cyan-300 flex items-center gap-1 shrink-0 transition-colors">
-                        <span>${currentLang === 'en' ? 'Find Stay' : '預訂住宿'}</span>
-                        
-                      </span>
-                    </a>
-                  `;
-                }).join('')}
-              </div>
+                      <div class="leading-relaxed text-slate-200 text-xs flex-1">
+                        ${linkedContent}
+                      </div>
+                    </div>
+
+                    <!-- 右側 5 欄：當晚建議住宿（推薦 1-2 間精選飯店，自帶獨立文字色彩與跳轉分潤） -->
+                    <div class="lg:col-span-5 pt-2.5 lg:pt-0 lg:pl-3 border-t lg:border-t-0 lg:border-l border-white/10 flex flex-col justify-center space-y-1.5">
+                      <div class="flex items-center justify-between text-[11px] font-mono text-slate-400 mb-0.5">
+                        <span class="flex items-center gap-1 text-slate-300">
+                          <i data-lucide="moon" class="w-3 h-3 text-cyan-400"></i>
+                          <span>${isEn ? 'Night ' + (i+1) + ' Stay: ' : '第 ' + (i+1) + ' 晚建議宿：'}</span>
+                          <span class="text-cyan-300 font-semibold">${hubName}</span>
+                        </span>
+                        <span class="text-[10px] text-slate-500">Booking 直跳</span>
+                      </div>
+
+                      <div class="grid grid-cols-1 ${hotels.length > 1 ? 'sm:grid-cols-2' : ''} gap-1.5">
+                        ${hotels.map(h => {
+                          const hotelName = h.name;
+                          const hotelType = isEn ? h.typeEn : h.typeZh;
+                          const query = encodeURIComponent(h.bookingQuery || hotelName);
+                          const bookingUrl = `https://www.booking.com/searchresults.html?ss=${query}&aid=`;
+
+                          // 依據不同色彩設計專屬樣式
+                          let styleClasses = "border-cyan-500/30 bg-cyan-950/20 hover:border-cyan-400 text-cyan-300 hover:text-cyan-200 hover:bg-cyan-950/40";
+                          let badgeClasses = "text-cyan-400";
+                          if (h.color === 'amber') {
+                            styleClasses = "border-amber-500/30 bg-amber-950/20 hover:border-amber-400 text-amber-300 hover:text-amber-200 hover:bg-amber-950/40";
+                            badgeClasses = "text-amber-400";
+                          } else if (h.color === 'emerald') {
+                            styleClasses = "border-emerald-500/30 bg-emerald-950/20 hover:border-emerald-400 text-emerald-300 hover:text-emerald-200 hover:bg-emerald-950/40";
+                            badgeClasses = "text-emerald-400";
+                          }
+
+                          return `
+                            <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
+                               title="${isEn ? 'Check rates & availability on Booking: ' + hotelName : '在 Booking.com 查看房價與即時預訂：' + hotelName}"
+                               class="p-2 border rounded-none flex items-center justify-between gap-1.5 transition-all group ${styleClasses}">
+                              <div class="truncate text-left">
+                                <span class="font-bold text-[11px] block truncate group-hover:underline underline-offset-2">
+                                  ${hotelName}
+                                </span>
+                                <span class="text-[9.5px] text-slate-400 block truncate font-sans">
+                                  ${hotelType}
+                                </span>
+                              </div>
+                              <div class="shrink-0 text-right">
+                                <span class="text-[10px] font-mono font-bold block ${badgeClasses}">${h.price}</span>
+                                <span class="text-[9px] text-slate-400 group-hover:text-white flex items-center justify-end gap-0.5 font-mono">
+                                  查房 <i data-lucide="external-link" class="w-2.5 h-2.5 inline"></i>
+                                </span>
+                              </div>
+                            </a>
+                          `;
+                        }).join('')}
+                      </div>
+                    </div>
+
+                  </div>
+                `;
+              }).join('')}
             </div>
           </div>
         </div>
@@ -2368,6 +2671,7 @@
         window.lucide.createIcons();
       }
     }
+
 
     // 渲染三大熱門冰川 (#glaciers-grid)
     function renderGlaciersGrid(glaciers) {
