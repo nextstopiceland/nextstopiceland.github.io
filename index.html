@@ -313,70 +313,105 @@
         冰與火之境，在世界盡頭與極光相約。
       </p>
 
-      <!-- 居中懸浮磨砂玻璃預訂檢索卡 (Frosted Glass Quick-Booking) -->
-      <!-- 完全還原截圖白透玻璃卡片: Destinations / Details / Check Availability -->
-      <div class="mt-10 w-full max-w-3xl glass-frosted rounded-3xl p-5 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.5)] border border-white/30 transition-all">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-          
-          <!-- Destinations -->
-          <div class="md:col-span-4 text-left">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-cyan-300 mb-1 flex items-center gap-1.5">
-              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-              <span data-i18n="bookingDestLabel">Destinations</span>
-            </label>
-            <div class="relative">
-              <select id="quick-dest" onchange="updateHeroCheckUrl()" class="w-full bg-slate-900/60 hover:bg-slate-900/80 text-white font-medium text-sm rounded-xl px-3.5 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400 transition-colors">
-                <option value="all" data-en="Iceland Tour" data-zh="冰島 行程" data-label-zh="全島經典 (All Iceland)" data-label-en="All Iceland Tours">全島經典 (All Iceland)</option>
-                <option value="golden" data-en="Iceland Golden Circle Tour" data-zh="冰島 黃金圈" data-label-zh="經典黃金圈 (Golden Circle)" data-label-en="Golden Circle Tour">經典黃金圈 (Golden Circle)</option>
-                <option value="south" data-en="Iceland South Coast Tour" data-zh="冰島 南岸" data-label-zh="南岸瀑布與黑沙灘 (South Coast)" data-label-en="South Coast Waterfalls & Black Sand Beach">南岸瀑布與黑沙灘 (South Coast)</option>
-                <option value="vatna" data-en="Vatnajokull Glacier Ice Cave" data-zh="冰島 藍冰洞 冰川" data-label-zh="瓦特納冰川與藍冰洞 (Vatnajökull & Ice Caves)" data-label-en="Vatnajökull Glacier & Ice Caves">瓦特納冰川與藍冰洞 (Vatnajökull & Ice Caves)</option>
-                <option value="reykjavik" data-en="Reykjavik Blue Lagoon" data-zh="冰島 藍湖 雷克雅維克" data-label-zh="雷克雅維克與藍湖 (Reykjavík & Blue Lagoon)" data-label-en="Reykjavík & Blue Lagoon">雷克雅維克與藍湖 (Reykjavík & Blue Lagoon)</option>
-                <option value="snaefellsnes" data-en="Snaefellsnes Peninsula Tour" data-zh="冰島 斯奈山半島" data-label-zh="斯奈山半島 (Snæfellsnes Peninsula)" data-label-en="Snæfellsnes Peninsula Tour">斯奈山半島 (Snæfellsnes Peninsula)</option>
-                <option value="north" data-en="Akureyri Myvatn Tour" data-zh="冰島 米湖 阿克雷里" data-label-zh="北部米湖與極光 (North Iceland & Mývatn)" data-label-en="North Iceland & Mývatn Tour">北部米湖與極光 (North Iceland & Mývatn)</option>
-              </select>
-            </div>
+            <!-- 首頁核心四大主題極致探險導覽卡牌 (Glacier / Aurora / Volcano / Highlights) -->
+      <div class="mt-8 sm:mt-10 w-full max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 px-2">
+        
+        <!-- Card 1: 冰川健行 (Glacier & Ice Caves) -->
+        <a href="glaciers-spas.html" 
+           class="group relative rounded-2xl overflow-hidden border border-cyan-500/30 hover:border-cyan-400 bg-slate-950/70 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_10px_30px_rgba(34,211,238,0.3)] flex flex-col justify-between text-left aspect-[4/5] sm:aspect-[3/4]">
+          <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80" 
+                 alt="冰川健行與藍冰洞" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-90 group-hover:brightness-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/40 to-black/20"></div>
           </div>
-
-          <!-- Details: Dates & Guests -->
-          <div class="md:col-span-5 text-left">
-            <label class="block text-[11px] font-semibold uppercase tracking-wider text-cyan-300 mb-1 flex items-center gap-1.5">
-              <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
-              <span data-i18n="bookingDateLabel">Details (Dates & Explorers)</span>
-            </label>
-            <div class="grid grid-cols-2 gap-2">
-              <input type="month" value="2026-11" class="bg-slate-900/60 hover:bg-slate-900/80 text-white text-xs rounded-xl px-2.5 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400">
-              <select class="bg-slate-900/60 hover:bg-slate-900/80 text-white text-xs rounded-xl px-2.5 py-2.5 border border-white/20 focus:outline-none focus:border-cyan-400">
-                <option>2 位旅人 (2 Guests)</option>
-                <option>1 位獨立探索 (Solo)</option>
-                <option>4 位探險隊 (4 Guests)</option>
-                <option>家庭包團 (Family 5+)</option>
-              </select>
-            </div>
+          <div class="relative p-3.5 sm:p-4 z-10 flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold bg-cyan-950/80 text-cyan-300 border border-cyan-400/40 backdrop-blur-md">
+              GLACIER
+            </span>
+            <span class="w-7 h-7 rounded-full bg-white/10 group-hover:bg-cyan-400 text-white group-hover:text-slate-950 flex items-center justify-center transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
           </div>
-
-          <!-- Check Availability CTA -->
-          <div class="md:col-span-3 flex flex-col justify-end">
-            <label class="hidden md:block text-[11px] invisible mb-1">Action</label>
-            <a id="hero-check-btn" href="#" onclick="handleHeroBooking(event)" target="_blank" rel="noopener noreferrer" 
-               class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-cyan-100 text-[#0E2439] font-bold text-sm tracking-wide shadow-lg hover:shadow-cyan-400/20 transform hover:-translate-y-0.5 transition-all text-center flex items-center justify-center gap-1.5 cursor-pointer">
-              <span data-i18n="checkBtn">Check Availability</span>
-              <i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
+          <div class="relative p-3.5 sm:p-4 z-10 space-y-1">
+            <span class="text-[10px] font-mono text-cyan-400 block tracking-wider uppercase">Vatnajökull & Ice Caves</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">冰川健行</h3>
+            <p class="text-[11px] text-slate-300/80 line-clamp-1 font-light">踏上萬年藍冰原與天然水晶宮殿</p>
           </div>
+        </a>
 
-        </div>
+        <!-- Card 2: 歐若拉極光 (Aurora Hunting) -->
+        <a href="aurora.html" 
+           class="group relative rounded-2xl overflow-hidden border border-emerald-500/30 hover:border-emerald-400 bg-slate-950/70 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_10px_30px_rgba(16,185,129,0.3)] flex flex-col justify-between text-left aspect-[4/5] sm:aspect-[3/4]">
+          <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80" 
+                 alt="極光狩獵與透明屋" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-90 group-hover:brightness-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/40 to-black/20"></div>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold bg-emerald-950/80 text-emerald-300 border border-emerald-400/40 backdrop-blur-md">
+              AURORA
+            </span>
+            <span class="w-7 h-7 rounded-full bg-white/10 group-hover:bg-emerald-400 text-white group-hover:text-slate-950 flex items-center justify-center transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 space-y-1">
+            <span class="text-[10px] font-mono text-emerald-400 block tracking-wider uppercase">Northern Lights & Glass Cabins</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-emerald-300 transition-colors">極光</h3>
+            <p class="text-[11px] text-slate-300/80 line-clamp-1 font-light">追獵夜空綠光流轉與奢華野奢宿</p>
+          </div>
+        </a>
 
-        <!-- 卡片右下方微型按鈕 Start planning -->
-        <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs">
-          <span class="text-slate-300 text-[11px] flex items-center gap-1">
-            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span data-i18n="planningNote">Instant Confirmation • Certified Local Arctic Guides</span>
-          </span>
-          <a href="routes-drive.html" class="inline-flex items-center gap-1 text-cyan-200 hover:text-white font-semibold transition-colors">
-            <span data-i18n="startPlanning">Start planning</span>
-            
-          </a>
-        </div>
+        <!-- Card 3: 活火山探險 (Volcano & Geothermal) -->
+        <a href="expeditions.html" 
+           class="group relative rounded-2xl overflow-hidden border border-amber-500/30 hover:border-amber-400 bg-slate-950/70 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_10px_30px_rgba(245,158,11,0.3)] flex flex-col justify-between text-left aspect-[4/5] sm:aspect-[3/4]">
+          <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80" 
+                 alt="火山地熱與熔岩隧道" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-90 group-hover:brightness-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/40 to-black/20"></div>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold bg-amber-950/80 text-amber-300 border border-amber-400/40 backdrop-blur-md">
+              VOLCANO
+            </span>
+            <span class="w-7 h-7 rounded-full bg-white/10 group-hover:bg-amber-400 text-white group-hover:text-slate-950 flex items-center justify-center transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 space-y-1">
+            <span class="text-[10px] font-mono text-amber-400 block tracking-wider uppercase">Active Volcanoes & Lava Tubes</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-amber-300 transition-colors">火山</h3>
+            <p class="text-[11px] text-slate-300/80 line-clamp-1 font-light">走入千年火山深處與地熱脈動</p>
+          </div>
+        </a>
+
+        <!-- Card 4: 四大經典景點 (Iconic Landmarks & Route 1) -->
+        <a href="routes-drive.html" 
+           class="group relative rounded-2xl overflow-hidden border border-sky-500/30 hover:border-sky-400 bg-slate-950/70 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_10px_30px_rgba(14,165,233,0.3)] flex flex-col justify-between text-left aspect-[4/5] sm:aspect-[3/4]">
+          <div class="absolute inset-0 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80" 
+                 alt="四大經典勝景與自駕環島" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-90 group-hover:brightness-100">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050B14] via-[#050B14]/40 to-black/20"></div>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold bg-sky-950/80 text-sky-300 border border-sky-400/40 backdrop-blur-md">
+              LANDMARKS
+            </span>
+            <span class="w-7 h-7 rounded-full bg-white/10 group-hover:bg-sky-400 text-white group-hover:text-slate-950 flex items-center justify-center transition-colors">
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </span>
+          </div>
+          <div class="relative p-3.5 sm:p-4 z-10 space-y-1">
+            <span class="text-[10px] font-mono text-sky-400 block tracking-wider uppercase">Golden Circle & South Coast</span>
+            <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-sky-300 transition-colors">四大景點</h3>
+            <p class="text-[11px] text-slate-300/80 line-clamp-1 font-light">金圈巨頭、南岸黑沙灘與自駕名所</p>
+          </div>
+        </a>
+
       </div>
 
     </div>
