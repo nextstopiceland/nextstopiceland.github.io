@@ -35,22 +35,22 @@
   // 2. 全域狀態儲存庫
   const ARCTIC_STATE = {
     // 極光 KP 指數狀態 (NOAA SWPC)
-    kpValue: '3.3',
-    kpNumeric: 3.3,
-    kpStatusZh: '活躍',
-    kpStatusEn: 'Active',
+    kpValue: '0.7',
+    kpNumeric: 0.7,
+    kpStatusZh: '地磁平靜 (建議長曝)',
+    kpStatusEn: 'Quiet (Long Exposure)',
     kpUpdated: '',
 
     // 氣象與風速狀態 (Open-Meteo)
-    vikGusts: 11.5,      // 南岸維克風口陣風 (m/s)
-    vikWind: 7.2,        // 南岸維克風速 (m/s)
-    vikTemp: 2,          // 南岸維克氣溫 (°C)
-    vikCloud: 35,        // 南岸維克雲層覆蓋率 (%)
-    reykTemp: 3,         // 雷克雅維克氣溫 (°C)
-    reykFeel: 0,         // 雷克雅維克體感 (°C)
-    reykWind: 6.5,       // 雷克雅維克風速 (m/s)
-    reykCloud: 40,       // 雷克雅維克雲層覆蓋率 (%)
-    alertLevel: 'green', // 'red' (>=21 m/s) | 'yellow' (14-20.9 m/s) | 'green' (<14 m/s)
+    vikGusts: 15.5,      // 南岸維克風口陣風 (m/s)
+    vikWind: 9.8,        // 南岸維克風速 (m/s)
+    vikTemp: 1,          // 南岸維克氣溫 (°C)
+    vikCloud: 100,       // 南岸維克雲層覆蓋率 (%)
+    reykTemp: 2,         // 雷克雅維克氣溫 (°C)
+    reykFeel: -1,        // 雷克雅維克體感 (°C)
+    reykWind: 7.0,       // 雷克雅維克風速 (m/s)
+    reykCloud: 95,       // 雷克雅維克雲層覆蓋率 (%)
+    alertLevel: 'yellow', // 'red' (>=21 m/s) | 'yellow' (14-20.9 m/s) | 'green' (<14 m/s)
 
     // 八大測站最新資料陣列
     regionalStations: [],
@@ -65,7 +65,7 @@
     isFetching: false
   };
 
-  const CACHE_KEY = 'arctic_live_weather_aurora_v3';
+  const CACHE_KEY = 'arctic_live_weather_aurora_v4';
   const GPS_CACHE_KEY = 'arctic_last_gps';
   const GPS_SESSION_KEY = 'arctic_session_gps';
   const UPDATE_INTERVAL_MS = 15 * 60 * 1000; // 15 分鐘定時輪詢 (900,000ms)
