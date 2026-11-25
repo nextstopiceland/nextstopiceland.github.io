@@ -2709,32 +2709,32 @@
       'vatnajokull-skaftafell': {
         nameZh: '瓦特納冰原 Skaftafell',
         gyg: 'https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/skaftafell-10524169/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.skaftafell) || 'https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%93%A6%E7%89%B9%E7%B4%8D%E5%86%B0%E5%8E%9F%20Skaftafell&Allianceid=15214&sid=1209576'
       },
       'jokulsarlon-crystal-cave': {
         nameZh: '傑古沙龍水晶藍冰洞',
         gyg: 'https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/jokulsarlon-glacier-lagoon-10524168/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.detail114372473) || 'https://tw.trip.com/things-to-do/detail/114372473?Allianceid=15214&sid=1209576'
       },
       'solheimajokull': {
         nameZh: '索爾黑馬冰川',
         gyg: 'https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/solheimajokull-24151745/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.solheimajokull) || 'https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%A2%E7%88%BE%E9%BB%91%E9%A6%AC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576'
       },
       'langjokull': {
         nameZh: '朗格冰川',
         gyg: 'https://www.getyourguide.com/s/?q=Langjokull+Ice+Tunnel&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/into-the-glacier-24151750/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.langjokull) || 'https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%9C%97%E6%A0%BC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576'
       },
       'katla-ice-cave': {
         nameZh: '卡特拉火山黑冰洞',
         gyg: 'https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/katla-geopark-24151743/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.katlaIceCave) || 'https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%8D%A1%E7%89%B9%E6%8B%89%E7%81%AB%E5%B1%B1%E5%86%B0%E6%B4%9E&Allianceid=15214&sid=1209576'
       },
       'snaefellsjokull': {
         nameZh: '斯奈山冰川',
         gyg: 'https://www.getyourguide.com/s/?q=Snaefellsjokull+Tour&partner_id=OP5GPUI&utm_medium=online_publisher',
-        trip: 'https://www.trip.com/travel-guide/attraction/snaefellsjokull-national-park-10524170/?locale=zh-HK'
+        trip: (typeof TRIP_GLACIER_LINKS !== 'undefined' && TRIP_GLACIER_LINKS.snaefellsjokull) || 'https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%A5%88%E5%B1%B1%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576'
       }
     };
 
@@ -2845,14 +2845,14 @@
                   <a href="${linkMap.gyg}" target="_blank" rel="noopener noreferrer"
                      title="${shortName} 英文團 (GetYourGuide)"
                      class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white font-medium inline-flex items-center gap-1 transition-colors">
-                    <span>${isEn ? 'English Tour ↗' : '英文團 ↗'}</span>
+                    <span>${isEn ? 'English Tour' : '英文團'}</span>
                   </a>
                   <span class="text-white/20 select-none">|</span>
                   <!-- 亞洲團 (Trip.com) -->
                   <a href="${linkMap.trip}" target="_blank" rel="noopener noreferrer"
                      title="${shortName} 亞洲精選團 (Trip.com)"
                      class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white font-medium inline-flex items-center gap-1 transition-colors">
-                    <span>${isEn ? 'Asian Tour ↗' : '亞洲團 ↗'}</span>
+                    <span>${isEn ? 'Asian Tour' : '亞洲團'}</span>
                   </a>
                 </div>
               </div>

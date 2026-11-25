@@ -48,6 +48,16 @@ const AFFILIATE_CONFIG = {
 // Trip.com 飯店分潤專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
 let TRIP_AFFILIATE_QUERY = 'Allianceid=15214&sid=1209576';
 
+// Trip.com 冰島冰川與冰洞體驗專屬分潤連結（Allianceid=15214&sid=1209576）
+const TRIP_GLACIER_LINKS = {
+  skaftafell: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%93%A6%E7%89%B9%E7%B4%8D%E5%86%B0%E5%8E%9F%20Skaftafell&Allianceid=15214&sid=1209576",
+  detail114372473: "https://tw.trip.com/things-to-do/detail/114372473?Allianceid=15214&sid=1209576",
+  solheimajokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%A2%E7%88%BE%E9%BB%91%E9%A6%AC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576",
+  langjokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%9C%97%E6%A0%BC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576",
+  katlaIceCave: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%8D%A1%E7%89%B9%E6%8B%89%E7%81%AB%E5%B1%B1%E5%86%B0%E6%B4%9E&Allianceid=15214&sid=1209576",
+  snaefellsjokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%A5%88%E5%B1%B1%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576"
+};
+
 /**
  * 取得 Trip.com 飯店精準分潤搜尋與預訂 URL
  * @param {string} hotelNameEn - 飯店英文或正式官方名稱
@@ -277,12 +287,14 @@ function bindAffiliateTextLinks(root = document) {
 if (typeof window !== 'undefined') {
   window.AFFILIATE_CONFIG = AFFILIATE_CONFIG;
   window.TRIP_AFFILIATE_QUERY = TRIP_AFFILIATE_QUERY;
+  window.TRIP_GLACIER_LINKS = TRIP_GLACIER_LINKS;
   window.getAffiliateUrl = getAffiliateUrl;
   window.getTripHotelUrl = getTripHotelUrl;
   window.renderInlineLink = renderInlineLink;
   window.bindAffiliateTextLinks = bindAffiliateTextLinks;
   window.AffiliateRouter = {
     CONFIG: AFFILIATE_CONFIG,
+    TRIP_GLACIER_LINKS: TRIP_GLACIER_LINKS,
     getUrl: getAffiliateUrl,
     getTripHotelUrl: getTripHotelUrl,
     renderInlineLink: renderInlineLink,
@@ -302,6 +314,7 @@ if (typeof module !== 'undefined' && module.exports) {
   module.exports = {
     AFFILIATE_CONFIG,
     TRIP_AFFILIATE_QUERY,
+    TRIP_GLACIER_LINKS,
     getAffiliateUrl,
     getTripHotelUrl,
     renderInlineLink,
