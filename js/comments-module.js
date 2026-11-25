@@ -16,6 +16,44 @@
 
   // 預設精選留言種子庫 (依常見熱門主題提供擬真高品質旅人討論)
   const SEED_COMMENTS = {
+    'community': [
+      {
+        id: 'comm-seed-01',
+        author: 'Kevin & 小琳（南岸自駕中）',
+        date: '1 小時前',
+        tag: '路況回報',
+        content: '今天從雷克雅維克開到海拉（Hella），一號公路沿途路面有局部吹雪，但 4WD 休旅車穩速 70-80 km/h 非常穩定！海拉這幾家野奢飯店晚上光害很低，微弱極光用肉眼已經能看見淡綠色光弧了！',
+        likes: 38,
+        isVerified: true
+      },
+      {
+        id: 'comm-seed-02',
+        author: '阿翰（攝影愛好者）',
+        date: '3 小時前',
+        tag: '極光攝影',
+        content: '極力推薦冰島的玻璃屋住宿！昨天在托夫胡斯草皮屋別墅泡著地熱溫泉仰望極光大爆發，相機架在腳架上完全不用受凍吹風，真的是人生最高光的夜晚。',
+        likes: 52,
+        isVerified: true
+      },
+      {
+        id: 'comm-seed-03',
+        author: 'Sora & Allen',
+        date: '5 小時前',
+        tag: '冰川健行',
+        content: '斯卡夫塔山冰川健行強烈建議提早線上預約！現場全部由當地專業持證高山英文嚮導帶領，冰爪和安全繩索講解得非常仔細，就算英文普通跟著前面的隊員走也非常安全放心！',
+        likes: 45,
+        isVerified: true
+      },
+      {
+        id: 'comm-seed-04',
+        author: 'Peggy 旅人',
+        date: '昨天',
+        tag: '租車避坑',
+        content: '在 Vik 黑沙灘停車場千萬要雙手握緊車門！陣風真的不是開玩笑的，我們租車買齊全險加保防風沙險心裡踏實很多，看到隔壁車門差點被吹反折嚇出一身冷汗。',
+        likes: 64,
+        isVerified: true
+      }
+    ],
     'default': [
       {
         id: 'seed-01',
