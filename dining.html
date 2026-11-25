@@ -1023,6 +1023,7 @@
       if (!container || !diningData) return;
 
       const t = i18nDictionary[currentLang];
+      const isEn = currentLang === 'en';
 
       // 1. 依據目前 Tab 收集卡片項目
       let items = [];
