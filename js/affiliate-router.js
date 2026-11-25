@@ -139,7 +139,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 3.6. 【專車接送與包車 (transfer / private-transfer / chauffeur)】
-  // 繁中跳轉 Klook / Trip.com，英文跳轉 GetYourGuide 帶入專屬分潤參數
+  // 導向冰島權威租車與專車比價（DiscoverCars / Trip.com），英文跳轉 GetYourGuide 帶入專屬分潤參數
   if (['transfer', 'private-transfer', 'chauffeur'].includes(t)) {
     if (lang === 'zh') {
       if (options.platform === 'trip') {
@@ -150,8 +150,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
         }
         return tripUrl;
       }
-      const klookKw = kwZh || '冰島包車';
-      return `https://www.klook.com/zh-TW/search/result/?query=${encodeURIComponent(klookKw)}`;
+      return 'https://discovercars.tpk.lu/sUldB222';
     }
     const gygQuery = kwEn || 'KEF Airport Private Transfer';
     return `https://www.getyourguide.com/s/?q=${encodeURIComponent(gygQuery).replace(/%20/g, '+')}&partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
