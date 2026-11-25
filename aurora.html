@@ -895,107 +895,550 @@
   <!-- 3. 四大空白動態渲染容器區塊 (附帶結構清楚之標題與說明) -->
   <!-- ======================================================== -->
 
-  <!-- 3.1 觀測季節區塊 (#seasons-grid) -->
-  <section id="seasons-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/5">
-    <div class="text-center max-w-2xl mx-auto mb-10">
-      <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">AURORA TIMELINE & PROBABILITY</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="seasonsHeading">
-        極光觀測季節與機率解析
+    <!-- ======================================================== -->
+  <!-- 模組 1：太陽和月亮天文面板 (Sun & Moon Astronomy) -->
+  <!-- ======================================================== -->
+  <section id="astronomy-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
+    <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+      <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+        CELESTIAL EPHEMERIS &amp; MOONLIGHT IMPACT
+      </span>
+      <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]" data-i18n="astroHeading">
+        Sun &amp; Moon Astronomy
       </h2>
-      <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans" data-i18n="seasonsDesc">
-        從 9 月初秋的舒適自駕，到深冬的極夜黑幕與 3 月春分地磁活躍期，挑選最適合您的追光月份。
+      <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="astroSubHeading">
+        今日雷克雅維克日出日落時刻（UTC）、月相照明度與極光光害干擾評估
       </p>
     </div>
 
-    <!-- 空白動態容器 1 -->
-    <div id="seasons-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8"></div>
-  </section>
+    <!-- 雙欄磨砂卡片 -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- 左欄：太陽與黑夜時長 -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-none flex flex-col justify-between shadow-xl">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-amber-300 font-bold uppercase tracking-wider flex items-center gap-2">
+              <svg class="w-4 h-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              SOLAR SCHEDULE (REYKJAVÍK 64.14°N)
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-amber-950/60 border border-amber-400/40 text-amber-300">UTC +0</span>
+          </div>
+          
+          <h3 class="font-editorial text-xl sm:text-2xl text-white font-normal" data-i18n="solarCardTitle">
+            今日太陽起落與黑夜觀測窗
+          </h3>
 
-  <!-- 3.2 冰島 6 大極光觀測地標區塊 (#hotspots-grid) -->
-  <section id="hotspots-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-      <div>
-        <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">TOP OBSERVATION LANDMARKS</span>
-        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="hotspotsHeading">
-          冰島 6 大極光觀測地標
-        </h2>
-        <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans" data-i18n="hotspotsDesc">
-          匯聚傑古沙龍浮冰、草帽山瀑布、辛格韋德利大裂谷、維克黑沙灘、布迪爾黑教堂與眾神瀑布等頂級構圖勝地。
-        </p>
-      </div>
-      <div class="text-xs font-mono text-slate-500 uppercase">
-        PRISTINE BORTLE CLASS 1–2
-      </div>
-    </div>
+          <div class="grid grid-cols-2 gap-3 pt-2">
+            <div class="p-4 bg-black/40 border border-white/5 space-y-1">
+              <span class="text-[10px] font-mono text-slate-400 block uppercase" data-i18n="lblSunrise">日出時間 (Sunrise)</span>
+              <span id="astro-sunrise-time" class="text-2xl font-mono font-bold text-amber-300">10:47</span>
+              <span class="text-[10px] font-mono text-slate-500 block">UTC / 雷克雅維克</span>
+            </div>
+            <div class="p-4 bg-black/40 border border-white/5 space-y-1">
+              <span class="text-[10px] font-mono text-slate-400 block uppercase" data-i18n="lblSunset">日落時間 (Sunset)</span>
+              <span id="astro-sunset-time" class="text-2xl font-mono font-bold text-amber-400">16:08</span>
+              <span class="text-[10px] font-mono text-slate-500 block">UTC / 雷克雅維克</span>
+            </div>
+          </div>
 
-    <!-- 空白動態容器 2 -->
-    <div id="hotspots-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
-  </section>
-
-  <!-- 3.3 極光攝影器材與參數速查區塊 (#camera-grid) -->
-  <section id="camera-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
-    <div class="text-center max-w-2xl mx-auto mb-10">
-      <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">ASTROPHOTOGRAPHY CHEAT SHEET</span>
-      <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="cameraHeading">
-        極光攝影器材與參數速查
-      </h2>
-      <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans" data-i18n="cameraDesc">
-        涵蓋微弱靜態弧光、舞動瀑布簾幕、地景長曝人像與智慧型手機夜景模式的精確焦段、光圈、快門與 ISO 配置。
-      </p>
-    </div>
-
-    <!-- 空白動態容器 3 -->
-    <div id="camera-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
-  </section>
-
-  <!-- 3.4 推薦極光探險行程推薦區塊 (#aurora-tours-grid 6 大精選輪播，一次顯示 3 個，往右滑換一批) -->
-  <section id="tours-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
-      <div>
-        <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">CURATED EXPEDITIONS • 極光探險精選 (6 TOURS)</span>
-        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="toursHeading">
-          精選極光探險行程
-        </h2>
-        <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans" data-i18n="toursDesc">
-          由資深氣象獵光團隊專車帶領，深入無光害荒野，享受熱可可與未見極光免費重訂保證。可左右滑動或點擊按鈕切換批次。
-        </p>
-      </div>
-
-      <!-- 批次切換與滑動控制列 -->
-      <div class="flex items-center gap-3 self-start md:self-auto shrink-0">
-        <span id="aurora-tours-page-indicator" class="text-xs font-mono text-emerald-300 bg-emerald-950/60 border border-emerald-500/30 px-2.5 py-1.5">
-          BATCH 1 / 2 (1–3)
-        </span>
-        <div class="flex items-center gap-1.5">
-          <button type="button" onclick="scrollAuroraTours(-1)" class="p-2 bg-white/5 hover:bg-emerald-500/20 text-slate-300 hover:text-emerald-300 border border-white/15 hover:border-emerald-400/50 transition-all cursor-pointer" title="上一批 (Previous 3)">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button type="button" onclick="scrollAuroraTours(1)" class="px-3 py-2 bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 hover:text-white border border-emerald-400/50 text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1" title="下一批 (Next 3)">
-            <span id="aurora-next-batch-label">換一批 (4–6)</span>
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
+          <div class="p-4 bg-black/50 border border-white/5 space-y-1.5 text-xs font-mono">
+            <div class="flex items-center justify-between text-slate-300">
+              <span data-i18n="lblTotalDarkness">🌌 純黑夜極光觀測總時長：</span>
+              <strong id="astro-darkness-duration" class="text-cyan-300 text-sm">18 小時 39 分鐘</strong>
+            </div>
+            <div class="text-[11px] text-slate-400 leading-relaxed font-sans" data-i18n="solarDescTip">
+              日落至日出之間的天文暮光結束後進入全黑夜，此時天空無任何漫反射陽光，為極光肉眼與相機感光的最佳黃金時段。
+            </div>
+          </div>
         </div>
       </div>
-    </div>
 
-    <!-- 6 張極光行程橫向滑動輪播容器 (桌面一次顯示 3 張，往右滑換下一批 3 張) -->
-    <div id="aurora-tours-grid" onscroll="updateAuroraToursIndicator()" class="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-4 no-scrollbar scroll-smooth">
-      <!-- 由 JS 渲染 6 張卡片 -->
-    </div>
+      <!-- 右欄：月相與光害干擾評估 -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-none flex flex-col justify-between shadow-xl">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-cyan-300 font-bold uppercase tracking-wider flex items-center gap-2">
+              <svg class="w-4 h-4 text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+              LUNAR EPHEMERIS &amp; PHASE
+            </span>
+            <span id="astro-moon-badge" class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/40 text-cyan-300">滿月期 (Full Moon)</span>
+          </div>
 
-    <!-- 底部圓點批次指示器與更多行程連結 -->
-    <div class="mt-4 flex items-center justify-between pt-2">
-      <div class="flex items-center gap-2">
-        <button type="button" onclick="scrollToAuroraBatch(0)" id="aurora-dot-0" class="h-1.5 w-8 bg-emerald-400 transition-all cursor-pointer" title="第 1 批 (1-3)"></button>
-        <button type="button" onclick="scrollToAuroraBatch(1)" id="aurora-dot-1" class="h-1.5 w-4 bg-white/20 hover:bg-white/40 transition-all cursor-pointer" title="第 2 批 (4-6)"></button>
+          <h3 class="font-editorial text-xl sm:text-2xl text-white font-normal" data-i18n="lunarCardTitle">
+            今日月相照明與光害干擾評估
+          </h3>
+
+          <div class="flex items-center gap-5 p-4 bg-black/40 border border-white/5">
+            <!-- 擬真月相 SVG 圓盤 -->
+            <div class="shrink-0 w-16 h-16 rounded-full bg-slate-900 border border-white/20 flex items-center justify-center relative overflow-hidden shadow-[0_0_15px_rgba(255,255,255,0.15)]">
+              <div id="astro-moon-disc" class="w-full h-full rounded-full bg-gradient-to-r from-amber-100 to-amber-200"></div>
+            </div>
+            <div class="space-y-1">
+              <div class="flex items-baseline gap-2">
+                <span id="astro-moon-illumination" class="text-3xl font-mono font-bold text-white">99.6%</span>
+                <span class="text-xs font-mono text-cyan-300" data-i18n="lblIllumination">照明度 (Illumination)</span>
+              </div>
+              <div id="astro-moon-phase-name" class="text-xs font-mono text-slate-300">農曆月齡：約 15.3 天（滿月）</div>
+            </div>
+          </div>
+
+          <div class="p-4 bg-black/50 border border-white/5 space-y-1.5 text-xs font-mono">
+            <div class="flex items-center justify-between text-slate-300">
+              <span data-i18n="lblMoonImpact">🌙 極光能見度與光害評估：</span>
+              <strong id="astro-moon-impact-level" class="text-amber-300">明月照亮地景</strong>
+            </div>
+            <div id="astro-moon-impact-desc" class="text-[11px] text-slate-400 leading-relaxed font-sans">
+              滿月前後強烈月光會減弱微弱極光的對比度，但月光能同時照亮雪山與冰川地景，是拍攝極光前景倒影與壯麗山勢的絕佳時機。
+            </div>
+          </div>
+        </div>
       </div>
-      <a href="https://www.getyourguide.com/iceland-l32/?partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-emerald-400 hover:text-white underline underline-offset-4 decoration-emerald-400/50 transition-colors flex items-center gap-1">
-        <span data-i18n="exploreMoreAuroraLink">前往 GetYourGuide 查看全部冰島極光行程</span>
-      </a>
     </div>
   </section>
 
   <!-- ======================================================== -->
+  <!-- 模組 2：全島 5 大無光害追光機位矩陣 (Best Aurora Viewing Spots) -->
+  <!-- ======================================================== -->
+  <section id="spots-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
+    <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+      <span class="text-xs font-mono uppercase tracking-[0.25em] text-teal-400 block font-semibold">
+        DARK SKY RESERVES &amp; FOREGROUND COMPOSITIONS
+      </span>
+      <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]" data-i18n="spotsHeading">
+        Iconic Aurora Viewing Locations
+      </h2>
+      <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="spotsSubHeading">
+        遠離城市光害、具備震撼前景構圖的五大經典追光座標
+      </p>
+    </div>
+
+    <!-- 5 張磨砂卡片網格 -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      
+      <!-- Spot 1: 傑古沙龍冰河湖 Jökulsárlón -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-cyan-300">01 / SOUTHEAST</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 1</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">傑古沙龍冰河湖 Jökulsárlón</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            瓦特納冰川融水形成的巨型冰河湖，夜間極光在萬年浮冰與平靜湖面上交相輝映，是全冰島公認最震撼的倒影構圖勝地。
+          </p>
+          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
+            <div>🌌 <strong class="text-white">光害等級：</strong>等級 1（極低光害 / Bortle Class 1）</div>
+            <div>📸 <strong class="text-white">前景重點：</strong>湖面藍色巨型浮冰、黑色沙岸與遠方冰舌倒影</div>
+            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>嚴禁踩踏浮冰！夜間岸邊碎冰極滑且有暗流，務必穿著釘鞋並配戴頭燈。</div>
+          </div>
+        </div>
+        <div class="pt-5 mt-4 border-t border-white/10">
+          <a href="https://maps.google.com/?q=64.0784,-16.2306" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+            開啟 Google Maps 導航座標 (64.0784°N, 16.2306°W)
+          </a>
+        </div>
+      </div>
+
+      <!-- Spot 2: 教堂山 Kirkjufell -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-cyan-300">02 / WEST FJORDS</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">教堂山 Kirkjufell</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            斯奈山半島的永恆地標（草帽山）。山體形狀如箭頭般直指蒼穹，搭配對面三層潺潺瀑布，為全球攝影師追尋極光弧冠的黃金經典機位。
+          </p>
+          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
+            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-white">前景重點：</strong>教堂山瀑布溪流、草帽形獨立錐山與夜空極光弧</div>
+            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>瀑布周邊階梯冬季嚴重結黑冰，拍攝腳架請鎖緊防風，小心木棧道滑倒。</div>
+          </div>
+        </div>
+        <div class="pt-5 mt-4 border-t border-white/10">
+          <a href="https://maps.google.com/?q=64.9275,-23.3072" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+            開啟 Google Maps 導航座標 (64.9275°N, 23.3072°W)
+          </a>
+        </div>
+      </div>
+
+      <!-- Spot 3: 辛格韋德利國家公園 Þingvellir -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-cyan-300">03 / GOLDEN CIRCLE</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">辛格韋德利國家公園 Þingvellir</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            距離雷克雅維克僅 45 分鐘車程的黃金圈無光害綠洲。大西洋中洋脊歐亞板塊與北美板塊在此張裂，大裂谷兩側懸崖在極光映襯下無比肅穆。
+          </p>
+          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
+            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（低度光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-white">前景重點：</strong>板塊張裂大裂谷峭壁、辛格瓦德拉湖廣闊湖面</div>
+            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>國家公園內道路多彎道與黑冰，夜間停車請務必停放於指定 P 區。</div>
+          </div>
+        </div>
+        <div class="pt-5 mt-4 border-t border-white/10">
+          <a href="https://maps.google.com/?q=64.2559,-21.1295" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+            開啟 Google Maps 導航座標 (64.2559°N, 21.1295°W)
+          </a>
+        </div>
+      </div>
+
+      <!-- Spot 4: 維克黑沙灘 Reynisfjara -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-cyan-300">04 / SOUTH SHORE</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">維克黑沙灘 Reynisfjara</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            純黑玄武岩火山沙灘，遠處聳立大西洋中雷尼斯德蘭格海蝕柱（Reynisdrangar）。極光在海浪與黑色巨石上方舞動，充滿暗黑北歐史詩感。
+          </p>
+          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
+            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-white">前景重點：</strong>玄武岩石柱山壁、海上巨石海蝕柱與黑沙反光</div>
+            <div>⚠️ <strong class="text-red-400">致命危險：</strong>絕對遠離浪花線！奪命瘋狗浪（Sneaker Waves）夜間完全看不見，切勿靠近水線！</div>
+          </div>
+        </div>
+        <div class="pt-5 mt-4 border-t border-white/10">
+          <a href="https://maps.google.com/?q=63.4057,-19.0716" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+            開啟 Google Maps 導航座標 (63.4057°N, 19.0716°W)
+          </a>
+        </div>
+      </div>
+
+      <!-- Spot 5: 眾神瀑布 Goðafoss -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all lg:col-span-1 md:col-span-2">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-cyan-300">05 / NORTH ICELAND</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 1</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">眾神瀑布 Goðafoss</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            北部阿克雷里與米湖之間的傳奇半圓形瀑布。公元 1000 年冰島改奉基督教時異教神像被擲入此處。冬季瀑布半結冰，極光跨越弧形冰柱極度神聖。
+          </p>
+          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
+            <div>🌌 <strong class="text-white">光害等級：</strong>等級 1（無光害極境 / Bortle Class 1）</div>
+            <div>📸 <strong class="text-white">前景重點：</strong>半環形巨型瀑布水霧、冬季藍冰柱與玄武岩河谷</div>
+            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>峽谷兩側懸崖無欄杆處積雪鬆軟，夜間觀測務必留在安全觀景步道內。</div>
+          </div>
+        </div>
+        <div class="pt-5 mt-4 border-t border-white/10">
+          <a href="https://maps.google.com/?q=65.6828,-17.5502" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+            開啟 Google Maps 導航座標 (65.6828°N, 17.5502°W)
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 模組 3：精選極光獵捕專門團 (Guided Aurora Hunting Expeditions) -->
+  <!-- ======================================================== -->
+  <section id="tours-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10">
+    <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+      <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+        CURATED AURORA EXPEDITIONS
+      </span>
+      <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]" data-i18n="toursHeading">
+        Guided Aurora Hunting Expeditions
+      </h2>
+      <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="toursSubHeading">
+        遇見厚雲或不想冬季摸黑自駕？由專業極光獵人帶隊追逐晴空帶（多數含未見極光免費重拍保證）
+      </p>
+    </div>
+
+    <!-- 3 張等高磨砂體驗卡片 -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Tour 1: 雷克雅維克夜間極光獵捕小巴團 -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-cyan-300 font-bold uppercase">POPULAR SMALL GROUP</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">市區專車接駁</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">雷克雅維克夜間極光小巴團</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            性價比最高的專業追光首選！16人座精緻小巴靈活機動，專業獵光導遊每晚分析即時衛星雲圖，帶您遠離城市光害直奔萬里無雲秘境。
+          </p>
+          <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2 border-t border-white/5">
+            <li class="flex items-start gap-2">✓ 專業天文導遊提供即時極光解說與相機參數協助</li>
+            <li class="flex items-start gap-2">✓ 附贈熱可可與冰島傳統肉桂卷點心</li>
+            <li class="flex items-start gap-2">✓ 若當晚未見極光，提供免費改期再次出發保證</li>
+          </ul>
+        </div>
+        <div class="pt-6 mt-6 border-t border-white/10">
+          <a href="https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Small+Group+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors block">
+            雷克雅維克夜間極光獵捕小巴團
+          </a>
+        </div>
+      </div>
+
+      <!-- Tour 2: 4x4 超級吉普曠野無光害追光專車 -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-amber-300 font-bold uppercase">4X4 SUPER JEEP WILDERNESS</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-amber-950/60 border border-amber-400/30 text-amber-300">越野荒原深處</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">4x4 超級吉普曠野追光專車</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            大腳車專屬極致探險！配備巨型雪地輪胎的 4x4 改裝超級吉普，能穿越暴雪深坑與崎嶇山徑，深入普通車輛無法抵達的零光害雪原腹地。
+          </p>
+          <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2 border-t border-white/5">
+            <li class="flex items-start gap-2">✓ 6–8人超尊爵小團，極致私密機動路線</li>
+            <li class="flex items-start gap-2">✓ 涉水穿越無人雪原火山熔岩地貌</li>
+            <li class="flex items-start gap-2">✓ 專業攝影師隨車拍攝高畫質人像極光合影</li>
+          </ul>
+        </div>
+        <div class="pt-6 mt-6 border-t border-white/10">
+          <a href="https://www.getyourguide.com/s/?q=Iceland+Super+Jeep+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors block">
+            4x4 超級吉普曠野無光害追光專車
+          </a>
+        </div>
+      </div>
+
+      <!-- Tour 3: Trip.com 冰島極光遊船與全包追光體驗 -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-teal-300 font-bold uppercase">AURORA CRUISE &amp; EXPEDITION</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-teal-950/60 border border-teal-400/30 text-teal-300">海面巡航體驗</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">極光遊船與全包追光體驗</h3>
+          <p class="text-xs text-slate-300 leading-relaxed font-light">
+            自雷克雅維克舊港啟航，遠離市區霓虹，航向法赫薩灣（Faxaflói）漆黑洋面。在溫暖船艙與甲板 360 度無遮蔽仰望極光在海浪上空舞動。
+          </p>
+          <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2 border-t border-white/5">
+            <li class="flex items-start gap-2">✓ 溫暖室內甲板、酒吧暖氣與戶外保暖連身防寒衣</li>
+            <li class="flex items-start gap-2">✓ 航行時可欣賞雷克雅維克夜間海岸線全景</li>
+            <li class="flex items-start gap-2">✓ 支援 Trip.com 繁體中文客服、即時確認與電子憑證</li>
+          </ul>
+        </div>
+        <div class="pt-6 mt-6 border-t border-white/10">
+          <a href="https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E6%A5%B5%E5%85%89&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors block">
+            Trip.com 冰島極光遊船與全包追光體驗
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- 模組 4：極地夜拍參數速查卡 ＋ 極光 8 大常見問題手風琴 (FAQ) -->
+  <!-- ======================================================== -->
+  <section id="camera-faq-section" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10 space-y-16">
+    
+    <!-- 4.1 夜拍參數速查卡 -->
+    <div>
+      <div class="mb-10 text-center max-w-3xl mx-auto space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.25em] text-teal-400 block font-semibold">
+          ASTROPHOTOGRAPHY &amp; MOBILE PROTOCOL
+        </span>
+        <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]" data-i18n="cameraHeading">
+          Camera &amp; Phone Settings
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="cameraSubHeading">
+          智慧型手機長曝光與單眼相機實測黃金參數配置速查
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 左欄：智慧型手機 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-none space-y-4 shadow-xl">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-cyan-300 font-bold uppercase">SMARTPHONE SETTINGS</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">iPhone / Android</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">智慧型手機極光夜拍配置</h3>
+          <ul class="text-xs font-mono text-slate-300 space-y-3 pt-2">
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyan-400 font-bold">1.</span>
+              <span><strong>必須使用腳架：</strong>手機偵測到完全靜止時，夜間模式（Night Mode）才會解鎖最長 10–30 秒長曝光。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyan-400 font-bold">2.</span>
+              <span><strong>關閉閃光燈：</strong>閃光燈只會照亮眼前霧氣並破壞他人夜視能力，務必手動關閉。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyan-400 font-bold">3.</span>
+              <span><strong>曝光補償與對焦：</strong>點擊遠方明亮星星或地平線手動對焦鎖定（AE/AF Lock），曝光值微調 -0.5 至 -1.0。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-cyan-400 font-bold">4.</span>
+              <span><strong>RAW 格式開啟：</strong>iPhone 建議開啟 Apple ProRAW，Android 開啟專業模式（Pro Mode）手動調整 ISO 800–1600。</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 右欄：單眼／微單眼相機 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-6 sm:p-8 rounded-none space-y-4 shadow-xl">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-amber-300 font-bold uppercase">DSLR &amp; MIRRORLESS</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 bg-amber-950/60 border border-amber-400/30 text-amber-300">Pro Astrophotography</span>
+          </div>
+          <h3 class="font-editorial text-2xl text-white">單眼與微單眼專業參數速查</h3>
+          <ul class="text-xs font-mono text-slate-300 space-y-3 pt-2">
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-400 font-bold">1.</span>
+              <span><strong>鏡頭焦段與光圈：</strong>14–24mm 超廣角大光圈鏡頭，開到最大光圈（f/1.4、f/1.8 或 f/2.8）。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-400 font-bold">2.</span>
+              <span><strong>手動對焦無限遠：</strong>切換為 MF 手動對焦，開啟螢幕放大檢視對準最亮星星轉動對焦環至銳利光點。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-400 font-bold">3.</span>
+              <span><strong>快門與感光度：</strong>舞動極光快門 3–6 秒（ISO 3200–6400）；微弱弧光快門 8–15 秒（ISO 1600–3200）。</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-amber-400 font-bold">4.</span>
+              <span><strong>低溫抗凍措施：</strong>電池在零下低溫放電極快，備用電池貼暖暖包放內側口袋，機身避免頻繁進出暖氣房結露。</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4.2 極光 8 大常見問題手風琴 -->
+    <div>
+      <div class="mb-10 text-center max-w-3xl mx-auto space-y-2">
+        <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
+          ESSENTIAL AURORA FAQ
+        </span>
+        <h2 class="font-editorial text-2xl sm:text-4xl text-white tracking-[0.03em]" data-i18n="faqHeading">
+          Aurora Borealis FAQ
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light italic" data-i18n="faqSubHeading">
+          冰島追極光八大核心疑惑解答：月份、門檻、月光與拍攝防坑指引
+        </p>
+      </div>
+
+      <div class="space-y-3 max-w-4xl mx-auto">
+
+        <!-- FAQ 1 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ1">
+              1. 冰島追極光的最佳月份是何時？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA1">
+            冰島每年 8 月下旬至翌年 4 月中旬皆有機會看見極光。其中 9–10 月氣候相對溫和且秋景迷人；11–2 月黑夜最長（每日長達 18–20 小時），追光時間最充裕；3 月正值春分前後，太陽風暴地磁活動常出現高峰，亦是極佳的追光月份。
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ2">
+              2. KP 指數要達到多少才看得到極光？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA2">
+            冰島全境緯度約在北緯 64° 至 66°，正位於極光橢圓環（Aurora Oval）正下方。因此只要天空晴朗無雲，KP 2 即可用肉眼看見淡綠色光幕；KP 3 以上即具備生動舞動與紫色邊緣；KP 5 以上則為全島大爆發的強烈地磁風暴。追極光「無雲晴空」的重要性遠高於 KP 高低。
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ3">
+              3. 夏天（5 月至 7 月）在冰島看得到極光嗎？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA3">
+            看不到。雖然太陽風與極光全年皆在地球高空產生，但冰島夏季有長達 3 個月的「白夜（Midnight Sun）」，午夜天際依然亮如白晝。天空缺乏黑暗背景作為畫布，因此肉眼與相機皆無法觀測到極光。
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ4">
+              4. 在雷克雅維克市區或近郊有推薦的追光點嗎？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA4">
+            市區首推西端的「格羅塔燈塔（Grótta Lighthouse）」，面向大西洋且遠離鬧區光害；市中心的「太陽航海者雕塑（Sun Voyager）」與「珍珠樓（Perlan）」在極光大爆發時亦可看見。若有開車，建議往東行駛 20–30 分鐘至藍山（Bláfjöll）或辛格韋德利湖畔，天空暗度將大幅提升。
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ5">
+              5. 滿月會不會嚴重影響看極光？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA5">
+            滿月是雙面刃。極微弱的灰白極光可能會被月光掩蓋；但只要極光活動達到活躍程度，月光能同時照亮冰川、黑沙灘與積雪山脈，使拍攝出來的極光作品具備層次豐富的地景細節，反而比全黑無月的死黑地面更具史詩感。
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ6">
+              6. 參加極光旅行團與自己租車自駕追光哪種更好？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA6">
+            自駕具備極高自由度，適合白天熟悉路況、具備雪地黑冰駕駛經驗的旅人；但若遇上暴風雪或路面結冰，夜間盲開極度危險。極光團則由熟悉全島微氣候的司機導遊帶領，專門追尋當晚晴空空隙，且若當晚未見極光多數旅行社提供「免費再次出發保證」，安全性與省心程度更高。
+          </div>
+        </div>
+
+        <!-- FAQ 7 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ7">
+              7. 肉眼看到的極光跟相機拍出來的一樣嗎？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA7">
+            相機感光元件能累積數秒至數十秒的光線，因此照片中的極光往往比肉眼所見更飽和鮮豔。在微弱極光時，人類肉眼看到的常是帶灰白色的薄霧光弧；但當 KP 爆發舞動時，肉眼能清晰看見明亮的翠綠光幕在夜空中快速翻滾跳躍，邊緣更會泛起紫粉紅色光帶，震撼力絕非靜態照片所能比擬。
+          </div>
+        </div>
+
+        <!-- FAQ 8 -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 rounded-none overflow-hidden transition-colors">
+          <button type="button" onclick="toggleAuroraFaq(this)" class="w-full p-5 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-white/5 transition-colors">
+            <span class="font-editorial text-base sm:text-lg text-white font-normal" data-i18n="faqQ8">
+              8. 如果當晚所在地陰天厚雲，應該如何應對？
+            </span>
+            <span class="faq-icon text-cyan-300 font-mono text-lg shrink-0">+</span>
+          </button>
+          <div class="faq-content hidden p-5 pt-0 text-xs sm:text-sm text-slate-300 font-light leading-relaxed border-t border-white/5" data-i18n="faqA8">
+            冰島天氣受大西洋低氣壓影響瞬息萬變，局部微氣候差異極大。雷克雅維克陰天時，往東跨過山脈的南部平原或斯奈山半島可能萬里無雲。請立刻使用本站的「12 大熱點晴空雷達」或冰島氣象局 Vedur 官方雲層圖，尋找低雲量（綠色區域 &lt;25%）的方向進行機動轉移。
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+<!-- ======================================================== -->
   <!-- 4. 全域頁尾 FOOTER -->
   <!-- ======================================================== -->
     <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
@@ -1116,10 +1559,10 @@
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h4 class="font-editorial text-sm tracking-widest uppercase text-white font-normal">
-            BOOKING &amp; AFFILIATE PARTNERS
+            BRAND PARTNERS
           </h4>
           <span class="text-xs text-white/60 block mt-0.5" data-i18n="footerPartnersTitle">
-            合作預訂與分潤平台
+            合作品牌
           </span>
         </div>
         <div class="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs sm:text-sm text-white/75 font-mono">
@@ -1134,13 +1577,10 @@
           <a href="https://www.campervanplanet.com/iceland-rv-rental" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">CampervanPlanet</a>
           <span class="text-white/20">|</span>
           <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Expedia</a>
-          <span class="text-white/20">|</span>
-          <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Yesim eSIM</a>
+          
         </div>
       </div>
-      <p class="text-[11px] text-slate-500 font-sans mt-3" data-i18n="footerAffiliateDisclaimer">
-        部分連結為官方合作分潤通道，透過此預訂不會增加您的任何費用。
-      </p>
+      
     </div>
 
     <div class="mt-6 pt-6 border-t border-white/10 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans">
@@ -1236,7 +1676,41 @@
         toursHeading: '推薦精選極光探險小團',
         toursDesc: '專業持證極光導遊帶領，遠離市區光害，直奔當晚最佳晴空無雲秘境',
         footerBrandTagline: 'Definitive Arctic Field & Self-Drive Authority for Global Explorers.',
-        footerBrandDesc: '極地自駕路書、暴風雪安全協議與冰川極光指南。'
+        footerBrandDesc: '極地自駕路書、暴風雪安全協議與冰川極光指南。',
+        astroHeading: 'Sun & Moon Astronomy',
+        astroSubHeading: '今日雷克雅維克日出日落時刻（UTC）、月相照明度與極光光害干擾評估',
+        solarCardTitle: '今日太陽起落與黑夜觀測窗',
+        lblSunrise: '日出時間 (Sunrise)',
+        lblSunset: '日落時間 (Sunset)',
+        lblTotalDarkness: '🌌 純黑夜極光觀測總時長：',
+        solarDescTip: '日落至日出之間的天文暮光結束後進入全黑夜，此時天空無任何漫反射陽光，為極光肉眼與相機感光的最佳黃金時段。',
+        lunarCardTitle: '今日月相照明與光害干擾評估',
+        lblIllumination: '照明度 (Illumination)',
+        lblMoonImpact: '🌙 極光能見度與光害評估：',
+        spotsHeading: 'Iconic Aurora Viewing Locations',
+        spotsSubHeading: '遠離城市光害、具備震撼前景構圖的五大經典追光座標',
+        toursHeading: 'Guided Aurora Hunting Expeditions',
+        toursSubHeading: '遇見厚雲或不想冬季摸黑自駕？由專業極光獵人帶隊追逐晴空帶（多數含未見極光免費重拍保證）',
+        cameraHeading: 'Camera & Phone Settings',
+        cameraSubHeading: '智慧型手機長曝光與單眼相機實測黃金參數配置速查',
+        faqHeading: 'Aurora Borealis FAQ',
+        faqSubHeading: '冰島追極光八大核心疑惑解答：月份、門檻、月光與拍攝防坑指引',
+        faqQ1: '1. 冰島追極光的最佳月份是何時？',
+        faqA1: '冰島每年 8 月下旬至翌年 4 月中旬皆有機會看見極光。其中 9–10 月氣候相對溫和且秋景迷人；11–2 月黑夜最長（每日長達 18–20 小時），追光時間最充裕；3 月正值春分前後，太陽風暴地磁活動常出現高峰，亦是極佳的追光月份。',
+        faqQ2: '2. KP 指數要達到多少才看得到極光？',
+        faqA2: '冰島全境緯度約在北緯 64° 至 66°，正位於極光橢圓環（Aurora Oval）正下方。因此只要天空晴朗無雲，KP 2 即可用肉眼看見淡綠色光幕；KP 3 以上即具備生動舞動與紫色邊緣；KP 5 以上則為全島大爆發的強烈地磁風暴。追極光「無雲晴空」的重要性遠高於 KP 高低。',
+        faqQ3: '3. 夏天（5 月至 7 月）在冰島看得到極光嗎？',
+        faqA3: '看不到。雖然太陽風與極光全年皆在地球高空產生，但冰島夏季有長達 3 個月的「白夜（Midnight Sun）」，午夜天際依然亮如白晝。天空缺乏黑暗背景作為畫布，因此肉眼與相機皆無法觀測到極光。',
+        faqQ4: '4. 在雷克雅維克市區或近郊有推薦的追光點嗎？',
+        faqA4: '市區首推西端的「格羅塔燈塔（Grótta Lighthouse）」，面向大西洋且遠離鬧區光害；市中心的「太陽航海者雕塑（Sun Voyager）」與「珍珠樓（Perlan）」在極光大爆發時亦可看見。若有開車，建議往東行駛 20–30 分鐘至藍山（Bláfjöll）或辛格韋德利湖畔，天空暗度將大幅提升。',
+        faqQ5: '5. 滿月會不會嚴重影響看極光？',
+        faqA5: '滿月是雙面刃。極微弱的灰白極光可能會被月光掩蓋；但只要極光活動達到活躍程度，月光能同時照亮冰川、黑沙灘與積雪山脈，使拍攝出來的極光作品具備層次豐富的地景細節，反而比全黑無月的死黑地面更具史詩感。',
+        faqQ6: '6. 參加極光旅行團與自己租車自駕追光哪種更好？',
+        faqA6: '自駕具備極高自由度，適合白天熟悉路況、具備雪地黑冰駕駛經驗的旅人；但若遇上暴風雪或路面結冰，夜間盲開極度危險。極光團則由熟悉全島微氣候的司機導遊帶領，專門追尋當晚晴空空隙，且若當晚未見極光多數旅行社提供「免費再次出發保證」，安全性與省心程度更高。',
+        faqQ7: '7. 肉眼看到的極光跟相機拍出來的一樣嗎？',
+        faqA7: '相機感光元件能累積數秒至數十秒的光線，因此照片中的極光往往比肉眼所見更飽和鮮豔。在微弱極光時，人類肉眼看到的常是帶灰白色的薄霧光弧；但當 KP 爆發舞動時，肉眼能清晰看見明亮的翠綠光幕在夜空中快速翻滾跳躍，邊緣更會泛起紫粉紅色光帶，震撼力絕非靜態照片所能比擬。',
+        faqQ8: '8. 如果當晚所在地陰天厚雲，應該如何應對？',
+        faqA8: '冰島天氣受大西洋低氣壓影響瞬息萬變，局部微氣候差異極大。雷克雅維克陰天時，往東跨過山脈的南部平原或斯奈山半島可能萬里無雲。請立刻使用本站的「12 大熱點晴空雷達」或冰島氣象局 Vedur 官方雲層圖，尋找低雲量（綠色區域 <25%）的方向進行機動轉移。',
       },
       en: {
         footerTravelInfoTitle: 'Travel Information',
@@ -1685,38 +2159,38 @@
 
       try {
         const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 10000); // 10秒超時限制
+        const timeoutId = setTimeout(() => controller.abort(), 10000);
         const url = `https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json`;
         const res = await fetch(url, { signal: controller.signal, cache: 'no-store' });
         clearTimeout(timeoutId);
 
         if (res.ok) {
           const list = await res.json();
-          let latestKp = 3.2;
+          let latestKp = 3.3;
           let timeTag = '';
-          if (Array.isArray(list) && list.length > 1) {
-            const header = list[0];
-            const lastRow = list[list.length - 1];
-            let kpCol = Array.isArray(header) ? header.indexOf('Kp') : 1;
-            if (kpCol === -1) kpCol = 1;
-            const parsed = parseFloat(lastRow[kpCol]);
-            if (!isNaN(parsed)) latestKp = parsed;
-            timeTag = lastRow[0] || '';
-          } else if (Array.isArray(list) && list.length > 0) {
+          if (Array.isArray(list) && list.length > 0) {
             const last = list[list.length - 1];
-            latestKp = parseFloat(last.Kp || last.kp_index || last.estimated_kp) || 3.2;
-            timeTag = last.time_tag || '';
+            if (Array.isArray(last)) {
+              const val = parseFloat(last[1]);
+              if (Number.isFinite(val)) latestKp = val;
+              timeTag = last[0] || '';
+            } else if (typeof last === 'object' && last !== null) {
+              const rawKp = last.Kp !== undefined ? last.Kp : (last.kp_index !== undefined ? last.kp_index : last.estimated_kp);
+              const val = parseFloat(rawKp);
+              if (Number.isFinite(val)) latestKp = val;
+              timeTag = last.time_tag || '';
+            }
           }
           const now = new Date();
           const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
           liveKpData = {
-            kp: latestKp,
+            kp: Number.isFinite(latestKp) ? latestKp : 3.3,
             timeTag: timeTag,
             updatedAt: timeStr
           };
           try {
             localStorage.setItem('noaa_kp_cache', JSON.stringify({
-              kp: latestKp.toFixed(1),
+              kp: liveKpData.kp.toFixed(1),
               timeStr,
               timestamp: Date.now()
             }));
@@ -1726,14 +2200,14 @@
         console.warn('NOAA fetch notice (activating baseline):', err);
       }
 
-      // 錯誤捕獲 / 離線或超時情況下，立即自 localStorage 讀取上次快取數值
       if (!liveKpData) {
         try {
           const cached = localStorage.getItem('noaa_kp_cache');
           if (cached) {
             const parsed = JSON.parse(cached);
+            const val = parseFloat(parsed.kp);
             liveKpData = {
-              kp: parseFloat(parsed.kp) || 3.2,
+              kp: Number.isFinite(val) ? val : 3.3,
               isFallback: false,
               timeTag: '',
               updatedAt: parsed.timeStr || new Date().toLocaleTimeString()
@@ -1742,7 +2216,7 @@
         } catch(e) {}
         if (!liveKpData) {
           liveKpData = {
-            kp: 3.2,
+            kp: 3.3,
             isFallback: true,
             timeTag: new Date().toISOString(),
             updatedAt: new Date().toLocaleTimeString()
@@ -1751,6 +2225,7 @@
       }
 
       updateKpDisplay();
+      updateSunMoonAstronomy();
     }
 
     function updateKpDisplay() {
@@ -2297,6 +2772,7 @@
       });
 
       updateKpDisplay();
+      updateSunMoonAstronomy();
       renderSeasons(auroraData.seasons || []);
       renderHotspots(auroraData.hotspots || []);
       renderLandmarksMiniWeather(auroraData.hotspots || []);
@@ -2769,9 +3245,16 @@
         const noaaRes = await fetch('https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json', { cache: 'no-cache' });
         if (noaaRes.ok) {
           const kpArr = await noaaRes.json();
-          if (Array.isArray(kpArr) && kpArr.length > 1) {
+          if (Array.isArray(kpArr) && kpArr.length > 0) {
             const latestRow = kpArr[kpArr.length - 1];
-            kp = parseFloat(latestRow[1]);
+            if (Array.isArray(latestRow)) {
+              const val = parseFloat(latestRow[1]);
+              if (Number.isFinite(val)) kp = val;
+            } else if (typeof latestRow === 'object' && latestRow !== null) {
+              const rawKp = latestRow.Kp !== undefined ? latestRow.Kp : (latestRow.kp_index !== undefined ? latestRow.kp_index : latestRow.estimated_kp);
+              const val = parseFloat(rawKp);
+              if (Number.isFinite(val)) kp = val;
+            }
           }
         }
       } catch (e) {
@@ -2794,7 +3277,7 @@
       }
 
       const hudPayload = {
-        kp: kp !== null ? kp : 3.3,
+        kp: (kp !== null && Number.isFinite(kp)) ? kp : 3.3,
         temp: temp !== null ? temp : 1,
         wind: wind !== null ? wind : 7,
         cloud: cloud !== null ? cloud : 28,
@@ -2924,7 +3407,142 @@
     // 初始化調用
     document.addEventListener('DOMContentLoaded', () => {
       fetchLiveHudData(false);
+      updateSunMoonAstronomy();
     });
+
+    // ========================================================
+    // 天文計算面板：日出、日落、黑夜長度與月相演算法
+    // ========================================================
+    function updateSunMoonAstronomy() {
+      const now = new Date();
+      // 使用 UTC 時間計算雷克雅維克（緯度 64.1466°N, 經度 -21.9426°W）
+      const dayOfYear = Math.floor((now - new Date(Date.UTC(now.getUTCFullYear(), 0, 0))) / (1000 * 60 * 60 * 24));
+      
+      const latRad = 64.1466 * Math.PI / 180;
+      const declination = 23.45 * Math.sin((360 / 365) * (dayOfYear - 81) * Math.PI / 180) * Math.PI / 180;
+      
+      let cosHa = (Math.sin(-0.833 * Math.PI / 180) - Math.sin(latRad) * Math.sin(declination)) / (Math.cos(latRad) * Math.cos(declination));
+      cosHa = Math.max(-1.0, Math.min(1.0, cosHa));
+      const haDeg = Math.acos(cosHa) * 180 / Math.PI;
+      
+      const solarNoon = 12.0 - (-21.9426 / 15.0); // 雷市太陽正午約 13.46 (13:28 UTC)
+      const sunriseDec = solarNoon - (haDeg / 15.0);
+      const sunsetDec = solarNoon + (haDeg / 15.0);
+      
+      const srH = Math.floor(sunriseDec);
+      const srM = Math.floor((sunriseDec - srH) * 60);
+      const ssH = Math.floor(sunsetDec);
+      const ssM = Math.floor((sunsetDec - ssH) * 60);
+      
+      const dayHours = sunsetDec - sunriseDec;
+      const nightHours = 24.0 - dayHours;
+      const nH = Math.floor(nightHours);
+      const nM = Math.floor((nightHours - nH) * 60);
+
+      // 月相計算 (已知新月基準日 2024-01-11 11:57 UTC, 朔望月 = 29.53058867 天)
+      const knownNewMoon = new Date(Date.UTC(2024, 0, 11, 11, 57));
+      const diffDays = (now.getTime() - knownNewMoon.getTime()) / (1000 * 60 * 60 * 24);
+      const phaseDays = ((diffDays % 29.53058867) + 29.53058867) % 29.53058867;
+      const moonFraction = phaseDays / 29.53058867;
+      const illumination = 0.5 * (1 - Math.cos(2 * Math.PI * moonFraction));
+      const illumPercent = Math.round(illumination * 1000) / 10;
+
+      const srEl = document.getElementById('astro-sunrise-time');
+      const ssEl = document.getElementById('astro-sunset-time');
+      const darkEl = document.getElementById('astro-darkness-duration');
+      const illumEl = document.getElementById('astro-moon-illumination');
+      const discEl = document.getElementById('astro-moon-disc');
+      const phaseNameEl = document.getElementById('astro-moon-phase-name');
+      const impactLevelEl = document.getElementById('astro-moon-impact-level');
+      const impactDescEl = document.getElementById('astro-moon-impact-desc');
+      const badgeEl = document.getElementById('astro-moon-badge');
+
+      if (srEl) srEl.textContent = `${String(srH).padStart(2, '0')}:${String(srM).padStart(2, '0')}`;
+      if (ssEl) ssEl.textContent = `${String(ssH).padStart(2, '0')}:${String(ssM).padStart(2, '0')}`;
+      if (darkEl) {
+        darkEl.textContent = currentLang === 'zh'
+          ? `${nH} 小時 ${nM} 分鐘`
+          : `${nH} hours ${nM} mins`;
+      }
+
+      if (illumEl) illumEl.textContent = `${illumPercent}%`;
+      
+      // 動態更新月相 SVG 圓盤樣式
+      if (discEl) {
+        if (illumPercent < 10) {
+          discEl.className = "w-full h-full rounded-full bg-slate-900 border border-slate-700";
+        } else if (illumPercent < 45) {
+          discEl.className = "w-full h-full rounded-full bg-gradient-to-r from-amber-100/40 via-amber-200/80 to-slate-900";
+        } else if (illumPercent < 80) {
+          discEl.className = "w-full h-full rounded-full bg-gradient-to-r from-amber-100 via-amber-200 to-amber-300";
+        } else {
+          discEl.className = "w-full h-full rounded-full bg-gradient-to-r from-amber-100 to-amber-200 shadow-[0_0_15px_rgba(251,191,36,0.35)]";
+        }
+      }
+
+      if (phaseNameEl) {
+        phaseNameEl.textContent = currentLang === 'zh'
+          ? `農曆月齡：約 ${phaseDays.toFixed(1)} 天（${illumPercent > 80 ? '滿月大光' : illumPercent < 20 ? '新月無光害' : '弦月半明'}）`
+          : `Moon Age: ~${phaseDays.toFixed(1)} days (${illumPercent > 80 ? 'Full Moon' : illumPercent < 20 ? 'New Moon' : 'Quarter Moon'})`;
+      }
+
+      if (badgeEl) {
+        badgeEl.textContent = illumPercent > 80
+          ? (currentLang === 'zh' ? '滿月期 (Full Moon)' : 'Full Moon Period')
+          : (illumPercent < 20
+              ? (currentLang === 'zh' ? '新月無光 (Dark Sky)' : 'Pristine Dark Sky')
+              : (currentLang === 'zh' ? '弦月半明 (Quarter)' : 'Quarter Moon'));
+      }
+
+      if (impactLevelEl) {
+        if (illumPercent > 70) {
+          impactLevelEl.textContent = currentLang === 'zh' ? '明月照亮地景' : 'Bright Moonlit Ground';
+          impactLevelEl.className = 'text-amber-300';
+        } else if (illumPercent < 25) {
+          impactLevelEl.textContent = currentLang === 'zh' ? '極暗無光害天頂' : 'Optimal Dark Sky';
+          impactLevelEl.className = 'text-emerald-300 font-bold';
+        } else {
+          impactLevelEl.textContent = currentLang === 'zh' ? '溫和月光無礙' : 'Moderate Light';
+          impactLevelEl.className = 'text-cyan-300';
+        }
+      }
+
+      if (impactDescEl) {
+        if (illumPercent > 70) {
+          impactDescEl.textContent = currentLang === 'zh'
+            ? '滿月前後強烈月光會減弱微弱極光的對比度，但月光能同時照亮雪山與冰川地景，是拍攝極光前景倒影與壯麗山勢的絕佳時機。'
+            : 'Strong moonlight softens faint aurora contrast, yet it illuminates snow mountains and glaciers, creating stunning foreground landscape reflections.';
+        } else if (illumPercent < 25) {
+          impactDescEl.textContent = currentLang === 'zh'
+            ? '新月期間夜空達到最純粹黑暗，微弱極光弧線與銀河星光皆極易肉眼識別，為追求純淨極光攝影的極致黃金時機。'
+            : 'Pristine dark sky during new moon offers maximal contrast. Faint aurora arcs and stars are easily visible to the naked eye.';
+        } else {
+          impactDescEl.textContent = currentLang === 'zh'
+            ? '半月與弦月月光適中，既不會過度掩蓋極光色彩，又能為近處地表提供自然的微光輪廓。'
+            : 'Balanced moonlight illuminates foreground terrain without washing out vibrant aurora ribbons.';
+        }
+      }
+    }
+
+    // FAQ 手風琴切換
+    function toggleAuroraFaq(buttonEl) {
+      const parent = buttonEl.parentElement;
+      const content = parent.querySelector('.faq-content');
+      const icon = buttonEl.querySelector('.faq-icon');
+      if (!content || !icon) return;
+
+      const isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.textContent = '−';
+        buttonEl.classList.add('bg-white/5');
+      } else {
+        content.classList.add('hidden');
+        icon.textContent = '+';
+        buttonEl.classList.remove('bg-white/5');
+      }
+    }
+
 </script>
 </body>
 </html>
