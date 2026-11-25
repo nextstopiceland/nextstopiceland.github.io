@@ -141,6 +141,8 @@
       '#destinations-grid > div',
       '#glacier-tours-grid > div',
       '#articles-grid > div',
+      '#dining-cards-grid > div',
+      '#dishes-grid > div',
       '.grid > div.group'
     ];
     const cards = document.querySelectorAll(selectors.join(','));

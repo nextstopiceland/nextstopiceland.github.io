@@ -1280,6 +1280,9 @@
           </div>
         `;
       }).join('');
+      if (window.IcelandFavorites && typeof window.IcelandFavorites.refreshCards === 'function') {
+        window.IcelandFavorites.refreshCards();
+      }
     }
 
     // 保留相容性
@@ -1344,6 +1347,9 @@
           </div>
         `;
       }).join('');
+      if (window.IcelandFavorites && typeof window.IcelandFavorites.refreshCards === 'function') {
+        window.IcelandFavorites.refreshCards();
+      }
     }
 
     // 3. 渲染環島省錢自炊守則 (雜誌質感對照區塊)
@@ -1402,6 +1408,9 @@
           </div>
         `;
       }).join('');
+      if (window.IcelandFavorites && typeof window.IcelandFavorites.refreshCards === 'function') {
+        window.IcelandFavorites.refreshCards();
+      }
     }
 
     function renderAllSections() {
