@@ -1700,33 +1700,31 @@
 
       container.innerHTML = CURATED_HOMEPAGE_ARTICLES.map(art => {
         const theme = colorMap[art.accentColor] || colorMap.cyan;
-        const summary = isEn ? art.summaryEn : art.summaryZh;
         const category = isEn ? art.categoryEn : art.categoryZh;
         const readLabel = isEn ? 'Read article' : '閱讀特刊';
 
         return `
       <a href="${art.href}" class="bg-white/[0.04] backdrop-blur-md rounded-none border border-white/10 ${theme.borderHover} transition-all duration-300 group h-full flex flex-col justify-between block text-left overflow-hidden shadow-xl">
         <div>
-          <div class="relative w-full aspect-[16/10] overflow-hidden bg-slate-900">
-            <img src="${art.imageUrl}" alt="${art.titleEn}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#090D14] via-transparent to-black/30"></div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 text-[11px] font-mono font-bold ${theme.badge} border tracking-wider">${art.vol}</span>
+          <!-- 高縱深大圖呈現（圖片為視覺重點，清晰無暗色蒙版遮擋） -->
+          <div class="relative w-full aspect-[4/3] sm:aspect-[16/11] overflow-hidden bg-slate-900">
+            <img src="${art.imageUrl}" alt="${art.titleEn}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 filter brightness-100 contrast-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none"></div>
+            <span class="absolute top-3 left-3 px-2 py-0.5 text-[10px] font-mono font-bold ${theme.badge} border tracking-wider">${art.vol}</span>
           </div>
-          <div class="p-6 pb-0">
-            <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white ${theme.titleHover} transition-colors leading-snug line-clamp-2">
+          <!-- 底部簡約文字區：標題精簡縮小，移除冗長摘要 -->
+          <div class="p-4 sm:p-5 pb-0 space-y-1">
+            <h3 class="text-base sm:text-lg font-editorial font-normal text-white ${theme.titleHover} transition-colors leading-snug line-clamp-1">
               ${art.titleEn}
             </h3>
-            <p class="text-xs sm:text-sm font-sans text-white/70 mt-1.5 leading-normal line-clamp-2">
+            <p class="text-xs font-sans text-white/70 leading-normal line-clamp-1">
               ${art.titleZh}
-            </p>
-            <p class="text-xs text-slate-400/90 mt-4 leading-relaxed border-t border-white/10 pt-3 line-clamp-2">
-              ${summary}
             </p>
           </div>
         </div>
-        <div class="p-6 pt-4 mt-4 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-500 font-mono mx-6 px-0">
+        <div class="p-4 sm:p-5 pt-3 mt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400 font-mono">
           <span>${category}</span>
-          <span class="${theme.readText} group-hover:translate-x-1 transition-transform inline-flex items-center gap-0.5">
+          <span class="${theme.readText} group-hover:translate-x-1 transition-transform inline-flex items-center gap-0.5 font-medium">
             ${readLabel}
           </span>
         </div>
