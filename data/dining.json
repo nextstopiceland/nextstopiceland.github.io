@@ -21,7 +21,7 @@
         "lat": 64.1484,
         "lng": -21.9378
       },
-      "image": "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/baerins-beztu-pylsur.png"
     },
     {
       "id": "svarta-kaffid-soup",
@@ -44,7 +44,7 @@
         "lat": 64.1438,
         "lng": -21.9262
       },
-      "image": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/svarta-kaffid-soup.png"
     },
     {
       "id": "101-reykjavik-street-food",
@@ -67,7 +67,7 @@
         "lat": 64.1458,
         "lng": -21.9332
       },
-      "image": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/101-reykjavik-street-food.png"
     },
     {
       "id": "seabaron-saegreifinn",
@@ -90,7 +90,7 @@
         "lat": 64.1508,
         "lng": -21.9442
       },
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/seabaron-saegreifinn.png"
     },
     {
       "id": "messinn-seafood",
@@ -113,7 +113,7 @@
         "lat": 64.1465,
         "lng": -21.9372
       },
-      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/messinn-seafood.png"
     },
     {
       "id": "grillmarkadurinn-grill-market",
@@ -136,7 +136,7 @@
         "lat": 64.1472,
         "lng": -21.9395
       },
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/grillmarkadurinn-grill-market.png"
     },
     {
       "id": "fiskfelagid-fish-company",
@@ -159,7 +159,7 @@
         "lat": 64.1488,
         "lng": -21.9408
       },
-      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/fiskfelagid-fish-company.png"
     },
     {
       "id": "dill-restaurant",
@@ -182,7 +182,7 @@
         "lat": 64.1454,
         "lng": -21.9288
       },
-      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/dill-restaurant.png"
     },
     {
       "id": "fridheimar-greenhouse",
@@ -205,7 +205,7 @@
         "lat": 64.1775,
         "lng": -20.4449
       },
-      "image": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/fridheimar-greenhouse.png"
     },
     {
       "id": "efstidalur-farm-restaurant",
@@ -228,7 +228,7 @@
         "lat": 64.2415,
         "lng": -20.5512
       },
-      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/efstidalur-farm-restaurant.png"
     },
     {
       "id": "lava-restaurant-blue-lagoon",
@@ -251,7 +251,7 @@
         "lat": 63.8804,
         "lng": -22.4495
       },
-      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/lava-restaurant-blue-lagoon.png"
     },
     {
       "id": "black-crust-pizzeria",
@@ -274,7 +274,7 @@
         "lat": 63.4178,
         "lng": -19.0063
       },
-      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/black-crust-pizzeria.png"
     },
     {
       "id": "sudur-vik-restaurant",
@@ -297,7 +297,7 @@
         "lat": 63.4189,
         "lng": -19.0118
       },
-      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/sudur-vik-restaurant.png"
     },
     {
       "id": "the-soup-company-vik",
@@ -320,7 +320,7 @@
         "lat": 63.4182,
         "lng": -19.0075
       },
-      "image": "https://images.unsplash.com/photo-1547496502-affa22d38842?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/the-soup-company-vik.png"
     },
     {
       "id": "pakkhus-restaurant",
@@ -343,7 +343,7 @@
         "lat": 64.2505,
         "lng": -15.2023
       },
-      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/pakkhus-restaurant.png"
     },
     {
       "id": "humarhofnin-langoustine-hofn",
@@ -366,7 +366,7 @@
         "lat": 64.2512,
         "lng": -15.2045
       },
-      "image": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/humarhofnin-langoustine-hofn.png"
     },
     {
       "id": "seydisfjordur-nordic",
@@ -389,7 +389,7 @@
         "lat": 65.2604,
         "lng": -14.0102
       },
-      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/seydisfjordur-nordic.png"
     },
     {
       "id": "vogafjos-farm-resort",
@@ -412,7 +412,7 @@
         "lat": 65.6247,
         "lng": -16.9284
       },
-      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/vogafjos-farm-resort.png"
     },
     {
       "id": "strikid-akureyri",
@@ -435,7 +435,7 @@
         "lat": 65.6826,
         "lng": -18.0898
       },
-      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/strikid-akureyri.png"
     },
     {
       "id": "harbour-cafe-grundarfjordur",
@@ -458,7 +458,7 @@
         "lat": 64.925,
         "lng": -23.2595
       },
-      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/harbour-cafe-grundarfjordur.png"
     },
     {
       "id": "plan-b-burger-reykjavik",
@@ -481,7 +481,7 @@
         "lat": 64.1425,
         "lng": -21.8906
       },
-      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/plan-b-burger-reykjavik.png"
     },
     {
       "id": "nautholl-bistro-reykjavik",
@@ -504,7 +504,7 @@
         "lat": 64.1226,
         "lng": -21.9257
       },
-      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+      "image": "images/dining/nautholl-bistro-reykjavik.png"
     }
   ],
   "cafes": [
@@ -522,7 +522,8 @@
       "coordinates": {
         "lat": 64.1432,
         "lng": -21.9288
-      }
+      },
+      "image": "images/dining/reykjavik-roasters.png"
     },
     {
       "id": "braud-and-co",
@@ -538,7 +539,8 @@
       "coordinates": {
         "lat": 64.1438,
         "lng": -21.9272
-      }
+      },
+      "image": "images/dining/braud-and-co.png"
     },
     {
       "id": "sandholt-bakery",
@@ -554,7 +556,8 @@
       "coordinates": {
         "lat": 64.1458,
         "lng": -21.9312
-      }
+      },
+      "image": "images/dining/sandholt-bakery.png"
     },
     {
       "id": "kaffibrennslan",
@@ -570,7 +573,8 @@
       "coordinates": {
         "lat": 64.1452,
         "lng": -21.9304
-      }
+      },
+      "image": "images/dining/kaffibrennslan.png"
     },
     {
       "id": "te-og-kaffi-chain",
@@ -586,7 +590,8 @@
       "coordinates": {
         "lat": 64.1465,
         "lng": -21.9348
-      }
+      },
+      "image": "images/dining/te-og-kaffi-chain.png"
     },
     {
       "id": "skool-beans-vik",
@@ -602,7 +607,8 @@
       "coordinates": {
         "lat": 63.4192,
         "lng": -19.0028
-      }
+      },
+      "image": "images/dining/skool-beans-vik.png"
     },
     {
       "id": "blaa-kannan-cafe-akureyri",
@@ -618,7 +624,8 @@
       "coordinates": {
         "lat": 65.6818,
         "lng": -18.0892
-      }
+      },
+      "image": "images/dining/blaa-kannan-cafe-akureyri.png"
     },
     {
       "id": "kaffi-ku-dairy-cafe",
@@ -634,7 +641,8 @@
       "coordinates": {
         "lat": 65.5892,
         "lng": -18.1188
-      }
+      },
+      "image": "images/dining/kaffi-ku-dairy-cafe.png"
     }
   ],
   "hotelBuffetsAndBrunch": [
@@ -652,7 +660,8 @@
       "coordinates": {
         "lat": 64.1422,
         "lng": -21.8925
-      }
+      },
+      "image": "images/dining/grand-hotel-reykjavik-buffet.png"
     },
     {
       "id": "plan-b-burger-reykjavik",
@@ -668,7 +677,8 @@
       "coordinates": {
         "lat": 64.1425,
         "lng": -21.8906
-      }
+      },
+      "image": "images/dining/plan-b-burger-reykjavik.png"
     },
     {
       "id": "nautholl-bistro-reykjavik",
@@ -684,7 +694,8 @@
       "coordinates": {
         "lat": 64.1226,
         "lng": -21.9257
-      }
+      },
+      "image": "images/dining/nautholl-bistro-reykjavik.png"
     },
     {
       "id": "apotek-kitchen-bar-brunch",
@@ -700,7 +711,8 @@
       "coordinates": {
         "lat": 64.1478,
         "lng": -21.9388
-      }
+      },
+      "image": "images/dining/apotek-kitchen-bar-brunch.png"
     },
     {
       "id": "fosshotel-glacier-lagoon-buffet",
@@ -716,7 +728,8 @@
       "coordinates": {
         "lat": 63.9212,
         "lng": -16.5892
-      }
+      },
+      "image": "images/dining/fosshotel-glacier-lagoon-buffet.png"
     },
     {
       "id": "fosshotel-myvatn-buffet",
@@ -732,7 +745,8 @@
       "coordinates": {
         "lat": 65.6025,
         "lng": -16.9458
-      }
+      },
+      "image": "images/dining/fosshotel-myvatn-buffet.png"
     }
   ],
   "iconicDishes": [
