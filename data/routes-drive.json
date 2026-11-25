@@ -306,7 +306,7 @@
       "warningsZh": "嚴禁冬季雪季或結冰時段行駛！底盤低、無雪釘，一旦遭遇路面暗冰或積雪極易打滑落溝，拖車起跳價約 €1,500 起。",
       "warningsEn": "Never drive in winter snow/ice. Low clearance and lack of studded tires make it vulnerable to black ice.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80",
+      "image": "images/vehicles/campervan-2wd-summer.png",
       "estDailyEurEn": "€45 – €75 / day"
     },
     {
@@ -337,7 +337,7 @@
       "warningsZh": "底盤離地高於小轎車，但仍非重型越野車，遇暴風雪新積雪深度超過 15 公分時仍可能托底，應放慢車速穩行。",
       "warningsEn": "Higher clearance than sedans, but caution required in blizzards with >15cm fresh snow.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80",
+      "image": "images/vehicles/vehicle-compact-midsize-suv.png",
       "estDailyEurEn": "€85 – €145 / day"
     },
     {
@@ -368,7 +368,7 @@
       "warningsZh": "雖然車體強悍，但租車合約皆明文排除「渡河進水損壞」，涉水前務必下車踏勘水深、順水流斜向前進，切勿盲目衝水。",
       "warningsEn": "River water damage is excluded from standard insurance. Always wade and inspect depth before crossing.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80",
+      "image": "images/vehicles/vehicle-land-cruiser-prado.png",
       "estDailyEurEn": "€160 – €290 / day"
     },
     {
@@ -399,7 +399,7 @@
       "warningsZh": "車身寬且長，倒車與維克鎮狹窄停車場需格外小心，遇冰島側風強烈時應雙手握緊方向盤並降速行駛。",
       "warningsEn": "Longer wheelbase and higher crosswind profile. Hold steering wheel with both hands in gusts.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
-      "image": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+      "image": "images/vehicles/vehicle-fullsize-4wd-minivan.png",
       "estDailyEurEn": "€140 – €230 / day"
     },
     {
@@ -430,7 +430,7 @@
       "warningsZh": "車頂帳受風面較大，遇 15 m/s 以上強陣風不可展開搭建；夜宿依法仍必須進入合法露營地，嚴禁隨意路邊野營。",
       "warningsEn": "Never open tent in winds >15 m/s. Overnight camping strictly restricted to official campsites.",
       "rentalUrl": "https://www.campervanplanet.com/iceland-rv-rental",
-      "image": "https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1000&q=80",
+      "image": "images/vehicles/vehicle-4wd-rooftop-tent-rig.png",
       "estDailyEurEn": "€95 – €160 / day"
     },
     {
@@ -461,7 +461,7 @@
       "warningsZh": "車身長度達 6-7 公尺且受風面積龐大，遇黃色/紅色強風警報（>17 m/s）必須立即停止行駛靠邊避風；倒車請務必派副駕下車引導。",
       "warningsEn": "High crosswind sensitivity due to size. Pull over when wind >17 m/s. Always use a spotter when reversing.",
       "rentalUrl": "https://www.campervanplanet.com/iceland-rv-rental",
-      "image": "https://images.unsplash.com/photo-1571863533956-01c88e79957e?auto=format&fit=crop&w=1000&q=80",
+      "image": "images/vehicles/vehicle-family-luxury-motorhome.png",
       "estDailyEurEn": "€220 – €390 / day"
     }
   ],
