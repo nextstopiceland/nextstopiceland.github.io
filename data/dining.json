@@ -482,6 +482,29 @@
         "lng": -21.8906
       },
       "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "nautholl-bistro-reykjavik",
+      "nameZh": "Nauthóll Bistro 地熱海灘景觀海鮮濃湯與北歐早午餐",
+      "nameEn": "Nauthóll Bistro",
+      "region": "reykjavik",
+      "regionNameZh": "雷克雅維克地熱海灘區",
+      "regionNameEn": "Nauthólsvík Beach, Reykjavík",
+      "category": "seafood",
+      "categoryZh": "海景餐酒館與北歐料理",
+      "categoryEn": "Coastal Bistro & Fresh Seafood",
+      "priceLevel": "$$",
+      "specialtyZh": "地熱溫泉海灘第一排海景：香濃甲殼海鮮濃湯（Shellfish Soup）、香煎現撈鱈魚配時令根莖蔬菜、週末早午餐培根班尼迪克蛋盤",
+      "specialtyEn": "Seaside views over Nauthólsvík geothermal beach. Famous rich shellfish soup, pan-seared fresh cod & weekend brunch platters",
+      "openingHoursZh": "週一～週五 11:30 - 21:00，週六～週日 11:00 - 21:00（週末早午餐 11:00 - 15:00）",
+      "openingHoursEn": "Mon-Fri 11:30 - 21:00, Sat-Sun 11:00 - 21:00 (Weekend brunch 11:00 - 15:00)",
+      "reservationTipZh": "面海窗景採光絕佳，週末早午餐時段建議提早官網預約或於 11:30 前抵達；平日可直接前往。",
+      "reservationTipEn": "Stunning beachside setting. Online reservation recommended for weekend brunch; walk-ins welcome on weekdays.",
+      "coordinates": {
+        "lat": 64.1226,
+        "lng": -21.9257
+      },
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
     }
   ],
   "cafes": [
@@ -648,19 +671,19 @@
       }
     },
     {
-      "id": "satt-restaurant-natura",
-      "nameZh": "Satt Restaurant 石爐烤全麥麵包與有機健康早午餐",
-      "nameEn": "Satt Restaurant",
-      "regionZh": "雷克雅維克國內機場旁森林區",
-      "regionEn": "Near Domestic Airport, Reykjavík",
-      "buffetTypeZh": "每日有機健康早餐 Buffet ＆ 週末精緻早午餐",
-      "buffetTypeEn": "Daily Organic Breakfast & Healthy Weekend Brunch",
-      "priceRangeEur": "€32 - €48 / person",
-      "targetAudienceZh": "強調純天然無添加與在地食材：石爐手烤全麥麵包、自家醃製北極紅點鮭、生機沙拉與現打鮮果昔，養生與自駕養精蓄銳首選。",
-      "targetAudienceEn": "Focuses on organic health & wellness: stone-baked wholemeal bread, raw arctic honey, wild berries and restorative superfood bowls.",
+      "id": "nautholl-bistro-reykjavik",
+      "nameZh": "Nauthóll Bistro 地熱海灘景觀海鮮濃湯與北歐早午餐",
+      "nameEn": "Nauthóll Bistro",
+      "regionZh": "雷克雅維克地熱海灘旁（Nauthólsvík 海灣）",
+      "regionEn": "Nauthólsvegur 106, Nauthólsvík, Reykjavík",
+      "buffetTypeZh": "週末經典北歐精緻早午餐 ＆ 海景午晚餐點",
+      "buffetTypeEn": "Weekend Nordic Artisan Brunch & Coastal Bistro Fare",
+      "priceRangeEur": "€28 - €45 / person",
+      "targetAudienceZh": "坐落於雷克雅維克著名的 Nauthólsvík 地熱溫泉海灘與珍珠樓（Perlan）森林旁！擁有大片落地窗直面大海，招牌必點濃郁甲殼海鮮濃湯（Shellfish Soup）、每日現撈鮮鱈魚與週末美式鬆餅早午餐盤，氣氛優雅愜意，是當地人最愛的臨海私房餐酒館。",
+      "targetAudienceEn": "Picturesque coastal bistro right on Nauthólsvík geothermal beach. Famous for velvety rich shellfish soup, catch-of-the-day cod, and wholesome weekend Nordic brunch platters.",
       "coordinates": {
-        "lat": 64.1312,
-        "lng": -21.9328
+        "lat": 64.1226,
+        "lng": -21.9257
       }
     },
     {
