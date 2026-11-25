@@ -82,9 +82,14 @@
   <!-- ======================================================== -->
   <!-- 頂部全局導覽列 -->
   <!-- ======================================================== -->
-    <header class="sticky top-0 z-40 w-full bg-[#05070B]/90 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+      <!-- ======================================================== -->
+  <!-- 頂部全局導覽列 -->
+  <!-- ======================================================== -->
+  <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-3 group shrink-0">
+
+      <!-- LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group shrink-0 focus:outline-none">
         <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
         <div class="flex flex-col">
           <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
@@ -94,34 +99,64 @@
         </div>
       </a>
 
-      <!-- 中央選單 -->
-      <div class="hidden lg:flex items-center gap-7 text-sm font-medium tracking-wide text-slate-300">
-        <a href="expeditions.html" class="hover:text-white transition-colors">冰島探險</a>
-        <a href="aurora.html" class="hover:text-white transition-colors">追極光</a>
-        <a href="glaciers-spas.html" class="hover:text-white transition-colors">冰川與溫泉</a>
-        <a href="routes-drive.html" class="hover:text-white transition-colors">路線與自駕</a>
-        <a href="dining.html" class="hover:text-white transition-colors">全島餐廳</a>
-        <a href="articles.html" class="hover:text-white transition-colors">冰島紀錄文章</a>
-        <a href="community.html" class="text-cyan-300 font-semibold border-b-2 border-cyan-400 pb-0.5">旅人經驗留言板</a>
+      <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
+        <a href="aurora.html" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
+        <a href="glaciers-spas.html" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
+        <a href="flights.html" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="routes-drive.html" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
+        <a href="articles.html" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
       </div>
 
-      <!-- 右側功能按鈕 (與全站統一：返回專刊 + 留言板ICON + 收藏愛心ICON) -->
-      <div class="flex items-center gap-3 shrink-0">
-
+      <!-- 右側功能區: 路況警報 + 留言板ICON + 收藏愛心ICON + 手機漢堡 -->
+      <div class="flex items-center gap-3">
+        <a href="weather-road.html" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span>⚠️ 路況警報</span>
+        </a>
 
         <!-- 留言板 ICON ＋ 愛心收藏 ICON (固定於最右側) -->
         <div id="nav-quick-icons" class="flex items-center gap-2 shrink-0">
-          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-full border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
+          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-none border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
             <svg class="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </a>
-          <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
+          <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-none border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
             <span class="text-sm text-rose-400">♥</span>
-            <span class="fav-nav-count px-1 py-0.2 rounded-full bg-rose-500/20 text-[10px]">0</span>
+            <span class="fav-nav-count px-1 py-0.2 rounded-none bg-rose-500/20 text-[10px]">0</span>
           </a>
         </div>
+
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
       </div>
+
     </nav>
   </header>
+
+  <!-- 手機側邊抽屜導覽 (Mobile Drawer) -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col p-6">
+    <div class="flex items-center justify-between pb-6 border-b border-white/10">
+      <span class="text-sm font-bold tracking-widest text-cyan-300">NEXT STOP: ICELAND</span>
+      <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-white">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 py-8 text-lg font-medium">
+      <a href="expeditions.html" class="hover:text-cyan-300 transition-colors">探險</a>
+      <a href="aurora.html" class="hover:text-cyan-300 transition-colors">極光</a>
+      <a href="glaciers-spas.html" class="hover:text-cyan-300 transition-colors">冰川和溫泉</a>
+      <a href="flights.html" class="hover:text-cyan-300 transition-colors">機票</a>
+      <a href="routes-drive.html" class="hover:text-cyan-300 transition-colors">自駕</a>
+      <a href="articles.html" class="hover:text-cyan-300 transition-colors">Blog</a>
+      <a href="community.html" class="text-cyan-300 transition-colors">旅人經驗留言板</a>
+      <a href="weather-road.html" class="text-amber-300 hover:text-amber-200 transition-colors flex items-center gap-2 pt-2 border-t border-white/10">
+        <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
+        <span>⚠️ 路況警報</span>
+      </a>
+    </div>
+  </div>
 
   <!-- ======================================================== -->
   <!-- HERO BANNER: 全球極地車友現場經驗交流總部 -->
@@ -863,5 +898,11 @@
     </div>
   </div>
 
+  <script>
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      if (drawer) drawer.classList.toggle('translate-x-full');
+    }
+  </script>
 </body>
 </html>
