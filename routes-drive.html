@@ -727,87 +727,69 @@
 
       <!-- 3 欄等高卡片容器 (h-full flex flex-col justify-between 確保同一列每張卡片底部完全齊平) -->
       <div id="shelters-cards-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- 卡片 1: N1 / Olís / Orkan 全島加油站 -->
-        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-5 sm:p-6 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
-          <div class="space-y-3.5">
+        <!-- 卡片 1: N1 / Olís / Orkan 全島加油站 (標題即為 Google Maps 直達連結) -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-4 sm:p-5 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
               <span class="px-2 py-0.5 text-[10px] font-mono font-bold text-emerald-300 bg-emerald-950/50 border border-emerald-500/30 rounded-none tracking-wider">
                 RING ROAD
               </span>
             </div>
 
-            <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug">
-              N1 / Olís / Orkan 全島加油站
+            <h3 class="text-base sm:text-lg font-medium leading-snug">
+              <a href="https://www.google.com/maps/search/?api=1&query=N1+Service+Station+Iceland" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/40 hover:decoration-white transition-colors">
+                N1 / Olís / Orkan 全島加油站
+              </a>
             </h3>
 
-            <div class="space-y-1.5 text-xs font-mono text-slate-300/90 pt-1 border-t border-white/10">
+            <div class="space-y-1 text-xs font-mono text-slate-300/90 pt-1.5 border-t border-white/10">
               <div>✓ 免費洗手間與熱水</div>
               <div>✓ 冰川純淨冷水免費取</div>
             </div>
           </div>
-
-          <div class="pt-3.5 border-t border-white/10 flex items-center justify-start mt-4">
-            <a href="https://www.google.com/maps/search/?api=1&query=N1+Service+Station+Iceland" 
-               target="_blank" rel="noopener noreferrer"
-               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
-              Map
-            </a>
-          </div>
         </div>
 
-        <!-- 卡片 2: Vík Icewear & Krónan 複合商場 -->
-        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-5 sm:p-6 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
-          <div class="space-y-3.5">
+        <!-- 卡片 2: Vík Icewear & Krónan 複合商場 (標題即為 Google Maps 直達連結) -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-4 sm:p-5 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
               <span class="px-2 py-0.5 text-[10px] font-mono font-bold text-emerald-300 bg-emerald-950/50 border border-emerald-500/30 rounded-none tracking-wider">
                 SOUTH COAST · VÍK
               </span>
             </div>
 
-            <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug">
-              Vík Icewear &amp; Krónan 複合商場
+            <h3 class="text-base sm:text-lg font-medium leading-snug">
+              <a href="https://www.google.com/maps/search/?api=1&query=Icewear+Magas%C3%ADn+V%C3%ADk" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/40 hover:decoration-white transition-colors">
+                Vík Icewear &amp; Krónan 複合商場
+              </a>
             </h3>
 
-            <div class="space-y-1.5 text-xs font-mono text-slate-300/90 pt-1 border-t border-white/10">
+            <div class="space-y-1 text-xs font-mono text-slate-300/90 pt-1.5 border-t border-white/10">
               <div>✓ 寬敞免費公共洗手間</div>
               <div>✓ 平價生鮮超市自炊</div>
             </div>
           </div>
-
-          <div class="pt-3.5 border-t border-white/10 flex items-center justify-start mt-4">
-            <a href="https://www.google.com/maps/search/?api=1&query=Icewear+Magas%C3%ADn+V%C3%ADk" 
-               target="_blank" rel="noopener noreferrer"
-               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
-              Map
-            </a>
-          </div>
         </div>
 
-        <!-- 卡片 3: Skaftárskáli 加油站休息站 -->
-        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-5 sm:p-6 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
-          <div class="space-y-3.5">
+        <!-- 卡片 3: Skaftárskáli 加油站休息站 (標題即為 Google Maps 直達連結) -->
+        <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-4 sm:p-5 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
+          <div class="space-y-2.5">
             <div class="flex items-center justify-between">
               <span class="px-2 py-0.5 text-[10px] font-mono font-bold text-emerald-300 bg-emerald-950/50 border border-emerald-500/30 rounded-none tracking-wider">
                 SOUTH COAST · KLAUSTUR
               </span>
             </div>
 
-            <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug">
-              Skaftárskáli 加油站休息站
+            <h3 class="text-base sm:text-lg font-medium leading-snug">
+              <a href="https://www.google.com/maps/search/?api=1&query=Skaft%C3%A1rsk%C3%A1li+Kirkjub%C3%A6jarklaustur" target="_blank" rel="noopener noreferrer" class="text-white hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/40 hover:decoration-white transition-colors">
+                Skaftárskáli 加油站休息站
+              </a>
             </h3>
 
-            <div class="space-y-1.5 text-xs font-mono text-slate-300/90 pt-1 border-t border-white/10">
+            <div class="space-y-1 text-xs font-mono text-slate-300/90 pt-1.5 border-t border-white/10">
               <div>✓ 荒原前最後免費公廁</div>
               <div>✓ 暖心羊肉湯與熱飲</div>
             </div>
-          </div>
-
-          <div class="pt-3.5 border-t border-white/10 flex items-center justify-start mt-4">
-            <a href="https://www.google.com/maps/search/?api=1&query=Skaft%C3%A1rsk%C3%A1li+Kirkjub%C3%A6jarklaustur" 
-               target="_blank" rel="noopener noreferrer"
-               class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
-              Map
-            </a>
           </div>
         </div>
       </div>
@@ -2665,29 +2647,25 @@
         const featuresHtml = features.map(f => `<div>${f}</div>`).join('');
 
         return `
-          <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-5 sm:p-6 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
-            <div class="space-y-3.5">
+          <div class="bg-white/[0.04] backdrop-blur-md rounded-none p-4 sm:p-5 border border-white/10 hover:border-emerald-400/50 transition-all duration-300 h-full flex flex-col justify-between group shadow-xl">
+            <div class="space-y-2.5">
               <div class="flex items-center justify-between">
                 <span class="px-2 py-0.5 text-[10px] font-mono font-bold text-emerald-300 bg-emerald-950/50 border border-emerald-500/30 rounded-none tracking-wider">
                   ${item.region}
                 </span>
               </div>
 
-              <h3 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover:text-emerald-300 transition-colors leading-snug">
-                ${title}
+              <h3 class="text-base sm:text-lg font-medium leading-snug">
+                <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapsQuery)}" 
+                   target="_blank" rel="noopener noreferrer"
+                   class="text-white hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/40 hover:decoration-white transition-colors">
+                  ${title}
+                </a>
               </h3>
 
-              <div class="space-y-1.5 text-xs font-mono text-slate-300/90 pt-1 border-t border-white/10">
+              <div class="space-y-1 text-xs font-mono text-slate-300/90 pt-1.5 border-t border-white/10">
                 ${featuresHtml}
               </div>
-            </div>
-
-            <div class="pt-3.5 border-t border-white/10 flex items-center justify-start mt-4">
-              <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapsQuery)}" 
-                 target="_blank" rel="noopener noreferrer"
-                 class="text-xs sm:text-sm font-medium text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors inline-flex items-center gap-1">
-                Map
-              </a>
             </div>
           </div>
         `;
