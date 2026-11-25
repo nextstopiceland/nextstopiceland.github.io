@@ -222,9 +222,9 @@
       <!-- 右側功能區: 警報按鈕 + 語言切換 + 手機漢堡 -->
       <div class="flex items-center gap-3">
         <!-- 暴風雪/路況警報膠囊 -->
-        <a href="aurora.html#road-weather" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+        <a href="weather-road.html" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span data-i18n="blizzardBtn">⚠️ 路況</span>
+          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
         </a>
 
         <!-- 雙語切換按鈕膠囊 -->
@@ -798,7 +798,7 @@
             <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
           </li>
           <li>
-            <a href="aurora.html#road-weather" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+            <a href="weather-road.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
           </li>
         </ul>
       </div>
@@ -825,7 +825,7 @@
   <!-- 解決旅客在冰島現場戴手套、強風單手操作的痛點 (48px+ touch targets) -->
   <!-- ======================================================== -->
   <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-slate-950/95 backdrop-blur-xl border-t border-white/15 px-4 py-2 flex items-center justify-around">
-    <button onclick="openSosModal()" class="flex-1 py-3 mx-1 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+    <button href="weather-road.html" class="flex-1 py-3 mx-1 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
       <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
       <span>路況警報</span>
     </button>
@@ -1677,7 +1677,7 @@
             <a href="routes-drive.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-purple-300 hover:text-white underline decoration-purple-500/50 underline-offset-4 transition-colors">
               <span>${isEn ? 'Open routes & driving guide' : '進入路線與自駕完整圖鑑'}</span>
             </a>
-            <button onclick="openSosModal()" class="text-xs font-mono text-slate-400 hover:text-amber-300 transition-colors flex items-center gap-1">
+            <button href="weather-road.html" class="text-xs font-mono text-slate-400 hover:text-amber-300 transition-colors flex items-center gap-1">
               <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
               <span>${isEn ? 'Emergency SOS' : '應急 SOS'}</span>
             </button>

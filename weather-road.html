@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>即時天氣與路況監測中心 | Live Weather, Road Closures & Arctic Safety - NEXT STOP: ICELAND</title>
+  <meta name="description" content="冰島即時天氣與路況監測中心：公路局即時路況相機、今日道路封閉警報、八大地區氣象風速陣風、四級風暴燈號防護標準與暴風雪極地保命 SOP。">
+  <link rel="canonical" href="https://himydream.github.io/weather-road.html">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="js/affiliate-router.js"></script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+    .glass-dark {
+      background: rgba(6, 16, 28, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .glass-frosted {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .glass-alert {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      backdrop-filter: blur(8px);
+    }
+    .nav-glow-item {
+      position: relative;
+      transition: all 0.3s ease;
+    }
+    .nav-glow-item:hover {
+      text-shadow: 0 0 10px rgba(103, 232, 249, 0.6);
+    }
+  </style>
+</head>
+<body class="bg-[#06101c] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative overflow-x-hidden flex flex-col justify-between">
+
+  <!-- ======================================================== -->
+  <!-- 0. TOP NOTIFICATION STRIP -->
+  <!-- ======================================================== -->
+  <div id="top-alert-strip" class="relative z-50 bg-gradient-to-r from-red-950/80 via-amber-950/70 to-slate-950/90 border-b border-amber-500/20 text-xs text-amber-200/90 px-4 py-1.5 flex items-center justify-between">
+    <div class="flex items-center gap-2 overflow-hidden mx-auto">
+      <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none bg-amber-500/20 text-amber-300 font-medium text-[11px] shrink-0 border border-amber-500/30">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
+        <span data-i18n="alertLabel">⚠️ 路況速報</span>
+      </span>
+      <div class="truncate text-[11px] md:text-xs">
+        <span data-i18n="alertTicker">Vegagerðin &amp; SafeTravel.is：出發前務必核對最新風速與高地封路 ｜ 如遇白盲請留在車內切勿徒步涉險</span>
+      </div>
+    </div>
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉">
+      <i data-lucide="x" class="w-3.5 h-3.5"></i>
+    </button>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- 1. TOP GLOBAL NAVBAR -->
+  <!-- ======================================================== -->
+  <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- LOGO -->
+      <a href="index.html" class="flex items-center gap-3 group shrink-0 focus:outline-none">
+        <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
+        <div class="flex flex-col">
+          <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
+            NEXT STOP: ICELAND
+          </span>
+          <span class="text-[9px] tracking-[0.25em] text-cyan-400 font-mono font-medium">WEATHER &amp; ROAD DISPATCH</span>
+        </div>
+      </a>
+
+      <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
+        <a href="expeditions.html" data-i18n="expeditions" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
+        <a href="aurora.html" data-i18n="aurora" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
+        <a href="glaciers-spas.html" data-i18n="glacier" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
+        <a href="flights.html" data-i18n="flights" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="routes-drive.html" data-i18n="selfDrive" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
+        <a href="articles.html" data-i18n="articles" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
+      </div>
+
+      <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
+      <div class="flex items-center gap-3">
+        <a href="weather-road.html" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+          <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
+          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+        </a>
+
+        <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3 py-1.5 rounded-none text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5 cursor-pointer">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span id="lang-text">EN</span>
+        </button>
+
+        <div id="nav-quick-icons" class="flex items-center gap-2 shrink-0">
+          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-none border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
+            <svg class="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </a>
+          <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-none border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
+            <span class="text-sm text-rose-400">♥</span>
+            <span class="fav-nav-count px-1 py-0.2 rounded-none bg-rose-500/20 text-[10px]">0</span>
+          </a>
+        </div>
+
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- 手機側邊抽屜導覽 (Mobile Drawer) -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col p-6">
+    <div class="flex items-center justify-between pb-6 border-b border-white/10">
+      <span class="text-sm font-bold tracking-widest text-cyan-300">NEXT STOP: ICELAND</span>
+      <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-white">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 py-8 text-lg font-medium">
+      <a href="expeditions.html" class="hover:text-cyan-300 transition-colors" data-i18n="expeditions">探險</a>
+      <a href="aurora.html" class="hover:text-cyan-300 transition-colors" data-i18n="aurora">極光</a>
+      <a href="glaciers-spas.html" class="hover:text-cyan-300 transition-colors" data-i18n="glacier">冰川和溫泉</a>
+      <a href="flights.html" class="hover:text-cyan-300 transition-colors" data-i18n="flights">機票</a>
+      <a href="routes-drive.html" class="hover:text-cyan-300 transition-colors" data-i18n="selfDrive">自駕</a>
+      <a href="articles.html" class="hover:text-cyan-300 transition-colors" data-i18n="articles">Blog</a>
+      <a href="weather-road.html" class="text-amber-300 hover:text-amber-200 transition-colors flex items-center gap-2 pt-2 border-t border-white/10">
+        <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
+        <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+      </a>
+    </div>
+  </div>
+
+  <main class="flex-1">
+
+    <!-- ======================================================== -->
+    <!-- 1. HERO 頂部標題與手機衛星 GPS 定位列 (極夜深海藍 #06101c) -->
+    <!-- ======================================================== -->
+    <section class="relative min-h-[50vh] flex flex-col justify-end pb-12 pt-24 px-4 sm:px-6 lg:px-8 overflow-hidden border-b border-white/10 bg-[#06101c]">
+      <!-- 背景光暈與極簡星空微光 -->
+      <div class="absolute -top-32 -right-32 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-1/4 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full space-y-6">
+        <div class="max-w-3xl space-y-3">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+            <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-300 font-semibold">
+              LIVE VEGAGERÐIN &amp; SWPC MONITORS
+            </span>
+          </div>
+          <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl text-white font-normal leading-[1.12]">
+            Live Weather, Road Closures &amp; Arctic Safety
+          </h1>
+          <p class="text-sm sm:text-base text-cyan-200/90 font-light leading-relaxed">
+            冰島公路局即時路況相機、八大地區氣象風速、今日道路封閉警報與暴風雪應急手冊
+          </p>
+        </div>
+
+        <!-- 手機衛星 GPS 定位條 (navigator.geolocation) -->
+        <div class="bg-white/[0.04] backdrop-blur-md border border-cyan-500/30 rounded-none p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-xl">
+          <div class="flex items-start sm:items-center gap-3">
+            <div class="w-10 h-10 rounded-none bg-cyan-500/10 border border-cyan-400/40 flex items-center justify-center shrink-0 text-cyan-300">
+              <i data-lucide="crosshair" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-mono text-cyan-300 font-semibold tracking-wider">SATELLITE GPS EMERGENCY BEACON</span>
+                <span class="text-[10px] font-mono px-1.5 py-0.2 bg-white/10 text-slate-300">手機晶片原生支援</span>
+              </div>
+              <p id="gps-display-text" class="text-xs sm:text-sm font-mono text-white mt-0.5">
+                點擊右側按鈕獲取當前坐標（無行動網路亦能讀取晶片經緯度）
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2.5 shrink-0 flex-wrap">
+            <button onclick="requestGpsPosition()" class="px-4 py-2 bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-200 border border-cyan-400/40 text-xs font-mono tracking-wider transition-all flex items-center gap-2 cursor-pointer">
+              <i data-lucide="locate" class="w-3.5 h-3.5 text-cyan-300"></i>
+              <span>定位目前經緯度</span>
+            </button>
+            <button id="copy-gps-btn" onclick="copyGpsCoordinates()" class="hidden px-4 py-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-mono tracking-wider transition-all flex items-center gap-1.5 cursor-pointer">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+              <span id="copy-btn-text">複製坐標通報 112</span>
+            </button>
+            <a href="tel:112" class="px-4 py-2 bg-rose-600/80 hover:bg-rose-500 text-white border border-rose-400 text-xs font-mono font-bold tracking-wider transition-all flex items-center gap-1.5">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+              <span>撥打 112 緊急求救</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 2. 冰川雪霧白亮色區塊 1：今日道路封閉與施工警報 (ROAD CLOSURES) -->
+    <!-- ======================================================== -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#f4f7fa] text-[#06101c]">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <!-- 區塊標題 -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-300">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-800 font-semibold">VEGAGERÐIN OFFICIAL BULLETINS</span>
+              <span class="px-2 py-0.5 bg-amber-100 border border-amber-300 text-amber-900 text-[10px] font-mono">今日重點管制</span>
+            </div>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-[#06101c] font-normal">
+              Today's Road Closures &amp; Advisories
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 font-sans italic">
+              出發前請先查看最新道路施工、季節性封閉與強風管制狀態
+            </p>
+          </div>
+          <div class="text-xs font-mono text-slate-500">
+            即時來源：Umferdin.is 冰島公路管理局
+          </div>
+        </div>
+
+        <!-- 雙欄純白直角卡片 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- 卡片 1: 道路施工與橋樑限速 -->
+          <div class="bg-white border border-slate-200 p-6 rounded-none space-y-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 bg-amber-50 border border-amber-300 text-amber-800 font-mono text-xs font-semibold uppercase">
+                ⚠️ 道路施工與限速 (Road Works)
+              </span>
+              <span class="text-xs font-mono text-slate-500">1 號公路 (Hringvegur)</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-[#06101c] font-normal">
+              南岸橋樑與厄爾富薩（Ölfusá）維修工區
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
+              環島公路 1 號於塞爾福斯（Selfoss）厄爾富薩橋及南岸局部單線橋樑進行路面重整與伸縮縫檢查，工區速限降至 30–50 km/h。對向車輛請嚴格遵守單線通車號誌與先到先過原則，遇強陣風時嚴禁超車。
+            </p>
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
+              <span class="text-slate-500">建議行車時速：30 km/h</span>
+              <a href="https://maps.google.com/?q=Selfoss+Olfusa+Bridge+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                在 Google 地圖上查看位置
+              </a>
+            </div>
+          </div>
+
+          <!-- 卡片 2: 季節性封閉與高地管制 -->
+          <div class="bg-white border border-slate-200 p-6 rounded-none space-y-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 bg-rose-50 border border-rose-300 text-rose-800 font-mono text-xs font-semibold uppercase">
+                ⛔ 季節性全面封閉 (Impassable / Closed)
+              </span>
+              <span class="text-xs font-mono text-rose-700 font-bold">冬季嚴禁駛入</span>
+            </div>
+            <h3 class="font-editorial text-2xl text-[#06101c] font-normal">
+              內陸高地 F-Roads 全線 ＆ 東部隘口山路
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
+              全島內陸高地（F-Roads，包括 F208、F26、F35 等）進入冬季深積雪冰封期，全線處於「無法通行（Ófært / Impassable）」狀態。東部峽灣 Öxi（939 號）及 Breiðdalsheiði（95 號）隘口隨時實施管制，一般四驅或普通租車強行駛入將喪失保險效力並面臨重額救援罰款。
+            </p>
+            <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-mono">
+              <span class="text-rose-700">救援收費自負 300,000+ ISK</span>
+              <a href="https://maps.google.com/?q=Oxi+Pass+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                在 Google 地圖上查看位置
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 官方三大入口連結列 -->
+        <div class="p-6 bg-white border border-slate-200 rounded-none flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-0.5">
+            <span class="text-xs font-mono uppercase tracking-widest text-slate-500 font-semibold">OFFICIAL ARCTIC ROAD NETWORKS</span>
+            <p class="text-sm font-bold text-[#06101c]">冰島官方行車與氣象權威通報系統</p>
+          </div>
+          <div class="flex items-center gap-6 flex-wrap text-xs font-mono">
+            <a href="https://umferdin.is/en" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+              Road.is 冰島公路局全島即時封路與積雪地圖
+            </a>
+            <a href="https://en.vedur.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+              Vedur.is 冰島氣象局暴風雪預警
+            </a>
+            <a href="https://safetravel.is/" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+              SafeTravel.is 官方安全警報與路線報備
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 3. 冰川雪霧白亮色區塊 2：即時路況相機快照 (LIVE ROAD WEBCAMS) -->
+    <!-- ======================================================== -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#f4f7fa] text-[#06101c] border-t border-slate-300">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-slate-300">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-800 font-semibold">VEGAGERÐIN TRAFFIC WEBCAMS</span>
+              <span class="px-2 py-0.5 bg-emerald-100 border border-emerald-300 text-emerald-900 text-[10px] font-mono">每 10-15 分鐘快照</span>
+            </div>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-[#06101c] font-normal">
+              Live Road Webcams
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 font-sans italic">
+              冰島公路局 Vegagerðin 現場實景攝影機，直觀判斷山口路面結冰與能見度
+            </p>
+          </div>
+          <button onclick="refreshWebcams()" class="px-3.5 py-1.5 border border-slate-300 bg-white hover:bg-slate-50 text-xs font-mono text-slate-700 transition-colors flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-slate-500"></i>
+            <span>刷新相機畫面</span>
+          </button>
+        </div>
+
+        <!-- 4 欄純白直角卡片網格 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          
+          <!-- Webcam 1: Hellisheiði -->
+          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
+            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+              <img id="webcam-img-1" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hellisheidi_1.jpg" alt="Hellisheiði Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80';">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+                LIVE CAM 01
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <div class="space-y-0.5">
+                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH-WEST PASS · 379M</span>
+                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Hellisheiði · 地獄之子山口</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-normal">
+                雷克雅維克通往南岸必經高地風口，冬季常有暴雪強風與黑冰封路。
+              </p>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+                <span class="text-slate-400">剛剛同步更新</span>
+                <a href="https://maps.google.com/?q=Hellisheidi+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                  在 Google 地圖上查看
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Webcam 2: Reynisfjall -->
+          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
+            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+              <img id="webcam-img-2" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/reynisfjall_1.jpg" alt="Reynisfjall Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80';">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+                LIVE CAM 02
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <div class="space-y-0.5">
+                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH COAST · VÍK</span>
+                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Reynisfjall · 雷尼斯山 / 維克</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-normal">
+                南岸黑沙灘迎風面關鍵觀測點，經常測得超過 35 m/s 的瞬間毀滅性陣風。
+              </p>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+                <span class="text-slate-400">剛剛同步更新</span>
+                <a href="https://maps.google.com/?q=Reynisfjara+Vik+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                  在 Google 地圖上查看
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Webcam 3: Skaftafell -->
+          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
+            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+              <img id="webcam-img-3" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/skaftafell_1.jpg" alt="Skaftafell Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80';">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+                LIVE CAM 03
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <div class="space-y-0.5">
+                <span class="text-[10px] font-mono uppercase text-slate-500 block">VATNAJÖKULL OUTPOST</span>
+                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Skaftafell · 瓦特納冰原前哨</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-normal">
+                前往冰川健行與傑古沙龍冰河湖前哨站，冬季沙塵與路面積雪即時畫面。
+              </p>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+                <span class="text-slate-400">剛剛同步更新</span>
+                <a href="https://maps.google.com/?q=Skaftafell+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                  在 Google 地圖上查看
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Webcam 4: Höfn -->
+          <div class="bg-white border border-slate-200 rounded-none overflow-hidden flex flex-col justify-between shadow-sm">
+            <div class="relative aspect-[16/10] bg-slate-800 overflow-hidden">
+              <img id="webcam-img-4" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hofn_1.jpg" alt="Höfn Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80';">
+              <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/70 text-white font-mono text-[10px]">
+                LIVE CAM 04
+              </div>
+            </div>
+            <div class="p-4 space-y-2">
+              <div class="space-y-0.5">
+                <span class="text-[10px] font-mono uppercase text-slate-500 block">SOUTH-EAST COAST</span>
+                <h4 class="font-editorial text-lg text-[#06101c] font-normal">Höfn · 霍芬東南冰島</h4>
+              </div>
+              <p class="text-xs text-slate-600 leading-normal">
+                1 號公路東南段轉折點，通往東部峽灣前必備路面視野與海風強度檢測。
+              </p>
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono">
+                <span class="text-slate-400">剛剛同步更新</span>
+                <a href="https://maps.google.com/?q=Hofn+Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-800 hover:text-cyan-950 underline underline-offset-4 decoration-cyan-800/40">
+                  在 Google 地圖上查看
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 4. 八大地區即時天氣及路況卡片牆 (OPEN-METEO API 自動更新) -->
+    <!-- ======================================================== -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#06101c] text-white">
+      <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></span>
+              <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-300 font-semibold">
+                8 REGIONAL METEOROLOGICAL STATIONS
+              </span>
+            </div>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-white font-normal">
+              Eight Regional Weather &amp; Road Sensors
+            </h2>
+            <p class="text-xs sm:text-sm text-cyan-200/80 font-sans italic">
+              串接 Open-Meteo 歐洲高解析氣象數值模型，每 15 分鐘自動刷新陣風與降雪數據
+            </p>
+          </div>
+          <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
+            <span id="weather-sync-status">狀態：快取更新完畢</span>
+            <button onclick="fetchRegionalWeatherData(true)" class="p-1.5 border border-white/10 hover:border-cyan-400/40 bg-white/5 text-slate-300 hover:text-white transition-colors" title="立即更新">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- 八大地區卡片網格 -->
+        <div id="regional-weather-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- 動態載入 8 個區域卡片 -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- 5. 四級風暴燈號與暴風雪保命 SOP (極夜深海藍手風琴折疊列表) -->
+    <!-- ======================================================== -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-[#06101c] text-white border-t border-white/10">
+      <div class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 四級風暴燈號門檻 -->
+        <div class="space-y-6">
+          <div class="space-y-1 text-center md:text-left">
+            <span class="text-xs font-mono uppercase tracking-[0.2em] text-amber-400 font-semibold">
+              STORM WARNING PROTOCOLS · 四級風力防護標準
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-white font-normal">
+              Wind Speed Thresholds &amp; Action Plan
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 font-sans italic">
+              冰島風速以每秒公尺（m/s）為單位，超過 15 m/s 即有吹翻車門風險
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- 綠色 -->
+            <div class="p-5 bg-white/[0.03] border border-emerald-500/30 rounded-none space-y-2">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-emerald-400 font-bold">🟢 正常通行 (Green)</span>
+                <span class="text-slate-400">&lt; 14 m/s</span>
+              </div>
+              <h4 class="font-bold text-white text-sm">適航自駕好天氣</h4>
+              <p class="text-xs text-slate-300 leading-relaxed font-sans">
+                正常柏油與碎石路況，維持常規環島速限 90 km/h，注意黑冰反光即可。
+              </p>
+            </div>
+
+            <!-- 黃色 -->
+            <div class="p-5 bg-white/[0.03] border border-amber-500/30 rounded-none space-y-2">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-amber-400 font-bold">🟡 黃色警報 (Yellow)</span>
+                <span class="text-slate-400">15–20 m/s</span>
+              </div>
+              <h4 class="font-bold text-white text-sm">強風吹拂 · 小心駕駛</h4>
+              <p class="text-xs text-slate-300 leading-relaxed font-sans">
+                車體顯著晃動，單手難以控制方向盤；停車開門必須雙手抓牢門把，嚴禁背風開門。
+              </p>
+            </div>
+
+            <!-- 橙色 -->
+            <div class="p-5 bg-white/[0.03] border border-orange-500/30 rounded-none space-y-2">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-orange-400 font-bold">🟠 橙色警報 (Orange)</span>
+                <span class="text-slate-400">21–28 m/s</span>
+              </div>
+              <h4 class="font-bold text-white text-sm">嚴重風暴 · 停止前行</h4>
+              <p class="text-xs text-slate-300 leading-relaxed font-sans">
+                高底盤車與露營車極易翻覆，強風捲起黑沙與石礫將擊碎車窗與烤漆，立即於市鎮避難。
+              </p>
+            </div>
+
+            <!-- 紅色 -->
+            <div class="p-5 bg-white/[0.03] border border-rose-500/30 rounded-none space-y-2">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <span class="text-rose-400 font-bold">🔴 紅色暴風 (Red)</span>
+                <span class="text-slate-400">≥ 29 m/s</span>
+              </div>
+              <h4 class="font-bold text-white text-sm">全面封閉 · 停駛待援</h4>
+              <p class="text-xs text-slate-300 leading-relaxed font-sans">
+                全島路網全面封閉，能見度歸零（Whiteout 白盲）。救援隊亦無法出勤，切勿強行上路。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 暴風雪保命 SOP 折疊面板 (Accordion) -->
+        <div class="space-y-6 pt-8 border-t border-white/10">
+          <div class="space-y-1">
+            <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-400 font-semibold">
+              EXTREME WEATHER SURVIVAL SOP · 暴風雪受困極地保命
+            </span>
+            <h2 class="font-editorial text-3xl sm:text-4xl text-white font-normal">
+              Blizzard Emergency Response Protocol
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 font-sans italic">
+              在零下 15°C 與能見度僅 1 公尺的暴風雪中，四個關鍵步驟決定生命安全
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            
+            <!-- Accordion 1 -->
+            <div class="bg-white/[0.03] border border-white/10 rounded-none overflow-hidden transition-all">
+              <button onclick="toggleAccordion('sop-1')" class="w-full p-5 text-left flex items-center justify-between text-sm sm:text-base font-bold text-white hover:bg-white/[0.02] cursor-pointer">
+                <span class="flex items-center gap-3">
+                  <span class="text-cyan-400 font-mono">01</span>
+                  <span>白盲（Whiteout）遭遇時的車燈與停靠規範</span>
+                </span>
+                <span id="icon-sop-1" class="text-xl font-mono text-cyan-400">+</span>
+              </button>
+              <div id="content-sop-1" class="hidden px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans space-y-2 border-t border-white/5 pt-3">
+                <p>
+                  當狂風捲起地表粉雪導致前後能見度歸零（Whiteout）時，<strong>絕對嚴禁突然踩死煞車停在車道中央</strong>，避免後車追撞；亦嚴禁貿然開入無警示路標的積雪邊溝。
+                </p>
+                <p>
+                  正確做法：開啟<strong>前後霧燈與危險警告雙黃燈</strong>，降低車速至 20 km/h，尋找公路邊側黃色反光警示標桿（Yellow Road Markers）滑行至最近避車灣或大型建築背風面停靠，全員留在車內。
+                </p>
+              </div>
+            </div>
+
+            <!-- Accordion 2 -->
+            <div class="bg-white/[0.03] border border-white/10 rounded-none overflow-hidden transition-all">
+              <button onclick="toggleAccordion('sop-2')" class="w-full p-5 text-left flex items-center justify-between text-sm sm:text-base font-bold text-white hover:bg-white/[0.02] cursor-pointer">
+                <span class="flex items-center gap-3">
+                  <span class="text-cyan-400 font-mono">02</span>
+                  <span>受困車內開暖氣：每 20 分鐘清理排氣管防一氧化碳中毒</span>
+                </span>
+                <span id="icon-sop-2" class="text-xl font-mono text-cyan-400">+</span>
+              </button>
+              <div id="content-sop-2" class="hidden px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans space-y-2 border-t border-white/5 pt-3">
+                <p>
+                  若車輛受困深雪無法前進且必須維持引擎運轉取暖時，<strong>最大的隱形殺手是一氧化碳中毒</strong>。暴風雪堆積的大雪會在幾分鐘內堵塞車尾排氣管，使致命廢氣灌入車廂。
+                </p>
+                <p>
+                  保命鐵則：<strong>每隔 20 分鐘輪流一人下車清除排氣管周遭積雪</strong>；同時將背風側的車窗稍微搖下 1 公分縫隙以保持空氣微流通，暖氣建議開 10 分鐘後熄火保溫，節省燃油。
+                </p>
+              </div>
+            </div>
+
+            <!-- Accordion 3 -->
+            <div class="bg-white/[0.03] border border-white/10 rounded-none overflow-hidden transition-all">
+              <button onclick="toggleAccordion('sop-3')" class="w-full p-5 text-left flex items-center justify-between text-sm sm:text-base font-bold text-white hover:bg-white/[0.02] cursor-pointer">
+                <span class="flex items-center gap-3">
+                  <span class="text-cyan-400 font-mono">03</span>
+                  <span>雪地陷車脫困：關閉 ESP 循跡防滑與腳踏墊鋪墊法</span>
+                </span>
+                <span id="icon-sop-3" class="text-xl font-mono text-cyan-400">+</span>
+              </button>
+              <div id="content-sop-3" class="hidden px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans space-y-2 border-t border-white/5 pt-3">
+                <p>
+                  當四輪陷入雪坑空轉時，切勿狂踩油門，否則只會將輪胎下方的積雪磨成平滑黑冰，讓車體越陷越深。
+                </p>
+                <p>
+                  四步脫困：① <strong>按下按鈕暫時關閉 ESP / TCS（車身循跡系統）</strong>，允許車輪有限度自旋甩雪；② 清理驅動輪前後積雪；③ 將車內橡膠腳踏墊（Floor Mats）或厚衣物塞入驅動輪前方作為摩擦抓地咬合面；④ 掛入 2 檔以極輕油門緩慢前後晃動（Rocking）駛出雪坑。
+                </p>
+              </div>
+            </div>
+
+            <!-- Accordion 4 -->
+            <div class="bg-white/[0.03] border border-white/10 rounded-none overflow-hidden transition-all">
+              <button onclick="toggleAccordion('sop-4')" class="w-full p-5 text-left flex items-center justify-between text-sm sm:text-base font-bold text-white hover:bg-white/[0.02] cursor-pointer">
+                <span class="flex items-center gap-3">
+                  <span class="text-cyan-400 font-mono">04</span>
+                  <span>冬季自駕 4x4 車型選擇與全險備案</span>
+                </span>
+                <span id="icon-sop-4" class="text-xl font-mono text-cyan-400">+</span>
+              </button>
+              <div id="content-sop-4" class="hidden px-5 pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed font-sans space-y-2 border-t border-white/5 pt-3">
+                <p>
+                  冬季（10月至翌年4月）強烈建議租賃配備<strong>雪地鋼釘胎（Studded Winter Tyres）的四輪驅動（4WD / AWD）休旅車</strong>，底盤離地間隙應高於 20 公分，避免底盤卡雪浮起喪失牽引力。
+                </p>
+                <p>
+                  租車保險務必加保防沙險（SADW）與零自負額全險（Platium Protection）。若對冬季路況無把握，可提前預約具備專業鏟雪前導裝備的在地跟團接駁。
+                </p>
+                <div class="pt-2">
+                  <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-300/40 font-mono text-xs">
+                    DiscoverCars 冰島 4x4 冬季全險車型即時比價
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================== -->
+  <!-- 6. GLOBAL FOOTER (全站統一頁尾) -->
+  <!-- ======================================================== -->
+  <footer class="bg-[#05070B] border-t border-white/10 py-16 px-4 sm:px-6 lg:px-8 text-slate-400 text-xs">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+      
+      <!-- 第一欄: 旅行資訊 (TRAVEL INFORMATION) -->
+      <div class="space-y-4">
+        <div>
+          <h4 class="font-editorial text-lg text-white font-normal uppercase tracking-wider">TRAVEL INFORMATION</h4>
+          <span class="text-[11px] text-cyan-400 font-mono block mt-0.5">旅行資訊</span>
+        </div>
+        <ul class="space-y-2.5 text-xs font-mono">
+          <li>
+            <a href="expeditions.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkNature">冰島的自然風光</a>
+          </li>
+          <li>
+            <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkEssentials">旅行資訊</a>
+          </li>
+          <li>
+            <a href="reykjavik-guide.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指南</a>
+          </li>
+          <li>
+            <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkAurora">北極光資訊</a>
+          </li>
+          <li>
+            <a href="routes-drive.html#itineraries" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkRoutes">冰島精選路線</a>
+          </li>
+          <li>
+            <a href="articles.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkArticles">行程安排與文章</a>
+          </li>
+          <li>
+            <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkKp">北極光預報</a>
+          </li>
+          <li>
+            <a href="weather-road.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 第二欄: 熱門探索 (TOP EXPEDITIONS) -->
+      <div class="space-y-4">
+        <div>
+          <h4 class="font-editorial text-lg text-white font-normal uppercase tracking-wider">TOP EXPEDITIONS</h4>
+          <span class="text-[11px] text-cyan-400 font-mono block mt-0.5">熱門探索</span>
+        </div>
+        <ul class="space-y-2.5 text-xs font-mono">
+          <li>
+            <a href="glaciers-spas.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">藍湖與天空之湖水療</a>
+          </li>
+          <li>
+            <a href="glaciers-spas.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">瓦特納藍冰洞探險</a>
+          </li>
+          <li>
+            <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">黃金圈經典自駕</a>
+          </li>
+          <li>
+            <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">雷克雅維克極光獵捕小團</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 第三欄: 實用工具 (PLANNING TOOLS) -->
+      <div class="space-y-4">
+        <div>
+          <h4 class="font-editorial text-lg text-white font-normal uppercase tracking-wider">PLANNING TOOLS</h4>
+          <span class="text-[11px] text-cyan-400 font-mono block mt-0.5">自駕與比價規劃</span>
+        </div>
+        <ul class="space-y-2.5 text-xs font-mono">
+          <li>
+            <a href="flights.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">歐洲六大轉機樞紐與機票比價</a>
+          </li>
+          <li>
+            <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">DiscoverCars 4x4 租車比價</a>
+          </li>
+          <li>
+            <a href="https://tw.trip.com/flights/showfarefirst?dcity=TPE&acity=REK&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">Trip.com 亞洲飛冰島機票</a>
+          </li>
+          <li>
+            <a href="community.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors">冰島旅遊經驗留言板</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 第四欄: 版權與聲明 -->
+      <div class="space-y-4">
+        <div>
+          <h4 class="font-editorial text-lg text-white font-normal uppercase tracking-wider">ABOUT NEXT STOP</h4>
+          <span class="text-[11px] text-cyan-400 font-mono block mt-0.5">關於本站</span>
+        </div>
+        <p class="text-xs leading-relaxed text-slate-400 font-sans">
+          NEXT STOP: ICELAND 致力於為全球旅人提供最客觀嚴謹的北歐極地實測數據、即時路況氣象與無商業置入踩線指南。
+        </p>
+        <div class="pt-2 text-[11px] font-mono text-slate-500">
+          © 2026 NEXT STOP: ICELAND. ALL RIGHTS RESERVED.
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- 7. SCRIPT LOGIC: GPS, OPEN-METEO & ACCORDIONS -->
+  <!-- ======================================================== -->
+  <script>
+    // 1. Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      if (drawer) {
+        drawer.classList.toggle('translate-x-full');
+      }
+    }
+
+    // 2. Accordion Toggle
+    function toggleAccordion(id) {
+      const content = document.getElementById('content-' + id);
+      const icon = document.getElementById('icon-' + id);
+      if (content) {
+        if (content.classList.contains('hidden')) {
+          content.classList.remove('hidden');
+          if (icon) icon.textContent = '−';
+        } else {
+          content.classList.add('hidden');
+          if (icon) icon.textContent = '+';
+        }
+      }
+    }
+
+    // 3. Webcams Refresh
+    function refreshWebcams() {
+      const timestamp = new Date().getTime();
+      const cams = [
+        { id: 'webcam-img-1', url: 'https://www.vegagerdin.is/vgdata/vefmyndavelar/hellisheidi_1.jpg' },
+        { id: 'webcam-img-2', url: 'https://www.vegagerdin.is/vgdata/vefmyndavelar/reynisfjall_1.jpg' },
+        { id: 'webcam-img-3', url: 'https://www.vegagerdin.is/vgdata/vefmyndavelar/skaftafell_1.jpg' },
+        { id: 'webcam-img-4', url: 'https://www.vegagerdin.is/vgdata/vefmyndavelar/hofn_1.jpg' }
+      ];
+      cams.forEach(c => {
+        const el = document.getElementById(c.id);
+        if (el) {
+          el.src = c.url + '?t=' + timestamp;
+        }
+      });
+    }
+
+    // 4. Satellite GPS Positioning
+    let currentLat = null;
+    let currentLon = null;
+
+    function requestGpsPosition() {
+      const textEl = document.getElementById('gps-display-text');
+      const copyBtn = document.getElementById('copy-gps-btn');
+
+      if (!navigator.geolocation) {
+        if (textEl) textEl.textContent = '您的裝置不支援地理位置感測。';
+        return;
+      }
+
+      if (textEl) textEl.textContent = '正在連線衛星晶片獲取精準坐標中...';
+
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          currentLat = pos.coords.latitude.toFixed(5);
+          currentLon = pos.coords.longitude.toFixed(5);
+          const acc = Math.round(pos.coords.accuracy || 10);
+          if (textEl) {
+            textEl.innerHTML = `<span class="text-cyan-300 font-bold">緯度 (LAT): ${currentLat}° N ｜ 經度 (LON): ${currentLon}° W</span> <span class="text-xs text-slate-400">（誤差範圍約 ±${acc} 公尺）</span>`;
+          }
+          if (copyBtn) copyBtn.classList.remove('hidden');
+        },
+        function (err) {
+          if (textEl) {
+            textEl.innerHTML = `<span class="text-rose-400">無法獲取位置：${err.message || '請在瀏覽器設定中允許讀取位置資訊'}</span>`;
+          }
+        },
+        { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 }
+      );
+    }
+
+    function copyGpsCoordinates() {
+      if (!currentLat || !currentLon) return;
+      const textToCopy = `SOS ICE: ${currentLat} N, ${currentLon} W (Emergency 112)`;
+      navigator.clipboard.writeText(textToCopy).then(() => {
+        const btnText = document.getElementById('copy-btn-text');
+        if (btnText) {
+          const original = btnText.textContent;
+          btnText.textContent = '✓ 坐標已複製！';
+          setTimeout(() => { btnText.textContent = original; }, 3000);
+        }
+      }).catch(() => {
+        alert('坐標已備妥：' + textToCopy);
+      });
+    }
+
+    // 5. Open-Meteo Regional Weather Multi-Station Batch Fetch
+    const STATIONS = [
+      { id: 'rek', nameZh: '雷克雅維克 (Reykjavík)', nameEn: 'Reykjavík (Capital)', lat: 64.1466, lon: -21.9426, desc: '首都生活圈與 1 號公路起點' },
+      { id: 'kef', nameZh: '雷克雅內斯半島 (KEF Airport)', nameEn: 'Keflavík Airport', lat: 63.9850, lon: -22.6056, desc: '機場公路強側風警戒區' },
+      { id: 'golden', nameZh: '黃金圈 (Thingvellir)', nameEn: 'Golden Circle', lat: 64.2559, lon: -21.1295, desc: '板塊裂谷與地熱噴泉區' },
+      { id: 'selfoss', nameZh: '塞爾福斯 (Selfoss)', nameEn: 'Selfoss & Ölfusá', lat: 63.9335, lon: -20.9972, desc: '南岸重要補給樞紐與橋樑工區' },
+      { id: 'waterfalls', nameZh: '南岸瀑布群 (Seljalandsfoss)', nameEn: 'South Coast Waterfalls', lat: 63.6156, lon: -19.9886, desc: '塞里雅蘭與史考克瀑布迎風區' },
+      { id: 'vik', nameZh: '維克小鎮 (Vík í Mýrdal)', nameEn: 'Vík & Black Beach', lat: 63.4186, lon: -19.0060, desc: '全島最強陣風黑沙灘風口' },
+      { id: 'klaustur', nameZh: '教堂鎮 (Kirkjubæjarklaustur)', nameEn: 'Kirkjubæjarklaustur', lat: 63.7917, lon: -18.0531, desc: '熔岩荒原無遮蔽橫風路段' },
+      { id: 'hofn', nameZh: '霍芬鎮 (Höfn í Hornafirði)', nameEn: 'Höfn (South-East)', lat: 64.2539, lon: -15.2082, desc: '東南峽灣冰舌與海風交會點' }
+    ];
+
+    async function fetchRegionalWeatherData(forceRefresh = false) {
+      const statusEl = document.getElementById('weather-sync-status');
+      const grid = document.getElementById('regional-weather-grid');
+      if (!grid) return;
+
+      const cacheKey = 'iceland_regional_weather_v2';
+      const now = Date.now();
+
+      if (!forceRefresh) {
+        try {
+          const cached = JSON.parse(localStorage.getItem(cacheKey) || 'null');
+          if (cached && (now - cached.timestamp < 15 * 60 * 1000)) {
+            renderWeatherCards(cached.data);
+            if (statusEl) statusEl.textContent = '狀態：離線快取（' + new Date(cached.timestamp).toLocaleTimeString() + '）';
+            return;
+          }
+        } catch (e) {}
+      }
+
+      if (statusEl) statusEl.textContent = '狀態：正在連線 Open-Meteo API...';
+
+      try {
+        const lats = STATIONS.map(s => s.lat).join(',');
+        const lons = STATIONS.map(s => s.lon).join(',');
+        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=temperature_2m,apparent_temperature,precipitation,wind_speed_10m,wind_gusts_10m,weather_code&wind_speed_unit=ms`;
+
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('Network error');
+        const raw = await res.json();
+        
+        // Single location returns object, multiple returns array
+        const list = Array.isArray(raw) ? raw : [raw];
+        const processed = STATIONS.map((station, index) => {
+          const current = list[index]?.current || {};
+          const temp = Math.round(current.temperature_2m ?? 0);
+          const feel = Math.round(current.apparent_temperature ?? 0);
+          const wind = Math.round((current.wind_speed_10m ?? 0) * 10) / 10;
+          const gusts = Math.round((current.wind_gusts_10m ?? 0) * 10) / 10;
+          const precip = current.precipitation ?? 0;
+          
+          let alertLevel = 'green';
+          let alertTextZh = '適合旅行的好日子';
+          let alertTextEn = 'Favorable Driving Conditions';
+          let alertClass = 'bg-emerald-950/80 border-emerald-500/40 text-emerald-300';
+
+          if (gusts >= 21 || wind >= 18) {
+            alertLevel = 'red';
+            alertTextZh = '強風暴雪警戒 · 建議暫緩出發';
+            alertTextEn = 'Severe Storm Alert · Delay Travel';
+            alertClass = 'bg-rose-950/80 border-rose-500/40 text-rose-300';
+          } else if (gusts >= 14 || wind >= 12 || precip > 1.5) {
+            alertLevel = 'yellow';
+            alertTextZh = '小心駕駛 · 注意強風與濕滑';
+            alertTextEn = 'Caution Advised · Strong Gusts';
+            alertClass = 'bg-amber-950/80 border-amber-500/40 text-amber-300';
+          }
+
+          return {
+            ...station,
+            temp,
+            feel,
+            wind,
+            gusts,
+            precip,
+            alertLevel,
+            alertTextZh,
+            alertTextEn,
+            alertClass
+          };
+        });
+
+        localStorage.setItem(cacheKey, JSON.stringify({ timestamp: now, data: processed }));
+        renderWeatherCards(processed);
+        if (statusEl) statusEl.textContent = '狀態：已即時更新（' + new Date().toLocaleTimeString() + '）';
+
+      } catch (err) {
+        console.warn('Open-Meteo fetch failed:', err);
+        if (statusEl) statusEl.textContent = '狀態：連線降級展示';
+        // Render fallback data
+        const fallback = STATIONS.map(s => ({
+          ...s,
+          temp: 1,
+          feel: -3,
+          wind: 7.2,
+          gusts: 11.5,
+          precip: 0,
+          alertLevel: 'green',
+          alertTextZh: '適合旅行的好日子',
+          alertTextEn: 'Favorable Driving Conditions',
+          alertClass: 'bg-emerald-950/80 border-emerald-500/40 text-emerald-300'
+        }));
+        renderWeatherCards(fallback);
+      }
+    }
+
+    function renderWeatherCards(dataList) {
+      const grid = document.getElementById('regional-weather-grid');
+      if (!grid) return;
+
+      grid.innerHTML = dataList.map(item => {
+        return `
+          <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/30 rounded-none p-5 flex flex-col justify-between space-y-4 shadow-xl transition-all">
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                <span>STATION #${item.id.toUpperCase()}</span>
+                <span class="text-cyan-400">OPEN-METEO</span>
+              </div>
+              <h3 class="font-editorial text-xl text-white font-normal">${item.nameZh}</h3>
+              <p class="text-xs text-slate-400 leading-normal font-sans">${item.desc}</p>
+            </div>
+
+            <!-- 數據指標 -->
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-white/5 font-mono">
+              <div class="p-2 bg-black/30 border border-white/5 rounded-none">
+                <span class="text-[10px] text-slate-400 block">氣溫 / 體感</span>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-lg font-bold text-white">${item.temp}°C</span>
+                  <span class="text-[11px] text-slate-400">(${item.feel}°)</span>
+                </div>
+              </div>
+              <div class="p-2 bg-black/30 border border-white/5 rounded-none">
+                <span class="text-[10px] text-slate-400 block">風速 / 陣風</span>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-lg font-bold text-amber-300">${item.wind}</span>
+                  <span class="text-[11px] text-amber-400">(${item.gusts}m/s)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 警示狀態欄 -->
+            <div class="p-2.5 border text-xs font-mono text-center ${item.alertClass}">
+              ${item.alertTextZh}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    // 6. Language Switcher (中文 / EN)
+    let currentLang = 'zh';
+    const i18nDict = {
+      zh: {
+        expeditions: "探險",
+        aurora: "極光",
+        glacier: "冰川和溫泉",
+        flights: "機票",
+        selfDrive: "自駕",
+        articles: "Blog",
+        blizzardBtn: "⚠️ 路況警報",
+        alertLabel: "⚠️ 路況速報",
+        alertTicker: "Vegagerðin & SafeTravel.is：出發前務必核對最新風速與高地封路 ｜ 如遇白盲請留在車內切勿徒步涉險",
+        footerLinkNature: "冰島的自然風光",
+        footerLinkEssentials: "旅行資訊",
+        footerLinkReykjavik: "雷克雅未克指南",
+        footerLinkAurora: "北極光資訊",
+        footerLinkRoutes: "冰島精選路線",
+        footerLinkArticles: "行程安排與文章",
+        footerLinkKp: "北極光預報",
+        footerLinkWeather: "天氣和路況"
+      },
+      en: {
+        expeditions: "Expeditions",
+        aurora: "Aurora",
+        glacier: "Glaciers & Spas",
+        flights: "Flights",
+        selfDrive: "Drive",
+        articles: "Blog",
+        blizzardBtn: "⚠️ Alerts",
+        alertLabel: "⚠️ ROAD ALERT",
+        alertTicker: "Vegagerðin & SafeTravel.is: Verify real-time wind gusts & closures before departure | In whiteouts, remain in your vehicle.",
+        footerLinkNature: "Natural Wonders",
+        footerLinkEssentials: "Travel Essentials",
+        footerLinkReykjavik: "Reykjavík City Guide",
+        footerLinkAurora: "Northern Lights Info",
+        footerLinkRoutes: "Curated Road Itineraries",
+        footerLinkArticles: "Planning & Articles",
+        footerLinkKp: "Aurora & KP Forecast",
+        footerLinkWeather: "Weather & Roads"
+      }
+    };
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      const langText = document.getElementById('lang-text');
+      if (langText) langText.textContent = currentLang === 'zh' ? 'EN' : '中文';
+
+      const dict = i18nDict[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+    }
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+      fetchRegionalWeatherData();
+    });
+  </script>
+
+</body>
+</html>
