@@ -62,11 +62,20 @@ const TRIP_GLACIER_LINKS = {
 const TRIP_ICELAND_ALL_URL = "https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576";
 
 // Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
+// Booking.com 4 大極光旅宿專屬直達分潤搜尋連結
+const BOOKING_AURORA_LODGE_LINKS = {
+  panoramaGlassLodge: "https://www.booking.com/searchresults.html?ss=Panorama+Glass+Lodge%2C+Hella%2C+Iceland&label=iceland_travel",
+  theRetreatBlueLagoon: "https://www.booking.com/searchresults.html?ss=The+Retreat+at+Blue+Lagoon+Iceland&label=iceland_travel",
+  torfhusRetreat: "https://www.booking.com/searchresults.html?ss=Torfhus+Retreat%2C+Selfoss%2C+Iceland&label=iceland_travel",
+  bubble5MillionStar: "https://www.booking.com/searchresults.html?ss=The+5+Million+Star+Hotel%2C+Iceland&label=iceland_travel"
+};
+
+// Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
 const TRIP_AURORA_LODGE_LINKS = {
-  panoramaGlassLodge: TRIP_ICELAND_ALL_URL,
+  panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   theRetreatBlueLagoon: "https://tw.trip.com/hotels/list/searchresults?Allianceid=15214&sid=1209576&hotelid=3643752&city=9704&locale=zh_tw&curr=TWD",
   torfhusRetreat: "https://tw.trip.com/hotels/detail/?cityId=711323&hotelId=136243451&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
-  bubble5MillionStar: TRIP_ICELAND_ALL_URL,
+  bubble5MillionStar: "https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   ionAdventureHotel: "https://tw.trip.com/hotels/detail/?cityId=711323&hotelId=2548531&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   hotelRanga: "https://tw.trip.com/hotels/detail/?cityId=711331&hotelId=133349616&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   fosshotelGlacierLagoon: TRIP_ICELAND_ALL_URL,
@@ -304,6 +313,7 @@ if (typeof window !== 'undefined') {
   window.TRIP_AFFILIATE_QUERY = TRIP_AFFILIATE_QUERY;
   window.TRIP_GLACIER_LINKS = TRIP_GLACIER_LINKS;
   window.TRIP_ICELAND_ALL_URL = TRIP_ICELAND_ALL_URL;
+  window.BOOKING_AURORA_LODGE_LINKS = BOOKING_AURORA_LODGE_LINKS;
   window.TRIP_AURORA_LODGE_LINKS = TRIP_AURORA_LODGE_LINKS;
   window.getAffiliateUrl = getAffiliateUrl;
   window.getTripHotelUrl = getTripHotelUrl;
@@ -313,6 +323,7 @@ if (typeof window !== 'undefined') {
     CONFIG: AFFILIATE_CONFIG,
     TRIP_GLACIER_LINKS: TRIP_GLACIER_LINKS,
     TRIP_ICELAND_ALL_URL: TRIP_ICELAND_ALL_URL,
+    BOOKING_AURORA_LODGE_LINKS: BOOKING_AURORA_LODGE_LINKS,
     TRIP_AURORA_LODGE_LINKS: TRIP_AURORA_LODGE_LINKS,
     getUrl: getAffiliateUrl,
     getTripHotelUrl: getTripHotelUrl,
@@ -335,6 +346,7 @@ if (typeof module !== 'undefined' && module.exports) {
     TRIP_AFFILIATE_QUERY,
     TRIP_GLACIER_LINKS,
     TRIP_ICELAND_ALL_URL,
+    BOOKING_AURORA_LODGE_LINKS,
     TRIP_AURORA_LODGE_LINKS,
     getAffiliateUrl,
     getTripHotelUrl,

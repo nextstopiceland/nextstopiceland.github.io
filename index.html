@@ -1329,8 +1329,8 @@
           subEn: 'Hella • Facing Volcano',
           advanceZh: '需提早 6 至 9 個月前預約',
           advanceEn: 'Book 6–9 months in advance',
-          bookingQuery: 'Panorama Glass Lodge Iceland',
-          tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.panoramaGlassLodge) || "https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+          bookingUrl: (typeof BOOKING_AURORA_LODGE_LINKS !== 'undefined' && BOOKING_AURORA_LODGE_LINKS.panoramaGlassLodge) || "https://www.booking.com/searchresults.html?ss=Panorama+Glass+Lodge%2C+Hella%2C+Iceland&label=iceland_travel",
+          tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.panoramaGlassLodge) || "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
           imageUrl: 'images/lodges/Panorama-Glass-Lodge.png',
           accentColor: 'cyan',
           rating: '★ 4.96'
@@ -1345,7 +1345,7 @@
           subEn: 'Grindavík • Private Lagoon',
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
-          bookingQuery: 'The Retreat at Blue Lagoon Iceland',
+          bookingUrl: (typeof BOOKING_AURORA_LODGE_LINKS !== 'undefined' && BOOKING_AURORA_LODGE_LINKS.theRetreatBlueLagoon) || "https://www.booking.com/searchresults.html?ss=The+Retreat+at+Blue+Lagoon+Iceland&label=iceland_travel",
           tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.theRetreatBlueLagoon) || "https://tw.trip.com/hotels/list/searchresults?Allianceid=15214&sid=1209576&hotelid=3643752&city=9704&locale=zh_tw&curr=TWD",
           imageUrl: 'images/lodges/The-Retreat-at-Blue-Lagoon-Iceland.png',
           accentColor: 'emerald',
@@ -1361,7 +1361,7 @@
           subEn: 'Selfoss • Golden Circle',
           advanceZh: '需提早 3 至 5 個月前預約',
           advanceEn: 'Book 3–5 months in advance',
-          bookingQuery: 'Torfhus Retreat Selfoss',
+          bookingUrl: (typeof BOOKING_AURORA_LODGE_LINKS !== 'undefined' && BOOKING_AURORA_LODGE_LINKS.torfhusRetreat) || "https://www.booking.com/searchresults.html?ss=Torfhus+Retreat%2C+Selfoss%2C+Iceland&label=iceland_travel",
           tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.torfhusRetreat) || "https://tw.trip.com/hotels/detail/?cityId=711323&hotelId=136243451&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
           imageUrl: 'images/lodges/Torfhús-Retreat.png',
           accentColor: 'amber',
@@ -1377,8 +1377,8 @@
           subEn: 'Golden Circle & South Coast Forest',
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
-          bookingQuery: '5 Million Star Bubble Hotel Iceland',
-          tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.bubble5MillionStar) || "https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+          bookingUrl: (typeof BOOKING_AURORA_LODGE_LINKS !== 'undefined' && BOOKING_AURORA_LODGE_LINKS.bubble5MillionStar) || "https://www.booking.com/searchresults.html?ss=The+5+Million+Star+Hotel%2C+Iceland&label=iceland_travel",
+          tripUrl: (typeof TRIP_AURORA_LODGE_LINKS !== 'undefined' && TRIP_AURORA_LODGE_LINKS.bubble5MillionStar) || "https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
           imageUrl: 'images/lodges/5-Million-Star-Bubble.png',
           accentColor: 'purple',
           rating: '★ 4.92'
@@ -1392,7 +1392,7 @@
         const badge = isEn ? item.badgeEn : item.badgeZh;
         const sub = isEn ? item.subEn : item.subZh;
         const advance = isEn ? item.advanceEn : item.advanceZh;
-        const hotelsUrl = "https://hotels.tpk.lu/uK6ia0Jf";
+        const bookingUrl = item.bookingUrl || `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(item.titleEn + ' Iceland')}&label=iceland_travel`;
         const tripUrl = item.tripUrl || ((typeof getTripHotelUrl === "function") 
           ? getTripHotelUrl(item.titleEn) 
           : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}&Allianceid=15214&sid=1209576`);
@@ -1452,16 +1452,16 @@
                 <span class="tracking-wide">${advance}</span>
               </div>
 
-              <!-- 左右對齊分潤訂房文字連結（hotel.com ＆ trip亞洲） -->
-              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between font-mono text-xs">
-                <a href="${hotelsUrl}" target="_blank" rel="noopener noreferrer"
-                   title="在 Hotels.com 預約：${title}"
-                   class="text-rose-300 hover:text-white underline underline-offset-4 decoration-rose-400/50 hover:decoration-white transition-colors">
-                  hotel.com
+              <!-- 左右對齊分潤訂房文字連結（Booking 查房 ＆ trip亞洲） -->
+              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between font-mono text-xs gap-2">
+                <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
+                   title="在 Booking.com 預約：${title}"
+                   class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors truncate">
+                  Booking 查房
                 </a>
                 <a href="${tripUrl}" target="_blank" rel="noopener noreferrer"
                    title="在 Trip.com 亞洲訂房找房間：${title}"
-                   class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
+                   class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors shrink-0">
                   trip亞洲
                 </a>
               </div>
