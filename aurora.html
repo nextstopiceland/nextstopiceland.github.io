@@ -1019,127 +1019,210 @@
 
     <!-- 5 張磨砂卡片網格 -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      
-      <!-- Spot 1: 傑古沙龍冰河湖 Jökulsárlón -->
-      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
-        <div class="space-y-3">
+      <!-- Spot: 傑古沙龍冰河湖 Jökulsárlón -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group overflow-hidden ">
+        <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-mono font-bold text-cyan-300">01 / SOUTHEAST</span>
+            <span class="text-xs font-mono font-bold text-cyan-300 tracking-wider">01 / SOUTHEAST</span>
             <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 1</span>
           </div>
-          <h3 class="font-editorial text-2xl text-white">傑古沙龍冰河湖 Jökulsárlón</h3>
-          <p class="text-xs text-slate-300 leading-relaxed font-light">
-            瓦特納冰川融水形成的巨型冰河湖，夜間極光在萬年浮冰與平靜湖面上交相輝映，是全冰島公認最震撼的倒影構圖勝地。
-          </p>
-          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
-            <div>🌌 <strong class="text-white">光害等級：</strong>等級 1（極低光害 / Bortle Class 1）</div>
-            <div>📸 <strong class="text-white">前景重點：</strong>湖面藍色巨型浮冰、黑色沙岸與遠方冰舌倒影</div>
-            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>嚴禁踩踏浮冰！夜間岸邊碎冰極滑且有暗流，務必穿著釘鞋並配戴頭燈。</div>
+          
+          <div>
+            <h3 class="font-editorial text-2xl text-white group-hover:text-cyan-300 transition-colors leading-snug">傑古沙龍冰河湖 Jökulsárlón</h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light mt-2">
+              瓦特納冰川融水形成的巨型冰河湖，夜間極光在萬年浮冰與平靜湖面上交相輝映，是全冰島公認最震撼的倒影構圖勝地。
+            </p>
+          </div>
+
+          <!-- 參數與安全重點 (清晰鮮明) -->
+          <div class="p-3.5 bg-black/50 border border-white/10 space-y-2 text-xs font-mono text-slate-200">
+            <div>🌌 <strong class="text-cyan-200 font-semibold">光害等級：</strong>等級 1（極低光害 / Bortle Class 1）</div>
+            <div>📸 <strong class="text-cyan-200 font-semibold">前景重點：</strong>湖面藍色巨型浮冰、黑色沙岸與遠方冰舌倒影</div>
+            <div class="leading-relaxed">⚠️ <strong class="text-amber-300 font-semibold">安全提醒：</strong><span class="text-slate-300">嚴禁踩踏浮冰！夜間岸邊碎冰極滑且有暗流，務必穿著釘鞋並配戴頭燈。</span></div>
+          </div>
+
+          <!-- 圖片放置於文字下方（精美雅緻不喧賓奪主，半透明靜謐景觀） -->
+          <div class="relative w-full h-32 sm:h-36 overflow-hidden rounded-none border border-white/10 bg-slate-950/80 mt-2">
+            <img src="images/aurora-spots/jokulsarlon.png" alt="Jökulsárlón Aurora Borealis" class="w-full h-full object-cover object-center opacity-65 group-hover:opacity-90 group-hover:scale-105 filter brightness-90 contrast-105 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between pointer-events-none text-[10px] font-mono text-slate-400">
+              <span class="tracking-wider uppercase text-cyan-300/80">FIELD VIEW</span>
+              <span class="text-slate-400/80">AURORA VANTAGE</span>
+            </div>
           </div>
         </div>
-        <div class="pt-5 mt-4 border-t border-white/10">
-          <a href="https://maps.google.com/?q=64.0784,-16.2306" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-            開啟 Google Maps 導航座標 (64.0784°N, 16.2306°W)
+
+        <div class="pt-4 mt-4 border-t border-white/10 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=64.0784,-16.2306" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>開啟 Google Maps 座標 (64.0784°N, 16.2306°W)</span>
+            <span class="text-[10px] text-cyan-400">↗</span>
           </a>
         </div>
       </div>
 
-      <!-- Spot 2: 教堂山 Kirkjufell -->
-      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
-        <div class="space-y-3">
+      <!-- Spot: 教堂山 Kirkjufell -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group overflow-hidden ">
+        <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-mono font-bold text-cyan-300">02 / WEST FJORDS</span>
+            <span class="text-xs font-mono font-bold text-cyan-300 tracking-wider">02 / WEST FJORDS</span>
             <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
           </div>
-          <h3 class="font-editorial text-2xl text-white">教堂山 Kirkjufell</h3>
-          <p class="text-xs text-slate-300 leading-relaxed font-light">
-            斯奈山半島的永恆地標（草帽山）。山體形狀如箭頭般直指蒼穹，搭配對面三層潺潺瀑布，為全球攝影師追尋極光弧冠的黃金經典機位。
-          </p>
-          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
-            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
-            <div>📸 <strong class="text-white">前景重點：</strong>教堂山瀑布溪流、草帽形獨立錐山與夜空極光弧</div>
-            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>瀑布周邊階梯冬季嚴重結黑冰，拍攝腳架請鎖緊防風，小心木棧道滑倒。</div>
+          
+          <div>
+            <h3 class="font-editorial text-2xl text-white group-hover:text-cyan-300 transition-colors leading-snug">教堂山 Kirkjufell</h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light mt-2">
+              斯奈山半島的永恆地標（草帽山）。山體形狀如箭頭般直指蒼穹，搭配對面三層潺潺瀑布，為全球攝影師追尋極光弧冠的黃金經典機位。
+            </p>
+          </div>
+
+          <!-- 參數與安全重點 (清晰鮮明) -->
+          <div class="p-3.5 bg-black/50 border border-white/10 space-y-2 text-xs font-mono text-slate-200">
+            <div>🌌 <strong class="text-cyan-200 font-semibold">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-cyan-200 font-semibold">前景重點：</strong>教堂山瀑布溪流、草帽形獨立錐山與夜空極光弧</div>
+            <div class="leading-relaxed">⚠️ <strong class="text-amber-300 font-semibold">安全提醒：</strong><span class="text-slate-300">瀑布周邊階梯冬季嚴重結黑冰，拍攝腳架請鎖緊防風，小心木棧道滑倒。</span></div>
+          </div>
+
+          <!-- 圖片放置於文字下方（精美雅緻不喧賓奪主，半透明靜謐景觀） -->
+          <div class="relative w-full h-32 sm:h-36 overflow-hidden rounded-none border border-white/10 bg-slate-950/80 mt-2">
+            <img src="images/aurora-spots/kirkjufell.png" alt="Kirkjufell Aurora Borealis" class="w-full h-full object-cover object-center opacity-65 group-hover:opacity-90 group-hover:scale-105 filter brightness-90 contrast-105 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between pointer-events-none text-[10px] font-mono text-slate-400">
+              <span class="tracking-wider uppercase text-cyan-300/80">FIELD VIEW</span>
+              <span class="text-slate-400/80">AURORA VANTAGE</span>
+            </div>
           </div>
         </div>
-        <div class="pt-5 mt-4 border-t border-white/10">
-          <a href="https://maps.google.com/?q=64.9275,-23.3072" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-            開啟 Google Maps 導航座標 (64.9275°N, 23.3072°W)
+
+        <div class="pt-4 mt-4 border-t border-white/10 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=64.9275,-23.3072" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>開啟 Google Maps 座標 (64.9275°N, 23.3072°W)</span>
+            <span class="text-[10px] text-cyan-400">↗</span>
           </a>
         </div>
       </div>
 
-      <!-- Spot 3: 辛格韋德利國家公園 Þingvellir -->
-      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
-        <div class="space-y-3">
+      <!-- Spot: 辛格韋德利國家公園 Þingvellir -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group overflow-hidden ">
+        <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-mono font-bold text-cyan-300">03 / GOLDEN CIRCLE</span>
+            <span class="text-xs font-mono font-bold text-cyan-300 tracking-wider">03 / GOLDEN CIRCLE</span>
             <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
           </div>
-          <h3 class="font-editorial text-2xl text-white">辛格韋德利國家公園 Þingvellir</h3>
-          <p class="text-xs text-slate-300 leading-relaxed font-light">
-            距離雷克雅維克僅 45 分鐘車程的黃金圈無光害綠洲。大西洋中洋脊歐亞板塊與北美板塊在此張裂，大裂谷兩側懸崖在極光映襯下無比肅穆。
-          </p>
-          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
-            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（低度光害 / Bortle Class 2）</div>
-            <div>📸 <strong class="text-white">前景重點：</strong>板塊張裂大裂谷峭壁、辛格瓦德拉湖廣闊湖面</div>
-            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>國家公園內道路多彎道與黑冰，夜間停車請務必停放於指定 P 區。</div>
+          
+          <div>
+            <h3 class="font-editorial text-2xl text-white group-hover:text-cyan-300 transition-colors leading-snug">辛格韋德利國家公園 Þingvellir</h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light mt-2">
+              距離雷克雅維克僅 45 分鐘車程的黃金圈無光害綠洲。大西洋中洋脊歐亞板塊與北美板塊在此張裂，大裂谷兩側懸崖在極光映襯下無比肅穆。
+            </p>
+          </div>
+
+          <!-- 參數與安全重點 (清晰鮮明) -->
+          <div class="p-3.5 bg-black/50 border border-white/10 space-y-2 text-xs font-mono text-slate-200">
+            <div>🌌 <strong class="text-cyan-200 font-semibold">光害等級：</strong>等級 2（低度光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-cyan-200 font-semibold">前景重點：</strong>板塊張裂大裂谷峭壁、辛格瓦德拉湖廣闊湖面</div>
+            <div class="leading-relaxed">⚠️ <strong class="text-amber-300 font-semibold">安全提醒：</strong><span class="text-slate-300">國家公園內道路多彎道與黑冰，夜間停車請務必停放於指定 P 區。</span></div>
+          </div>
+
+          <!-- 圖片放置於文字下方（精美雅緻不喧賓奪主，半透明靜謐景觀） -->
+          <div class="relative w-full h-32 sm:h-36 overflow-hidden rounded-none border border-white/10 bg-slate-950/80 mt-2">
+            <img src="images/aurora-spots/thingvellir.png" alt="Þingvellir Aurora Borealis" class="w-full h-full object-cover object-center opacity-65 group-hover:opacity-90 group-hover:scale-105 filter brightness-90 contrast-105 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between pointer-events-none text-[10px] font-mono text-slate-400">
+              <span class="tracking-wider uppercase text-cyan-300/80">FIELD VIEW</span>
+              <span class="text-slate-400/80">AURORA VANTAGE</span>
+            </div>
           </div>
         </div>
-        <div class="pt-5 mt-4 border-t border-white/10">
-          <a href="https://maps.google.com/?q=64.2559,-21.1295" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-            開啟 Google Maps 導航座標 (64.2559°N, 21.1295°W)
+
+        <div class="pt-4 mt-4 border-t border-white/10 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=64.2559,-21.1295" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>開啟 Google Maps 座標 (64.2559°N, 21.1295°W)</span>
+            <span class="text-[10px] text-cyan-400">↗</span>
           </a>
         </div>
       </div>
 
-      <!-- Spot 4: 維克黑沙灘 Reynisfjara -->
-      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all">
-        <div class="space-y-3">
+      <!-- Spot: 維克黑沙灘 Reynisfjara -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group overflow-hidden ">
+        <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-mono font-bold text-cyan-300">04 / SOUTH SHORE</span>
+            <span class="text-xs font-mono font-bold text-cyan-300 tracking-wider">04 / SOUTH SHORE</span>
             <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 2</span>
           </div>
-          <h3 class="font-editorial text-2xl text-white">維克黑沙灘 Reynisfjara</h3>
-          <p class="text-xs text-slate-300 leading-relaxed font-light">
-            純黑玄武岩火山沙灘，遠處聳立大西洋中雷尼斯德蘭格海蝕柱（Reynisdrangar）。極光在海浪與黑色巨石上方舞動，充滿暗黑北歐史詩感。
-          </p>
-          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
-            <div>🌌 <strong class="text-white">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
-            <div>📸 <strong class="text-white">前景重點：</strong>玄武岩石柱山壁、海上巨石海蝕柱與黑沙反光</div>
-            <div>⚠️ <strong class="text-red-400">致命危險：</strong>絕對遠離浪花線！奪命瘋狗浪（Sneaker Waves）夜間完全看不見，切勿靠近水線！</div>
+          
+          <div>
+            <h3 class="font-editorial text-2xl text-white group-hover:text-cyan-300 transition-colors leading-snug">維克黑沙灘 Reynisfjara</h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light mt-2">
+              純黑玄武岩火山沙灘，遠處聳立大西洋中雷尼斯德蘭格海蝕柱（Reynisdrangar）。極光在海浪與黑色巨石上方舞動，充滿暗黑北歐史詩感。
+            </p>
+          </div>
+
+          <!-- 參數與安全重點 (清晰鮮明) -->
+          <div class="p-3.5 bg-black/50 border border-white/10 space-y-2 text-xs font-mono text-slate-200">
+            <div>🌌 <strong class="text-cyan-200 font-semibold">光害等級：</strong>等級 2（微弱光害 / Bortle Class 2）</div>
+            <div>📸 <strong class="text-cyan-200 font-semibold">前景重點：</strong>玄武岩石柱山壁、海上巨石海蝕柱與黑沙反光</div>
+            <div class="leading-relaxed">⚠️ <strong class="text-red-400 font-semibold">安全提醒：</strong><span class="text-slate-300">絕對遠離浪花線！奪命瘋狗浪（Sneaker Waves）夜間完全看不見，切勿靠近水線！</span></div>
+          </div>
+
+          <!-- 圖片放置於文字下方（精美雅緻不喧賓奪主，半透明靜謐景觀） -->
+          <div class="relative w-full h-32 sm:h-36 overflow-hidden rounded-none border border-white/10 bg-slate-950/80 mt-2">
+            <img src="images/aurora-spots/reynisfjara.png" alt="Reynisfjara Aurora Borealis" class="w-full h-full object-cover object-center opacity-65 group-hover:opacity-90 group-hover:scale-105 filter brightness-90 contrast-105 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between pointer-events-none text-[10px] font-mono text-slate-400">
+              <span class="tracking-wider uppercase text-cyan-300/80">FIELD VIEW</span>
+              <span class="text-slate-400/80">AURORA VANTAGE</span>
+            </div>
           </div>
         </div>
-        <div class="pt-5 mt-4 border-t border-white/10">
-          <a href="https://maps.google.com/?q=63.4057,-19.0716" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-            開啟 Google Maps 導航座標 (63.4057°N, 19.0716°W)
+
+        <div class="pt-4 mt-4 border-t border-white/10 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=63.4057,-19.0716" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>開啟 Google Maps 座標 (63.4057°N, 19.0716°W)</span>
+            <span class="text-[10px] text-cyan-400">↗</span>
           </a>
         </div>
       </div>
 
-      <!-- Spot 5: 眾神瀑布 Goðafoss -->
-      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all lg:col-span-1 md:col-span-2">
-        <div class="space-y-3">
+      <!-- Spot: 眾神瀑布 Goðafoss -->
+      <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 p-6 rounded-none flex flex-col justify-between shadow-xl transition-all group overflow-hidden lg:col-span-1 md:col-span-2">
+        <div class="space-y-4">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-mono font-bold text-cyan-300">05 / NORTH ICELAND</span>
+            <span class="text-xs font-mono font-bold text-cyan-300 tracking-wider">05 / NORTH ICELAND</span>
             <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/30 text-cyan-300">Bortle Class 1</span>
           </div>
-          <h3 class="font-editorial text-2xl text-white">眾神瀑布 Goðafoss</h3>
-          <p class="text-xs text-slate-300 leading-relaxed font-light">
-            北部阿克雷里與米湖之間的傳奇半圓形瀑布。公元 1000 年冰島改奉基督教時異教神像被擲入此處。冬季瀑布半結冰，極光跨越弧形冰柱極度神聖。
-          </p>
-          <div class="p-3 bg-black/40 border border-white/5 space-y-1.5 text-[11px] font-mono text-slate-300">
-            <div>🌌 <strong class="text-white">光害等級：</strong>等級 1（無光害極境 / Bortle Class 1）</div>
-            <div>📸 <strong class="text-white">前景重點：</strong>半環形巨型瀑布水霧、冬季藍冰柱與玄武岩河谷</div>
-            <div>⚠️ <strong class="text-amber-300">安全提醒：</strong>峽谷兩側懸崖無欄杆處積雪鬆軟，夜間觀測務必留在安全觀景步道內。</div>
+          
+          <div>
+            <h3 class="font-editorial text-2xl text-white group-hover:text-cyan-300 transition-colors leading-snug">眾神瀑布 Goðafoss</h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light mt-2">
+              北部阿克雷里與米湖之間的傳奇半圓形瀑布。公元 1000 年冰島改奉基督教時異教神像被擲入此處。冬季瀑布半結冰，極光跨越弧形冰柱極度神聖。
+            </p>
+          </div>
+
+          <!-- 參數與安全重點 (清晰鮮明) -->
+          <div class="p-3.5 bg-black/50 border border-white/10 space-y-2 text-xs font-mono text-slate-200">
+            <div>🌌 <strong class="text-cyan-200 font-semibold">光害等級：</strong>等級 1（無光害極境 / Bortle Class 1）</div>
+            <div>📸 <strong class="text-cyan-200 font-semibold">前景重點：</strong>半環形巨型瀑布水霧、冬季藍冰柱與玄武岩河谷</div>
+            <div class="leading-relaxed">⚠️ <strong class="text-amber-300 font-semibold">安全提醒：</strong><span class="text-slate-300">峽谷兩側懸崖無欄杆處積雪鬆軟，夜間觀測務必留在安全觀景步道內。</span></div>
+          </div>
+
+          <!-- 圖片放置於文字下方（精美雅緻不喧賓奪主，半透明靜謐景觀） -->
+          <div class="relative w-full h-32 sm:h-36 overflow-hidden rounded-none border border-white/10 bg-slate-950/80 mt-2">
+            <img src="images/aurora-spots/godafoss.png" alt="Goðafoss Aurora Borealis" class="w-full h-full object-cover object-center opacity-65 group-hover:opacity-90 group-hover:scale-105 filter brightness-90 contrast-105 transition-all duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-transparent to-transparent pointer-events-none"></div>
+            <div class="absolute bottom-2 left-3 right-3 flex items-center justify-between pointer-events-none text-[10px] font-mono text-slate-400">
+              <span class="tracking-wider uppercase text-cyan-300/80">FIELD VIEW</span>
+              <span class="text-slate-400/80">AURORA VANTAGE</span>
+            </div>
           </div>
         </div>
-        <div class="pt-5 mt-4 border-t border-white/10">
-          <a href="https://maps.google.com/?q=65.6828,-17.5502" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-            開啟 Google Maps 導航座標 (65.6828°N, 17.5502°W)
+
+        <div class="pt-4 mt-4 border-t border-white/10 flex items-center justify-between">
+          <a href="https://maps.google.com/?q=65.6828,-17.5502" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors inline-flex items-center gap-1.5">
+            <span>開啟 Google Maps 座標 (65.6828°N, 17.5502°W)</span>
+            <span class="text-[10px] text-cyan-400">↗</span>
           </a>
         </div>
       </div>
-
     </div>
   </section>
 
