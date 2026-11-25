@@ -2244,6 +2244,10 @@
           : (isCamper ? 'Campervan Planet 冰島露營車比價' : 'DiscoverCars 冰島權威租車比價');
         const imgUrl = v.image || 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80';
 
+        const fRoadBadgeClass = v.fRoadAllowed
+          ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40'
+          : 'bg-rose-500/20 text-rose-300 border-rose-500/40';
+
         return `
           <div class="bg-[#070D16]/90 backdrop-blur-xl rounded-2xl border border-white/10 hover:border-cyan-400/50 transition-all duration-500 h-full flex flex-col justify-between group shadow-2xl overflow-hidden hover:-translate-y-1.5 hover:shadow-[0_0_30px_rgba(34,211,238,0.25)] relative">
             
