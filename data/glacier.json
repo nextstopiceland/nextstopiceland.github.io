@@ -603,7 +603,16 @@
       "tourAnchorTextEn": "Jump to Sólheimajökull & Katla Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂南岸冰川團",
-      "gygDirectLabelEn": "Book South Coast Glacier Tours on GetYourGuide"
+      "gygDirectLabelEn": "Book South Coast Glacier Tours on GetYourGuide",
+      "dangerLevel": "EXTREME",
+      "dangerTitleZh": "極高危險挑戰性：火山灰地熱融雪陷阱 ＆ 隱藏暗裂隙",
+      "dangerTitleEn": "HIGH RISK: Subglacial Geothermal Melting & Hidden Crevasses",
+      "geoCoordinatesZh": "冰島南部海岸 • 米達爾斯冰原西南邊緣 (63.5303°N, 19.3694°W)",
+      "geoCoordinatesEn": "South Coast Iceland • SW Mýrdalsjökull Ice Cap (63.5303°N, 19.3694°W)",
+      "meltRiskZh": "【春夏季融雪與地熱洪流】底層 Katla 活火山地熱活動持續，每年 5-9 月表面積雪融化形成深達 30 公尺的垂直冰井（Moulins）。黑火山灰會加速吸熱融冰，嚴禁踏入灰黑鬆軟無支撐區域。",
+      "meltRiskEn": "Katla subglacial heat triggers massive summer thaw (May-Sept), carving 30m vertical moulins. Dark volcanic tephra absorbs sunlight, rapidly eroding ice stability.",
+      "terrainHazardsZh": "黑冰表面極滑，無配戴專業 10-12 齒 B2 冰爪易摔落冰裂谷；下沉暴風（Katabatic Winds）最高陣風達 30m/s，極易引發失溫。",
+      "terrainHazardsEn": "Slick volcanic black ice requires 10-12 point B2 crampons. Katabatic gusts exceed 30m/s, presenting immediate hypothermia risk."
     },
     {
       "id": "southeast-giant-ice-cap",
@@ -642,7 +651,16 @@
       "tourAnchorTextEn": "Jump to Vatnajökull 5h Deep Trek ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Glacier+Hike+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂瓦特納深度健行",
-      "gygDirectLabelEn": "Book Vatnajökull Deep Trek on GetYourGuide"
+      "gygDirectLabelEn": "Book Vatnajökull Deep Trek on GetYourGuide",
+      "dangerLevel": "CRITICAL",
+      "dangerTitleZh": "極高危險挑戰性：歐洲最大冰帽深淵裂隙 ＆ 融雪冰洞坍塌",
+      "dangerTitleEn": "CRITICAL RISK: Bottomless Crevasse Labyrinth & Seasonal Thaw Cave Collapse",
+      "geoCoordinatesZh": "冰島東南部 • 瓦特納國家公園 (64.0163°N, 16.9667°W)",
+      "geoCoordinatesEn": "Southeast Iceland • Vatnajökull National Park (64.0163°N, 16.9667°W)",
+      "meltRiskZh": "【天然水晶藍冰洞季節性融解】每年 4 月底至 10 月初因氣溫回升與融雪洪流，天然藍冰洞頂部結構劇烈弱化變薄，存在致命落冰與局部坍塌風險，非合格嚮導檢驗期間絕對禁止入內。",
+      "meltRiskEn": "Natural crystal blue ice caves structurally destabilize during spring-summer thaw (Late April-Oct). Fatal ceiling icefalls occur; unguided entry strictly banned.",
+      "terrainHazardsZh": "冰原厚度達 400-900 公尺，深不見底的暗裂隙常被一層薄雪（Snow Bridge）覆蓋，踏穿即墜入百米深淵；強風吹拂下能見度瞬降至 0 公尺（白盲現象 Whiteout）。",
+      "terrainHazardsEn": "Ice thickness up to 900m with treacherous snow-bridged crevasses. Severe blizzard whiteouts drop visibility to absolute zero within minutes."
     },
     {
       "id": "highland-interior-ice-cap",
@@ -681,7 +699,16 @@
       "tourAnchorTextEn": "Jump to Langjökull Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Langjokull+Ice+Tunnel+Snowmobile&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂朗格冰川行程",
-      "gygDirectLabelEn": "Book Langjökull Tours on GetYourGuide"
+      "gygDirectLabelEn": "Book Langjökull Tours on GetYourGuide",
+      "dangerLevel": "EXTREME",
+      "dangerTitleZh": "極高危險挑戰性：中央高地極端白盲暴雪 ＆ 融雪地表雪崩",
+      "dangerTitleEn": "EXTREME RISK: Highland Whiteout Blizzards & Slush Avalanches",
+      "geoCoordinatesZh": "冰島中央高地西部 • 朗格冰原山脈 (64.6644°N, 20.5786°W)",
+      "geoCoordinatesEn": "West Central Highlands • Langjökull Ice Cap Ridge (64.6644°N, 20.5786°W)",
+      "meltRiskZh": "【高原積雪快速液化（Slush）】初夏高地日照強烈，厚積雪層底層快速液化成「冰雪爛泥流」，普通 4x4 車輛一旦誤入將瞬間陷入底盤，雪地摩托車若偏離標記路線恐跌落融雪塌陷孔。",
+      "meltRiskEn": "Early summer sun liquefies snow into deep slush layers. Standard 4x4s immediately bottom out, and off-trail snowmobiles risk falling into thaw sinkholes.",
+      "terrainHazardsZh": "四周無天然遮蔽物，冬春季常遭遇極端高壓白盲，氣溫驟降至 -20°C，風速可秒達狂暴級 35m/s；自駕遊客絕對不可擅自駛入未開放之 F-Road 高原道路。",
+      "terrainHazardsEn": "Completely exposed barren plateau. Winter temps drop to -20°C with 35m/s arctic storms. Unauthorized entry onto closed F-roads is life-threatening."
     },
     {
       "id": "falljokull-glacier",
@@ -720,7 +747,16 @@
       "tourAnchorTextEn": "Jump to 5h Advanced Glacier Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Falljokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂法爾冰川長程團",
-      "gygDirectLabelEn": "Book Falljökull Long Trek on GetYourGuide"
+      "gygDirectLabelEn": "Book Falljökull Long Trek on GetYourGuide",
+      "dangerLevel": "TECHNICAL",
+      "dangerTitleZh": "極高危險挑戰性：破碎巨型冰瀑崩落 ＆ 垂直冰柱碎裂",
+      "dangerTitleEn": "TECHNICAL DANGER: Icefall Serac Collapses & Sheer Wall Cleaving",
+      "geoCoordinatesZh": "斯卡夫塔山東南側 • 法爾冰川墜落冰瀑區 (63.9800°N, 16.8200°W)",
+      "geoCoordinatesEn": "SE Skaftafell Outlet • Falljökull Icefall Basin (63.9800°N, 16.8200°W)",
+      "meltRiskZh": "【活動式冰瀑崩塌（Serac Fall）】法爾冰川是全冰島坡度最陡的冰舌之一。夏季劇烈融雪使冰川以每日數公分速度快速滑移，重達數噸的直立冰塔（Seracs）隨時可能無預警崩裂坍塌。",
+      "meltRiskEn": "Steepest glacier tongue in Iceland. Summer melt accelerates glacier slide, causing multi-ton serac ice towers to collapse without acoustic warning.",
+      "terrainHazardsZh": "需手持雙冰斧與前齒攀爬冰爪進行垂直攀冰。冰壁表面融水成瀑布，冰質脆硬交錯，易引發落石與尖銳碎冰噴濺，全員必須佩戴符合 UIAA 認證之防落石頭盔。",
+      "terrainHazardsEn": "Demands technical ice axes and front-point crampons. Rapid surface melt streams loosen sharp rockfall; UIAA helmets are mandatory at all times."
     },
     {
       "id": "hvannadalshnukur-oraefajokull",
@@ -759,7 +795,16 @@
       "tourAnchorTextEn": "Jump to Vatnajökull Advanced Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Hvannadalshnukur+Summit+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 查詢冰島最高峰遠征",
-      "gygDirectLabelEn": "Check Hvannadalshnúkur Expedition on GetYourGuide"
+      "gygDirectLabelEn": "Check Hvannadalshnúkur Expedition on GetYourGuide",
+      "dangerLevel": "EXTREME",
+      "dangerTitleZh": "極高危險挑戰性：冰島最高峰 2,110m 缺氧失溫 ＆ 活火山地熱突沸",
+      "dangerTitleEn": "EXTREME ENDURANCE: 2,110m Alpine Hypothermia & Active Subglacial Caldera",
+      "geoCoordinatesZh": "厄賴法冰原 (Öræfajökull) 活火山破火山口頂峰 (63.9833°N, 16.6500°W)",
+      "geoCoordinatesEn": "Öræfajökull Volcanic Caldera Peak • Iceland Summit (63.9833°N, 16.6500°W)",
+      "meltRiskZh": "【高空雪橋融穿與冰川泥流（Jökulhlaup）】橫跨火山口邊緣時，深雪覆蓋的萬年巨大裂谷寬達數公尺，春末午後強日照會迅速融化雪橋支撐力，全員必須進行雙繩隊結組互保（Roped Party）。",
+      "meltRiskEn": "High-altitude snow bridges spanning giant caldera crevasses melt rapidly on sunny afternoons. Roped travel and crevasse rescue readiness are compulsory.",
+      "terrainHazardsZh": "全程 10–14 小時高強度耐力攀登，垂直爬升超過 2,000 公尺！高海拔氣溫隨時驟降至 -15°C 以下，突發暴風雪將導致完全迷途，體能耗盡引發重度失溫致死率極高。",
+      "terrainHazardsEn": "Strenuous 10-14h ascent with >2,000m vertical climb. High-altitude blizzard drops temps below -15°C, creating catastrophic disorientation."
     },
     {
       "id": "svinafellsjokull-glacier",
@@ -798,7 +843,16 @@
       "tourAnchorTextEn": "Jump to Vatnajökull & Svínafellsjökull Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Svinafellsjokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂斯維納山健行",
-      "gygDirectLabelEn": "Book Svínafellsjökull Trek on GetYourGuide"
+      "gygDirectLabelEn": "Book Svínafellsjökull Trek on GetYourGuide",
+      "dangerLevel": "HIGH HAZARD",
+      "dangerTitleZh": "極高危險挑戰性：岩壁大規模走山塌方 ＆ 巨型冰脊斷裂",
+      "dangerTitleEn": "HIGH HAZARD: Mountain Slope Rock Avalanches & Ridge Cleaving",
+      "geoCoordinatesZh": "瓦特納國家公園 • 斯維納山山谷 (64.0080°N, 16.8800°W)",
+      "geoCoordinatesEn": "Vatnajökull National Park • Svínafell Alpine Valley (64.0080°N, 16.8800°W)",
+      "meltRiskZh": "【全球暖化冰體支撐消失引發山體滑坡】因冰川厚度急遽退縮，兩側陡峭山壁失去冰體支撐，曾於山谷上方監測到長達 1 公里的山體開裂帶，在融雪與強降雨期間具備突發大規模落石威脅。",
+      "meltRiskEn": "Rapid glacier thinning stripped support from lateral rock walls. A 1km active slope fissure overlooks the route, posing critical landslide hazards during rain/melt.",
+      "terrainHazardsZh": "冰脊如刀刃般陡峭，兩側皆為幾十公尺深的湛藍深溝。未結組或未佩戴安全吊帶（Harness）者一旦腳底冰爪勾到褲管失足，將難以進行自體滑落制動（Self-Arrest）。",
+      "terrainHazardsEn": "Knife-edge serac ridges flanked by sheer chasms. Any trip on crampon points without harness and tether leads to uncontrollable slide."
     },
     {
       "id": "snaefellsjokull-glacier",
@@ -837,7 +891,16 @@
       "tourAnchorTextEn": "Jump to Snæfellsnes & Glacier Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Snaefellsnes+Peninsula+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 預訂斯奈山探險",
-      "gygDirectLabelEn": "Book Snæfellsnes Tours on GetYourGuide"
+      "gygDirectLabelEn": "Book Snæfellsnes Tours on GetYourGuide",
+      "dangerLevel": "VOLCANIC/ALPINE",
+      "dangerTitleZh": "極高危險挑戰性：海洋性突發狂暴強風 ＆ 火山口深部雪崩",
+      "dangerTitleEn": "VOLCANIC/ALPINE: Sudden Maritime Gale Storms & Crater Slush Avalanches",
+      "geoCoordinatesZh": "斯奈山半島最西端 • 斯奈菲爾活火山冰帽 (64.8057°N, 23.7731°W)",
+      "geoCoordinatesEn": "Westernmost Snæfellsnes • Snæfellsjökull Stratovolcano (64.8057°N, 23.7731°W)",
+      "meltRiskZh": "【大西洋水氣驟暖融雪】因三面環海，大西洋暖流氣團常在數小時內令山頂氣溫飆升至零上，引發火山外輪山陡坡上的濕雪雪崩（Wet Snow Avalanches），融雪徑流破壞登山步道痕跡。",
+      "meltRiskEn": "Maritime Atlantic weather brings rapid temperature spikes, triggering wet snow avalanches down steep crater slopes and obliterating trails.",
+      "terrainHazardsZh": "北大西洋突發強烈氣旋常吹襲 30-40m/s 的破壞性狂風，能輕易將成年人吹倒滾落山坡；雲霧常在 10 分鐘內完全籠罩山頭，缺乏 GPS 航跡導引極易墜入海蝕懸崖。",
+      "terrainHazardsEn": "Destructive Atlantic gales reach 40m/s, capable of blowing hikers off ridges. Dense marine fog causes immediate whiteout above steep coastal cliffs."
     },
     {
       "id": "hofsjokull-highland",
@@ -876,7 +939,16 @@
       "tourAnchorTextEn": "Jump to 8 Glacier Tours ↓",
       "gygDirectUrl": "https://www.getyourguide.com/s/?q=Iceland+Highlands+Glacier+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "gygDirectLabelZh": "直連 GetYourGuide 探索高地冰原行程",
-      "gygDirectLabelEn": "Explore Highland Tours on GetYourGuide"
+      "gygDirectLabelEn": "Explore Highland Tours on GetYourGuide",
+      "dangerLevel": "ISOLATED EXTREME",
+      "dangerTitleZh": "極高危險挑戰性：無人荒原極致孤立 ＆ 致命深河急流阻絕",
+      "dangerTitleEn": "ISOLATED EXTREME: Zero Civilization Support & Glacial River Surges",
+      "geoCoordinatesZh": "冰島幾何正中心 • 霍夫斯冰原無人區 (64.8167°N, 18.8167°W)",
+      "geoCoordinatesEn": "Geometric Center of Iceland • Hofsjökull Wilderness (64.8167°N, 18.8167°W)",
+      "meltRiskZh": "【午後融雪冰川河突發暴漲】中央高地廣大冰原在夏季午後融水量驚人，數十條無橋樑渡河點（如 F35 支線）水深可能從 30 公分突發暴漲至 1.2 公尺以上，足以沖翻所有改裝越野車。",
+      "meltRiskEn": "Afternoon glacial melt causes unbridged highland rivers to swell from 30cm to over 1.2m deep within hours, easily washing away 4x4 vehicles.",
+      "terrainHazardsZh": "全冰島最孤立荒野，方圓 50 公里內無任何居民與醫療支援！手機信號幾乎全盲，一旦車輛拋錨或人員受傷，救援隊（ICE-SAR）需 4-8 小時以上方能抵達，必須攜帶衛星通訊儀（Garmin inReach）。",
+      "terrainHazardsEn": "Most isolated territory in Iceland. Zero cellular coverage and nearest help >50km away. ICE-SAR response takes 4-8+ hours; satellite beacon is essential."
     }
   ],
   "itineraries": [
