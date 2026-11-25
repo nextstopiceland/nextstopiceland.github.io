@@ -45,8 +45,8 @@ const AFFILIATE_CONFIG = {
   tripParams: ""
 };
 
-// Trip.com 飯店分潤專屬參數（預留空間方便填入 Trip.com 聯盟參數，例如 Allianceid=你的ID&SID=你的SID）
-let TRIP_AFFILIATE_QUERY = '';
+// Trip.com 飯店分潤專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
+let TRIP_AFFILIATE_QUERY = 'Allianceid=15214&sid=1209576';
 
 /**
  * 取得 Trip.com 飯店精準分潤搜尋與預訂 URL
