@@ -6,6 +6,18 @@
  */
 
 // 1. 全域分潤設定檔
+// 全域分潤直連對照表 (AFFILIATE_LINKS)
+const AFFILIATE_LINKS = {
+  campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
+  discoverCars: "https://discovercars.tpk.lu/sUldB222",
+  hotels: "https://hotels.tpk.lu/uK6ia0Jf",
+  expedia: "https://expedia.tpk.lu/64QomGwo",
+  viator: "https://viator.tpk.lu/j9gLhFjQ",
+  yesim: "https://yesim.tpk.lu/uMFlbh7Z",
+  tripadvisor: "https://tripadvisor.tpk.lu/EaPQmZiF",
+  kkday: "https://kkday.tpk.lu/SZ7kd8Gl"
+};
+
 const AFFILIATE_CONFIG = {
   // 1. GetYourGuide 官方合作夥伴 ID（已開通分潤追蹤碼）
   gygPartnerId: "OP5GPUI",
@@ -19,6 +31,7 @@ const AFFILIATE_CONFIG = {
 
   // 4. 露營車專屬歐美比價聯盟變數（預留填入 DiscoverCars 或 Motorhome Republic 專屬參數，例如 "aff_id=XXXXXXX"）
   campervanAffParams: "",
+  campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
 
   // 5. RentalCover / 車險聯盟變數（預留填入 RentalCover Affiliate ID 或參數，例如 "aff_id=XXXXXXX"）
   rentalCoverAffParams: "",
@@ -110,7 +123,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
 
   // 2. 【露營車自駕與比價 (campervan / motorhome)】
   if (['campervan', 'motorhome'].includes(t)) {
-    return 'https://discovercars.tpk.lu/sUldB222';
+    return 'https://www.campervanplanet.com/iceland-rv-rental';
   }
 
   // 3.5. 【車險與零自負額全險 (insurance / car-insurance / rentalcover)】
@@ -145,7 +158,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 3. 【自駕租車與 4x4 越野車 (car / rental / 4x4 / drive)】
-  if (['car', 'campervan', 'rental', '4x4', 'drive'].includes(t)) {
+  if (['car', 'rental', '4x4', 'drive'].includes(t)) {
     return 'https://discovercars.tpk.lu/sUldB222';
   }
 
