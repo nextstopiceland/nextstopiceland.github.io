@@ -438,7 +438,7 @@
   <!-- ======================================================== -->
   <!-- 3. DESTINATIONS 區塊 (還原截圖中段 3 張高縱深沉浸式大卡) -->
   <!-- ======================================================== -->
-  <section id="expeditions" class="max-w-6xl mx-auto px-6 py-16">
+  <section id="expeditions" class="max-w-5xl mx-auto px-6 py-16">
     
     <!-- 頂部標題與說明 -->
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
@@ -1325,18 +1325,14 @@
           titleEn: 'Panorama Glass Lodge',
           badgeZh: '全景玻璃屋首選',
           badgeEn: 'GLASS LODGE',
-          subZh: '海拉 (Hella) • 直面海克拉活火山',
-          subEn: 'Hella • Facing Hekla Volcano',
+          subZh: '海拉 (Hella) • 直面火山',
+          subEn: 'Hella • Facing Volcano',
           advanceZh: '需提早 6 至 9 個月前預約',
           advanceEn: 'Book 6–9 months in advance',
           bookingQuery: 'Panorama Glass Lodge Iceland',
           imageUrl: 'images/lodges/panorama-glass-lodge.jpg',
-          priceZh: '€550 起 / 晚',
-          priceEn: 'From €550 / night',
           accentColor: 'cyan',
-          rating: '★ 4.96 極光率',
-          descZh: '三面全景落地玻璃穹頂，躺臥羊毛大床仰望綠光流轉，附 39°C 戶外私密地熱溫泉木桶。',
-          descEn: 'Panoramic glass ceiling overlooking Arctic skies with outdoor private thermal hot tub.'
+          rating: '★ 4.96'
         },
         {
           id: 'the-retreat-blue-lagoon',
@@ -1344,18 +1340,14 @@
           titleEn: 'The Retreat at Blue Lagoon',
           badgeZh: '頂級五星奢華',
           badgeEn: '5★ LUXURY SUITE',
-          subZh: '格林達維克 • 私密藍湖溫泉水門',
-          subEn: 'Grindavík • Private Geothermal Lagoon',
+          subZh: '格林達維克 • 私密藍湖溫泉',
+          subEn: 'Grindavík • Private Lagoon',
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
           bookingQuery: 'The Retreat at Blue Lagoon Iceland',
           imageUrl: 'images/lodges/the-retreat-blue-lagoon.jpg',
-          priceZh: '€1,200 起 / 晚',
-          priceEn: 'From €1,200 / night',
           accentColor: 'emerald',
-          rating: '★ 4.98 地標奢宿',
-          descZh: '冰島唯一超五星隱世酒店！套房推門直通專屬私密藍湖溫泉水道，尊享火山地熱水療儀式。',
-          descEn: 'Direct private access into serene Blue Lagoon mineral waters with luxury spa treatments.'
+          rating: '★ 4.98'
         },
         {
           id: 'torfhus-retreat',
@@ -1363,105 +1355,99 @@
           titleEn: 'Torfhús Retreat',
           badgeZh: '維京草皮屋獨立溫泉',
           badgeEn: 'TURF VILLA & SPA',
-          subZh: '塞爾福斯 (Selfoss) • 冰島黃金圈核心',
-          subEn: 'Selfoss • Golden Circle Heart',
+          subZh: '塞爾福斯 (Selfoss) • 黃金圈',
+          subEn: 'Selfoss • Golden Circle',
           advanceZh: '需提早 3 至 5 個月前預約',
           advanceEn: 'Book 3–5 months in advance',
           bookingQuery: 'Torfhus Retreat Selfoss',
           imageUrl: 'images/lodges/torfhus-retreat.jpg',
-          priceZh: '€600 起 / 晚',
-          priceEn: 'From €600 / night',
           accentColor: 'amber',
-          rating: '★ 4.95 零光害',
-          descZh: '致敬維京傳統草皮屋頂設計，每棟獨立別墅均砌有玄武岩戶外地熱溫泉池，開門即望極光。',
-          descEn: 'Authentic turf-roofed chalets each featuring a private outdoor basalt geothermal plunge pool.'
+          rating: '★ 4.95'
         }
       ];
 
-      container.className = "grid grid-cols-1 md:grid-cols-3 gap-6";
+      container.className = "grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6";
 
       container.innerHTML = topLodges.map(item => {
         const title = item.titleZh;
         const badge = isEn ? item.badgeEn : item.badgeZh;
         const sub = isEn ? item.subEn : item.subZh;
         const advance = isEn ? item.advanceEn : item.advanceZh;
-        const desc = isEn ? item.descEn : item.descZh;
-        const price = isEn ? item.priceEn : item.priceZh;
-        const bookingUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(item.bookingQuery)}&aid=`;
-        const hotelsUrl = 'https://hotels.tpk.lu/uK6ia0Jf';
-        const tripUrl = (typeof getTripHotelUrl === 'function') 
+        const hotelsUrl = "https://hotels.tpk.lu/uK6ia0Jf";
+        const tripUrl = (typeof getTripHotelUrl === "function") 
           ? getTripHotelUrl(item.titleEn) 
           : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}`;
 
         let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
-        let badgeColor = "bg-cyan-950/80 text-cyan-300 border-cyan-400/40";
-        let advanceBadge = "bg-cyan-500/20 text-cyan-300 border-cyan-400/40";
-        if (item.accentColor === 'emerald') {
+        let badgeColor = "bg-black/75 text-cyan-300 border-cyan-400/40";
+        let advanceTextColor = "text-cyan-300/90";
+        if (item.accentColor === "emerald") {
           borderClasses = "border-emerald-500/30 hover:border-emerald-400 hover:shadow-[0_10px_30px_rgba(16,185,129,0.25)]";
-          badgeColor = "bg-emerald-950/80 text-emerald-300 border-emerald-400/40";
-          advanceBadge = "bg-emerald-500/20 text-emerald-300 border-emerald-400/40";
-        } else if (item.accentColor === 'amber') {
+          badgeColor = "bg-black/75 text-emerald-300 border-emerald-400/40";
+          advanceTextColor = "text-emerald-300/90";
+        } else if (item.accentColor === "amber") {
           borderClasses = "border-amber-500/30 hover:border-amber-400 hover:shadow-[0_10px_30px_rgba(245,158,11,0.25)]";
-          badgeColor = "bg-amber-950/80 text-amber-300 border-amber-400/40";
-          advanceBadge = "bg-amber-500/20 text-amber-300 border-amber-400/40";
+          badgeColor = "bg-black/75 text-amber-300 border-amber-400/40";
+          advanceTextColor = "text-amber-300/90";
         }
 
         return `
-          <div class="group relative rounded-2xl overflow-hidden bg-[#070D16]/90 border ${borderClasses} transition-all duration-500 hover:-translate-y-1.5 flex flex-col justify-between backdrop-blur-xl">
-            <div>
-              <div class="relative w-full aspect-[16/10] overflow-hidden">
-                <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-95">
-                <div class="absolute inset-0 bg-gradient-to-t from-[#070D16] via-transparent to-black/30"></div>
-                <div class="absolute top-3 left-3">
-                  <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold ${badgeColor} border backdrop-blur-md">
-                    ${badge}
-                  </span>
-                </div>
-                <div class="absolute top-3 right-3">
-                  <span class="px-2 py-0.5 rounded-md text-[10px] font-mono bg-black/80 text-amber-300 border border-amber-400/30">
-                    ${item.rating}
-                  </span>
-                </div>
-                <div class="absolute bottom-2.5 left-3 text-[11px] text-slate-300 font-mono flex items-center gap-1">
-                  <i data-lucide="map-pin" class="w-3 h-3 text-cyan-400"></i>
-                  <span>${sub}</span>
-                </div>
+          <div class="group relative rounded-2xl overflow-hidden bg-[#070D16]/95 border ${borderClasses} transition-all duration-500 hover:-translate-y-1.5 flex flex-col justify-between backdrop-blur-xl shadow-xl">
+            <!-- 主視覺：高縱深完整大圖，主視覺呈現整張照片 -->
+            <div class="relative w-full aspect-[4/5] sm:aspect-[3/4] overflow-hidden bg-slate-950">
+              <img src="${item.imageUrl}" alt="${title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-95 group-hover:brightness-100">
+              
+              <!-- 極簡暗影漸層（僅覆蓋頂部標籤與底部地標，完全不遮擋主照片） -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40 pointer-events-none"></div>
+
+              <!-- 頂部浮動標籤與評分 -->
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between pointer-events-none">
+                <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold ${badgeColor} border backdrop-blur-md shadow-sm">
+                  ${badge}
+                </span>
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono bg-black/80 text-amber-300 border border-amber-400/30 backdrop-blur-md shadow-sm">
+                  ${item.rating}
+                </span>
               </div>
 
-              <div class="p-5 space-y-3">
-                <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
-                  ${title}
-                </h3>
-                
-                <p class="text-xs text-slate-300/80 leading-relaxed font-light">
-                  ${desc}
-                </p>
-
-                <!-- 關鍵亮點：提早預約週期醒目標籤 -->
-                <div class="p-2.5 rounded-none border ${advanceBadge} flex items-center gap-2 text-xs font-mono">
-                  <i data-lucide="calendar-clock" class="w-4 h-4 shrink-0"></i>
-                  <span class="font-bold tracking-wide">${advance}</span>
-                </div>
+              <!-- 圖片底部輕巧位置標示 -->
+              <div class="absolute bottom-2.5 left-3 text-[11px] text-white/90 font-mono flex items-center gap-1 drop-shadow-md pointer-events-none">
+                <i data-lucide="map-pin" class="w-3 h-3 text-cyan-400 shrink-0"></i>
+                <span class="truncate">${sub}</span>
               </div>
             </div>
 
-            <div class="p-5 pt-3 border-t border-white/10 flex items-center justify-between bg-black/30 font-mono text-xs">
-              <a href="${hotelsUrl}" target="_blank" rel="noopener noreferrer"
-                 title="在 Hotels.com 預約：${title}"
-                 class="text-rose-300 hover:text-white underline underline-offset-4 decoration-rose-400/50 hover:decoration-white transition-colors">
-                hotel.com預約
-              </a>
-              <a href="${tripUrl}" target="_blank" rel="noopener noreferrer"
-                 title="在 Trip.com 亞洲訂房找房間：${title}"
-                 class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
-                booking亞洲訂房
-              </a>
+            <!-- 下方緊湊資訊區：文字緊湊精煉，預約提醒直列下方 -->
+            <div class="p-4 space-y-2.5 text-left">
+              <h3 class="text-base sm:text-lg font-bold text-white group-hover:text-cyan-300 transition-colors leading-snug truncate">
+                ${title}
+              </h3>
+              
+              <!-- 提早預約文字提醒（極簡無外框文字顯示於下方） -->
+              <div class="flex items-center gap-1.5 text-xs font-mono ${advanceTextColor}">
+                <i data-lucide="calendar-clock" class="w-3.5 h-3.5 shrink-0"></i>
+                <span class="tracking-wide">${advance}</span>
+              </div>
+
+              <!-- 左右對齊分潤訂房文字連結 -->
+              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between font-mono text-xs">
+                <a href="${hotelsUrl}" target="_blank" rel="noopener noreferrer"
+                   title="在 Hotels.com 預約：${title}"
+                   class="text-rose-300 hover:text-white underline underline-offset-4 decoration-rose-400/50 hover:decoration-white transition-colors">
+                  hotel.com預約
+                </a>
+                <a href="${tripUrl}" target="_blank" rel="noopener noreferrer"
+                   title="在 Trip.com 亞洲訂房找房間：${title}"
+                   class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white transition-colors">
+                  booking亞洲訂房
+                </a>
+              </div>
             </div>
           </div>
         `;
-      }).join('');
+      }).join("");
 
-      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
         window.lucide.createIcons();
       }
     }
