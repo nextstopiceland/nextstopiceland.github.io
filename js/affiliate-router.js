@@ -214,7 +214,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     if (lang === 'zh') {
       if (options.platform === 'trip') {
         const tripKw = kwZh || '冰島機場接送';
-        let tripUrl = `https://tw.trip.com/things-to-do/detail/search?keyword=${encodeURIComponent(tripKw)}`;
+        let tripUrl = `https://tw.trip.com/global-search/searchlist/search/?keyword=${encodeURIComponent(tripKw)}&Allianceid=15214&sid=1209576`;
         if (AFFILIATE_CONFIG.tripParams) {
           tripUrl = appendQueryParams(tripUrl, AFFILIATE_CONFIG.tripParams);
         }
