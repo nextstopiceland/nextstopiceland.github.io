@@ -316,7 +316,7 @@
               冰島公路局 Vegagerðin 現場實景攝影機，直觀判斷山口路面積雪、結冰與能見度
             </p>
             <div class="pt-2 flex justify-center">
-              <button onclick="refreshWebcams()" class="px-3.5 py-1.5 border border-slate-300 bg-white hover:bg-slate-50 text-xs font-mono text-cyan-800 transition-colors flex items-center gap-1.5 cursor-pointer shadow-sm">
+              <button onclick="forceRefreshLiveData(this)" class="px-3.5 py-1.5 border border-slate-300 bg-white hover:bg-slate-50 text-xs font-mono text-cyan-800 transition-colors flex items-center gap-1.5 cursor-pointer shadow-sm">
                 <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-cyan-700"></i>
                 <span data-i18n="btnRefreshCam">刷新相機畫面</span>
               </button>
@@ -328,8 +328,8 @@
             
             <!-- Webcam 1: Hellisheiði -->
             <div class="bg-white border border-slate-200 hover:border-cyan-600/50 rounded-none overflow-hidden flex flex-col justify-between shadow-md transition-all">
-              <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
-                <img id="webcam-img-1" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hellisheidi_1.jpg" alt="Hellisheiði Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80'; this.alt='即時鏡頭離線備援';">
+              <div class="relative aspect-[16/10] bg-[#06101c] overflow-hidden">
+                <img id="webcam-img-1" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hellisheidi_1.jpg" alt="Hellisheiði Web Camera" class="w-full h-full object-cover" onerror="handleWebcamError(this);">
                 <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                   LIVE CAM 01
                 </div>
@@ -353,8 +353,8 @@
 
             <!-- Webcam 2: Reynisfjall -->
             <div class="bg-white border border-slate-200 hover:border-cyan-600/50 rounded-none overflow-hidden flex flex-col justify-between shadow-md transition-all">
-              <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
-                <img id="webcam-img-2" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/reynisfjall_1.jpg" alt="Reynisfjall Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80'; this.alt='即時鏡頭離線備援';">
+              <div class="relative aspect-[16/10] bg-[#06101c] overflow-hidden">
+                <img id="webcam-img-2" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/reynisfjall_1.jpg" alt="Reynisfjall Web Camera" class="w-full h-full object-cover" onerror="handleWebcamError(this);">
                 <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                   LIVE CAM 02
                 </div>
@@ -378,8 +378,8 @@
 
             <!-- Webcam 3: Skaftafell -->
             <div class="bg-white border border-slate-200 hover:border-cyan-600/50 rounded-none overflow-hidden flex flex-col justify-between shadow-md transition-all">
-              <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
-                <img id="webcam-img-3" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/skaftafell_1.jpg" alt="Skaftafell Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80'; this.alt='即時鏡頭離線備援';">
+              <div class="relative aspect-[16/10] bg-[#06101c] overflow-hidden">
+                <img id="webcam-img-3" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/skaftafell_1.jpg" alt="Skaftafell Web Camera" class="w-full h-full object-cover" onerror="handleWebcamError(this);">
                 <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                   LIVE CAM 03
                 </div>
@@ -403,8 +403,8 @@
 
             <!-- Webcam 4: Höfn -->
             <div class="bg-white border border-slate-200 hover:border-cyan-600/50 rounded-none overflow-hidden flex flex-col justify-between shadow-md transition-all">
-              <div class="relative aspect-[16/10] bg-slate-900 overflow-hidden">
-                <img id="webcam-img-4" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hofn_1.jpg" alt="Höfn Web Camera" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=800&q=80'; this.alt='即時鏡頭離線備援';">
+              <div class="relative aspect-[16/10] bg-[#06101c] overflow-hidden">
+                <img id="webcam-img-4" src="https://www.vegagerdin.is/vgdata/vefmyndavelar/hofn_1.jpg" alt="Höfn Web Camera" class="w-full h-full object-cover" onerror="handleWebcamError(this);">
                 <div class="absolute top-2 left-2 px-2 py-0.5 bg-black/80 text-white font-mono text-[10px] border border-white/10">
                   LIVE CAM 04
                 </div>
@@ -454,7 +454,7 @@
           </div>
           <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
             <span id="weather-sync-status">狀態：快取更新完畢</span>
-            <button onclick="fetchRegionalWeatherData(true)" class="p-1.5 border border-white/10 hover:border-cyan-400/40 bg-white/5 text-slate-300 hover:text-white transition-colors" title="立即更新">
+            <button onclick="forceRefreshLiveData(this)" class="p-1.5 border border-white/10 hover:border-cyan-400/40 bg-white/5 text-slate-300 hover:text-white transition-colors" title="立即更新">
               <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
             </button>
           </div>
@@ -1131,9 +1131,13 @@
       if (window.lucide && typeof window.lucide.createIcons === 'function') {
         window.lucide.createIcons();
       }
-      fetchRegionalWeatherData();
+      if (typeof window.forceRefreshLiveData === 'function') {
+        window.forceRefreshLiveData();
+      } else {
+        fetchRegionalWeatherData();
+      }
     });
   </script>
-
+  <script src="js/live-weather-aurora.js"></script>
 </body>
 </html>

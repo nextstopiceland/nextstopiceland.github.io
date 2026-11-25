@@ -723,7 +723,7 @@
           <a href="weather-road.html" class="px-4 py-2 border border-amber-400/40 bg-amber-950/50 hover:bg-amber-900/60 text-amber-200 text-xs font-mono transition-colors">
             1 號公路天氣與路況中心 ↓
           </a>
-          <button onclick="refreshLiveHudData(true)" class="p-2 border border-white/10 bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white transition-colors" title="重新整理數據">
+          <button onclick="forceRefreshLiveData(this)" class="p-2 border border-white/10 bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white transition-colors" title="重新整理數據">
             <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
           </button>
         </div>
@@ -2337,8 +2337,13 @@
       const icon = btnElement ? btnElement.querySelector('i') : null;
       if (icon) icon.classList.add('animate-spin');
 
+      if (typeof window.forceRefreshLiveData === 'function') {
+        await window.forceRefreshLiveData(btnElement);
+      } else {
+        await fetchLiveNoaaKp();
+      }
+
       await Promise.all([
-        fetchLiveNoaaKp(),
         auroraData.hotspots ? fetchLandmarksWeather(auroraData.hotspots) : Promise.resolve(),
         auroraData.radarGrid ? fetchRadarGridWeather(auroraData.radarGrid) : Promise.resolve()
       ]);
