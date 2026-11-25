@@ -233,7 +233,7 @@
       "badgeZh": "金圈必訪地標",
       "badgeEn": "Golden Circle Icon",
       "accentColor": "cyan",
-      "imageUrl": "https://images.unsplash.com/photo-1642760421906-a748c1a45907?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/gullfoss-geysir.png",
       "alt": "Gullfoss Waterfall & Strokkur Geyser",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -264,7 +264,7 @@
       "badgeZh": "水簾洞秘境",
       "badgeEn": "Walk Behind Falls",
       "accentColor": "emerald",
-      "imageUrl": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/seljalandsfoss-waterfall.png",
       "alt": "Seljalandsfoss Waterfall",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -295,7 +295,7 @@
       "badgeZh": "雙彩虹巨瀑",
       "badgeEn": "Rainbow Giant Fall",
       "accentColor": "teal",
-      "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/skogafoss-waterfall.png",
       "alt": "Skógafoss Rainbow Fall",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -326,7 +326,7 @@
       "badgeZh": "世界十大最美海灘",
       "badgeEn": "Top 10 Wild Beach",
       "accentColor": "amber",
-      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/reynisfjara-black-beach.png",
       "alt": "Reynisfjara Black Sand Beach",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -357,7 +357,7 @@
       "badgeZh": "千年藍冰奇蹟",
       "badgeEn": "Glacial Diamond Wonder",
       "accentColor": "cyan",
-      "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/jokulsarlon-diamond-beach.png",
       "alt": "Jökulsárlón & Diamond Beach",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -388,7 +388,7 @@
       "badgeZh": "新生火山熔岩",
       "badgeEn": "Active Basalt Fissure",
       "accentColor": "amber",
-      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/fagradalsfjall-volcano.png",
       "alt": "Fagradalsfjall Volcano Lava Field",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -419,7 +419,7 @@
       "badgeZh": "火山孤島傳奇",
       "badgeEn": "Offshore Volcano Isle",
       "accentColor": "emerald",
-      "imageUrl": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/vestmannaeyjar-volcano-island.png",
       "alt": "Vestmannaeyjar Volcanic Islands",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
@@ -450,7 +450,7 @@
       "badgeZh": "歐洲水量第一狂瀑",
       "badgeEn": "Most Powerful Cataract",
       "accentColor": "cyan",
-      "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80",
+      "imageUrl": "images/arctic-expeditions/dettifoss-diamond-circle.png",
       "alt": "Dettifoss Waterfall Diamond Circle",
       "localUrl": "routes-drive.html#routes-section",
       "inlineKeywords": [
