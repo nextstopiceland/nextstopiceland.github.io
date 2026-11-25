@@ -438,25 +438,25 @@
       "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
     },
     {
-      "id": "bjargarsteinn-mathus-grundarfjordur",
-      "nameZh": "Bjargarsteinn Mathús 草帽山景觀每日現撈鮮魚湯與淡菜",
-      "nameEn": "Bjargarsteinn Mathús",
+      "id": "harbour-cafe-grundarfjordur",
+      "nameZh": "Harbour Café 冰島傳統燉魚鍋與每日新鮮漁獲",
+      "nameEn": "Harbour Café",
       "region": "north-west",
-      "regionNameZh": "西部斯奈山半島教堂山旁",
-      "regionNameEn": "Grundarfjörður, Snæfellsnes",
+      "regionNameZh": "西部斯奈山半島教堂山港灣",
+      "regionNameEn": "Grundarfjörður Harbour, Snæfellsnes",
       "category": "seafood",
-      "categoryZh": "海灣景觀海鮮料理",
-      "categoryEn": "Coastal Fjord Dining",
-      "priceLevel": "$$$",
-      "specialtyZh": "窗外直面草帽山（Kirkjufell）與港灣：香濃海鮮雜燴濃湯（附熱麵包）、當日現撈野生比目魚佐蒜香牛油、煎烤小羔羊",
-      "specialtyEn": "Unrivalled panoramic views of Kirkjufell mountain. Iconic rich fish soup, catch-of-the-day pan-seared halibut & Icelandic lamb",
-      "openingHoursZh": "每日 12:00 - 21:00（冬季暴風雪時段營業可能微調）",
-      "openingHoursEn": "Daily 12:00 - 21:00 (Check winter storm schedules)",
-      "reservationTipZh": "斯奈山半島評分最高的海景木屋，晚餐一位難求！務必提前 2 - 3 週官網預約並備註『教堂山景觀席』。",
-      "reservationTipEn": "Top-rated restaurant on the Snæfellsnes Peninsula. Booking 2-3 weeks ahead is essential for Kirkjufell window tables.",
+      "categoryZh": "港灣海鮮與傳統暖胃料理",
+      "categoryEn": "Harbour Seafood & Local Comfort Food",
+      "priceLevel": "$$",
+      "specialtyZh": "直面草帽山港灣！正宗冰島傳統奶油燉魚鍋（Plokkfiskur）、現煎北極紅點鮭與冰島小羔羊排，亦提供發酵鯊魚肉勇者體驗",
+      "specialtyEn": "Overlooking Kirkjufell harbor. Traditional Icelandic fish stew (Plokkfiskur), pan-fried Arctic char, tender lamb chops & fermented shark tasting",
+      "openingHoursZh": "每日 14:00 - 20:00（冬夏季依出海船期營業，建議出發前確認）",
+      "openingHoursEn": "Daily 14:00 - 20:00 (Hours subject to seasonal boat schedules)",
+      "reservationTipZh": "位於格倫達菲厄澤碼頭旁（Láki Tours 出海賞鯨報到處同棟），散客可直接入座；6 人以上建議提早致電或發信預約。",
+      "reservationTipEn": "Located at Grundarfjörður harbour. Walk-ins welcome for individuals & small groups; reservations recommended for 6+ guests.",
       "coordinates": {
-        "lat": 64.9272,
-        "lng": -23.2568
+        "lat": 64.925,
+        "lng": -23.2595
       },
       "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
     }
