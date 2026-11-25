@@ -121,12 +121,13 @@
         </div>
       </a>
 
-      <!-- 中央主選單 (Desktop: 6大純文字菜單) -->
+      <!-- 中央主選單 (Desktop: 7大純文字菜單) -->
       <div class="hidden lg:flex items-center gap-6 xl:gap-8 text-sm font-medium tracking-wide text-slate-300">
         <a href="expeditions.html" class="nav-glow-item hover:text-white whitespace-nowrap">探險</a>
         <a href="aurora.html" class="nav-glow-item hover:text-white whitespace-nowrap">極光</a>
         <a href="glaciers-spas.html" class="nav-glow-item hover:text-white whitespace-nowrap">冰川和溫泉</a>
-        <a href="flights.html" class="nav-glow-item hover:text-white whitespace-nowrap">機票</a>
+        <a href="flights.html" class="nav-glow-item hover:text-white whitespace-nowrap">機票與轉機</a>
+        <a href="dining.html" class="nav-glow-item hover:text-white whitespace-nowrap">餐廳</a>
         <a href="routes-drive.html" class="nav-glow-item hover:text-white whitespace-nowrap">自駕</a>
         <a href="articles.html" class="nav-glow-item hover:text-white whitespace-nowrap">Blog</a>
       </div>
@@ -166,14 +167,15 @@
       </button>
     </div>
     <div class="flex flex-col gap-5 py-8 text-lg font-medium">
-      <a href="expeditions.html" class="hover:text-cyan-300 transition-colors">探險</a>
-      <a href="aurora.html" class="hover:text-cyan-300 transition-colors">極光</a>
-      <a href="glaciers-spas.html" class="hover:text-cyan-300 transition-colors">冰川和溫泉</a>
-      <a href="flights.html" class="hover:text-cyan-300 transition-colors">機票</a>
-      <a href="routes-drive.html" class="hover:text-cyan-300 transition-colors">自駕</a>
-      <a href="articles.html" class="hover:text-cyan-300 transition-colors">Blog</a>
-      <a href="community.html" class="text-cyan-300 transition-colors">旅人經驗留言板</a>
-      <a href="weather-road.html" class="text-amber-300 hover:text-amber-200 transition-colors flex items-center gap-2 pt-2 border-t border-white/10">
+      <a href="expeditions.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">探險</a>
+      <a href="aurora.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">極光</a>
+      <a href="glaciers-spas.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">冰川和溫泉</a>
+      <a href="flights.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">機票與轉機</a>
+      <a href="dining.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">餐廳</a>
+      <a href="routes-drive.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">自駕</a>
+      <a href="articles.html" onclick="toggleMobileMenu()" class="hover:text-cyan-300 transition-colors whitespace-nowrap">Blog</a>
+      <a href="community.html" onclick="toggleMobileMenu()" class="text-cyan-300 transition-colors whitespace-nowrap">旅人經驗留言板</a>
+      <a href="weather-road.html" onclick="toggleMobileMenu()" class="text-amber-300 hover:text-amber-200 transition-colors flex items-center gap-2 pt-2 border-t border-white/10 whitespace-nowrap">
         <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
         <span>⚠️ 路況警報</span>
       </a>
