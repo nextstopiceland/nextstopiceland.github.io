@@ -2095,14 +2095,39 @@
                   const regionKey = regionList[idx] || 'reykjavik';
                   const dayHotels = HOTEL_REGIONS[regionKey] || HOTEL_REGIONS['reykjavik'];
 
-                  // 1. 飯店連結（琥珀金 text-amber-300 區分）
-                  const hotelLinksHtml = dayHotels.map(h => {
+                  // 1. 飯店連結（三間飯店推薦，連上 Booking / Hotels.com / Trip.com 亞洲訂房分潤）
+                  const hotelQueryName = dayHotels[0]?.en || 'Iceland';
+                  const tripAsiaUrl = (typeof getTripHotelUrl === 'function')
+                    ? getTripHotelUrl(hotelQueryName)
+                    : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(hotelQueryName)}`;
+
+                  const hotelNamesHtml = dayHotels.slice(0, 3).map(h => {
                     const hName = isEn ? h.en : h.zh;
-                    const hUrl = (typeof getTripHotelUrl === 'function')
-                      ? getTripHotelUrl(h.en)
-                      : `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}`;
-                    return `<a href="${hUrl}" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
+                    const bUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}&aid=`;
+                    return `<a href="${bUrl}" target="_blank" rel="noopener noreferrer" title="在 Booking.com 查房：${hName}" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
                   }).join('<span class="text-white/20 select-none">｜</span>');
+
+                  const hotelLinksHtml = `
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-1.5 w-full">
+                      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                        ${hotelNamesHtml}
+                      </div>
+                      <div class="flex items-center gap-1.5 sm:ml-auto shrink-0 pt-1 sm:pt-0">
+                        <a href="https://hotels.tpk.lu/uK6ia0Jf" target="_blank" rel="noopener noreferrer"
+                           title="前往 Hotels.com 預約特惠住宿"
+                           class="px-2 py-0.5 rounded-none bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 text-[10px] font-mono transition-all flex items-center gap-1">
+                          <span>hotel.com預約</span>
+                          <i data-lucide="arrow-up-right" class="w-2.5 h-2.5"></i>
+                        </a>
+                        <a href="${tripAsiaUrl}" target="_blank" rel="noopener noreferrer"
+                           title="前往 Trip.com 亞洲訂房找房間"
+                           class="px-2 py-0.5 rounded-none bg-cyan-400/20 hover:bg-cyan-400/30 text-cyan-300 border border-cyan-400/40 text-[10px] font-mono transition-all flex items-center gap-1">
+                          <span>booking亞洲訂房</span>
+                          <i data-lucide="arrow-up-right" class="w-2.5 h-2.5"></i>
+                        </a>
+                      </div>
+                    </div>
+                  `;
 
                   // 2. 當日景點對照歐洲行程分潤（GetYourGuide，翡翠綠 text-emerald-300 區分）
                   const attractionDb = [
@@ -2157,7 +2182,7 @@
                         </div>
                         <div class="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-2">
                           <span class="text-[11px] font-mono text-amber-400/90 shrink-0">
-                            ${isEn ? 'Recommended Luxury Stays:' : '當晚精選高級住宿：'}
+                            ${isEn ? 'Recommended Stays:' : '推薦住宿：'}
                           </span>
                           <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
                             ${hotelLinksHtml}
