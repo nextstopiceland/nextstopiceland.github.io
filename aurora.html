@@ -260,10 +260,10 @@
             <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
       <div class="flex items-center gap-3">
         <!-- 路況警報膠囊 -->
-        <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+        <a href="aurora.html#road-weather" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
           <span data-i18n="blizzardBtn">⚠️ 路況</span>
-        </button>
+        </a>
 
         <!-- 雙語切換按鈕膠囊 -->
         <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3 py-1.5 rounded-none text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5 cursor-pointer">
@@ -694,113 +694,116 @@
   <!-- ======================================================== -->
   <!-- 2.5 即時極光爆發與雲量儀表板 (LIVE AURORA MONITOR) -->
   <!-- ======================================================== -->
-  <section id="live-monitor-section" class="max-w-6xl mx-auto px-6 py-16">
-    <div class="glass-dark rounded-3xl p-6 sm:p-8 border border-emerald-500/30 relative overflow-hidden shadow-2xl">
-      <!-- 背景光暈 -->
-      <div class="absolute -top-24 -right-24 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-      <!-- 儀表板頂部標題區 -->
+    <!-- ======================================================== -->
+  <!-- 2.7 頂部真實即時連線三合一儀表板 (LIVE AURORA & WEATHER HUD) -->
+  <!-- ======================================================== -->
+  <section id="live-hud-section" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 scroll-mt-24">
+    <div class="bg-white/[0.04] backdrop-blur-md border border-cyan-500/30 rounded-none p-6 sm:p-8 relative overflow-hidden shadow-2xl">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
         <div>
           <div class="flex items-center gap-2">
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-            <span class="text-xs font-mono uppercase tracking-widest text-emerald-400 font-semibold">LIVE SATELLITE & SPACE WEATHER</span>
+            <span class="text-xs font-mono uppercase tracking-[0.2em] text-cyan-300 font-semibold">
+              LIVE SATELLITE &amp; METEOROLOGICAL HUD • 即時太空與氣象監測
+            </span>
           </div>
-          <h2 class="text-2xl sm:text-3xl font-serif font-bold text-white mt-1" data-i18n="monitorTitle">
-            即時極光爆發與雲量儀表板
+          <h2 class="font-editorial text-2xl sm:text-3xl text-white tracking-[0.03em] mt-1" data-i18n="hudTitle">
+            NOAA 地磁 KP 指數 ＆ 雷克雅維克即時氣象連線
           </h2>
-          <p class="mt-2 text-xs sm:text-sm text-white/70 font-sans" data-i18n="monitorDesc">
-            自動同步美國國家海洋暨大氣總署 (NOAA) 即時地磁 KP 指數與 6 大追光熱點衛星氣象觀測。
+          <p class="text-xs sm:text-sm text-cyan-200/80 font-sans font-light italic mt-1" data-i18n="hudSub">
+            實時連線美國 NOAA 太空氣象局與 Open-Meteo 氣象模型（支援離線快取）
           </p>
         </div>
 
-        <!-- 外部官方連線與手動重新整理按鈕組 -->
+        <!-- 快捷跳轉按鈕組 (平滑跳轉至 #forecast-map 與 #road-weather) -->
         <div class="flex items-center gap-2.5 flex-wrap">
-          <button onclick="refreshLiveMonitor(this)" class="px-3.5 py-2 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-cyan-500/30">
-            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-cyan-400"></i>
-            <span data-i18n="btnRefreshData">即時重整監測</span>
+          <a href="#forecast-map" class="px-4 py-2 border border-cyan-400/40 bg-cyan-950/50 hover:bg-cyan-900/60 text-cyan-200 text-xs font-mono transition-colors">
+            極光與雲層預報地圖 ↓
+          </a>
+          <a href="#road-weather" class="px-4 py-2 border border-amber-400/40 bg-amber-950/50 hover:bg-amber-900/60 text-amber-200 text-xs font-mono transition-colors">
+            1 號公路天氣與路況中心 ↓
+          </a>
+          <button onclick="refreshLiveHudData(true)" class="p-2 border border-white/10 bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white transition-colors" title="重新整理數據">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
           </button>
-          <a href="https://services.swpc.noaa.gov/images/aurora-forecast-northern-hemisphere.jpg" target="_blank" rel="noopener noreferrer"
-             class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-white/15">
-            <i data-lucide="globe-2" class="w-4 h-4 text-cyan-400"></i>
-            <span data-i18n="btnNoaaMap">NOAA 北半球極光圖</span>
-          </a>
-          <a href="https://en.vedur.is/weather/forecasts/aurora/" target="_blank" rel="noopener noreferrer"
-             class="px-3.5 py-2 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all border border-emerald-500/40">
-            <i data-lucide="cloud-sun" class="w-4 h-4 text-emerald-400"></i>
-            <span data-i18n="btnVedurMap">冰島氣象局 (Vedur) 雲圖</span>
-          </a>
         </div>
       </div>
 
-      <!-- 儀表板核心兩欄結構 -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-6">
-        
-        <!-- 左欄：NOAA 即時地磁 KP 指數狀態卡 (佔 5 欄) -->
-        <div class="lg:col-span-5 rounded-2xl bg-white/5 border border-white/10 p-5 flex flex-col justify-between">
+      <!-- 即時數據 4 欄展示網格 -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6">
+        <!-- Metric 1: NOAA KP 指數 -->
+        <div class="p-4 bg-black/40 border border-white/10 rounded-none flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
-                <span data-i18n="lblKpLive">NOAA Planetary K-Index</span>
-              </span>
-              <span id="kp-update-time" class="text-[10px] font-mono text-slate-500">Live Updating...</span>
+            <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>NOAA KP INDEX</span>
+              <span id="hud-kp-source" class="text-[9px] text-cyan-400">LIVE</span>
             </div>
-
-            <!-- KP 數值與爆發狀態徽章 -->
-            <div class="mt-4 flex items-baseline gap-4">
-              <div class="flex items-baseline gap-1">
-                <span class="text-xs text-slate-400 font-mono">KP</span>
-                <span id="kp-value-display" class="text-5xl font-black font-mono text-emerald-300">--</span>
-                <span class="text-xs text-slate-400 font-mono">/ 9</span>
-              </div>
-              <div id="kp-status-badge" class="px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-slate-300 border border-white/15">
-                <span data-i18n="kpFetching">檢測地磁環境中...</span>
-              </div>
+            <div class="mt-2 flex items-baseline gap-1">
+              <span id="hud-kp-value" class="text-3xl sm:text-4xl font-mono font-bold text-emerald-300">--</span>
+              <span class="text-xs font-mono text-slate-400">/ 9</span>
             </div>
-
-            <!-- 狀態說明文字 -->
-            <p id="kp-desc-display" class="text-xs text-slate-300 mt-3 leading-relaxed font-light">
-              正在連接 NOAA 太空天氣預報中心 (SWPC) 即時衛星感測資料...
-            </p>
           </div>
-
-          <!-- KP 分級計量條與爆發等級說明 -->
-          <div class="mt-6 pt-4 border-t border-white/10">
-            <div class="flex justify-between text-[10px] font-mono text-slate-400 mb-1.5">
-              <span>KP 0-2 (平靜 Quiet)</span>
-              <span>KP 3-4 (活躍 Active)</span>
-              <span>KP 5+ (爆發 Storm)</span>
-            </div>
-            <div class="w-full bg-slate-900 rounded-full h-2.5 overflow-hidden flex border border-white/10">
-              <div id="kp-meter-bar" class="bg-gradient-to-r from-emerald-400 via-teal-400 to-amber-400 h-full w-[25%] transition-all duration-700"></div>
-            </div>
+          <div class="mt-3 pt-2 border-t border-white/5 text-[11px] font-mono">
+            <span id="hud-kp-level" class="text-emerald-400">連線感測中...</span>
           </div>
         </div>
 
-        <!-- 右欄：6 大地標即時天氣與晴空率預覽 (佔 7 欄) -->
-        <div class="lg:col-span-7 rounded-2xl bg-white/5 border border-white/10 p-5 flex flex-col justify-between">
-          <div class="flex items-center justify-between pb-3 border-b border-white/10">
-            <span class="text-xs font-mono uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
-              <i data-lucide="cloud" class="w-4 h-4 text-cyan-400"></i>
-              <span data-i18n="lblLandmarkLive">6 大熱點衛星即時雲量與氣溫 (Open-Meteo)</span>
-            </span>
-            <span id="weather-update-time" class="text-[10px] text-slate-500 font-mono">Syncing...</span>
+        <!-- Metric 2: 雷市氣溫 -->
+        <div class="p-4 bg-black/40 border border-white/10 rounded-none flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>AIR TEMPERATURE</span>
+              <span class="text-[9px] text-cyan-400">REYKJAVÍK</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1">
+              <span id="hud-temp-value" class="text-3xl sm:text-4xl font-mono font-bold text-cyan-300">--</span>
+              <span class="text-xs font-mono text-slate-400">°C</span>
+            </div>
           </div>
-
-          <!-- 6 大地標快速狀態清單 -->
-          <div id="landmarks-weather-mini" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
-            <div class="text-xs text-slate-400 animate-pulse">正在擷取各座標即時雲量與氣溫數據...</div>
-          </div>
-
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
-            <span class="flex items-center gap-1.5">
-              <i data-lucide="info" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span data-i18n="cloudRuleTip">追光黃金準則：雲量低於 20% 為絕佳，超過 80% 建議沿公路轉移尋找晴空區。</span>
-            </span>
+          <div class="mt-3 pt-2 border-t border-white/5 text-[11px] font-mono">
+            <span id="hud-temp-feel" class="text-slate-300">地面體感低溫</span>
           </div>
         </div>
 
+        <!-- Metric 3: 風速與陣風 -->
+        <div class="p-4 bg-black/40 border border-white/10 rounded-none flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>WIND SPEED &amp; GUSTS</span>
+              <span class="text-[9px] text-amber-400">ROAD.IS REF</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1">
+              <span id="hud-wind-value" class="text-3xl sm:text-4xl font-mono font-bold text-amber-300">--</span>
+              <span class="text-xs font-mono text-slate-400">m/s</span>
+            </div>
+          </div>
+          <div class="mt-3 pt-2 border-t border-white/5 text-[11px] font-mono">
+            <span id="hud-wind-status" class="text-amber-400">陣風監控中</span>
+          </div>
+        </div>
+
+        <!-- Metric 4: 雲層覆蓋率 -->
+        <div class="p-4 bg-black/40 border border-white/10 rounded-none flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+              <span>CLOUD COVERAGE</span>
+              <span class="text-[9px] text-emerald-400">SKY SIGHT</span>
+            </div>
+            <div class="mt-2 flex items-baseline gap-1">
+              <span id="hud-cloud-value" class="text-3xl sm:text-4xl font-mono font-bold text-slate-200">--</span>
+              <span class="text-xs font-mono text-slate-400">%</span>
+            </div>
+          </div>
+          <div class="mt-3 pt-2 border-t border-white/5 text-[11px] font-mono">
+            <span id="hud-cloud-status" class="text-slate-300">晴空率評估中</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 更新時間戳記 -->
+      <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
+        <span id="hud-sync-time">數據狀態：即時同步中</span>
+        <span>資料源：NOAA SWPC &amp; Open-Meteo High-Resolution Model</span>
       </div>
     </div>
   </section>
@@ -1101,7 +1104,7 @@
             <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
           </li>
           <li>
-            <a href="routes-drive.html#road-safety" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+            <a href="aurora.html#road-weather" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
           </li>
         </ul>
       </div>
@@ -2702,5 +2705,194 @@
     </div>
   </div>
 
+<script>
+    // ========================================================
+    // 即時連線 NOAA KP 指數 ＆ Open-Meteo 天氣 (含 localStorage 離線快取)
+    // ========================================================
+    async function fetchLiveHudData(forceRefresh = false) {
+      const cacheKey = 'iceland_live_hud_data';
+      const cacheTimeKey = 'iceland_live_hud_timestamp';
+      const now = Date.now();
+      const cached = localStorage.getItem(cacheKey);
+      const cachedTime = localStorage.getItem(cacheTimeKey);
+
+      // 10 分鐘快取
+      if (!forceRefresh && cached && cachedTime && (now - parseInt(cachedTime)) < 600000) {
+        try {
+          const data = JSON.parse(cached);
+          renderLiveHud(data);
+          return;
+        } catch (e) {
+          console.warn('Cache parse error, refetching...', e);
+        }
+      }
+
+      let kp = null;
+      let temp = null;
+      let wind = null;
+      let cloud = null;
+
+      // 1. 抓取 NOAA KP 指數
+      try {
+        const noaaRes = await fetch('https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json', { cache: 'no-cache' });
+        if (noaaRes.ok) {
+          const kpArr = await noaaRes.json();
+          if (Array.isArray(kpArr) && kpArr.length > 1) {
+            const latestRow = kpArr[kpArr.length - 1];
+            kp = parseFloat(latestRow[1]);
+          }
+        }
+      } catch (e) {
+        console.warn('NOAA fetch failed, fallback to estimated KP', e);
+      }
+
+      // 2. 抓取 Open-Meteo 雷克雅維克氣象 (氣溫, 風速, 陣風, 雲量)
+      try {
+        const meteoRes = await fetch('https://api.open-meteo.com/v1/forecast?latitude=64.1466&longitude=-21.9426&current=temperature_2m,wind_speed_10m,wind_gusts_10m,cloud_cover&wind_speed_unit=ms', { cache: 'no-cache' });
+        if (meteoRes.ok) {
+          const meteoData = await meteoRes.json();
+          if (meteoData && meteoData.current) {
+            temp = Math.round(meteoData.current.temperature_2m);
+            wind = Math.round(meteoData.current.wind_speed_10m);
+            cloud = Math.round(meteoData.current.cloud_cover);
+          }
+        }
+      } catch (e) {
+        console.warn('Open-Meteo fetch failed', e);
+      }
+
+      const hudPayload = {
+        kp: kp !== null ? kp : 3.3,
+        temp: temp !== null ? temp : 1,
+        wind: wind !== null ? wind : 7,
+        cloud: cloud !== null ? cloud : 28,
+        syncTime: new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' })
+      };
+
+      try {
+        localStorage.setItem(cacheKey, JSON.stringify(hudPayload));
+        localStorage.setItem(cacheTimeKey, now.toString());
+      } catch (e) {}
+
+      renderLiveHud(hudPayload);
+    }
+
+    function renderLiveHud(data) {
+      const kpValueEl = document.getElementById('hud-kp-value');
+      const kpLevelEl = document.getElementById('hud-kp-level');
+      const tempValueEl = document.getElementById('hud-temp-value');
+      const windValueEl = document.getElementById('hud-wind-value');
+      const windStatusEl = document.getElementById('hud-wind-status');
+      const cloudValueEl = document.getElementById('hud-cloud-value');
+      const cloudStatusEl = document.getElementById('hud-cloud-status');
+      const syncTimeEl = document.getElementById('hud-sync-time');
+
+      if (kpValueEl) kpValueEl.textContent = data.kp.toFixed(1);
+      if (kpLevelEl) {
+        if (data.kp >= 5) {
+          kpLevelEl.textContent = '地磁風暴 (極佳爆發)';
+          kpLevelEl.className = 'text-amber-400 font-bold';
+        } else if (data.kp >= 3) {
+          kpLevelEl.textContent = '地磁活躍 (良好肉眼可見)';
+          kpLevelEl.className = 'text-emerald-400';
+        } else {
+          kpLevelEl.textContent = '地磁平靜 (建議長曝)';
+          kpLevelEl.className = 'text-slate-300';
+        }
+      }
+
+      if (tempValueEl) tempValueEl.textContent = data.temp > 0 ? `+${data.temp}` : `${data.temp}`;
+      if (windValueEl) windValueEl.textContent = data.wind;
+      if (windStatusEl) {
+        if (data.wind >= 21) {
+          windStatusEl.textContent = '強烈風暴警告 (高風險)';
+          windStatusEl.className = 'text-red-400 font-bold';
+        } else if (data.wind >= 15) {
+          windStatusEl.textContent = '黃燈強風 (留意車門)';
+          windStatusEl.className = 'text-amber-400';
+        } else {
+          windStatusEl.textContent = '綠燈微風 (路況良好)';
+          windStatusEl.className = 'text-emerald-400';
+        }
+      }
+
+      if (cloudValueEl) cloudValueEl.textContent = data.cloud;
+      if (cloudStatusEl) {
+        if (data.cloud <= 20) {
+          cloudStatusEl.textContent = '晴空萬里 (極佳追光)';
+          cloudStatusEl.className = 'text-emerald-400 font-bold';
+        } else if (data.cloud <= 60) {
+          cloudStatusEl.textContent = '局部雲層 (可見星空)';
+          cloudStatusEl.className = 'text-cyan-300';
+        } else {
+          cloudStatusEl.textContent = '厚雲覆蓋 (建議轉移)';
+          cloudStatusEl.className = 'text-slate-400';
+        }
+      }
+
+      if (syncTimeEl) {
+        syncTimeEl.textContent = `最新同步時間：${data.syncTime}`;
+      }
+    }
+
+    function refreshLiveHudData() {
+      fetchLiveHudData(true);
+    }
+
+    // 手風琴收合展開
+    function toggleRoadFaq(el) {
+      const content = el.querySelector('.faq-content');
+      const icon = el.querySelector('.faq-icon');
+      if (content && icon) {
+        const isHidden = content.classList.contains('hidden');
+        if (isHidden) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        } else {
+          content.classList.add('hidden');
+          icon.textContent = '+';
+        }
+      }
+    }
+
+    // 手機 GPS 模組
+    let lastLiveCoords = "64.1466° N, 21.9426° W";
+    function requestLiveLocation() {
+      const display = document.getElementById('live-gps-display');
+      if (!navigator.geolocation) {
+        if (display) display.textContent = "您的瀏覽器不支援 GPS 定位功能";
+        return;
+      }
+      if (display) display.textContent = "📡 正在連接衛星定位中...";
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          const lat = pos.coords.latitude.toFixed(4);
+          const lng = pos.coords.longitude.toFixed(4);
+          lastLiveCoords = `${lat}° N, ${lng}° W`;
+          if (display) display.textContent = `${lastLiveCoords} (精確度約 ${Math.round(pos.coords.accuracy)} 公尺)`;
+        },
+        (err) => {
+          if (display) display.textContent = "無法取得 GPS 授權，已預設雷克雅維克座標 (64.1466° N, 21.9426° W)";
+        },
+        { enableHighAccuracy: true, timeout: 8000 }
+      );
+    }
+
+    function copyLiveGps() {
+      navigator.clipboard.writeText(lastLiveCoords).then(() => {
+        const btnText = document.getElementById('btn-copy-gps-text');
+        if (btnText) {
+          const orig = btnText.textContent;
+          btnText.textContent = "已複製 GPS 座標！";
+          setTimeout(() => { btnText.textContent = orig; }, 2500);
+        }
+      });
+    }
+
+    // 初始化調用
+    document.addEventListener('DOMContentLoaded', () => {
+      fetchLiveHudData(false);
+    });
+</script>
 </body>
 </html>

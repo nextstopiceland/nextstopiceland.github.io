@@ -85,10 +85,10 @@
       <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
       <div class="flex items-center gap-3">
         <!-- 路況警報膠囊 -->
-        <button onclick="openSosModal()" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
+        <a href="aurora.html#road-weather" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
           <span data-i18n="blizzardBtn">⚠️ 路況</span>
-        </button>
+        </a>
 
         <!-- 雙語切換按鈕膠囊 -->
         <button id="lang-btn" onclick="toggleLanguage()" class="glass-frosted hover:bg-white/20 text-white px-3 py-1.5 rounded-none text-xs font-semibold tracking-wider transition-all border border-white/25 flex items-center gap-1.5 cursor-pointer">
@@ -706,7 +706,7 @@
             <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
           </li>
           <li>
-            <a href="routes-drive.html#road-safety" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+            <a href="aurora.html#road-weather" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
           </li>
         </ul>
       </div>
