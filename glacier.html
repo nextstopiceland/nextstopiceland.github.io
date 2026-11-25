@@ -2708,44 +2708,38 @@
     }
 
 
-    // 渲染三大熱門冰川 (#glaciers-grid)
-    // 渲染三大熱門冰川 (#glaciers-grid)，集合點下方整合精選散客團 ＆ 尊榮私人包團直跳分潤
-    const GLACIER_TOUR_PACKAGES_DB = {
+    // 渲染六大冰川卡片 (#glaciers-grid)
+    // 依使用者需求：純文字跳轉（英文團 & 亞洲團），無多餘外框線，圖二集合點僅保留複製 GPS，圖三頂部標籤無外框
+    const GLACIER_TOUR_LINKS_MAP = {
       'vatnajokull-skaftafell': {
-        tourZh: '瓦特納 3h 經典冰川健行', tourEn: 'Vatnajökull 3h Classic Glacier Hike', price: '€95起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '瓦特納私人專屬 VIP 包團', privateEn: 'Vatnajökull Private VIP Charter', privatePrice: '尊榮包團',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Vatnajokull+Private+Glacier+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '瓦特納冰原 Skaftafell',
+        gyg: 'https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/skaftafell-10524169/?locale=zh-HK'
       },
       'jokulsarlon-crystal-cave': {
-        tourZh: '傑古沙龍天然水晶藍冰洞', tourEn: 'Crystal Blue Ice Cave Tour', price: '€150起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '水晶藍冰洞 Superjeep 私人包團', privateEn: 'Blue Ice Cave Private Superjeep', privatePrice: '獨立包車',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Jokulsarlon+Ice+Cave+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '傑古沙龍水晶藍冰洞',
+        gyg: 'https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/jokulsarlon-glacier-lagoon-10524168/?locale=zh-HK'
       },
       'solheimajokull': {
-        tourZh: '索爾黑馬 3h 經典黑冰健行', tourEn: 'Sólheimajökull 3h Glacier Walk', price: '€89起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '索爾黑馬冰攀與健行私人包團', privateEn: 'Sólheimajökull Private Hike & Climb', privatePrice: '專屬嚮導',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Solheimajokull+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '索爾黑馬冰川',
+        gyg: 'https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/solheimajokull-24151745/?locale=zh-HK'
       },
       'langjokull': {
-        tourZh: '朗格人造冰川隧道直通', tourEn: 'Into the Glacier Ice Tunnel', price: '€160起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Langjokull+Ice+Tunnel&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '朗格冰川雪上摩托車私人包團', privateEn: 'Langjökull Snowmobile Private Safari', privatePrice: '極限包團',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Langjokull+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '朗格冰川',
+        gyg: 'https://www.getyourguide.com/s/?q=Langjokull+Ice+Tunnel&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/into-the-glacier-24151750/?locale=zh-HK'
       },
       'katla-ice-cave': {
-        tourZh: '卡特拉火山黑冰洞 Superjeep', tourEn: 'Katla Volcano Ice Cave Tour', price: '€175起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '卡特拉黑冰洞 46吋巨輪私人包團', privateEn: 'Katla Superjeep Private Charter', privatePrice: '霸氣包車',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '卡特拉火山黑冰洞',
+        gyg: 'https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/katla-geopark-24151743/?locale=zh-HK'
       },
       'snaefellsjokull': {
-        tourZh: '斯奈山雪貓車登頂遠征', tourEn: 'Snæfellsjökull Snowcat Summit', price: '€140起',
-        tourUrl: 'https://www.getyourguide.com/s/?q=Snaefellsjokull+Tour&partner_id=OP5GPUI&utm_medium=online_publisher',
-        privateZh: '斯奈山半島與冰川專屬私人包團', privateEn: 'Snæfellsnes Glacier Private Day Tour', privatePrice: '客製包團',
-        privateUrl: 'https://www.getyourguide.com/s/?q=Snaefellsnes+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher'
+        nameZh: '斯奈山冰川',
+        gyg: 'https://www.getyourguide.com/s/?q=Snaefellsjokull+Tour&partner_id=OP5GPUI&utm_medium=online_publisher',
+        trip: 'https://www.trip.com/travel-guide/attraction/snaefellsjokull-national-park-10524170/?locale=zh-HK'
       }
     };
 
@@ -2771,13 +2765,14 @@
         const t = i18nDictionary[currentLang];
         const isEn = currentLang === 'en';
 
-        // 取得該冰川專屬行程與私人包團直跳資訊
-        const pkg = GLACIER_TOUR_PACKAGES_DB[item.id] || {
-          tourZh: `${name} 精選冰川健行`, tourEn: `${subName || name} Glacier Hike`, price: '€95起',
-          tourUrl: `https://www.getyourguide.com/s/?q=${encodeURIComponent(item.nameEn || item.id)}+Glacier&partner_id=OP5GPUI&utm_medium=online_publisher`,
-          privateZh: `${name} 尊榮私人客製包團`, privateEn: `${subName || name} Private Tour Charter`, privatePrice: '獨立包團',
-          privateUrl: `https://www.getyourguide.com/s/?q=${encodeURIComponent(item.nameEn || item.id)}+Private+Tour&partner_id=OP5GPUI&utm_medium=online_publisher`
+        // 取得該冰川專屬行程跳轉連結
+        const linkMap = GLACIER_TOUR_LINKS_MAP[item.id] || {
+          nameZh: name,
+          gyg: `https://www.getyourguide.com/s/?q=${encodeURIComponent(item.nameEn || item.id)}+Glacier&partner_id=OP5GPUI&utm_medium=online_publisher`,
+          trip: `https://tw.trip.com/travel-guide/attraction/iceland-glacier/`
         };
+
+        const shortName = linkMap.nameZh || name;
 
         return `
           <div class="glass-dark rounded-none overflow-hidden border border-white/10 hover:border-cyan-400/40 transition-all duration-500 h-full flex flex-col justify-between group shadow-2xl">
@@ -2786,13 +2781,14 @@
                 <img src="${imgUrl}" alt="${name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                 <div class="absolute inset-0 bg-gradient-to-t from-[#0A101A] via-transparent to-black/40"></div>
                 
-                <!-- 地區標籤與適合季節標籤（Flex 橫向排列，自適應換行不重疊） -->
-                <div class="absolute top-3.5 sm:top-4 left-3.5 sm:left-4 right-3.5 sm:right-4 flex flex-wrap items-center gap-3 z-10">
-                  <span class="px-3.5 py-1.5 tracking-wide rounded-none text-xs font-semibold bg-cyan-500/20 backdrop-blur-md text-cyan-200 border border-cyan-400/30 flex items-center gap-1.5 shadow-sm">
+                <!-- 圖三：地區標籤與季節標籤（徹底移除外框 border 與粗重底色，乾淨清爽透明柔光無框） -->
+                <div class="absolute top-3.5 sm:top-4 left-3.5 sm:left-4 right-3.5 sm:right-4 flex flex-wrap items-center gap-2.5 z-10 text-xs">
+                  <span class="px-2.5 py-1 tracking-wide text-cyan-300 font-medium flex items-center gap-1 drop-shadow-md">
                     <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
                     <span>${region}</span>
                   </span>
-                  <span class="px-3.5 py-1.5 tracking-wide rounded-none text-xs font-mono bg-black/60 backdrop-blur-md text-slate-200 border border-white/20 shadow-sm">
+                  <span class="text-slate-400 font-mono text-xs select-none">•</span>
+                  <span class="px-2 py-1 tracking-wide text-slate-200 font-mono text-[11px] drop-shadow-md">
                     ${season}
                   </span>
                 </div>
@@ -2832,78 +2828,36 @@
               </div>
             </div>
 
-            <!-- 底部資訊區：集合點 GPS ＋ 專屬包團與精選散客團分潤直跳 -->
-            <div class="px-6 pb-6 pt-4 border-t border-white/10 bg-black/25 space-y-3">
-              <!-- 集合點 GPS -->
-              <div>
-                <div class="text-[11px] text-slate-400 mb-1.5 flex items-center justify-between">
-                  <span class="flex items-center gap-1">
-                    <i data-lucide="compass" class="w-3.5 h-3.5 text-amber-400"></i>
-                    <span>${t.meetingGpsLabel}</span>
-                  </span>
-                  <span class="text-slate-400 font-mono text-[10px] truncate max-w-[150px]">${meetingLocation}</span>
+            <!-- 圖二：底部集合點僅保留複製 GPS，無外框線雜亂按鈕 -->
+            <div class="px-6 pb-6 pt-3 border-t border-white/10 bg-black/25 space-y-3">
+              <!-- 集合點 GPS (圖二精簡優化：乾淨無厚重外框，點擊「複製 GPS」即可) -->
+              <div class="flex items-center justify-between text-xs pt-1">
+                <div class="flex items-center gap-2 truncate">
+                  <span class="text-slate-400 text-[11px] shrink-0 font-mono">${isEn ? 'GPS:' : '集合點 GPS：'}</span>
+                  <span class="font-mono text-cyan-300 select-all tracking-wide text-xs truncate">${gpsCoords}</span>
                 </div>
-                <div class="flex items-center gap-2">
-                  <div class="flex-1 font-mono text-xs text-cyan-300 bg-slate-900/80 px-3 py-2 rounded-none border border-white/10 select-all truncate">
-                    ${gpsCoords}
-                  </div>
-                  <button onclick="copyGps('${gpsCoords}', this)" class="shrink-0 px-3 py-2 rounded-none bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/30 font-semibold text-xs transition-all flex items-center gap-1 active:scale-95 cursor-pointer">
-                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-                    <span class="btn-copy-label">${t.copyGpsBtn}</span>
-                  </button>
-                </div>
+                <button onclick="copyGps('${gpsCoords}', this)" class="shrink-0 text-cyan-400 hover:text-white font-mono text-xs flex items-center gap-1 hover:underline underline-offset-4 cursor-pointer transition-colors ml-2">
+                  <i data-lucide="copy" class="w-3 h-3"></i>
+                  <span class="btn-copy-label">${t.copyGpsBtn}</span>
+                </button>
               </div>
 
-              <!-- 集合點下方新增：精選散客團 ＆ 尊榮私人包團預訂通道 (分潤按鈕列) -->
-              <div class="pt-2 border-t border-white/10 space-y-1.5">
-                <div class="flex items-center justify-between text-[10.5px] font-mono text-slate-400">
-                  <span class="text-cyan-300/90 font-semibold flex items-center gap-1">
-                    <i data-lucide="sparkles" class="w-3 h-3 text-cyan-400"></i>
-                    ${isEn ? 'Official Tour & Private Charter' : '官方推薦行程 ＆ 私人包團'}
-                  </span>
-                  <span class="text-[9.5px] text-amber-400/90">GetYourGuide 合作保證</span>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-                  <!-- 按鈕 1：精選常規散客團 -->
-                  <a href="${pkg.tourUrl}" target="_blank" rel="noopener noreferrer"
-                     title="${isEn ? 'Book ' + pkg.tourEn : '即時預訂 ' + pkg.tourZh}"
-                     class="p-2.5 rounded-none bg-cyan-950/40 hover:bg-cyan-900/50 border border-cyan-500/40 hover:border-cyan-400 text-cyan-200 hover:text-white flex items-center justify-between gap-1.5 transition-all group">
-                    <div class="truncate text-left">
-                      <span class="font-bold text-[11px] block truncate group-hover:underline underline-offset-2">
-                        ${isEn ? pkg.tourEn : pkg.tourZh}
-                      </span>
-                      <span class="text-[9.5px] text-cyan-400/70 font-mono block">
-                        ${isEn ? 'Join-in Group Tour' : '精選散客小團'}
-                      </span>
-                    </div>
-                    <div class="shrink-0 text-right">
-                      <span class="text-[11px] font-mono font-extrabold text-cyan-300 block">${pkg.price}</span>
-                      <span class="text-[9px] text-slate-400 group-hover:text-cyan-200 flex items-center justify-end font-mono">
-                        預訂 ↗
-                      </span>
-                    </div>
+              <!-- 集合點下方純文字跳轉（無外框線，純淨文字：一個是英文團，一個是亞洲團） -->
+              <div class="pt-2 border-t border-white/10 flex items-center justify-between text-xs text-slate-300 font-mono">
+                <span class="text-[11px] text-slate-400 font-sans">${shortName}團：</span>
+                <div class="flex items-center gap-4">
+                  <!-- 英文團 (GetYourGuide) -->
+                  <a href="${linkMap.gyg}" target="_blank" rel="noopener noreferrer"
+                     title="${shortName} 英文團 (GetYourGuide)"
+                     class="text-cyan-300 hover:text-white underline underline-offset-4 decoration-cyan-400/50 hover:decoration-white font-medium inline-flex items-center gap-1 transition-colors">
+                    <span>${isEn ? 'English Tour ↗' : '英文團 ↗'}</span>
                   </a>
-
-                  <!-- 按鈕 2：尊榮私人包團專屬連結 -->
-                  <a href="${pkg.privateUrl}" target="_blank" rel="noopener noreferrer"
-                     title="${isEn ? 'Book ' + pkg.privateEn : '專屬預訂 ' + pkg.privateZh}"
-                     class="p-2.5 rounded-none bg-gradient-to-r from-amber-950/40 to-amber-900/30 hover:from-amber-900/50 hover:to-amber-800/40 border border-amber-500/40 hover:border-amber-400 text-amber-200 hover:text-white flex items-center justify-between gap-1.5 transition-all group shadow-sm">
-                    <div class="truncate text-left">
-                      <span class="font-bold text-[11px] block truncate text-amber-200 group-hover:underline underline-offset-2 flex items-center gap-1">
-                        <i data-lucide="crown" class="w-3 h-3 text-amber-400 shrink-0"></i>
-                        <span class="truncate">${isEn ? pkg.privateEn : pkg.privateZh}</span>
-                      </span>
-                      <span class="text-[9.5px] text-amber-400/70 font-mono block">
-                        ${isEn ? 'Private VIP Charter' : 'VIP 專屬中文/獨立包車'}
-                      </span>
-                    </div>
-                    <div class="shrink-0 text-right">
-                      <span class="text-[10px] font-mono font-extrabold text-amber-300 block">${pkg.privatePrice}</span>
-                      <span class="text-[9px] text-amber-400 group-hover:text-amber-200 flex items-center justify-end font-mono">
-                        包團 ↗
-                      </span>
-                    </div>
+                  <span class="text-white/20 select-none">|</span>
+                  <!-- 亞洲團 (Trip.com) -->
+                  <a href="${linkMap.trip}" target="_blank" rel="noopener noreferrer"
+                     title="${shortName} 亞洲中文團 (Trip.com)"
+                     class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white font-medium inline-flex items-center gap-1 transition-colors">
+                    <span>${isEn ? 'Asian Tour ↗' : '亞洲團 ↗'}</span>
                   </a>
                 </div>
               </div>
