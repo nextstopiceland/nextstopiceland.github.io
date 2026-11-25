@@ -1518,34 +1518,28 @@
 
         return `
       <div class="group relative rounded-none overflow-hidden aspect-[3/4] bg-[#06101c] border border-white/10 ${theme.borderHover} transition-all duration-500 flex flex-col justify-between shadow-2xl">
-        <!-- 全幅大圖背景 (懸停平滑微縮放) -->
+        <!-- 全幅清晰大圖背景 (無厚重蒙版，懸停平滑微縮放，高透光高對比) -->
         <img src="${item.imageUrl}" 
-             alt="${item.alt}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 filter brightness-90 group-hover:brightness-100 transition-all duration-700 pointer-events-none">
+             alt="${item.alt}" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 filter brightness-100 contrast-105 transition-all duration-700 pointer-events-none">
         
-        <!-- 極夜深藍深邃絲滑漸層遮罩 (從底部往上自然過渡，無縫融入背景，絕無卡中卡與割裂區塊) -->
-        <div class="absolute inset-0 bg-gradient-to-t from-[#06101c] via-[#06101c]/85 via-50% to-transparent pointer-events-none"></div>
+        <!-- 極致輕透漸層 (僅在底部文字背後提供微幅半透明過渡，確保圖片通透明亮不被蒙版覆蓋) -->
+        <div class="absolute inset-0 bg-gradient-to-t from-[#06101c]/90 via-[#06101c]/30 via-35% to-transparent pointer-events-none"></div>
         
-        <!-- 頂部標籤與俐落箭頭 (一體化懸浮) -->
-        <div class="relative z-10 p-5 sm:p-6 flex items-center justify-between">
-          <span class="px-2.5 py-1 text-[11px] font-mono font-bold tracking-wider border ${theme.badgeClass} backdrop-blur-md rounded-none shadow-sm">
+        <!-- 頂部精簡輕巧標籤 (一體化懸浮) -->
+        <div class="relative z-10 p-3.5 sm:p-4 flex items-center justify-between pointer-events-none">
+          <span class="px-2 py-0.5 text-[10px] font-mono font-semibold tracking-wider border ${theme.badgeClass} backdrop-blur-md rounded-none shadow-sm">
             ${badge}
           </span>
-          <a href="${localTarget}" class="w-8 h-8 rounded-none bg-black/50 hover:bg-cyan-500/20 text-white hover:text-cyan-300 flex items-center justify-center backdrop-blur-md border border-white/20 hover:border-cyan-400/60 transition-all shadow-sm" title="${isEn ? 'Open Page' : '前往分頁'}">
-            
-          </a>
         </div>
 
-        <!-- 底部內文區塊 (一體化無框雜誌排版，文字直接立於深色漸層之上，大氣通透) -->
-        <div class="relative z-10 p-5 sm:p-6 space-y-2.5">
+        <!-- 底部精簡內文區塊 (字體縮小緊湊、移除厚重介紹，圖片為絕對視覺焦點) -->
+        <div class="relative z-10 p-3.5 sm:p-4 space-y-1.5">
           <a href="${localTarget}" class="block group/title">
-            <h4 class="text-lg sm:text-xl font-editorial font-normal text-white group-hover/title:text-cyan-300 transition-colors leading-snug line-clamp-2">
+            <h4 class="text-sm sm:text-base font-medium text-white group-hover/title:text-cyan-300 transition-colors leading-tight line-clamp-1 drop-shadow-md">
               ${title}
             </h4>
           </a>
-          <p class="text-xs text-white/75 font-sans leading-relaxed line-clamp-2">
-            ${subtitle}
-          </p>
-          <div class="pt-3 border-t border-white/10 text-xs font-mono text-cyan-300 leading-relaxed flex flex-wrap items-center gap-1.5">
+          <div class="pt-2 border-t border-white/15 text-[11px] font-mono text-cyan-300 leading-normal flex flex-wrap items-center gap-1.5">
             ${linksHtml}
           </div>
         </div>
