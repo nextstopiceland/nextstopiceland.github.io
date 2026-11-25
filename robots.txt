@@ -1,0 +1,24 @@
+# robots.txt for Next Stop: Iceland
+User-agent: *
+Allow: /
+
+# Allow AI crawlers for GEO (Generative Engine Optimization)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://himydream.github.io/sitemap.xml
