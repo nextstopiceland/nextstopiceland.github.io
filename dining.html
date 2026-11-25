@@ -257,7 +257,8 @@
   <main class="max-w-6xl mx-auto px-6 py-16 space-y-24">
 
     <!-- 區塊 1: 冰島餐廳咖啡 -->
-    <section id="restaurants-section" class="scroll-mt-24 space-y-8">
+    <div id="restaurants-section" class="scroll-mt-24"></div>
+    <section id="reykjavik" class="scroll-mt-24 space-y-8">
       
       <!-- 頂部區塊標題 -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/10">
@@ -382,25 +383,72 @@
     <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-10 items-start">
       
-      <!-- 品牌專區 (品牌識別與核心權威定位) -->
-      <div class="space-y-3.5 md:col-span-1">
-        <div class="flex items-center gap-3">
-          <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-12 h-12 object-contain rounded-none shrink-0">
-          <div>
-            <span class="tracking-widest font-extrabold text-sm text-white uppercase block leading-tight font-sans">NEXT STOP: ICELAND</span>
-            <span class="text-[10px] font-mono text-cyan-400 tracking-widest block uppercase mt-1">ARCTIC EXPEDITION</span>
+      <!-- 第一欄：品牌專區與旅行資訊 (TRAVEL INFORMATION) -->
+      <div class="space-y-6 md:col-span-1">
+        <!-- 品牌識別 -->
+        <div class="space-y-3.5">
+          <div class="flex items-center gap-3">
+            <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-12 h-12 object-contain rounded-none shrink-0">
+            <div>
+              <span class="tracking-widest font-extrabold text-sm text-white uppercase block leading-tight font-sans">NEXT STOP: ICELAND</span>
+              <span class="text-[10px] font-mono text-cyan-400 tracking-widest block uppercase mt-1">ARCTIC EXPEDITION</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 pt-1">
+            <p class="text-white/90 font-medium text-xs leading-snug" data-i18n="footerBrandTagline">
+              Definitive Arctic Field &amp; Self-Drive Authority for Global Explorers.
+            </p>
+            <p class="text-slate-400 text-xs leading-relaxed font-light" data-i18n="footerBrandDesc">
+              極地自駕路書、暴風雪安全協議與冰川極光指南。
+            </p>
+          </div>
+          <div class="pt-1 text-cyan-300 tracking-wider text-[11px] font-mono">
+            Reykjavík • Akureyri • Vík • Höfn
           </div>
         </div>
-        <div class="space-y-1.5 pt-1">
-          <p class="text-white/90 font-medium text-xs leading-snug" data-i18n="footerBrandTagline">
-            Definitive Arctic Field &amp; Self-Drive Authority for Global Explorers.
-          </p>
-          <p class="text-slate-400 text-xs leading-relaxed font-light" data-i18n="footerBrandDesc">
-            極地自駕路書、暴風雪安全協議與冰川極光指南。
-          </p>
-        </div>
-        <div class="pt-1 text-cyan-300 tracking-wider text-[11px] font-mono">
-          Reykjavík • Akureyri • Vík • Höfn
+
+        <!-- 旅行資訊導航清單 (TRAVEL INFORMATION) -->
+        <div class="pt-5 border-t border-white/10 space-y-3">
+          <div>
+            <h4 class="font-editorial text-sm sm:text-base text-white font-normal tracking-[0.03em]">
+              TRAVEL INFORMATION
+            </h4>
+            <span class="text-[11px] font-sans text-cyan-300/80 font-light block" data-i18n="footerTravelInfoTitle">
+              旅行資訊
+            </span>
+          </div>
+          <ul class="space-y-2 text-xs text-slate-300 font-sans">
+            <li>
+              <a href="expeditions.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkNature">冰島的自然風光</a>
+            </li>
+            <li>
+              <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkEssentials">旅行資訊</a>
+            </li>
+            <li>
+              <a href="dining.html#reykjavik" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指南</a>
+            </li>
+            <li>
+              <a href="articles.html?series=series-6" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkHistory">歷史與文化</a>
+            </li>
+            <li>
+              <a href="dining.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkMusic">冰島音樂與藝文</a>
+            </li>
+            <li>
+              <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkAurora">北極光資訊</a>
+            </li>
+            <li>
+              <a href="routes-drive.html#itineraries" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkRoutes">冰島精選路線</a>
+            </li>
+            <li>
+              <a href="articles.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkArticles">行程安排與文章</a>
+            </li>
+            <li>
+              <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
+            </li>
+            <li>
+              <a href="routes-drive.html#road-safety" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+            </li>
+          </ul>
         </div>
       </div>
 
@@ -801,6 +849,17 @@
 
     const i18nDictionary = {
       zh: {
+        footerTravelInfoTitle: '旅行資訊',
+        footerLinkNature: '冰島的自然風光',
+        footerLinkEssentials: '旅行資訊',
+        footerLinkReykjavik: '雷克雅未克指南',
+        footerLinkHistory: '歷史與文化',
+        footerLinkMusic: '冰島音樂與藝文',
+        footerLinkAurora: '北極光資訊',
+        footerLinkRoutes: '冰島精選路線',
+        footerLinkArticles: '行程安排與文章',
+        footerLinkForecast: '北極光預報',
+        footerLinkWeather: '天氣和路況',
         alertLabel: '⚠️ 用餐提醒',
         alertTicker: '冰島飲食速報：偏遠小鎮餐廳晚間 20:00 準時打烊 ｜ 全島自來水請直接冷水生飲 ｜ 依法內含服務費無須額外小費',
         expeditions: '冰島探險',
@@ -859,6 +918,17 @@
         mobileGps: '📍 座標複製'
       },
       en: {
+        footerTravelInfoTitle: 'Travel Information',
+        footerLinkNature: 'Nature & Landscapes',
+        footerLinkEssentials: 'Travel Essentials',
+        footerLinkReykjavik: 'Reykjavík Guide',
+        footerLinkHistory: 'History & Culture',
+        footerLinkMusic: 'Music & Arts',
+        footerLinkAurora: 'Northern Lights Guide',
+        footerLinkRoutes: 'Curated Itineraries',
+        footerLinkArticles: 'Trip Planning & Articles',
+        footerLinkForecast: 'Aurora Forecast',
+        footerLinkWeather: 'Weather & Road Conditions',
         alertLabel: '⚠️ Dining Notice',
         alertTicker: 'Dining Bulletin: Remote kitchens close promptly at 20:00 | Drink pure cold tap water for free | Tips legally included in bill',
         expeditions: 'Expeditions',
