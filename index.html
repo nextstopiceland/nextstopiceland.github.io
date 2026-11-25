@@ -452,7 +452,7 @@
 
       <div class="shrink-0">
         <a href="aurora.html" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-cyan-300 hover:text-white underline decoration-cyan-500/40 underline-offset-4 transition-colors">
-          <span>瀏覽全島 8 間極光旅宿 All Lodges ↗</span>
+          <span>瀏覽全島 8 間極光旅宿 All Lodges</span>
         </a>
       </div>
     </div>
@@ -467,7 +467,7 @@
         <span>極光玻璃屋建議至少提早 4 至 9 個月預訂（多數提供免費取消方案）</span>
       </span>
       <a href="aurora.html" class="text-cyan-300 hover:text-white underline underline-offset-4 font-semibold transition-colors">
-        查看即時極光率與空房 ↗
+        查看即時極光率與空房
       </a>
     </div>
 
@@ -1330,6 +1330,7 @@
           advanceZh: '需提早 6 至 9 個月前預約',
           advanceEn: 'Book 6–9 months in advance',
           bookingQuery: 'Panorama Glass Lodge Iceland',
+          tripUrl: 'https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576',
           imageUrl: 'images/lodges/Panorama-Glass-Lodge.png',
           accentColor: 'cyan',
           rating: '★ 4.96'
@@ -1345,6 +1346,7 @@
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
           bookingQuery: 'The Retreat at Blue Lagoon Iceland',
+          tripUrl: 'https://tw.trip.com/hotels/list?keyword=The%20Retreat%20at%20Blue%20Lagoon%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576',
           imageUrl: 'images/lodges/The-Retreat-at-Blue-Lagoon-Iceland.png',
           accentColor: 'emerald',
           rating: '★ 4.98'
@@ -1360,6 +1362,7 @@
           advanceZh: '需提早 3 至 5 個月前預約',
           advanceEn: 'Book 3–5 months in advance',
           bookingQuery: 'Torfhus Retreat Selfoss',
+          tripUrl: 'https://tw.trip.com/hotels/list?keyword=Torfhus%20Retreat%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576',
           imageUrl: 'images/lodges/Torfhús-Retreat.png',
           accentColor: 'amber',
           rating: '★ 4.95'
@@ -1375,6 +1378,7 @@
           advanceZh: '需提早 4 至 6 個月前預約',
           advanceEn: 'Book 4–6 months in advance',
           bookingQuery: '5 Million Star Bubble Hotel Iceland',
+          tripUrl: 'https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576',
           imageUrl: 'images/lodges/5-Million-Star-Bubble.png',
           accentColor: 'purple',
           rating: '★ 4.92'
@@ -1389,9 +1393,9 @@
         const sub = isEn ? item.subEn : item.subZh;
         const advance = isEn ? item.advanceEn : item.advanceZh;
         const hotelsUrl = "https://hotels.tpk.lu/uK6ia0Jf";
-        const tripUrl = (typeof getTripHotelUrl === "function") 
+        const tripUrl = item.tripUrl || ((typeof getTripHotelUrl === "function") 
           ? getTripHotelUrl(item.titleEn) 
-          : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}&Allianceid=15214&sid=1209576`;
+          : `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(item.titleEn)}&Allianceid=15214&sid=1209576`);
 
         let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
         let badgeColor = "bg-black/75 text-cyan-300 border-cyan-400/40";

@@ -58,6 +58,14 @@ const TRIP_GLACIER_LINKS = {
   snaefellsjokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%A5%88%E5%B1%B1%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576"
 };
 
+// Trip.com 4 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
+const TRIP_AURORA_LODGE_LINKS = {
+  panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576",
+  theRetreatBlueLagoon: "https://tw.trip.com/hotels/list?keyword=The%20Retreat%20at%20Blue%20Lagoon%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576",
+  torfhusRetreat: "https://tw.trip.com/hotels/list?keyword=Torfhus%20Retreat%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576",
+  bubble5MillionStar: "https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh_tw&Allianceid=15214&sid=1209576"
+};
+
 /**
  * 取得 Trip.com 飯店精準分潤搜尋與預訂 URL
  * @param {string} hotelNameEn - 飯店英文或正式官方名稱
@@ -288,6 +296,7 @@ if (typeof window !== 'undefined') {
   window.AFFILIATE_CONFIG = AFFILIATE_CONFIG;
   window.TRIP_AFFILIATE_QUERY = TRIP_AFFILIATE_QUERY;
   window.TRIP_GLACIER_LINKS = TRIP_GLACIER_LINKS;
+  window.TRIP_AURORA_LODGE_LINKS = TRIP_AURORA_LODGE_LINKS;
   window.getAffiliateUrl = getAffiliateUrl;
   window.getTripHotelUrl = getTripHotelUrl;
   window.renderInlineLink = renderInlineLink;
@@ -295,6 +304,7 @@ if (typeof window !== 'undefined') {
   window.AffiliateRouter = {
     CONFIG: AFFILIATE_CONFIG,
     TRIP_GLACIER_LINKS: TRIP_GLACIER_LINKS,
+    TRIP_AURORA_LODGE_LINKS: TRIP_AURORA_LODGE_LINKS,
     getUrl: getAffiliateUrl,
     getTripHotelUrl: getTripHotelUrl,
     renderInlineLink: renderInlineLink,
@@ -315,6 +325,7 @@ if (typeof module !== 'undefined' && module.exports) {
     AFFILIATE_CONFIG,
     TRIP_AFFILIATE_QUERY,
     TRIP_GLACIER_LINKS,
+    TRIP_AURORA_LODGE_LINKS,
     getAffiliateUrl,
     getTripHotelUrl,
     renderInlineLink,
