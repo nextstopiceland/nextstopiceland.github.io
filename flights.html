@@ -149,7 +149,7 @@
     <section class="relative min-h-[82vh] flex items-center justify-center px-4 sm:px-6 lg:px-8 py-20 overflow-hidden">
       <!-- 背景大圖 -->
       <div class="absolute inset-0 z-0">
-        <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=2400&q=85"
+        <img src="images/flight-hero.jpg"
              alt="Flights to Iceland"
              class="w-full h-full object-cover object-center scale-105 transform transition-all duration-1000">
         <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/65 via-[#06101c]/80 to-[#06101c]"></div>
@@ -171,14 +171,17 @@
 
         <!-- 互動雙引擎機票搜尋控制台 -->
         <div class="w-full max-w-4xl bg-white/[0.04] backdrop-blur-md rounded-none p-6 sm:p-8 text-slate-200 shadow-2xl border border-white/10 text-left">
-          <!-- 頂部引擎模式切換 Tabs -->
+          <!-- 頂部引擎快速切換 Tabs -->
           <div class="flex items-center gap-2 border-b border-white/10 pb-4 mb-6">
             <button id="engine-mode-a-btn" onclick="setFlightEngineMode('A')" class="px-4 py-2 text-xs sm:text-sm font-mono font-bold border transition-colors bg-cyan-950/60 border-cyan-400 text-cyan-300">
-              ✈ 亞洲到冰島（Trip.com 機票比價）
+              ✈ 亞洲到冰島
             </button>
             <button id="engine-mode-b-btn" onclick="setFlightEngineMode('B')" class="px-4 py-2 text-xs sm:text-sm font-mono font-medium border transition-colors bg-white/5 border-white/10 text-slate-400 hover:text-white">
-              🌍 歐洲到冰島（Expedia 歐洲線比價）
+              🌍 歐洲到冰島
             </button>
+            <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs sm:text-sm font-mono font-medium border transition-colors bg-white/5 border-white/10 text-slate-400 hover:text-white hover:border-cyan-400/50 flex items-center gap-1.5">
+              <span>✈ 歐洲線到冰島</span>
+            </a>
           </div>
 
           <!-- 模式 A：亞洲出發快選面板 -->
