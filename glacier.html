@@ -2682,22 +2682,12 @@
 
                           return `
                             <a href="${bookingUrl}" target="_blank" rel="noopener noreferrer"
-                               title="${isEn ? 'Check rates & availability on Booking: ' + hotelName : '在 Booking.com 查看房價與即時預訂：' + hotelName}"
-                               class="p-2 border rounded-none flex items-center justify-between gap-1.5 transition-all group ${styleClasses}">
-                              <div class="truncate text-left">
-                                <span class="font-bold text-[11px] block truncate group-hover:underline underline-offset-2">
-                                  ${hotelName}
-                                </span>
-                                <span class="text-[9.5px] text-slate-400 block truncate font-sans">
-                                  ${hotelType}
-                                </span>
-                              </div>
-                              <div class="shrink-0 text-right">
-                                <span class="text-[10px] font-mono font-bold block ${badgeClasses}">${h.price}</span>
-                                <span class="text-[9px] text-slate-400 group-hover:text-white flex items-center justify-end gap-0.5 font-mono">
-                                  查房 <i data-lucide="external-link" class="w-2.5 h-2.5 inline"></i>
-                                </span>
-                              </div>
+                               title="${isEn ? 'Booking.com: ' + hotelName : 'Booking.com 直達：' + hotelName}"
+                               class="px-2.5 py-2 border rounded-none flex items-center justify-between gap-2 transition-all group ${styleClasses}">
+                              <span class="font-medium text-xs truncate group-hover:underline underline-offset-2">
+                                ${hotelName}
+                              </span>
+                              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 shrink-0 opacity-70 group-hover:opacity-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
                             </a>
                           `;
                         }).join('')}
