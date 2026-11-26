@@ -126,8 +126,8 @@
   <!-- ======================================================== -->
   <div id="top-alert-strip" class="relative z-50 bg-gradient-to-r from-red-950/80 via-amber-950/70 to-slate-950/90 border-b border-amber-500/20 text-xs text-amber-200/90 px-4 py-1.5 flex items-center justify-between">
     <div class="flex items-center gap-2 overflow-hidden mx-auto">
-      <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-medium text-[11px] shrink-0 border border-amber-500/30">
-        <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>
+      <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-none bg-amber-500/20 text-amber-300 font-medium text-[11px] shrink-0 border border-amber-500/30">
+        <span class="w-1.5 h-1.5 rounded-none bg-amber-400 animate-ping"></span>
         <span data-i18n="alertLabel">⚠️ 南岸維克強風警報</span>
       </span>
       <div class="truncate text-[11px] md:text-xs">
@@ -233,9 +233,10 @@
       <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2400&q=85" 
            alt="Arctic Icelandic Dining Culinary Experience" 
            class="w-full h-full object-cover object-center scale-105 transform transition-all duration-1000">
-      <!-- 漸層暗黑與極地深海藍遮罩 -->
-      <div class="absolute inset-0 bg-gradient-to-b from-[#061424]/50 via-[#05070B]/35 to-[#05070B]"></div>
-      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.20)_0%,_transparent_75%)]"></div>
+      <!-- 輕透極光暗色微光漸層遮罩 (保證文字閱讀清晰，同時底圖清晰透光) -->
+      <div class="absolute inset-0 bg-gradient-to-b from-[#050e18]/65 via-[#05070B]/45 to-[#05070B]"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.18)_0%,_transparent_70%)]"></div>
+      <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#05070B] via-[#05070B]/80 to-transparent"></div>
     </div>
 
     <!-- 左上角雜誌標籤 -->
