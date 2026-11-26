@@ -2592,9 +2592,9 @@
         scrollWheelZoom: false
       });
 
-      // OpenStreetMap 免費圖磚（搭配 CSS 暗色濾鏡）
-      L.tileLayer('https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+      // OpenStreetMap 官方免金鑰圖磚（搭配 .leaflet-tile-pane 頂級極夜暗色濾鏡）
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
         maxZoom: 19
       }).addTo(leafletMap);
     }
