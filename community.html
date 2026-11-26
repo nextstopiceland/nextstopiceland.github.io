@@ -291,23 +291,39 @@
       </div>
     </section>
 
-    <!-- 冰島探險橫幅區塊 (ICELAND EXPEDITION BANNER) -->
+    <!-- 冰島探險橫幅區塊 (ICELAND EXPEDITIONS & TOURS) -->
     <section class="w-full my-6" id="community-ad-banner">
-      <div class="relative w-full aspect-[21/9] sm:aspect-[24/7] md:aspect-[32/9] overflow-hidden rounded-none border border-white/15 bg-slate-900 group shadow-2xl">
-        <img src="images/hero-aurora.jpg" 
-             alt="冰島探險 · Iceland Expedition" 
-             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-90">
-        <div class="absolute inset-0 bg-gradient-to-r from-[#06101c]/90 via-[#06101c]/40 to-transparent flex items-center p-6 sm:p-10">
-          <div class="max-w-xl space-y-2">
-            <span class="px-2.5 py-1 text-[10px] font-mono tracking-widest uppercase bg-cyan-950/80 text-cyan-300 border border-cyan-400/40 inline-block">
-              ICELAND EXPEDITIONS
-            </span>
-            <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal leading-tight">
-              冰島探險 · Iceland Expedition
-            </h3>
-            <p class="text-xs sm:text-sm text-cyan-200/90 font-sans italic leading-relaxed">
-              探索極圈冰川、火山岩穴與純淨極光的非凡冒險之旅
-            </p>
+      <div class="relative w-full aspect-[21/9] sm:aspect-[24/7] md:aspect-[32/9] min-h-[220px] sm:min-h-[260px] overflow-hidden rounded-none border border-cyan-500/30 bg-slate-950 group shadow-2xl">
+        <img src="images/arctic-expeditions/jokulsarlon-diamond-beach.png" 
+             alt="冰島極地探險 · Arctic Expeditions" 
+             class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-1000 filter brightness-75 contrast-105">
+        
+        <!-- 極地漸層遮罩 (確保文字清晰度與層次) -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#05070B]/90 via-[#05070B]/60 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent sm:hidden"></div>
+
+        <!-- 內容排版：英文大、中文小 -->
+        <div class="absolute inset-0 flex flex-col justify-center px-6 sm:px-12 py-6 z-10">
+          <div class="max-w-xl space-y-2.5">
+            <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-none bg-cyan-950/80 border border-cyan-400/50 backdrop-blur-md">
+              <span class="w-1.5 h-1.5 rounded-none bg-cyan-400 animate-ping"></span>
+              <span class="text-[10px] sm:text-xs font-mono font-bold uppercase tracking-widest text-cyan-300">ICELAND EXPEDITIONS</span>
+            </div>
+            
+            <div>
+              <h3 class="font-editorial text-2xl sm:text-3xl md:text-4xl text-white font-normal leading-tight tracking-[0.03em] drop-shadow-lg">
+                Arctic Expeditions &amp; Glacier Adventures
+              </h3>
+              <p class="font-sans font-light text-xs sm:text-sm text-cyan-200/90 tracking-wider mt-1 drop-shadow">
+                冰島探險 · 探索極圈冰川、藍冰洞與純淨極光的非凡冒險之旅
+              </p>
+            </div>
+
+            <div class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="expeditions.html" class="px-5 py-2.5 bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-[#05070B] font-mono text-xs font-bold tracking-wider rounded-none shadow-[0_0_15px_rgba(34,211,238,0.4)] hover:shadow-[0_0_25px_rgba(34,211,238,0.7)] transition-all inline-flex items-center gap-2 group-hover:translate-x-0.5">
+                <span>瀏覽全冰島 100+ 極地探險行程</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
