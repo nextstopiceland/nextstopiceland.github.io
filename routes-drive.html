@@ -1174,7 +1174,7 @@
             <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
             <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-2">重新定位 ↺</a>
           </div>
-          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
             🚨 直撥 112 (冰島唯一緊急救援專線)
           </a>
         </div>
@@ -2314,7 +2314,7 @@
           : 'bg-rose-500/20 text-rose-300 border-rose-500/40';
 
         return `
-          <div class="bg-[#070D16]/90 backdrop-blur-xl rounded-2xl border border-white/10 hover:border-cyan-400/50 transition-all duration-500 h-full flex flex-col justify-between group shadow-2xl overflow-hidden hover:-translate-y-1.5 hover:shadow-[0_0_30px_rgba(34,211,238,0.25)] relative">
+          <div class="bg-[#070D16]/90 backdrop-blur-xl rounded-none border border-white/10 hover:border-cyan-400/50 transition-all duration-500 h-full flex flex-col justify-between group shadow-2xl overflow-hidden hover:-translate-y-1.5 hover:shadow-[0_0_30px_rgba(34,211,238,0.25)] relative">
             
             <div class="absolute -top-10 -right-10 w-28 h-28 ${isCamper ? 'bg-amber-400/10 group-hover:bg-amber-400/25' : 'bg-cyan-400/10 group-hover:bg-cyan-400/25'} rounded-full blur-2xl transition-all pointer-events-none"></div>
 
@@ -2333,7 +2333,7 @@
 
                 <!-- 序號 -->
                 <div class="absolute top-3 right-3 z-10">
-                  <span class="px-2 py-0.5 rounded-md text-[10px] font-mono bg-black/80 text-slate-300 border border-white/20 backdrop-blur-md">
+                  <span class="px-2 py-0.5 rounded-none text-[10px] font-mono bg-black/80 text-slate-300 border border-white/20 backdrop-blur-md">
                     MOD.0${idx+1}
                   </span>
                 </div>
@@ -2399,7 +2399,7 @@
             <!-- 底部雙通道比價與下訂按鈕 -->
             <div class="p-5 pt-0 space-y-2">
               <a href="${rentalUrl}" target="_blank" rel="noopener noreferrer"
-                 class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-teal-400 hover:from-cyan-300 hover:to-teal-300 text-slate-950 font-bold text-xs tracking-wider text-center transition-all duration-200 shadow-[0_0_15px_rgba(34,211,238,0.25)] block flex items-center justify-center gap-1.5 font-mono">
+                 class="w-full py-2.5 px-4 rounded-none bg-gradient-to-r from-cyan-400 to-teal-400 hover:from-cyan-300 hover:to-teal-300 text-slate-950 font-bold text-xs tracking-wider text-center transition-all duration-200 shadow-[0_0_15px_rgba(34,211,238,0.25)] block flex items-center justify-center gap-1.5 font-mono">
                 <span>全網比價</span>
                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
               </a>

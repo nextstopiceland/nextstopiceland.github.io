@@ -172,7 +172,7 @@
         <span data-i18n="alertTicker">Road.is & SafeTravel.is: 南岸維克 (Vík) 陣風 15.5m/s ｜ 注意下車雙手握門 ｜ 雲層覆蓋 100% ｜ 今夜極光指數 KP 0.7 (地磁平靜 (建議長曝))</span>
       </div>
     </div>
-    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-md transition-colors" title="關閉">
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉">
       <i data-lucide="x" class="w-3.5 h-3.5"></i>
     </button>
   </div>
@@ -230,7 +230,7 @@
         </div>
 
         <!-- 手機端漢堡按鈕 -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-none text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -356,7 +356,7 @@
             <div class="flex items-center gap-1.5">
               <i data-lucide="arrow-up-down" class="w-3.5 h-3.5 text-cyan-400"></i>
               <span data-i18n="sortLabel">排序：</span>
-              <select id="sort-select" onchange="renderExpeditionCards()" class="bg-slate-900/90 text-white text-xs rounded-lg px-2.5 py-1 border border-white/15 focus:outline-none focus:border-cyan-400">
+              <select id="sort-select" onchange="renderExpeditionCards()" class="bg-slate-900/90 text-white text-xs rounded-none px-2.5 py-1 border border-white/15 focus:outline-none focus:border-cyan-400">
                 <option value="featured" data-i18n="sortFeatured">精選推薦 (Featured)</option>
                 <option value="price-asc" data-i18n="sortPriceAsc">價格：低至高 (Price ↑)</option>
                 <option value="price-desc" data-i18n="sortPriceDesc">價格：高至低 (Price ↓)</option>
@@ -444,7 +444,7 @@
     <div class="space-y-8">
       
       <!-- 吸引人的無車族／不會開車首選標題橫幅 -->
-      <div class="relative overflow-hidden p-6 sm:p-8 bg-gradient-to-r from-cyan-950/80 via-[#0A1626]/90 to-blue-950/70 border-2 border-cyan-400/50 rounded-2xl shadow-[0_10px_35px_rgba(34,211,238,0.2)]">
+      <div class="relative overflow-hidden p-6 sm:p-8 bg-gradient-to-r from-cyan-950/80 via-[#0A1626]/90 to-blue-950/70 border-2 border-cyan-400/50 rounded-none shadow-[0_10px_35px_rgba(34,211,238,0.2)]">
         <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
         
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 relative z-10">
@@ -470,19 +470,19 @@
 
           <!-- 4 大核心保證徽章 -->
           <div class="grid grid-cols-2 gap-2.5 sm:gap-3 text-xs font-mono shrink-0">
-            <div class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
+            <div class="px-3.5 py-2 rounded-none bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
               <span class="text-emerald-400 font-bold">✓</span>
               <span>飯店門口專車接送</span>
             </div>
-            <div class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
+            <div class="px-3.5 py-2 rounded-none bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
               <span class="text-emerald-400 font-bold">✓</span>
               <span>免駕照 / 零自駕壓力</span>
             </div>
-            <div class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
+            <div class="px-3.5 py-2 rounded-none bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
               <span class="text-emerald-400 font-bold">✓</span>
               <span>嚴選極光星級飯店</span>
             </div>
-            <div class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
+            <div class="px-3.5 py-2 rounded-none bg-white/10 border border-white/15 flex items-center gap-2 text-slate-100">
               <span class="text-emerald-400 font-bold">✓</span>
               <span>持證高山嚮導護航</span>
             </div>
@@ -494,7 +494,7 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
         <!-- 卡片 (a): 3D2N 南岸藍冰洞 -->
-        <div class="bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-md rounded-2xl p-6 sm:p-7 border-2 border-cyan-400/40 hover:border-cyan-300 transition-all duration-300 h-full flex flex-col justify-between space-y-6 group hover:-translate-y-1 shadow-xl hover:shadow-[0_10px_30px_rgba(34,211,238,0.2)]">
+        <div class="bg-gradient-to-b from-white/[0.06] to-white/[0.02] backdrop-blur-md rounded-none p-6 sm:p-7 border-2 border-cyan-400/40 hover:border-cyan-300 transition-all duration-300 h-full flex flex-col justify-between space-y-6 group hover:-translate-y-1 shadow-xl hover:shadow-[0_10px_30px_rgba(34,211,238,0.2)]">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 text-xs font-mono font-bold text-slate-950 bg-cyan-400 rounded-full shadow">
@@ -527,7 +527,7 @@
           <div class="pt-4 border-t border-white/10 flex items-center justify-between">
             <a href="https://www.getyourguide.com/s/?q=South+Coast+Ice+Cave+3+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher" 
                target="_blank" rel="noopener noreferrer"
-               class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-slate-950 font-bold text-xs shadow-md transition-all flex items-center gap-1.5">
+               class="px-4 py-2.5 rounded-none bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-slate-950 font-bold text-xs shadow-md transition-all flex items-center gap-1.5">
               <span>立即預訂南岸 3 日團</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </a>
@@ -639,7 +639,7 @@
   <!-- 3.5 極地裝備檢驗與安全規範區塊 (GEAR & SAFETY STANDARDS) -->
   <!-- ======================================================== -->
   <section id="gear-safety-section" class="max-w-6xl mx-auto px-6 py-16 scroll-mt-20">
-    <div class="glass-dark rounded-3xl p-6 sm:p-8 border border-white/10">
+    <div class="glass-dark rounded-none p-6 sm:p-8 border border-white/10">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-white/10">
         <div>
           <span class="text-xs font-mono uppercase tracking-widest text-cyan-400">ARCTIC SAFETY PROTOCOL</span>
@@ -654,7 +654,7 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+        <div class="p-4 rounded-none bg-white/5 border border-white/10">
           <div class="flex items-center gap-2 text-cyan-400 text-xs font-mono uppercase mb-2">
             <i data-lucide="footprints" class="w-4 h-4"></i>
             <span data-i18n="gearCard1Tag">B2 CRAMPON STANDARD</span>
@@ -665,7 +665,7 @@
           </p>
         </div>
 
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+        <div class="p-4 rounded-none bg-white/5 border border-white/10">
           <div class="flex items-center gap-2 text-emerald-400 text-xs font-mono uppercase mb-2">
             <i data-lucide="thermometer-snowflake" class="w-4 h-4"></i>
             <span data-i18n="gearCard2Tag">DRYSUIT & THERMAL LAYERS</span>
@@ -676,7 +676,7 @@
           </p>
         </div>
 
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+        <div class="p-4 rounded-none bg-white/5 border border-white/10">
           <div class="flex items-center gap-2 text-amber-400 text-xs font-mono uppercase mb-2">
             <i data-lucide="wind" class="w-4 h-4"></i>
             <span data-i18n="gearCard3Tag">WEATHER GUARANTEE</span>
@@ -694,7 +694,7 @@
   <!-- 4. 探險行程詳情彈窗 (EXPEDITION DETAIL MODAL) -->
   <!-- ======================================================== -->
   <div id="detail-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4" onclick="if(event.target === this) closeDetailModal()">
-    <div class="glass-dark rounded-3xl max-w-xl w-full border border-cyan-500/30 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+    <div class="glass-dark rounded-none max-w-xl w-full border border-cyan-500/30 relative shadow-2xl max-h-[90vh] overflow-y-auto">
       <div id="detail-modal-content"></div>
     </div>
   </div>
@@ -769,7 +769,7 @@
             <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
             <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-2">重新定位 ↺</a>
           </div>
-          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
             🚨 直撥 112 (冰島唯一緊急救援專線)
           </a>
         </div>
@@ -1356,7 +1356,7 @@
 
       if (filtered.length === 0) {
         grid.innerHTML = `
-          <div class="col-span-full text-center py-16 px-4 border border-dashed border-white/15 rounded-3xl glass-dark">
+          <div class="col-span-full text-center py-16 px-4 border border-dashed border-white/15 rounded-none glass-dark">
             <p class="text-sm text-slate-300 font-medium">${currentLang === 'zh' ? '沒有符合此篩選條件的探險行程，請嘗試重設篩選條件。' : 'No expeditions match your current filter criteria.'}</p>
           </div>`;
         return;
@@ -1437,7 +1437,7 @@
                 </div>
                 <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] text-slate-200">
                   <span class="flex items-center gap-1 font-medium"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400"></i>${item.location}</span>
-                  <span class="px-2 py-0.5 rounded bg-white/10 backdrop-blur-sm border border-white/10">${season}</span>
+                  <span class="px-2 py-0.5 rounded-none bg-white/10 backdrop-blur-sm border border-white/10">${season}</span>
                 </div>
               </div>
               <div class="p-6">
@@ -1466,7 +1466,7 @@
                 <span class="text-[11px] text-slate-400"> / person</span>
               </div>
               <a href="${item.partnerUrl}" target="_blank" rel="noopener noreferrer"
-                 class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-[#0E2439] font-bold text-xs shadow-lg hover:shadow-cyan-400/20 transition-all">
+                 class="px-4 py-2.5 rounded-none bg-gradient-to-r from-cyan-400 to-sky-500 hover:from-cyan-300 hover:to-sky-400 text-[#0E2439] font-bold text-xs shadow-lg hover:shadow-cyan-400/20 transition-all">
                 ${bookLabel}
               </a>
             </div>
@@ -1762,7 +1762,7 @@
         "titleZh": "天空溫泉 Sky Lagoon 冬夜雪中泡湯看極光",
         "titleEn": "Sky Lagoon Winter Geothermal Soak & Aurora",
         "descZh": "在冰天雪地中將身體浸入 39°C 溫暖泉水中，頭頂飄雪、眼前大西洋浪濤，仰望極光在夜空曼妙起舞。",
-        "descEn": "Warm 39°C oceanfront waters surrounded by winter snowdrifts with chances of dancing aurora overhead.",
+        "descEn": "Warm 39°C oceanfront waters surrounded-none by winter snowdrifts with chances of dancing aurora overhead.",
         "kwZh": "天空溫泉 冰島",
         "kwEn": "Sky Lagoon Pure Pass",
         "tagZh": "雪景溫泉",

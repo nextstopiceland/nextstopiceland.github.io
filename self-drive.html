@@ -126,7 +126,7 @@
         <span data-i18n="alertTicker">Road.is & SafeTravel.is: 南岸維克 (Vík) 陣風 15.5m/s ｜ 注意下車雙手握門 ｜ 雲層覆蓋 100% ｜ 今夜極光指數 KP 0.7 (地磁平靜 (建議長曝))</span>
       </div>
     </div>
-    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-md transition-colors" title="關閉">
+    <button onclick="document.getElementById('top-alert-strip').style.display='none'" class="text-slate-400 hover:text-white p-1 rounded-none transition-colors" title="關閉">
       <i data-lucide="x" class="w-3.5 h-3.5"></i>
     </button>
   </div>
@@ -185,7 +185,7 @@
         </div>
 
         <!-- 手機端漢堡按鈕 -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-none text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -328,7 +328,7 @@
 
     <!-- 危機應變專區: 亞熱帶駕駛必讀：雪夜、強風與暴風雪保命守則 (Winter Survival & Night Driving Protocol) -->
     <section id="snow-crisis-section" class="scroll-mt-24">
-      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-red-950/40 via-slate-900/90 to-amber-950/30 border-2 border-red-500/40 p-5 sm:p-7 lg:p-8 shadow-2xl backdrop-blur-xl">
+      <div class="relative overflow-hidden rounded-none bg-gradient-to-br from-red-950/40 via-slate-900/90 to-amber-950/30 border-2 border-red-500/40 p-5 sm:p-7 lg:p-8 shadow-2xl backdrop-blur-xl">
         <!-- 背景冰晶與警報微光 -->
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-red-600/15 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -346,7 +346,7 @@
               台灣與港澳駕駛極少面對極地氣候。強風吹折車門、暗冰打滑、排氣管窒息與雪盲白矇天是冬季四大致命陷阱，務必牢記五大鐵律。
             </p>
           </div>
-          <div class="shrink-0 text-xs font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1.5 rounded-xl self-start md:self-auto flex items-center gap-1.5">
+          <div class="shrink-0 text-xs font-mono text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1.5 rounded-none self-start md:self-auto flex items-center gap-1.5">
             <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-amber-400"></i>
             <span>Zero Snow Driving Experience? Read First!</span>
           </div>
@@ -356,10 +356,10 @@
         <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-4">
           
           <!-- 守則 1: 防風吹斷車門鐵律 -->
-          <div class="rounded-2xl bg-slate-950/80 border border-amber-500/30 hover:border-amber-400/60 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
+          <div class="rounded-none bg-slate-950/80 border border-amber-500/30 hover:border-amber-400/60 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-2 rounded-xl bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                <span class="p-2 rounded-none bg-amber-500/15 text-amber-300 border border-amber-500/30">
                   <i data-lucide="wind" class="w-4 h-4 text-amber-400"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40" data-i18n="rule1Badge">
@@ -373,16 +373,16 @@
                 冰島狂風可達 30m/s，瞬間陣風足以將開啟的車門像紙片般撕折變形。停車務必「車頭逆風」迎風面停靠，開門前先降下車窗 2cm 感知外部風壓。開門時務必「雙手死握門把」作為緩衝力道，切勿單手輕忽推開。<strong class="text-amber-300">特別注意：車門鉸鏈風損屬於各租車公司與全險（即使買零自負額）的常見除外不保項目，維修索賠往往高達數千歐元！</strong>
               </p>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-amber-300 bg-amber-950/30 px-3 py-1.5 rounded-xl border border-amber-500/20" data-i18n="rule1Action">
+            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-amber-300 bg-amber-950/30 px-3 py-1.5 rounded-none border border-amber-500/20" data-i18n="rule1Action">
               💨 鐵律：車頭逆風停 ＋ 開窗測風 ＋ 雙手緊扣門把（保險除外不賠）
             </div>
           </div>
 
           <!-- 守則 2: 暴風雪防追撞與車內避難 -->
-          <div class="rounded-2xl bg-slate-950/80 border border-red-500/40 hover:border-red-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
+          <div class="rounded-none bg-slate-950/80 border border-red-500/40 hover:border-red-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-2 rounded-xl bg-red-600/20 text-red-300 border border-red-500/40">
+                <span class="p-2 rounded-none bg-red-600/20 text-red-300 border border-red-500/40">
                   <i data-lucide="shield-alert" class="w-4 h-4 text-red-400"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-red-500/20 text-red-300 border border-red-500/40" data-i18n="rule2Badge">
@@ -396,16 +396,16 @@
                 遭遇白矇天（Whiteout）或強烈風雪被困時，後車在雪霧中能見度趨近於零，站在車旁或路肩極易遭後續打滑車輛撞擊致死！立即開啟雙黃警示燈與後霧燈，全員繫好安全帶留在車廂鋼骨結構內等待救援；若非得下車，必須穿上高彩反光背心，並一律從「遠離車道外側（副駕側）」下車，絕不暴露在行車動線上。
               </p>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-red-300 bg-red-950/30 px-3 py-1.5 rounded-xl border border-red-500/20" data-i18n="rule2Action">
+            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-red-300 bg-red-950/30 px-3 py-1.5 rounded-none border border-red-500/20" data-i18n="rule2Action">
               🚨 鐵律：留車內繫帶 ＋ 雙黃霧燈全開 ＋ 必穿反光背心並從非車道側下車
             </div>
           </div>
 
           <!-- 守則 3: 排氣管清雪防一氧化碳中毒 -->
-          <div class="rounded-2xl bg-slate-950/80 border border-teal-500/40 hover:border-teal-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
+          <div class="rounded-none bg-slate-950/80 border border-teal-500/40 hover:border-teal-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-2 rounded-xl bg-teal-500/20 text-teal-300 border border-teal-500/30">
+                <span class="p-2 rounded-none bg-teal-500/20 text-teal-300 border border-teal-500/30">
                   <i data-lucide="life-buoy" class="w-4 h-4 text-teal-400"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-teal-500/20 text-teal-300 border border-teal-500/40" data-i18n="rule3Badge">
@@ -419,16 +419,16 @@
                 車輛陷於厚雪或雪堆中時，為取暖保持引擎怠速運轉是標準動作，但積雪往往在幾分鐘內封堵車尾排氣管。排氣受阻會導致無色、無味、致命的「一氧化碳（CO）」迅速滲入封閉車廂，使乘客在熟睡中昏迷死亡。開暖氣前必須挖空排氣管周圍積雪，車窗開啟 1-2cm 微小縫隙保持空氣對流，且每 30 分鐘定時輪流下車檢視排氣口通暢。
               </p>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-teal-300 bg-teal-950/30 px-3 py-1.5 rounded-xl border border-teal-500/20" data-i18n="rule3Action">
+            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-teal-300 bg-teal-950/30 px-3 py-1.5 rounded-none border border-teal-500/20" data-i18n="rule3Action">
               ❄️ 鐵律：清空排氣管積雪 ＋ 車窗留 1-2cm 通風縫 ＋ 禁輪胎空轉融冰
             </div>
           </div>
 
           <!-- 守則 4: 夜間無路燈與暗冰（Black Ice）開法 -->
-          <div class="rounded-2xl bg-slate-950/80 border border-sky-500/40 hover:border-sky-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
+          <div class="rounded-none bg-slate-950/80 border border-sky-500/40 hover:border-sky-400/70 p-4 sm:p-5 flex flex-col justify-between transition-all duration-200 group shadow-lg">
             <div class="space-y-2">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-2 rounded-xl bg-sky-500/20 text-sky-300 border border-sky-500/30">
+                <span class="p-2 rounded-none bg-sky-500/20 text-sky-300 border border-sky-500/30">
                   <i data-lucide="moon" class="w-4 h-4 text-sky-400"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-sky-500/20 text-sky-300 border border-sky-500/40" data-i18n="rule4Badge">
@@ -442,16 +442,16 @@
                 冰島 90% 以上公路無路燈。飄雪夜間切忌開啟「遠光燈」，強烈雪花反射會形成刺眼「白牆雪盲」；請改開「近光燈＋霧燈」，將視線定焦於道路兩側的黃色反光柱。路面呈現濕潤反光黑色時高達 80% 是致命「暗冰（透明冰層）」，煞車距離暴增 5 倍以上。行經橋面、背陰山道與轉彎時務必提前降速，嚴禁急踩煞車與猛打方向盤，並規劃於天黑前（16:00 前）抵達旅館。
               </p>
             </div>
-            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-sky-300 bg-sky-950/30 px-3 py-1.5 rounded-xl border border-sky-500/20" data-i18n="rule4Action">
+            <div class="mt-3 pt-2.5 border-t border-white/10 text-[11px] font-semibold text-sky-300 bg-sky-950/30 px-3 py-1.5 rounded-none border border-sky-500/20" data-i18n="rule4Action">
               🌙 鐵律：降雪開近光與霧燈 ＋ 盯緊黃反光柱 ＋ 暗冰絕不急轉急煞 ＋ 天黑前入住
             </div>
           </div>
 
           <!-- 守則 5: 行前車內求生確認 (橫跨全寬或大尺寸卡片) -->
-          <div class="md:col-span-2 rounded-2xl bg-slate-950/80 border border-cyan-500/30 hover:border-cyan-400/60 p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all duration-200 shadow-lg">
+          <div class="md:col-span-2 rounded-none bg-slate-950/80 border border-cyan-500/30 hover:border-cyan-400/60 p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all duration-200 shadow-lg">
             <div class="space-y-1.5">
               <div class="flex items-center gap-2">
-                <span class="p-2 rounded-xl bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
+                <span class="p-2 rounded-none bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">
                   <i data-lucide="check-square" class="w-4 h-4 text-cyan-400"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40" data-i18n="rule5Badge">
@@ -465,7 +465,7 @@
                 取車時務必確認「反光背心」放置於隨手可及的駕駛門槽（非後車廂深處）、「除冰雪刮刀長刷」齊全。每日出門車內必須備妥：滿電行動電源（低溫使鋰電池電量驟降至 30%）、保溫瓶熱水、高熱量乾糧（巧克力、堅果），一旦在偏遠公路受困等待救援需數小時，這些是支撐生命體溫的核心資源。
               </p>
             </div>
-            <div class="shrink-0 text-xs font-semibold text-cyan-300 bg-cyan-950/40 px-3.5 py-2 rounded-xl border border-cyan-500/30 whitespace-nowrap" data-i18n="rule5Action">
+            <div class="shrink-0 text-xs font-semibold text-cyan-300 bg-cyan-950/40 px-3.5 py-2 rounded-none border border-cyan-500/30 whitespace-nowrap" data-i18n="rule5Action">
               🎒 裝備：反光背心放身旁 ＋ 隨身保溫壺 ＋ 行動電源保溫防斷電
             </div>
           </div>
@@ -558,7 +558,7 @@
             <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
             <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-2">重新定位 ↺</a>
           </div>
-          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
             🚨 直撥 112 (冰島唯一緊急救援專線)
           </a>
         </div>
@@ -654,15 +654,15 @@
 
   <!-- 手機端底部常駐懸浮工具列 (Bottom Thumb Bar for Mobile) -->
   <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-slate-950/95 backdrop-blur-xl border-t border-white/15 px-4 py-2 flex items-center justify-around">
-    <button href="weather-road.html" class="flex-1 py-3 mx-1 rounded-2xl bg-amber-500/15 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+    <button href="weather-road.html" class="flex-1 py-3 mx-1 rounded-none bg-amber-500/15 border border-amber-500/30 text-amber-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
       <i data-lucide="shield-alert" class="w-4 h-4 text-amber-400"></i>
       <span data-i18n="mobileAlert">路況警報</span>
     </button>
-    <a href="tel:112" class="flex-1 py-3 mx-1 rounded-2xl bg-red-600/30 border border-red-500/50 text-red-200 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+    <a href="tel:112" class="flex-1 py-3 mx-1 rounded-none bg-red-600/30 border border-red-500/50 text-red-200 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
       <i data-lucide="phone-call" class="w-4 h-4 text-red-400"></i>
       <span>🆘 112</span>
     </a>
-    <button onclick="copyCurrentGps()" class="flex-1 py-3 mx-1 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
+    <button onclick="copyCurrentGps()" class="flex-1 py-3 mx-1 rounded-none bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 flex items-center justify-center gap-1.5 text-xs font-bold active:scale-95 transition-transform min-h-[48px]">
       <i data-lucide="map-pin" class="w-4 h-4 text-cyan-400"></i>
       <span data-i18n="mobileGps">📍 座標複製</span>
     </button>
@@ -670,7 +670,7 @@
 
   <!-- SOS 模組 (Modal) -->
   <div id="sos-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
-    <div class="glass-dark rounded-3xl max-w-lg w-full p-6 border border-amber-500/40 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+    <div class="glass-dark rounded-none max-w-lg w-full p-6 border border-amber-500/40 relative shadow-2xl max-h-[90vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-4 border-b border-white/10">
         <div class="flex items-center gap-2 text-amber-400">
           <i data-lucide="alert-triangle" class="w-5 h-5"></i>
@@ -682,16 +682,16 @@
       </div>
 
       <div class="mt-4 space-y-4 text-xs text-slate-300">
-        <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/20">
+        <div class="p-3.5 rounded-none bg-amber-500/10 border border-amber-500/20">
           <h5 class="font-bold text-amber-300 text-sm mb-1">即時官方警報摘要</h5>
           <p>• 南岸 1 號公路陣風達 40m/s，露營車嚴禁上路。</p>
           <p>• 冰川湖至赫本路段局部黑冰，行車請降速至 50km/h。</p>
         </div>
-        <div class="p-3.5 rounded-2xl bg-red-600/10 border border-red-500/30">
+        <div class="p-3.5 rounded-none bg-red-600/10 border border-red-500/30">
           <h5 class="font-bold text-red-300 text-sm mb-1">報案必備座標 (GPS)</h5>
           <p class="font-mono text-white text-xs mb-2">64.1466° N, 21.9426° W (Reykjavík)</p>
           <div class="flex gap-2">
-            <a href="tel:112" class="w-full py-2 rounded-xl bg-red-600 text-white font-bold text-center block">
+            <a href="tel:112" class="w-full py-2 rounded-none bg-red-600 text-white font-bold text-center block">
               撥打 112 (緊急專線)
             </a>
           </div>
@@ -900,10 +900,10 @@
         const url = tool.officialUrl || '#';
 
         return `
-          <div class="glass-dark rounded-3xl p-6 sm:p-7 border border-white/10 hover:border-cyan-400/40 transition-all duration-300 flex flex-col justify-between group shadow-xl">
+          <div class="glass-dark rounded-none p-6 sm:p-7 border border-white/10 hover:border-cyan-400/40 transition-all duration-300 flex flex-col justify-between group shadow-xl">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-3 rounded-2xl bg-cyan-500/10 text-cyan-300 border border-cyan-400/30 group-hover:scale-110 transition-transform">
+                <span class="p-3 rounded-none bg-cyan-500/10 text-cyan-300 border border-cyan-400/30 group-hover:scale-110 transition-transform">
                   <i data-lucide="${icon}" class="w-5 h-5"></i>
                 </span>
                 <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold bg-cyan-500/20 text-cyan-200 border border-cyan-400/30 uppercase">
@@ -921,7 +921,7 @@
               </div>
 
               <!-- 使用時機 -->
-              <div class="p-3.5 rounded-2xl bg-white/5 border border-white/5 text-xs text-slate-300 space-y-1">
+              <div class="p-3.5 rounded-none bg-white/5 border border-white/5 text-xs text-slate-300 space-y-1">
                 <span class="text-[11px] font-semibold text-cyan-300 uppercase tracking-wider block">
                   ${t.whenToUseLabel}
                 </span>
@@ -929,7 +929,7 @@
               </div>
 
               <!-- 風速警戒標準 -->
-              <div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-xs text-amber-200/90 space-y-1">
+              <div class="p-3.5 rounded-none bg-amber-500/10 border border-amber-500/25 text-xs text-amber-200/90 space-y-1">
                 <span class="text-[11px] font-semibold text-amber-300 uppercase tracking-wider block flex items-center gap-1">
                   <i data-lucide="wind" class="w-3.5 h-3.5 text-amber-400"></i>
                   <span>${t.windThresholdLabel}</span>
@@ -941,7 +941,7 @@
             <!-- 直達外部官方連結按鈕 -->
             <div class="mt-6 pt-4 border-t border-white/10">
               <a href="${url}" target="_blank" rel="noopener noreferrer"
-                 class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-cyan-500/20 to-sky-500/20 hover:from-cyan-400 hover:to-sky-400 text-cyan-200 hover:text-[#0E2439] border border-cyan-400/30 text-xs font-bold transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-95 group/btn">
+                 class="w-full py-2.5 px-4 rounded-none bg-gradient-to-r from-cyan-500/20 to-sky-500/20 hover:from-cyan-400 hover:to-sky-400 text-cyan-200 hover:text-[#0E2439] border border-cyan-400/30 text-xs font-bold transition-all flex items-center justify-center gap-1.5 shadow-md active:scale-95 group/btn">
                 <span>${t.openToolBtn}</span>
                 <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform"></i>
               </a>
@@ -992,10 +992,10 @@
         };
 
         return `
-          <div class="glass-dark rounded-3xl p-6 sm:p-7 border border-white/10 ${colorClasses.borderHover} transition-all duration-300 flex flex-col justify-between group shadow-xl">
+          <div class="glass-dark rounded-none p-6 sm:p-7 border border-white/10 ${colorClasses.borderHover} transition-all duration-300 flex flex-col justify-between group shadow-xl">
             <div class="space-y-4">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-3 rounded-2xl bg-white/5 text-white border border-white/10">
+                <span class="p-3 rounded-none bg-white/5 text-white border border-white/10">
                   <i data-lucide="car" class="w-5 h-5 ${colorClasses.icon}"></i>
                 </span>
                 <span class="px-2.5 py-1 rounded-full text-[10px] font-mono font-bold border ${colorClasses.badge} uppercase">
@@ -1013,7 +1013,7 @@
               </div>
 
               <!-- 適合季節 -->
-              <div class="flex items-center gap-2 text-xs py-2 px-3 rounded-xl bg-white/5 border border-white/5">
+              <div class="flex items-center gap-2 text-xs py-2 px-3 rounded-none bg-white/5 border border-white/5">
                 <i data-lucide="calendar" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
                 <span class="text-slate-400">${t.seasonLabel}:</span>
                 <span class="font-medium text-slate-200">${bestSeason}</span>
@@ -1021,7 +1021,7 @@
 
               <!-- 可行駛 vs 禁行路段 -->
               <div class="space-y-2 text-xs">
-                <div class="p-3 rounded-xl bg-teal-950/20 border border-teal-500/30">
+                <div class="p-3 rounded-none bg-teal-950/20 border border-teal-500/30">
                   <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-teal-300 block mb-0.5 flex items-center gap-1">
                     <i data-lucide="check-circle" class="w-3 h-3 text-teal-400"></i>
                     <span>${t.allowedRouteLabel}</span>
@@ -1029,7 +1029,7 @@
                   <p class="text-slate-300 leading-relaxed">${allowed}</p>
                 </div>
 
-                <div class="p-3 rounded-xl bg-red-950/30 border border-red-500/40">
+                <div class="p-3 rounded-none bg-red-950/30 border border-red-500/40">
                   <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-red-300 block mb-0.5 flex items-center gap-1">
                     <i data-lucide="alert-octagon" class="w-3 h-3 text-red-400"></i>
                     <span>${t.restrictedRouteLabel}</span>
@@ -1039,7 +1039,7 @@
               </div>
 
               <!-- 保險組合與避雷提醒 -->
-              <div class="p-3.5 rounded-2xl bg-white/5 border border-white/10 text-xs space-y-1.5">
+              <div class="p-3.5 rounded-none bg-white/5 border border-white/10 text-xs space-y-1.5">
                 <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-cyan-300 block flex items-center gap-1">
                   <i data-lucide="shield" class="w-3.5 h-3.5 text-cyan-400"></i>
                   <span>${t.insurancePackageLabel}</span>
@@ -1069,10 +1069,10 @@
         const icon = rule.icon || 'alert-triangle';
 
         return `
-          <div class="glass-dark rounded-3xl p-5 sm:p-6 border border-white/10 hover:border-amber-400/40 transition-all duration-300 flex flex-col justify-between group shadow-xl">
+          <div class="glass-dark rounded-none p-5 sm:p-6 border border-white/10 hover:border-amber-400/40 transition-all duration-300 flex flex-col justify-between group shadow-xl">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
-                <span class="p-2.5 rounded-xl bg-amber-500/10 text-amber-300 border border-amber-500/30 group-hover:scale-105 transition-transform">
+                <span class="p-2.5 rounded-none bg-amber-500/10 text-amber-300 border border-amber-500/30 group-hover:scale-105 transition-transform">
                   <i data-lucide="${icon}" class="w-4 h-4"></i>
                 </span>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
@@ -1090,7 +1090,7 @@
             </div>
 
             <!-- 罰則代價警示 -->
-            <div class="mt-4 pt-3 border-t border-white/10 text-[11px] text-amber-300/90 bg-amber-950/20 p-2.5 rounded-xl border border-amber-500/20 leading-relaxed">
+            <div class="mt-4 pt-3 border-t border-white/10 text-[11px] text-amber-300/90 bg-amber-950/20 p-2.5 rounded-none border border-amber-500/20 leading-relaxed">
               <span class="font-bold text-amber-400 block mb-0.5">${t.penaltyLabel}</span>
               <span>${penalty}</span>
             </div>
@@ -1109,11 +1109,11 @@
       const allDone = checkedCount === checklist.length && checklist.length > 0;
 
       container.innerHTML = `
-        <div class="glass-dark rounded-3xl p-5 sm:p-6 border border-white/10 space-y-4 shadow-xl">
+        <div class="glass-dark rounded-none p-5 sm:p-6 border border-white/10 space-y-4 shadow-xl">
           <!-- 清單進度列 -->
           <div class="flex items-center justify-between pb-3 border-b border-white/10">
             <div class="flex items-center gap-2">
-              <span class="p-1.5 rounded-lg bg-teal-500/20 text-teal-300">
+              <span class="p-1.5 rounded-none bg-teal-500/20 text-teal-300">
                 <i data-lucide="clipboard-check" class="w-4 h-4"></i>
               </span>
               <h3 class="text-xs sm:text-sm font-bold text-white">
@@ -1136,12 +1136,12 @@
 
               return `
                 <div onclick="toggleChecklistItem('${itemId}')"
-                     class="cursor-pointer p-3 sm:p-3.5 rounded-xl transition-all duration-200 border flex items-start gap-3 select-none ${
+                     class="cursor-pointer p-3 sm:p-3.5 rounded-none transition-all duration-200 border flex items-start gap-3 select-none ${
                        isChecked 
                          ? 'bg-teal-950/20 border-teal-400/40 text-slate-200' 
                          : 'bg-white/5 border-white/5 hover:border-white/20 text-slate-300'
                      }">
-                  <div class="mt-0.5 shrink-0 w-4 h-4 rounded-md border flex items-center justify-center transition-colors ${
+                  <div class="mt-0.5 shrink-0 w-4 h-4 rounded-none border flex items-center justify-center transition-colors ${
                     isChecked 
                       ? 'bg-teal-400 border-teal-400 text-slate-950' 
                       : 'border-white/30 bg-black/40'
@@ -1155,7 +1155,7 @@
                         ${title}
                       </span>
                       ${category ? `
-                        <span class="px-1.5 py-0.5 rounded text-[9px] font-mono bg-white/10 text-cyan-300 shrink-0">
+                        <span class="px-1.5 py-0.5 rounded-none text-[9px] font-mono bg-white/10 text-cyan-300 shrink-0">
                           ${category}
                         </span>
                       ` : ''}
