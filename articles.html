@@ -1028,6 +1028,36 @@
       renderFieldArticles();
     }
 
+    function toggleArticleFav(id, title, imageUrl, category) {
+      if (typeof IcelandFavorites !== 'undefined' && typeof IcelandFavorites.toggle === 'function') {
+        const item = {
+          id: id,
+          title: title,
+          category: category || '冰島旅遊紀錄',
+          location: title,
+          url: window.location.pathname.split('/').pop() || 'articles.html',
+          imageUrl: imageUrl || ''
+        };
+        const isNowFav = IcelandFavorites.toggle(item);
+        const btnId = id.replace('article:', 'fav-btn-');
+        const btn = document.getElementById(btnId);
+        if (btn) {
+          btn.style.backgroundColor = isNowFav ? 'rgba(244, 63, 94, 0.3)' : 'rgba(6, 16, 28, 0.75)';
+          btn.style.borderColor = isNowFav ? 'rgba(251, 113, 133, 0.8)' : 'rgba(255, 255, 255, 0.25)';
+          btn.style.color = isNowFav ? '#fda4af' : '#e2e8f0';
+          btn.innerHTML = `<span>${isNowFav ? '♥' : '♡'}</span>`;
+          btn.title = isNowFav ? '取消收藏' : '加入收藏';
+        }
+        const modalBtnId = id.replace('article:', 'modal-fav-btn-');
+        const modalBtn = document.getElementById(modalBtnId);
+        if (modalBtn) {
+          modalBtn.style.color = isNowFav ? '#fda4af' : '#e2e8f0';
+          modalBtn.innerHTML = `<span>${isNowFav ? '♥' : '♡'}</span><span>${isNowFav ? '已收藏' : '收藏'}</span>`;
+          modalBtn.title = isNowFav ? '取消收藏' : '加入收藏';
+        }
+      }
+    }
+
     // 渲染 50 篇雜誌特刊卡片 (嚴格遵守最新極夜深色磨砂、雙語分段排印與文內分潤超連結規範)
     function renderFieldArticles() {
       const container = document.getElementById('field-articles-grid');
@@ -1084,6 +1114,8 @@
         const readTime = isEn ? (art.readTimeEn || art.readTime) : (art.readTimeZh || art.readTime);
         const vol = art.volNumber || art.volume || 'VOL. 01';
         const sectionCount = art.paragraphs ? art.paragraphs.length : 3;
+        const favId = 'article:' + (art.id || vol);
+        const isFav = (typeof IcelandFavorites !== 'undefined' && typeof IcelandFavorites.isFavorited === 'function') ? IcelandFavorites.isFavorited(favId) : false;
 
         // 文內分潤超連結 (帶 符號，綁定 js/affiliate-router.js)
         let affiliateHtml = '';
@@ -1130,11 +1162,15 @@
                 </span>
               </div>
 
-              <div class="absolute top-4 right-4">
-                <span class="px-2 py-0.5 rounded-none text-[11px] font-mono bg-black/70 text-slate-400 border border-white/10 flex items-center gap-1">
-                  <i data-lucide="clock" class="w-3 h-3 text-cyan-400"></i>
-                  <span>${readTime}</span>
-                </span>
+              <div class="absolute top-4 right-4 z-20">
+                <button type="button"
+                        onclick="event.stopPropagation(); toggleArticleFav('${favId}', '${(rawTitleZh || rawTitleEn).replace(/'/g, "\\'")}', '${art.coverImage || ''}', '${category.replace(/'/g, "\\'")}')"
+                        id="fav-btn-${art.id}"
+                        title="${isFav ? '取消收藏' : '加入收藏'}"
+                        class="w-8 h-8 rounded-none flex items-center justify-center backdrop-blur-md border transition-all cursor-pointer shadow-lg text-sm"
+                        style="background-color: ${isFav ? 'rgba(244, 63, 94, 0.3)' : 'rgba(6, 16, 28, 0.75)'}; border-color: ${isFav ? 'rgba(251, 113, 133, 0.8)' : 'rgba(255, 255, 255, 0.25)'}; color: ${isFav ? '#fda4af' : '#e2e8f0'};">
+                  <span>${isFav ? '♥' : '♡'}</span>
+                </button>
               </div>
             </div>
 
@@ -1293,10 +1329,15 @@
           <div class="absolute inset-0 bg-gradient-to-t from-[#090D14] via-[#090D14]/30 to-transparent"></div>
           <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs font-mono text-slate-300">
             <span class="px-2.5 py-1 bg-black/70 border border-white/10 text-cyan-300">${category}</span>
-            <span class="px-2.5 py-1 bg-black/70 border border-white/10 flex items-center gap-1">
-              <i data-lucide="clock" class="w-3.5 h-3.5 text-cyan-400"></i>
-              <span>${readTime}</span>
-            </span>
+            <button type="button"
+                    onclick="toggleArticleFav('${favId}', '${(rawTitleZh || rawTitleEn).replace(/'/g, "\\'")}', '${art.coverImage || ''}', '${category.replace(/'/g, "\\'")}')"
+                    id="modal-fav-btn-${art.id}"
+                    title="${isFav ? '取消收藏' : '加入收藏'}"
+                    class="px-3 py-1 bg-black/70 border border-white/15 hover:border-rose-400 text-xs flex items-center gap-1.5 transition-colors cursor-pointer"
+                    style="color: ${isFav ? '#fda4af' : '#e2e8f0'};">
+              <span>${isFav ? '♥' : '♡'}</span>
+              <span>${isFav ? '已收藏' : '收藏'}</span>
+            </button>
           </div>
         </div>
 
