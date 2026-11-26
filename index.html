@@ -681,70 +681,201 @@
         </div>
       </div>
 
-      <!-- 3 張精選評價卡片 -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                車門防風避坑
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+      <!-- 4 欄全球旅人現場回報實景卡片 (含國家、國旗、自駕車型與點讚功能) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        
+        <!-- 卡片 1: 台灣 (Taiwan) -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl rounded-none">
+          <div>
+            <!-- 照片大圖 -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900 border-b border-white/10">
+              <img src="images/arctic-expeditions/reynisfjara-black-beach.png" alt="Vik 黑沙灘停車場" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+              
+              <!-- 頂部浮動標籤 (國旗國家 + 回報類別) -->
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2 py-0.5 text-[11px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
+                  <span class="text-xs leading-none">🇹🇼</span>
+                  <span>(Taiwan)</span>
+                </span>
+                <span class="px-2 py-0.5 text-[10px] font-mono bg-[#0D2436]/90 border border-cyan-500/40 text-cyan-300">旅人現場實拍</span>
+              </div>
+
+              <!-- 底部地標與時間 -->
+              <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-slate-300">
+                <span class="flex items-center gap-1 text-cyan-300 truncate drop-shadow">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+                  <span class="truncate">Vik 黑沙灘停車場 (Reynisfjara)</span>
+                </span>
+                <span class="text-slate-400 shrink-0 ml-1">1 小時前</span>
+              </div>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "幸好出發前看了 Vol. 19 握門守則！在黑沙灘開門瞬間真的遇到強風怪，同伴死死抓住門把才省下 40 萬賠償。隔壁小車沒扶好直接被吹翻折斷..."
-            </p>
+
+            <!-- 心得內容 -->
+            <div class="p-4 sm:p-5">
+              <p class="text-xs text-slate-200 font-light leading-relaxed italic line-clamp-5">
+                "台灣來啦！！！大家開車真的要小心喔！Vik黑沙灘這邊妖風不是開玩笑的，剛才看到隔壁車門差點被吹成對折，大家下車一定要用兩隻手死死抓住門把再慢慢鑽出來！"
+              </p>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Marcus &amp; Kelly（新北）</div>
-              <div class="text-[10px] font-mono text-slate-400">RAV4 4WD（釘胎）</div>
+
+          <!-- 底部作者、車型與點讚 -->
+          <div class="px-4 sm:px-5 pb-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+            <div class="space-y-0.5 min-w-0 pr-2">
+              <span class="text-xs font-bold text-white block truncate">Kenji &amp; 阿晴 (台北)</span>
+              <span class="text-[10px] text-slate-400 block truncate">🚗 Dacia Duster 4WD</span>
             </div>
-            <a href="article-wind-door-protocol.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 19</a>
+            <button onclick="likeHomePhotoPost('home-review-01')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 bg-white/[0.04] hover:bg-cyan-500/15 border border-white/15 hover:border-cyan-400/50 text-slate-300 hover:text-cyan-300 transition-all text-xs cursor-pointer rounded-none">
+              <span>👍</span>
+              <span id="photo-like-home-review-01">18</span>
+            </button>
           </div>
         </div>
 
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                成人紙尿褲實測
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+        <!-- 卡片 2: 法國 (France) -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl rounded-none">
+          <div>
+            <!-- 照片大圖 -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900 border-b border-white/10">
+              <img src="images/arctic-expeditions/jokulsarlon-diamond-beach.png" alt="傑古沙龍冰河湖" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+              
+              <!-- 頂部浮動標籤 (國旗國家 + 回報類別) -->
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2 py-0.5 text-[11px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
+                  <span class="text-xs leading-none">🇫🇷</span>
+                  <span>(France)</span>
+                </span>
+                <span class="px-2 py-0.5 text-[10px] font-mono bg-[#0D2436]/90 border border-cyan-500/40 text-cyan-300">黑冰路況回報</span>
+              </div>
+
+              <!-- 底部地標與時間 -->
+              <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-slate-300">
+                <span class="flex items-center gap-1 text-cyan-300 truncate drop-shadow">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+                  <span class="truncate">傑古沙龍冰河湖 (Jökulsárlón)</span>
+                </span>
+                <span class="text-slate-400 shrink-0 ml-1">4 小時前</span>
+              </div>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "在南岸暴雪遇到封路卡了 4 小時、晚上冰河湖看極光公廁全鎖。零下 8 度穿拉拉褲坐在車內安心到想哭，女生冬天去冰島真的必備！"
-            </p>
+
+            <!-- 心得內容 -->
+            <div class="p-4 sm:p-5">
+              <p class="text-xs text-slate-200 font-light leading-relaxed italic line-clamp-5">
+                "C'est absolument magique ! 鑽石沙灘美到讓人掉下眼淚！碎冰在黑色火山沙上像大鑽石一樣發光。老天爺賞臉給了大晴天，建議大家下午 3 點左右來，夕陽斜射的光線拍起來最震撼！"
+              </p>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Audrey &amp; Ting（台北）</div>
-              <div class="text-[10px] font-mono text-slate-400">女生自駕雙人組</div>
+
+          <!-- 底部作者、車型與點讚 -->
+          <div class="px-4 sm:px-5 pb-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+            <div class="space-y-0.5 min-w-0 pr-2">
+              <span class="text-xs font-bold text-white block truncate">Alexandre &amp; Camille (法國)</span>
+              <span class="text-[10px] text-slate-400 block truncate">🚗 Toyota RAV4 4WD</span>
             </div>
-            <a href="article-toilet-survival.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 27</a>
+            <button onclick="likeHomePhotoPost('home-review-02')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 bg-white/[0.04] hover:bg-cyan-500/15 border border-white/15 hover:border-cyan-400/50 text-slate-300 hover:text-cyan-300 transition-all text-xs cursor-pointer rounded-none">
+              <span>👍</span>
+              <span id="photo-like-home-review-02">25</span>
+            </button>
           </div>
         </div>
 
-        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 p-6 flex flex-col justify-between space-y-4">
-          <div class="space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-[10px] font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-500/30 text-cyan-300 uppercase">
-                小豬超市自炊神書
-              </span>
-              <span class="text-amber-300 text-xs">★★★★★</span>
+        <!-- 卡片 3: 香港 (Hong Kong) -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl rounded-none">
+          <div>
+            <!-- 照片大圖 -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900 border-b border-white/10">
+              <img src="images/aurora-spots/kirkjufell.png" alt="斯奈山半島 教會山" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+              
+              <!-- 頂部浮動標籤 (國旗國家 + 回報類別) -->
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2 py-0.5 text-[11px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
+                  <span class="text-xs leading-none">🇭🇰</span>
+                  <span>(Hong Kong)</span>
+                </span>
+                <span class="px-2 py-0.5 text-[10px] font-mono bg-[#0D2436]/90 border border-cyan-500/40 text-cyan-300">極光大爆發</span>
+              </div>
+
+              <!-- 底部地標與時間 -->
+              <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-slate-300">
+                <span class="flex items-center gap-1 text-cyan-300 truncate drop-shadow">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+                  <span class="truncate">斯奈山半島 教會山 (Kirkjufell)</span>
+                </span>
+                <span class="text-slate-400 shrink-0 ml-1">7 小時前</span>
+              </div>
             </div>
-            <p class="text-xs text-slate-200 font-light leading-relaxed italic">
-              "照著 Vol. 43 清單買了冰島無騷味醃羊排、海鮮包與龍蝦湯，在民宿自炊三天全家吃得比餐廳還開懷，餐費直接省下三萬多台幣！"
-            </p>
+
+            <!-- 心得內容 -->
+            <div class="p-4 sm:p-5">
+              <p class="text-xs text-slate-200 font-light leading-relaxed italic line-clamp-5">
+                "教會山極光大爆發啊！！！今晚 KP 值直接衝到 5 級，成個天都係綠色同紫色光帶喺度跳舞！凍到手指無知覺但影到倒影真係超值，大家一定要帶腳架同暖包啊！"
+              </p>
+            </div>
           </div>
-          <div class="pt-3 border-t border-white/10 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-white">Howard Lin（新竹）</div>
-              <div class="text-[10px] font-mono text-slate-400">家族自駕 4 人</div>
+
+          <!-- 底部作者、車型與點讚 -->
+          <div class="px-4 sm:px-5 pb-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+            <div class="space-y-0.5 min-w-0 pr-2">
+              <span class="text-xs font-bold text-white block truncate">Eva &amp; Marcus (香港)</span>
+              <span class="text-[10px] text-slate-400 block truncate">🚗 Land Cruiser 4WD</span>
             </div>
-            <a href="article-bonus-supermarket-guide.html" class="text-xs font-mono text-cyan-400 hover:underline underline-offset-4">Vol. 43</a>
+            <button onclick="likeHomePhotoPost('home-review-03')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 bg-white/[0.04] hover:bg-cyan-500/15 border border-white/15 hover:border-cyan-400/50 text-slate-300 hover:text-cyan-300 transition-all text-xs cursor-pointer rounded-none">
+              <span>👍</span>
+              <span id="photo-like-home-review-03">32</span>
+            </button>
           </div>
         </div>
+
+        <!-- 卡片 4: 美國 (USA) -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/10 hover:border-cyan-400/40 transition-all duration-300 group overflow-hidden flex flex-col justify-between shadow-xl rounded-none">
+          <div>
+            <!-- 照片大圖 -->
+            <div class="relative aspect-[16/10] overflow-hidden bg-slate-900 border-b border-white/10">
+              <img src="images/hot-springs/sky-lagoon-oceanfront-infinity-spa.png" alt="天空之湖" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#05070B] via-transparent to-transparent"></div>
+              
+              <!-- 頂部浮動標籤 (國旗國家 + 回報類別) -->
+              <div class="absolute top-3 left-3 flex items-center gap-2">
+                <span class="px-2 py-0.5 text-[11px] font-mono bg-black/80 backdrop-blur-md border border-white/15 text-white flex items-center gap-1.5 shadow-md">
+                  <span class="text-xs leading-none">🇺🇸</span>
+                  <span>(USA)</span>
+                </span>
+                <span class="px-2 py-0.5 text-[10px] font-mono bg-[#0D2436]/90 border border-cyan-500/40 text-cyan-300">自駕避坑提醒</span>
+              </div>
+
+              <!-- 底部地標與時間 -->
+              <div class="absolute bottom-2.5 left-3 right-3 flex items-center justify-between text-[11px] font-mono text-slate-300">
+                <span class="flex items-center gap-1 text-cyan-300 truncate drop-shadow">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+                  <span class="truncate">天空之湖 (Sky Lagoon)</span>
+                </span>
+                <span class="text-slate-400 shrink-0 ml-1">10 小時前</span>
+              </div>
+            </div>
+
+            <!-- 心得內容 -->
+            <div class="p-4 sm:p-5">
+              <p class="text-xs text-slate-200 font-light leading-relaxed italic line-clamp-5">
+                "Sky Lagoon is 100% worth the hype! 比想像中更享受，泡在無邊際溫泉看著北大西洋波浪拍打岩石，那個七步儀式做完身體皮膚滑溜溜的，剛下飛機的時差疲勞直接歸零！"
+              </p>
+            </div>
+          </div>
+
+          <!-- 底部作者、車型與點讚 -->
+          <div class="px-4 sm:px-5 pb-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+            <div class="space-y-0.5 min-w-0 pr-2">
+              <span class="text-xs font-bold text-white block truncate">David &amp; Sarah (美國)</span>
+              <span class="text-[10px] text-slate-400 block truncate">🚗 Subaru Forester 4WD</span>
+            </div>
+            <button onclick="likeHomePhotoPost('home-review-04')" class="shrink-0 inline-flex items-center gap-1 px-2.5 py-1 bg-white/[0.04] hover:bg-cyan-500/15 border border-white/15 hover:border-cyan-400/50 text-slate-300 hover:text-cyan-300 transition-all text-xs cursor-pointer rounded-none">
+              <span>👍</span>
+              <span id="photo-like-home-review-04">39</span>
+            </button>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -1964,6 +2095,14 @@
       const targetUrl = btn ? btn.href : '';
       if (targetUrl && targetUrl !== '#' && !targetUrl.startsWith('javascript:')) {
         window.open(targetUrl, '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    function likeHomePhotoPost(id) {
+      const el = document.getElementById('photo-like-' + id);
+      if (el) {
+        let currentLikes = parseInt(el.textContent, 10) || 0;
+        el.textContent = currentLikes + 1;
       }
     }
 
