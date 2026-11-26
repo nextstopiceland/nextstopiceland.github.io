@@ -109,7 +109,7 @@ const BOOKING_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://www.booking.com/searchresults.html?ss=Panorama+Glass+Lodge%2C+Hella%2C+Iceland&label=iceland_travel",
   theRetreatBlueLagoon: "https://www.booking.com/searchresults.html?ss=The+Retreat+at+Blue+Lagoon+Iceland&label=iceland_travel",
   torfhusRetreat: "https://www.booking.com/searchresults.html?ss=Torfhus+Retreat%2C+Selfoss%2C+Iceland&label=iceland_travel",
-  bubble5MillionStar: "https://www.booking.com/searchresults.html?ss=The+5+Million+Star+Hotel%2C+Iceland&label=iceland_travel"
+  bubble5MillionStar: "https://www.booking.com/searchresults.html?ss=Buubble+Hotel&label=iceland_travel"
 };
 
 // Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
