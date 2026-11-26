@@ -182,8 +182,12 @@
         </button>
         <!-- 留言板 ICON ＋ 愛心收藏 ICON (置於翻譯按鈕右側) -->
         <div id="nav-quick-icons" class="flex items-center gap-2 shrink-0">
-          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板" class="w-8 h-8 rounded-full border border-teal-400/40 bg-teal-950/40 hover:bg-teal-900/60 text-teal-300 hover:text-white flex items-center justify-center text-xs transition-colors shrink-0">
-            <svg class="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <a id="nav-community-icon" href="community.html" title="冰島旅遊經驗留言板 (最新即時路況與極光回報)" class="relative w-8 h-8 rounded-none border border-teal-400/70 bg-gradient-to-br from-teal-950/80 to-cyan-950/80 hover:from-teal-900 hover:to-cyan-900 text-teal-200 hover:text-white flex items-center justify-center text-xs transition-all shadow-[0_0_12px_rgba(45,212,191,0.45)] hover:shadow-[0_0_20px_rgba(45,212,191,0.85)] shrink-0 group">
+            <svg class="w-4 h-4 fill-none stroke-current stroke-2 group-hover:scale-110 transition-transform" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span class="absolute -top-1 -right-1 flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-none bg-teal-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-none h-2.5 w-2.5 bg-cyan-400 shadow-[0_0_8px_#22d3ee]"></span>
+            </span>
           </a>
           <a id="nav-favorites-link" href="favorites.html" title="我的行程收藏" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-rose-400/40 bg-rose-950/30 hover:bg-rose-900/50 text-xs font-mono text-rose-300 hover:text-white transition-colors shrink-0">
             <span class="text-sm text-rose-400">♥</span>
