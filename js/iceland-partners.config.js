@@ -85,7 +85,7 @@
       name: 'Yesim',
       category: 'esim',
       featured: true,
-      trackingUrl: 'https://yesim.tpk.lu/uMFlbh7Z',
+      trackingUrl: 'https://yesim.tpk.lu/uxKeJN2v',
       fallbackUrl: 'https://yesim.app/',
       badgeZh: '雙網備援 eSIM',
       badgeEn: 'Multi-Carrier eSIM',
@@ -100,14 +100,14 @@
     },
 
     // =========================================================================
-    // 2. 行程與體驗（已預留獨立欄位）
+    // 2. 行程與體驗（已寫入 iceland 專屬追蹤短鏈）
     // =========================================================================
     getyourguide: {
       id: 'getyourguide',
       name: 'GetYourGuide',
       category: 'tours',
       featured: true,
-      trackingUrl: 'https://www.getyourguide.com/s/?q=Iceland&partner_id=OP5GPUI&utm_medium=online_publisher',
+      trackingUrl: 'https://getyourguide.tpk.lu/ZQUxsS4Q',
       fallbackUrl: 'https://www.getyourguide.com/iceland-l169025/',
       badgeZh: '極地體驗平台',
       badgeEn: 'Arctic Experiences',
@@ -125,8 +125,8 @@
       id: 'viator',
       name: 'Viator',
       category: 'tours',
-      featured: false,
-      trackingUrl: '',
+      featured: true,
+      trackingUrl: 'https://viator.tpk.lu/KrJ8bIUq',
       fallbackUrl: 'https://www.viator.com/Iceland/d55-ttd',
       badgeZh: '精選導覽行程',
       badgeEn: 'Guided Expeditions',
@@ -138,6 +138,44 @@
       highlightsEn: ['Private tours & highland safaris', 'Reserve now and pay later options'],
       ctaZh: '瀏覽 Viator 冰島體驗',
       ctaEn: 'Browse Viator Iceland'
+    },
+
+    klook: {
+      id: 'klook',
+      name: 'Klook',
+      category: 'tours',
+      featured: true,
+      trackingUrl: 'https://klook.tpk.lu/EkxDQluo',
+      fallbackUrl: 'https://www.klook.com/zh-TW/destination/co1035-iceland/',
+      badgeZh: '票券與一日遊',
+      badgeEn: 'Tickets & Day Trips',
+      taglineZh: '藍湖與天空之湖門票、機場快線與極光小團',
+      taglineEn: 'Lagoon Passes, Airport Bus & Aurora Tours',
+      summaryZh: '支援繁體中文即時確認與多元行動支付，方便一站預訂冰島熱門溫泉門票、市區接駁與一日導覽行程。',
+      summaryEn: 'Instant confirmation for Iceland geothermal lagoon tickets, Keflavik airport transfers, and guided day tours.',
+      highlightsZh: ['電子憑證掃碼快速入場', '整合溫泉門票與機場接駁'],
+      highlightsEn: ['Instant mobile voucher entry', 'Spa admissions and airport transfers'],
+      ctaZh: '瀏覽 Klook 冰島票券與體驗',
+      ctaEn: 'Browse Klook Iceland'
+    },
+
+    wegotrip: {
+      id: 'wegotrip',
+      name: 'WeGoTrip',
+      category: 'tours',
+      featured: false,
+      trackingUrl: 'https://wegotrip.tpk.lu/E7qXXs9u',
+      fallbackUrl: 'https://wegotrip.com/',
+      badgeZh: '自助語音導覽',
+      badgeEn: 'Self-Guided Audio Tours',
+      taglineZh: '雷克雅維克漫步與冰島景點手機自助語音導覽',
+      taglineEn: 'Reykjavik & Iceland Self-Guided Audio Walks',
+      summaryZh: '適合自由行與自駕旅人彈性安排時間，透過手機離線語音深入認識冰島歷史、火山地質與城市文化。',
+      summaryEn: 'Flexible self-guided audio tours and museum passes designed for independent travelers exploring Reykjavik and Iceland landmarks.',
+      highlightsZh: ['不限出發時間隨走隨聽', '支援手機離線語音導覽'],
+      highlightsEn: ['Explore at your own pace', 'Offline mobile audio narration'],
+      ctaZh: '瀏覽 WeGoTrip 導覽與體驗',
+      ctaEn: 'Browse WeGoTrip Guides'
     },
 
     kkday: {
@@ -160,14 +198,14 @@
     },
 
     // =========================================================================
-    // 3. 自駕與租車（已預留獨立欄位）
+    // 3. 自駕與租車（已寫入 iceland 專屬追蹤短鏈）
     // =========================================================================
     discoverCars: {
       id: 'discoverCars',
       name: 'DiscoverCars',
       category: 'mobility',
       featured: true,
-      trackingUrl: 'https://discovercars.tpk.lu/sUldB222',
+      trackingUrl: 'https://discovercars.tpk.lu/4aAHhYDx',
       fallbackUrl: 'https://www.discovercars.com/iceland',
       badgeZh: '全島租車比價',
       badgeEn: 'Car Rental Comparison',
@@ -182,14 +220,14 @@
     },
 
     // =========================================================================
-    // 4. 住宿與機票（已預留獨立欄位）
+    // 4. 住宿與機票（已寫入 iceland 專屬追蹤短鏈）
     // =========================================================================
     tripCom: {
       id: 'tripCom',
       name: 'Trip.com',
       category: 'stays-flights',
       featured: true,
-      trackingUrl: 'https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576',
+      trackingUrl: 'https://trip.tpk.lu/RWP6CDNv',
       fallbackUrl: 'https://www.trip.com/',
       badgeZh: '機票與極光旅宿',
       badgeEn: 'Flights & Arctic Stays',
@@ -208,7 +246,7 @@
       name: 'Booking.com',
       category: 'stays-flights',
       featured: true,
-      trackingUrl: 'https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel',
+      trackingUrl: 'https://booking.tpk.lu/qRvIBvba',
       fallbackUrl: 'https://www.booking.com/country/is.html',
       badgeZh: '環島旅宿庫存',
       badgeEn: 'Iceland Lodging Network',
@@ -246,7 +284,7 @@
       name: 'Expedia',
       category: 'stays-flights',
       featured: false,
-      trackingUrl: 'https://expedia.tpk.lu/64QomGwo',
+      trackingUrl: 'https://expedia.tpk.lu/PTbOX3Xd',
       fallbackUrl: 'https://www.expedia.com/',
       badgeZh: '國際機票與機加酒',
       badgeEn: 'Flights & Bundles',

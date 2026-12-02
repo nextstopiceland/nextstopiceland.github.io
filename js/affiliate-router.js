@@ -5,20 +5,27 @@
  * 核心合作夥伴：GetYourGuide (Partner ID: OP5GPUI) / Booking.com / DiscoverCars / Skyscanner / Google Flights
  */
 
-// 1. 全域分潤設定檔
+// 1. 全域分潤設定檔（來源標記 Sub ID: iceland）
 // 全域分潤直連對照表 (AFFILIATE_LINKS)
 const AFFILIATE_LINKS = {
+  booking: "https://booking.tpk.lu/qRvIBvba",
+  trip: "https://trip.tpk.lu/RWP6CDNv",
+  viator: "https://viator.tpk.lu/KrJ8bIUq",
+  expedia: "https://expedia.tpk.lu/PTbOX3Xd",
+  getyourguide: "https://getyourguide.tpk.lu/ZQUxsS4Q",
+  klook: "https://klook.tpk.lu/EkxDQluo",
+  yesim: "https://yesim.tpk.lu/uxKeJN2v",
+  discovercars: "https://discovercars.tpk.lu/4aAHhYDx",
   airalo: "https://airalo.tpk.lu/PPPaQvcZ",
+  wegotrip: "https://wegotrip.tpk.lu/E7qXXs9u",
   saily: "https://saily.tpk.lu/3CCy5L7C",
-  yesim: "https://yesim.tpk.lu/uMFlbh7Z",
   goCampers: "https://www.gocampers.is/?ref=himydream",
   goCarRental: "https://www.gocarrental.is/?ref=himydream",
   goRentals: "https://www.gorentals.is/?ref=himydream",
   campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
-  discoverCars: "https://discovercars.tpk.lu/sUldB222",
-  hotels: "https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel",
-  expedia: "https://expedia.tpk.lu/64QomGwo",
-  viator: "https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher",
+  // 向後相容別名
+  discoverCars: "https://discovercars.tpk.lu/4aAHhYDx",
+  hotels: "https://booking.tpk.lu/qRvIBvba",
   tripadvisor: "https://tripadvisor.tpk.lu/EaPQmZiF",
   kkday: "https://kkday.tpk.lu/SZ7kd8Gl"
 };
@@ -56,85 +63,82 @@ const AFFILIATE_CONFIG = {
 // Trip.com 飯店分潤專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
 let TRIP_AFFILIATE_QUERY = 'Allianceid=15214&sid=1209576';
 
-// Trip.com 冰島冰川與冰洞體驗專屬分潤連結（Allianceid=15214&sid=1209576）
+// Trip.com 冰島冰川與冰洞體驗專屬分潤連結（Sub ID: iceland）
 const TRIP_GLACIER_LINKS = {
-  skaftafell: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%93%A6%E7%89%B9%E7%B4%8D%E5%86%B0%E5%8E%9F%20Skaftafell&Allianceid=15214&sid=1209576",
-  detail114372473: "https://tw.trip.com/things-to-do/detail/114372473?Allianceid=15214&sid=1209576",
-  solheimajokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B4%A2%E7%88%BE%E9%BB%91%E9%A6%AC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576",
-  langjokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%9C%97%E6%A0%BC%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576",
-  katlaIceCave: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%8D%A1%E7%89%B9%E6%8B%89%E7%81%AB%E5%B1%B1%E5%86%B0%E6%B4%9E&Allianceid=15214&sid=1209576",
-  snaefellsjokull: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%A5%88%E5%B1%B1%E5%86%B0%E5%B7%9D&Allianceid=15214&sid=1209576"
+  skaftafell: "https://trip.tpk.lu/RWP6CDNv",
+  detail114372473: "https://trip.tpk.lu/RWP6CDNv",
+  solheimajokull: "https://trip.tpk.lu/RWP6CDNv",
+  langjokull: "https://trip.tpk.lu/RWP6CDNv",
+  katlaIceCave: "https://trip.tpk.lu/RWP6CDNv",
+  snaefellsjokull: "https://trip.tpk.lu/RWP6CDNv"
 };
 
-// Trip.com 冰島全區飯店搜尋分潤總覽頁（Allianceid=15214&sid=1209576）
-const TRIP_ICELAND_ALL_URL = "https://tw.trip.com/hotels/list?countryId=22&destName=%E5%86%B0%E5%B3%B6&searchWord=%E5%86%B0%E5%B3%B6&searchType=C&optionId=22&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576";
+// Trip.com 冰島全區飯店搜尋分潤總覽頁（Sub ID: iceland）
+const TRIP_ICELAND_ALL_URL = "https://trip.tpk.lu/RWP6CDNv";
 
-// Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
-// 冰島極地探索 8 大自然奇觀專屬分潤直達連結（無日期、帶入專屬分潤參數）
+// 冰島極地探索 8 大自然奇觀專屬分潤直達連結（Sub ID: iceland）
 const ARCTIC_EXPEDITION_LINKS = {
   gullfossGeysir: {
     tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E9%BB%83%E9%87%91%E5%9C%88%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+    charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   seljalandsfossWaterfall: {
     tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E5%8D%97%E5%B2%B8%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+    charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   skogafossWaterfall: {
-    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%93%A6%E7%89%B9%E7%B4%8D%E5%86%B0%E5%8E%9F%20Skaftafell&Allianceid=15214&sid=1209576",
-    hotel: "https://www.booking.com/searchresults.html?ss=Skogar%2C+Iceland&label=iceland_travel"
+    tour: "https://trip.tpk.lu/RWP6CDNv",
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   reynisfjaraBlackBeach: {
-    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E7%B6%AD%E5%85%8B%E9%BB%91%E6%B2%99%E7%81%98&Allianceid=15214&sid=1209576",
-    hotel: "https://www.booking.com/searchresults.html?ss=Vik%2C+Iceland&label=iceland_travel"
+    tour: "https://trip.tpk.lu/RWP6CDNv",
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   jokulsarlonDiamondBeach: {
-    tour: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%82%91%E5%8F%A4%E6%B2%99%E9%BE%8D%E5%86%B0%E6%B2%B3%E6%B9%96&Allianceid=15214&sid=1209576",
-    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%82%91%E5%8F%A4%E6%B2%99%E9%BE%8D%E5%86%B0%E6%B2%B3%E6%B9%96%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+    tour: "https://trip.tpk.lu/RWP6CDNv",
+    charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   fagradalsfjallVolcano: {
     tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+    charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   vestmannaeyjarVolcanoIsland: {
     tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-    hotel: "https://www.booking.com/searchresults.html?ss=Hella%2C+Iceland&label=iceland_travel"
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   dettifossDiamondCircle: {
     tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=OP5GPUI&utm_medium=online_publisher",
-    charter: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E9%98%BF%E5%85%8B%E9%9B%B7%E9%87%8C%E5%8C%85%E8%BB%8A&Allianceid=15214&sid=1209576"
+    charter: "https://trip.tpk.lu/RWP6CDNv"
   }
 };
 
-// Booking.com 4 大極光旅宿專屬直達分潤搜尋連結
+// Booking.com 4 大極光旅宿專屬直達分潤搜尋連結（Sub ID: iceland）
 const BOOKING_AURORA_LODGE_LINKS = {
-  panoramaGlassLodge: "https://www.booking.com/searchresults.html?ss=Panorama+Glass+Lodge%2C+Hella%2C+Iceland&label=iceland_travel",
-  theRetreatBlueLagoon: "https://www.booking.com/searchresults.html?ss=The+Retreat+at+Blue+Lagoon+Iceland&label=iceland_travel",
-  torfhusRetreat: "https://www.booking.com/searchresults.html?ss=Torfhus+Retreat%2C+Selfoss%2C+Iceland&label=iceland_travel",
-  bubble5MillionStar: "https://www.booking.com/searchresults.html?ss=Buubble+Hotel&label=iceland_travel"
+  panoramaGlassLodge: "https://booking.tpk.lu/qRvIBvba",
+  theRetreatBlueLagoon: "https://booking.tpk.lu/qRvIBvba",
+  torfhusRetreat: "https://booking.tpk.lu/qRvIBvba",
+  bubble5MillionStar: "https://booking.tpk.lu/qRvIBvba"
 };
 
-// Trip.com 8 大頂級極光小屋專屬直達分潤連結（Allianceid=15214&sid=1209576）
+// Trip.com 8 大頂級極光小屋專屬直達分潤連結（Sub ID: iceland）
 const TRIP_AURORA_LODGE_LINKS = {
-  panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
-  theRetreatBlueLagoon: "https://tw.trip.com/hotels/list/searchresults?Allianceid=15214&sid=1209576&hotelid=3643752&city=9704&locale=zh_tw&curr=TWD",
-  torfhusRetreat: "https://tw.trip.com/hotels/detail/?cityId=711323&hotelId=136243451&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
-  bubble5MillionStar: "https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
-  ionAdventureHotel: "https://tw.trip.com/hotels/detail/?cityId=711323&hotelId=2548531&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
-  hotelRanga: "https://tw.trip.com/hotels/detail/?cityId=711331&hotelId=133349616&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  panoramaGlassLodge: "https://trip.tpk.lu/RWP6CDNv",
+  theRetreatBlueLagoon: "https://trip.tpk.lu/RWP6CDNv",
+  torfhusRetreat: "https://trip.tpk.lu/RWP6CDNv",
+  bubble5MillionStar: "https://trip.tpk.lu/RWP6CDNv",
+  ionAdventureHotel: "https://trip.tpk.lu/RWP6CDNv",
+  hotelRanga: "https://trip.tpk.lu/RWP6CDNv",
   fosshotelGlacierLagoon: TRIP_ICELAND_ALL_URL,
-  hotelHusafell: "https://tw.trip.com/hotels/detail/?cityId=711261&hotelId=9712235&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576"
+  hotelHusafell: "https://trip.tpk.lu/RWP6CDNv"
 };
 
 /**
- * 取得 Trip.com 飯店精準分潤搜尋與預訂 URL
+ * 取得 Trip.com 冰島飯店專屬追蹤分潤 URL（Sub ID: iceland）
  * @param {string} hotelNameEn - 飯店英文或正式官方名稱
- * @returns {string} 完整的 Trip.com 直達訂房 URL
+ * @returns {string} Trip.com 專屬追蹤 URL
  */
 function getTripHotelUrl(hotelNameEn) {
-  const kw = (hotelNameEn || '').trim();
-  const queryParam = TRIP_AFFILIATE_QUERY ? `&${TRIP_AFFILIATE_QUERY.replace(/^[?&]/, '')}` : '';
-  return `https://tw.trip.com/hotels/list?keyword=${encodeURIComponent(kw)}${queryParam}`;
+  return AFFILIATE_LINKS.trip;
 }
 
 /**
@@ -193,10 +197,15 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return direct;
   }
 
-  // 1. 【住宿、極光木屋與自炊公寓 (hotel / stay / cabin / cottage)】
-  // 統一導向 Hotels.com 專屬分潤短鏈
-  if (['hotel', 'stay', 'cabin', 'cottage', 'accommodation'].includes(t)) {
-    return 'https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel';
+  // 1. 【住宿、極光木屋與自炊公寓 (hotel / stay / cabin / cottage / booking)】
+  // 統一導向 Booking 冰島專屬追蹤短鏈（Sub ID: iceland）
+  if (['hotel', 'stay', 'cabin', 'cottage', 'accommodation', 'booking'].includes(t)) {
+    return AFFILIATE_LINKS.booking;
+  }
+
+  // 1.5 【Trip.com 住宿與交通專屬追蹤 (trip)】
+  if (t === 'trip') {
+    return AFFILIATE_LINKS.trip;
   }
 
   // 2. 【露營車自駕與專屬方案 (campervan / motorhome / camper / gocampers)】
@@ -221,50 +230,45 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   if (['transfer', 'private-transfer', 'chauffeur'].includes(t)) {
     if (lang === 'zh') {
       if (options.platform === 'trip') {
-        const tripKw = kwZh || '冰島機場接送';
-        let tripUrl = `https://tw.trip.com/global-search/searchlist/search/?keyword=${encodeURIComponent(tripKw)}&Allianceid=15214&sid=1209576`;
-        if (AFFILIATE_CONFIG.tripParams) {
-          tripUrl = appendQueryParams(tripUrl, AFFILIATE_CONFIG.tripParams);
-        }
-        return tripUrl;
+        return AFFILIATE_LINKS.trip;
       }
-      return 'https://discovercars.tpk.lu/sUldB222';
+      return AFFILIATE_LINKS.discovercars;
     }
     const gygQuery = kwEn || 'KEF Airport Private Transfer';
     return `https://www.getyourguide.com/s/?q=${encodeURIComponent(gygQuery).replace(/%20/g, '+')}&partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
   }
 
-  // 3. 【自駕租車與 4x4 越野車 (car / rental / 4x4 / drive)】
-  if (['car', 'rental', '4x4', 'drive'].includes(t)) {
-    return 'https://discovercars.tpk.lu/sUldB222';
+  // 3. 【自駕租車與 4x4 越野車 (car / rental / 4x4 / drive / discovercars)】
+  if (['car', 'rental', '4x4', 'drive', 'discovercars'].includes(t)) {
+    return AFFILIATE_LINKS.discovercars;
   }
 
-  // 3.1 【機票與中停航線 (flight / airline / airfare)】
-  // 統一導向 Expedia 專屬分潤短鏈（替代 Skyscanner）
-  if (['flight', 'airline', 'airfare'].includes(t)) {
-    return 'https://expedia.tpk.lu/64QomGwo';
+  // 3.1 【機票與中停航線 (flight / airline / airfare / expedia)】
+  // 統一導向 Expedia 冰島專屬追蹤短鏈（Sub ID: iceland）
+  if (['flight', 'airline', 'airfare', 'expedia'].includes(t)) {
+    return AFFILIATE_LINKS.expedia;
   }
 
   // 3.2 【歐美包車 / 多日團 (charter / private-tour / viator)】
   if (['charter', 'private-tour', 'viator'].includes(t)) {
-    return 'https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher';
+    return AFFILIATE_LINKS.viator;
   }
 
   // 3.3 【國際 eSIM 網卡 (airalo / saily / yesim / esim / sim)】
   if (t === 'airalo') {
-    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('airalo')) || AFFILIATE_LINKS.airalo;
+    return AFFILIATE_LINKS.airalo;
   }
   if (t === 'saily') {
-    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('saily')) || AFFILIATE_LINKS.saily;
+    return AFFILIATE_LINKS.saily;
   }
   if (t === 'yesim') {
-    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('yesim')) || AFFILIATE_LINKS.yesim;
+    return AFFILIATE_LINKS.yesim;
   }
   if (['esim', 'sim'].includes(t)) {
     if (options.provider && AFFILIATE_LINKS[options.provider]) {
       return AFFILIATE_LINKS[options.provider];
     }
-    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('airalo')) || AFFILIATE_LINKS.airalo;
+    return AFFILIATE_LINKS.airalo;
   }
 
   // 3.4 【點對點交通 / 渡輪 (transit / ferry / 12go)】
@@ -277,14 +281,30 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return 'https://tripadvisor.tpk.lu/EaPQmZiF';
   }
 
-  // 3.6 【亞洲體驗 / 票券 (kkday)】
-  if (['kkday'].includes(t)) {
-    return 'https://kkday.tpk.lu/SZ7kd8Gl';
+  // 3.6 【亞洲體驗 / 票券 (kkday / klook)】
+  if (t === 'kkday') {
+    return AFFILIATE_LINKS.kkday;
+  }
+  if (t === 'klook') {
+    return AFFILIATE_LINKS.klook;
+  }
+
+  // 3.7 【語音導覽與特色體驗 (wegotrip / audio-guide / audio-tour)】
+  if (['wegotrip', 'audio-guide', 'audio-tour'].includes(t)) {
+    return AFFILIATE_LINKS.wegotrip;
+  }
+
+  // 3.8 【GetYourGuide 冰島體驗直連 (getyourguide)】
+  if (t === 'getyourguide') {
+    return AFFILIATE_LINKS.getyourguide;
   }
 
   // 4. 【體驗與探險行程 (activity / tour / spa / aurora / glacier / expedition - 預設)】
-  // 統一導向 GetYourGuide 官方搜尋或直連商品頁，全面綁定已開通的專屬分潤參數
-  const gygQuery = kwEn || kwZh || 'Iceland Tours';
+  // 通用關鍵字導向 GetYourGuide 冰島專屬追蹤短鏈（Sub ID: iceland），特定精準搜尋保留關鍵字直連
+  const gygQuery = kwEn || kwZh || '';
+  if (!gygQuery || ['iceland', 'iceland tours', '冰島', '冰島行程'].includes(gygQuery.toLowerCase())) {
+    return AFFILIATE_LINKS.getyourguide;
+  }
   const gygHost = (lang === 'zh') ? 'https://www.getyourguide.com/zh-tw/s/' : 'https://www.getyourguide.com/s/';
   const gygParams = `partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
   return `${gygHost}?q=${encodeURIComponent(gygQuery).replace(/%20/g, '+')}&${gygParams}`;
@@ -365,6 +385,7 @@ function bindAffiliateTextLinks(root = document) {
 
 // 支援全域掛載與自動監聽
 if (typeof window !== 'undefined') {
+  window.AFFILIATE_LINKS = AFFILIATE_LINKS;
   window.AFFILIATE_CONFIG = AFFILIATE_CONFIG;
   window.TRIP_AFFILIATE_QUERY = TRIP_AFFILIATE_QUERY;
   window.TRIP_GLACIER_LINKS = TRIP_GLACIER_LINKS;
@@ -377,6 +398,7 @@ if (typeof window !== 'undefined') {
   window.renderInlineLink = renderInlineLink;
   window.bindAffiliateTextLinks = bindAffiliateTextLinks;
   window.AffiliateRouter = {
+    LINKS: AFFILIATE_LINKS,
     CONFIG: AFFILIATE_CONFIG,
     TRIP_GLACIER_LINKS: TRIP_GLACIER_LINKS,
     TRIP_ICELAND_ALL_URL: TRIP_ICELAND_ALL_URL,
