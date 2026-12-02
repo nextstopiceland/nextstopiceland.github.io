@@ -11,6 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="js/iceland-partners.config.js"></script>
+  <script src="js/iceland-partners.component.js"></script>
   <script src="js/affiliate-router.js"></script>
   <style>
     .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
@@ -78,6 +80,16 @@
   <meta name="geo.placename" content="Reykjavík, Iceland">
   <meta name="geo.position" content="64.1466;-21.9426">
   <meta name="ICBM" content="64.1466, -21.9426">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Flights to Iceland & European Transit Gateways | NEXT STOP: ICELAND",
+    "description": "冰島機票搜尋、歐洲樞紐轉機攻略、凱夫拉維克機場接駁與冰島行動上網 eSIM 指南。",
+    "inLanguage": ["zh-Hant", "en"],
+    "url": "https://himydream.github.io/flights.html"
+  }
+  </script>
 </head>
 <body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden flex flex-col justify-between">
 
@@ -656,7 +668,13 @@
               💡 推薦：出發前掃描 QR Code 安裝，落地歐洲或冰島立即連線。
             </div>
           </div>
-          <div class="pt-5 mt-4 border-t border-white/10">
+          <div class="pt-5 mt-4 border-t border-white/10 flex flex-col gap-2">
+            <a href="https://airalo.tpk.lu/PPPaQvcZ" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Airalo 冰島單國與歐洲 eSIM 方案
+            </a>
+            <a href="https://saily.tpk.lu/3CCy5L7C" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              Saily 冰島高資安防護 eSIM 方案
+            </a>
             <a href="https://yesim.tpk.lu/uMFlbh7Z" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
               Yesim 歐洲申根區與冰島高速 eSIM 網卡
             </a>
@@ -666,6 +684,9 @@
       </div>
       </div>
     </section>
+
+    <!-- 冰島 eSIM 品牌合作專區 -->
+    <div id="flights-esim-partners" data-iceland-partners data-mode="esim"></div>
 
   </main>
 
@@ -816,6 +837,10 @@
           <a href="https://www.campervanplanet.com/iceland-rv-rental" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">CampervanPlanet</a>
           <span class="text-white/20">|</span>
           <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Expedia</a>
+          <span class="text-white/20">|</span>
+          <a href="https://airalo.tpk.lu/PPPaQvcZ" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Airalo</a>
+          <span class="text-white/20">|</span>
+          <a href="https://saily.tpk.lu/3CCy5L7C" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Saily</a>
         </div>
       </div>
     </div>

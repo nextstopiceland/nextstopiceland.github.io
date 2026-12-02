@@ -8,6 +8,9 @@
 // 1. 全域分潤設定檔
 // 全域分潤直連對照表 (AFFILIATE_LINKS)
 const AFFILIATE_LINKS = {
+  airalo: "https://airalo.tpk.lu/PPPaQvcZ",
+  saily: "https://saily.tpk.lu/3CCy5L7C",
+  yesim: "https://yesim.tpk.lu/uMFlbh7Z",
   goCampers: "https://www.gocampers.is/?ref=himydream",
   goCarRental: "https://www.gocarrental.is/?ref=himydream",
   goRentals: "https://www.gorentals.is/?ref=himydream",
@@ -16,7 +19,6 @@ const AFFILIATE_LINKS = {
   hotels: "https://www.booking.com/searchresults.html?ss=Iceland&label=iceland_travel",
   expedia: "https://expedia.tpk.lu/64QomGwo",
   viator: "https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher",
-  yesim: "https://yesim.tpk.lu/uMFlbh7Z",
   tripadvisor: "https://tripadvisor.tpk.lu/EaPQmZiF",
   kkday: "https://kkday.tpk.lu/SZ7kd8Gl"
 };
@@ -248,9 +250,21 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return 'https://www.getyourguide.com/s/?q=Iceland+Tours&partner_id=OP5GPUI&utm_medium=online_publisher';
   }
 
-  // 3.3 【國際 eSIM 網卡 (esim / sim)】
+  // 3.3 【國際 eSIM 網卡 (airalo / saily / yesim / esim / sim)】
+  if (t === 'airalo') {
+    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('airalo')) || AFFILIATE_LINKS.airalo;
+  }
+  if (t === 'saily') {
+    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('saily')) || AFFILIATE_LINKS.saily;
+  }
+  if (t === 'yesim') {
+    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('yesim')) || AFFILIATE_LINKS.yesim;
+  }
   if (['esim', 'sim'].includes(t)) {
-    return 'https://yesim.tpk.lu/uMFlbh7Z';
+    if (options.provider && AFFILIATE_LINKS[options.provider]) {
+      return AFFILIATE_LINKS[options.provider];
+    }
+    return (typeof resolveIcelandPartnerUrl === 'function' && resolveIcelandPartnerUrl('airalo')) || AFFILIATE_LINKS.airalo;
   }
 
   // 3.4 【點對點交通 / 渡輪 (transit / ferry / 12go)】
