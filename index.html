@@ -21,8 +21,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="./js/iceland-partners.config.js?v=2"></script>
-  <script src="./js/iceland-partners.component.js?v=2"></script>
+  <script src="./js/iceland-partners.config.js?v=3"></script>
+  <script src="./js/iceland-partners.component.js?v=3"></script>
   <script src="./js/affiliate-router.js"></script>
   <script src="./js/favorites.js"></script>
   <script src="./js/live-weather-aurora.js"></script>
@@ -1716,7 +1716,7 @@
         const bookingUrl = item.bookingUrl || `https://booking.tpk.lu/qRvIBvba + ' Iceland')}&label=iceland_travel`;
         const tripUrl = item.tripUrl || ((typeof getTripHotelUrl === "function") 
           ? getTripHotelUrl(item.titleEn) 
-          : `https://trip.tpk.lu/RWP6CDNv
+          : "https://trip.tpk.lu/RWP6CDNv");
 
         let borderClasses = "border-cyan-500/30 hover:border-cyan-400 hover:shadow-[0_10px_30px_rgba(34,211,238,0.25)]";
         let badgeColor = "bg-black/75 text-cyan-300 border-cyan-400/40";

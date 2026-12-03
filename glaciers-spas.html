@@ -2758,7 +2758,7 @@
                           const hotelName = h.name;
                           const hotelType = isEn ? h.typeEn : h.typeZh;
                           const query = encodeURIComponent(h.bookingQuery || hotelName);
-                          const bookingUrl = `https://booking.tpk.lu/qRvIBvba
+                          const bookingUrl = "https://booking.tpk.lu/qRvIBvba";
 
                           // 無外框純文字樣式，純文字跳轉，無邊框
                           let textClass = "text-cyan-300 hover:text-white decoration-cyan-400/40";
@@ -2855,7 +2855,7 @@
         const linkMap = GLACIER_TOUR_LINKS_MAP[item.id] || {
           nameZh: name,
           gyg: `https://www.getyourguide.com/s/?q=${encodeURIComponent(item.nameEn || item.id)}+Glacier&partner_id=OP5GPUI&utm_medium=online_publisher`,
-          trip: `https://trip.tpk.lu/RWP6CDNv
+          trip: "https://trip.tpk.lu/RWP6CDNv"
         };
 
         const shortName = linkMap.nameZh || name;
