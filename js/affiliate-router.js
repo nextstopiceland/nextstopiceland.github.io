@@ -121,6 +121,14 @@ const BOOKING_AURORA_LODGE_LINKS = {
   bubble5MillionStar: "https://booking.tpk.lu/qRvIBvba"
 };
 
+// Trip.com 冰島「亞洲精選」4 大熱門行程專屬分潤連結（Allianceid=15214&sid=1209576）
+const TRIP_ASIA_TOUR_LINKS = {
+  southCoastWaterfallsBlackBeach: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E5%8D%97%E5%B2%B8%E7%80%91%E5%B8%83%E8%88%87%E9%BB%91%E6%B2%99%E7%81%98%E4%B8%80%E6%97%A5%E9%81%8A&Allianceid=15214&sid=1209576",
+  skaftafellGlacierHike: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%8D%A1%E5%A4%AB%E5%A1%94%E5%B1%B1%E5%86%B0%E5%B7%9D%E5%81%A5%E8%A1%8C&Allianceid=15214&sid=1209576",
+  goldenCircleDayTour: "https://tw.trip.com/things-to-do/detail/106090753?Allianceid=15214&sid=1209576",
+  winterSouthCoast3DayIceCaveAurora: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E8%97%8D%E5%86%B0%E6%B4%9E%EF%BC%8B%E5%86%B0%E6%B2%B3%E6%B9%96%EF%BC%8B%E6%A5%B5%E5%85%89&Allianceid=15214&sid=1209576"
+};
+
 // Trip.com 8 大頂級極光小屋專屬直達分潤連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
 const TRIP_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
@@ -397,6 +405,7 @@ if (typeof window !== 'undefined') {
   window.ARCTIC_EXPEDITION_LINKS = ARCTIC_EXPEDITION_LINKS;
   window.BOOKING_AURORA_LODGE_LINKS = BOOKING_AURORA_LODGE_LINKS;
   window.TRIP_AURORA_LODGE_LINKS = TRIP_AURORA_LODGE_LINKS;
+  window.TRIP_ASIA_TOUR_LINKS = TRIP_ASIA_TOUR_LINKS;
   window.getAffiliateUrl = getAffiliateUrl;
   window.getTripHotelUrl = getTripHotelUrl;
   window.renderInlineLink = renderInlineLink;
