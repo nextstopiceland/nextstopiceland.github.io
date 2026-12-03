@@ -1,45 +1,14 @@
 /**
- * NEXT STOP: ICELAND — Brand Partnerships & eSIM UI Component
- * 冰島「品牌合作 / Brand Partnerships」獨立語意化元件（支援繁中／英文切換與 JSON-LD）
- *
- * 掛載方式：
- * 1. 引入設定檔與元件：
- *    <script src="js/iceland-partners.config.js"></script>
- *    <script src="js/iceland-partners.component.js"></script>
- * 2. 在頁面任意位置放置掛載容器：
- *    - 冰島 eSIM 專屬合作區塊：
- *      <div data-iceland-partners data-mode="esim"></div>
- *    - 全站品牌合作總覽（含分類篩選）：
- *      <div data-iceland-partners data-mode="all"></div>
+ * NEXT STOP: ICELAND — Minimalist Iceland eSIM Brand Partnerships Component
+ * 冰島行動上網 eSIM 品牌合作極簡元件（Airalo / Saily / Yesim）
  */
 (function (globalScope) {
   'use strict';
 
-  const COMPONENT_COPY = {
-    esim: {
-      eyebrow: 'BRAND PARTNERSHIPS · ARCTIC CONNECTIVITY',
-      titleEn: 'Iceland eSIM Brand Partnerships',
-      titleZh: '品牌合作・冰島行動上網 eSIM 精選方案',
-      descZh: '自駕查詢 Road.is 即時路況、Vedur.is 氣象雷達與離線導航備援必備。以下為本站精選冰島上網合作品牌，出發前即可完成安裝，落地凱夫拉維克機場立即連線。',
-      descEn: 'Reliable mobile connectivity is essential for checking live Road.is conditions, Vedur.is weather radar, and navigation across Iceland. Explore our trusted eSIM brand partnerships below.'
-    },
-    all: {
-      eyebrow: 'BRAND PARTNERSHIPS · ICELAND TRAVEL RESOURCES',
-      titleEn: 'Brand Partnerships',
-      titleZh: '品牌合作・冰島行前與環島資源總覽',
-      descZh: '整合冰島行動上網 eSIM、在地極地體驗、四驅租車與跨區旅宿機票合作品牌，依行程需求快速前往官方預訂頁面。',
-      descEn: 'Curated travel brand partnerships covering Iceland eSIM connectivity, local arctic tours, 4x4 vehicle rentals, flights, and accommodations.'
-    },
-    ui: {
-      filterAriaZh: '合作品牌分類篩選',
-      filterAriaEn: 'Brand partnership categories',
-      officialSiteZh: '前往官方頁面',
-      officialSiteEn: 'Visit Official Page',
-      langSwitchZh: '切換為英文',
-      langSwitchEn: 'Switch to Traditional Chinese',
-      countPrefixZh: '顯示項目：',
-      countPrefixEn: 'Showing: '
-    }
+  const SECTION_COPY = {
+    eyebrow: 'BRAND PARTNERSHIPS · ICELAND ESIM',
+    titleEn: 'Iceland eSIM',
+    titleZh: '冰島行動上網 eSIM'
   };
 
   function escapeHtml(str) {
@@ -58,7 +27,6 @@
     const langTextEl = document.getElementById('lang-text');
     if (langTextEl) {
       const txt = (langTextEl.textContent || '').trim().toUpperCase();
-      // 頁首按鈕顯示「中文」代表目前為英文模式；顯示「EN」代表目前為繁中模式
       if (txt === '中文' || txt === 'ZH') return 'en';
       if (txt === 'EN') return 'zh';
     }
@@ -68,7 +36,6 @@
   }
 
   let activeLang = 'zh';
-  const mountStates = new Map();
 
   function injectPartnersJsonLd(partners) {
     if (!document || !document.head || !Array.isArray(partners) || partners.length === 0) return;
@@ -79,9 +46,9 @@
       position: idx + 1,
       item: {
         '@type': 'Service',
-        name: `${partner.name} Iceland Travel Service`,
+        name: `${partner.name} Iceland eSIM`,
         description: partner.summaryEn,
-        serviceType: partner.category === 'esim' ? 'eSIM Mobile Connectivity' : 'Travel Booking Service',
+        serviceType: 'eSIM Mobile Connectivity',
         areaServed: {
           '@type': 'Country',
           name: 'Iceland'
@@ -98,8 +65,8 @@
     const payload = {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'NEXT STOP: ICELAND Brand Partnerships',
-      description: 'Curated Iceland eSIM, tours, car rental, flight, and lodging brand partnerships.',
+      name: 'NEXT STOP: ICELAND eSIM Brand Partnerships',
+      description: 'Iceland eSIM mobile connectivity options: Airalo, Saily, and Yesim.',
       numberOfItems: itemListElements.length,
       itemListElement: itemListElements
     };
@@ -114,10 +81,9 @@
     }
   }
 
-  function renderPartnerCard(partner, lang, index) {
+  function renderEsimCard(partner, lang, index) {
     const isEn = lang === 'en';
     const badge = isEn ? partner.badgeEn : partner.badgeZh;
-    const tagline = isEn ? partner.taglineEn : partner.taglineZh;
     const summary = isEn ? partner.summaryEn : partner.summaryZh;
     const ctaText = isEn ? partner.ctaEn : partner.ctaZh;
     const highlights = isEn ? (partner.highlightsEn || []) : (partner.highlightsZh || []);
@@ -125,47 +91,37 @@
     const url = partner.resolvedUrl;
 
     const highlightsMarkup = highlights.length
-      ? `<ul class="space-y-2 pt-3 border-t border-white/10 text-xs text-slate-200 font-sans">
+      ? `<ul class="space-y-1.5 pt-3 border-t border-white/10 text-xs text-slate-300 font-sans">
           ${highlights.map((h) => `
-            <li class="flex items-start gap-2.5">
-              <span class="w-1.5 h-1.5 bg-cyan-400 rounded-none mt-1.5 shrink-0" aria-hidden="true"></span>
+            <li class="flex items-center gap-2">
+              <span class="w-1.5 h-1.5 bg-cyan-400 rounded-none shrink-0" aria-hidden="true"></span>
               <span>${escapeHtml(h)}</span>
             </li>
           `).join('')}
         </ul>`
       : '';
 
-    const linkAttributes = url
-      ? `href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"`
-      : 'href="#brand-partnerships" aria-disabled="true"';
-
     return `
-      <article class="rounded-none border border-white/20 bg-white/[0.04] hover:border-cyan-400 transition-colors p-6 flex flex-col justify-between gap-6 shadow-xl" data-partner-id="${escapeHtml(partner.id)}" data-partner-category="${escapeHtml(partner.category)}">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-3">
-            <span class="text-[11px] font-mono tracking-widest uppercase text-cyan-300 font-semibold">${escapeHtml(indexLabel)} / ${escapeHtml(badge)}</span>
-            <span class="px-2 py-0.5 rounded-none border border-white/20 bg-black/50 text-[10px] font-mono uppercase tracking-wider text-slate-200">${escapeHtml(partner.category.toUpperCase())}</span>
-          </div>
-
-          <div class="space-y-2">
-            <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em] leading-tight">
-              ${escapeHtml(partner.name)}
-            </h3>
-            <p class="text-xs sm:text-sm font-medium text-cyan-200 leading-snug">
-              ${escapeHtml(tagline)}
-            </p>
-            <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed pt-1">
-              ${escapeHtml(summary)}
-            </p>
-          </div>
-
+      <article class="rounded-none border border-white/20 bg-white/[0.04] hover:border-cyan-400 transition-colors p-6 flex flex-col justify-between gap-5 shadow-xl" data-partner-id="${escapeHtml(partner.id)}">
+        <div class="space-y-3">
+          <span class="text-[11px] font-mono tracking-widest uppercase text-cyan-300 font-semibold block">
+            ${escapeHtml(indexLabel)} / ${escapeHtml(badge)}
+          </span>
+          <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em] leading-tight">
+            ${escapeHtml(partner.name)}
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed">
+            ${escapeHtml(summary)}
+          </p>
           ${highlightsMarkup}
         </div>
 
         <div class="pt-4 border-t border-white/15">
-          <a ${linkAttributes}
+          <a href="${escapeHtml(url)}"
+             target="_blank"
+             rel="noopener noreferrer"
              aria-label="${escapeHtml(partner.name)} - ${escapeHtml(ctaText)}"
-             class="w-full inline-flex items-center justify-center px-4 py-3 rounded-none border border-cyan-300 bg-cyan-400 hover:bg-white text-[#05070B] font-mono text-xs font-bold tracking-wider uppercase transition-colors text-center">
+             class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-none border border-cyan-300 bg-cyan-400 hover:bg-white text-[#05070B] font-mono text-xs font-bold tracking-wider uppercase transition-colors text-center">
             ${escapeHtml(ctaText)}
           </a>
         </div>
@@ -176,20 +132,9 @@
   function renderMount(container) {
     if (!container || typeof globalScope.getIcelandPartnersByCategory !== 'function') return;
 
-    const mode = (container.getAttribute('data-mode') || 'all').toLowerCase();
-    const isEsimOnly = mode === 'esim';
-    const state = mountStates.get(container) || {
-      category: isEsimOnly ? 'esim' : (container.getAttribute('data-default-category') || 'all')
-    };
-    mountStates.set(container, state);
-
     const isEn = activeLang === 'en';
-    const copy = isEsimOnly ? COMPONENT_COPY.esim : COMPONENT_COPY.all;
-    const headingId = container.id ? `${container.id}-heading` : `brand-partnerships-heading-${mode}`;
-
-    const partners = isEsimOnly
-      ? globalScope.getIcelandPartnersByCategory('esim')
-      : globalScope.getIcelandPartnersByCategory(state.category);
+    const headingId = container.id ? `${container.id}-heading` : 'iceland-esim-partners-heading';
+    const partners = globalScope.getIcelandPartnersByCategory('esim');
 
     const hasHostLangButton = Boolean(document.getElementById('lang-btn'));
     const showInlineLangAttr = container.getAttribute('data-show-lang-toggle');
@@ -201,86 +146,41 @@
           <button type="button"
                   data-partner-lang-btn="zh"
                   aria-pressed="${!isEn}"
-                  class="px-3 py-2 rounded-none border text-xs font-mono font-bold tracking-wider transition-colors cursor-pointer ${!isEn ? 'bg-cyan-400 text-[#05070B] border-cyan-300' : 'bg-white/[0.04] text-slate-200 border-white/25 hover:border-cyan-300 hover:text-white'}">
+                  class="px-3 py-1.5 rounded-none border text-xs font-mono font-bold tracking-wider transition-colors cursor-pointer ${!isEn ? 'bg-cyan-400 text-[#05070B] border-cyan-300' : 'bg-white/[0.04] text-slate-200 border-white/25 hover:border-cyan-300 hover:text-white'}">
             繁體中文
           </button>
           <button type="button"
                   data-partner-lang-btn="en"
                   aria-pressed="${isEn}"
-                  class="px-3 py-2 rounded-none border text-xs font-mono font-bold tracking-wider transition-colors cursor-pointer ${isEn ? 'bg-cyan-400 text-[#05070B] border-cyan-300' : 'bg-white/[0.04] text-slate-200 border-white/25 hover:border-cyan-300 hover:text-white'}">
+                  class="px-3 py-1.5 rounded-none border text-xs font-mono font-bold tracking-wider transition-colors cursor-pointer ${isEn ? 'bg-cyan-400 text-[#05070B] border-cyan-300' : 'bg-white/[0.04] text-slate-200 border-white/25 hover:border-cyan-300 hover:text-white'}">
             EN
           </button>
         </div>
       `
       : '';
 
-    const categories = globalScope.ICELAND_PARTNER_CATEGORIES || [];
-    const filterNavMarkup = !isEsimOnly
-      ? `
-        <nav aria-label="${escapeHtml(isEn ? COMPONENT_COPY.ui.filterAriaEn : COMPONENT_COPY.ui.filterAriaZh)}"
-             class="flex flex-wrap items-center gap-2 pt-2">
-          ${categories.map((cat) => {
-            const isSelected = state.category === cat.id;
-            const label = isEn ? cat.labelEn : cat.labelZh;
-            return `
-              <button type="button"
-                      data-partner-filter="${escapeHtml(cat.id)}"
-                      aria-pressed="${isSelected}"
-                      class="px-4 py-2 rounded-none border text-xs font-mono font-semibold tracking-wider uppercase transition-colors cursor-pointer ${isSelected ? 'bg-cyan-400 text-[#05070B] border-cyan-300' : 'bg-white/[0.04] text-slate-200 border-white/20 hover:border-cyan-400 hover:text-white'}">
-                ${escapeHtml(label)}
-              </button>
-            `;
-          }).join('')}
-        </nav>
-      `
-      : '';
-
-    const gridColsClass = isEsimOnly
-      ? 'grid grid-cols-1 md:grid-cols-3 gap-6'
-      : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6';
-
-    const secondaryTitleMarkup = isEn
-      ? `<p class="mt-1.5 text-xs sm:text-sm text-cyan-200 font-sans font-light">${escapeHtml(copy.titleZh)}</p>`
-      : `<p class="mt-1.5 text-xs sm:text-sm text-cyan-200 font-sans font-light">${escapeHtml(copy.titleZh)}</p>`;
-
     container.innerHTML = `
       <section aria-labelledby="${escapeHtml(headingId)}"
-               class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/15 bg-[#05070B] text-slate-100 rounded-none">
-        <header class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-6 border-b border-white/15">
-          <div class="space-y-1.5 max-w-3xl">
+               class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-white/15 bg-[#05070B] text-slate-100 rounded-none">
+        <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/15">
+          <div class="space-y-1">
             <span class="text-xs font-mono uppercase tracking-[0.22em] text-cyan-300 block font-semibold">
-              ${escapeHtml(copy.eyebrow)}
+              ${escapeHtml(SECTION_COPY.eyebrow)}
             </span>
             <h2 id="${escapeHtml(headingId)}" class="font-editorial text-3xl sm:text-4xl text-white font-normal tracking-[0.03em] leading-tight">
-              ${escapeHtml(copy.titleEn)}
+              ${escapeHtml(SECTION_COPY.titleEn)}
             </h2>
-            ${secondaryTitleMarkup}
-            <p class="pt-2 text-xs sm:text-sm text-slate-200 font-light leading-relaxed">
-              ${escapeHtml(isEn ? copy.descEn : copy.descZh)}
-            </p>
+            ${isEn ? '' : `<p class="text-xs sm:text-sm text-cyan-200/80 font-sans font-light">${escapeHtml(SECTION_COPY.titleZh)}</p>`}
           </div>
           ${inlineLangControl}
         </header>
 
-        ${filterNavMarkup}
-
-        <div class="${gridColsClass} mt-8">
-          ${partners.map((partner, idx) => renderPartnerCard(partner, activeLang, idx)).join('')}
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+          ${partners.map((partner, idx) => renderEsimCard(partner, activeLang, idx)).join('')}
         </div>
       </section>
     `;
 
-    // 綁定分類篩選事件
-    container.querySelectorAll('[data-partner-filter]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const nextCategory = btn.getAttribute('data-partner-filter') || 'all';
-        state.category = nextCategory;
-        mountStates.set(container, state);
-        renderMount(container);
-      });
-    });
-
-    // 綁定元件內建雙語切換按鈕
     container.querySelectorAll('[data-partner-lang-btn]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const targetLang = btn.getAttribute('data-partner-lang-btn') === 'en' ? 'en' : 'zh';
@@ -295,24 +195,13 @@
 
     containers.forEach((container) => renderMount(container));
 
-    // 為頁面寫入或更新結構化資料（包含完整合作品牌清單）
     if (typeof globalScope.getIcelandPartnersByCategory === 'function') {
-      const hasFullMode = Array.from(containers).some(
-        (el) => (el.getAttribute('data-mode') || 'all').toLowerCase() !== 'esim'
-      );
-      const schemaItems = hasFullMode
-        ? globalScope.getIcelandPartnersByCategory('all')
-        : globalScope.getIcelandPartnersByCategory('esim');
-      injectPartnersJsonLd(schemaItems);
+      injectPartnersJsonLd(globalScope.getIcelandPartnersByCategory('esim'));
     }
   }
 
   function setLang(lang) {
     const normalized = String(lang || '').toLowerCase().startsWith('en') ? 'en' : 'zh';
-    if (activeLang === normalized) {
-      renderAllMounts();
-      return;
-    }
     activeLang = normalized;
     renderAllMounts();
   }
@@ -329,16 +218,12 @@
     activeLang = detectHostLanguage();
     renderAllMounts();
 
-    // 自動監聽全站頁首語言切換按鈕文字變化，確保繁中／英文即時同步
     const langTextEl = document.getElementById('lang-text');
     if (langTextEl && typeof MutationObserver !== 'undefined') {
-      const observer = new MutationObserver(() => {
-        syncLangFromHost();
-      });
+      const observer = new MutationObserver(() => syncLangFromHost());
       observer.observe(langTextEl, { childList: true, characterData: true, subtree: true });
     }
 
-    // 支援自訂事件通知
     globalScope.addEventListener('iceland-lang-change', (ev) => {
       if (ev && ev.detail && ev.detail.lang) {
         setLang(ev.detail.lang);
