@@ -84,7 +84,6 @@
   function renderEsimCard(partner, lang, index) {
     const isEn = lang === 'en';
     const badge = isEn ? partner.badgeEn : partner.badgeZh;
-    const summary = isEn ? partner.summaryEn : partner.summaryZh;
     const ctaText = isEn ? partner.ctaEn : partner.ctaZh;
     const highlights = isEn ? (partner.highlightsEn || []) : (partner.highlightsZh || []);
     const indexLabel = String(index + 1).padStart(2, '0');
@@ -102,21 +101,18 @@
       : '';
 
     return `
-      <article class="rounded-none border border-white/20 bg-white/[0.04] hover:border-cyan-400 transition-colors p-6 flex flex-col justify-between gap-5 shadow-xl" data-partner-id="${escapeHtml(partner.id)}">
-        <div class="space-y-3">
+      <article class="rounded-none border border-white/20 bg-white/[0.04] hover:border-cyan-400 transition-colors p-5 flex flex-col justify-between gap-4 shadow-xl" data-partner-id="${escapeHtml(partner.id)}">
+        <div class="space-y-2.5">
           <span class="text-[11px] font-mono tracking-widest uppercase text-cyan-300 font-semibold block">
             ${escapeHtml(indexLabel)} / ${escapeHtml(badge)}
           </span>
           <h3 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em] leading-tight">
             ${escapeHtml(partner.name)}
           </h3>
-          <p class="text-xs sm:text-sm text-slate-200 font-light leading-relaxed">
-            ${escapeHtml(summary)}
-          </p>
           ${highlightsMarkup}
         </div>
 
-        <div class="pt-4 border-t border-white/15">
+        <div class="pt-3 border-t border-white/15">
           <a href="${escapeHtml(url)}"
              target="_blank"
              rel="noopener noreferrer"
