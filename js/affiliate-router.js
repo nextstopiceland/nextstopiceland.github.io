@@ -121,16 +121,16 @@ const BOOKING_AURORA_LODGE_LINKS = {
   bubble5MillionStar: "https://booking.tpk.lu/qRvIBvba"
 };
 
-// Trip.com 8 大頂級極光小屋專屬直達分潤連結（Sub ID: iceland）
+// Trip.com 8 大頂級極光小屋專屬直達分潤連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
 const TRIP_AURORA_LODGE_LINKS = {
-  panoramaGlassLodge: "https://trip.tpk.lu/RWP6CDNv",
-  theRetreatBlueLagoon: "https://trip.tpk.lu/RWP6CDNv",
-  torfhusRetreat: "https://trip.tpk.lu/RWP6CDNv",
-  bubble5MillionStar: "https://trip.tpk.lu/RWP6CDNv",
-  ionAdventureHotel: "https://trip.tpk.lu/RWP6CDNv",
-  hotelRanga: "https://trip.tpk.lu/RWP6CDNv",
-  fosshotelGlacierLagoon: TRIP_ICELAND_ALL_URL,
-  hotelHusafell: "https://trip.tpk.lu/RWP6CDNv"
+  panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  theRetreatBlueLagoon: "https://tw.trip.com/hotels/list?keyword=The%20Retreat%20at%20Blue%20Lagoon%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  torfhusRetreat: "https://tw.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=104111&provinceId=10552&districtId=0&countryId=22&cityName=Blaskogabyggd&destName=Torfh%C3%BAs%20Retreat%2C%20Blaskogabyggd%2C%20Southern%20Region%2C%20Iceland&searchWord=Torfh%C3%BAs%20Retreat&searchType=H&optionId=78191490&searchValue=31%7C78191490*31*78191490*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  bubble5MillionStar: "https://tw.trip.com/hotels/list?keyword=5%20Million%20Star%20Hotel%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  ionAdventureHotel: "https://tw.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=711323&provinceId=10552&districtId=0&countryId=22&cityName=Grimsnes-%20og%20Grafningshreppur&destName=Ion%20Adventure%20Hotel%2C%20Grimsnes-%20og%20Grafningshreppur%2C%20Southern%20Region%2C%20Iceland&searchWord=Ion%20Adventure%20Hotel&searchType=H&optionId=2548531&searchValue=31%7C2548531*31*2548531*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  hotelRanga: "https://tw.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=9704&provinceId=10552&districtId=0&countryId=22&cityName=Hella&destName=Hotel%20Ranga%2C%20Hella%2C%20Southern%20Region%2C%20Iceland&searchWord=Hotel%20Ranga&searchType=H&optionId=3643752&searchValue=31%7C3643752*31*3643752*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  fosshotelGlacierLagoon: "https://tw.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=684257&provinceId=10552&districtId=0&countryId=22&cityName=Hornafjordur&destName=Fosshotel%20Glacier%20Lagoon%2C%20Hornafjordur%2C%20Southern%20Region%2C%20Iceland&searchWord=Fosshotel%20Glacier%20Lagoon&searchType=H&optionId=6652578&searchValue=31%7C6652578*31*6652578*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
+  hotelHusafell: "https://tw.trip.com/hotels/list?flexType=1&fixedDate=0&cityId=711261&provinceId=10554&districtId=0&countryId=22&cityName=Borgarbyggd&destName=H%C3%B3tel%20H%C3%BAsafell%2C%20Borgarbyggd%2C%20Western%20Region%2C%20Iceland&searchWord=H%C3%B3tel%20H%C3%BAsafell&searchType=H&optionId=22645784&searchValue=31%7C22645784*31*22645784*1&crn=1&adult=2&listFilters=29~1*29*1~2*2&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576"
 };
 
 /**
