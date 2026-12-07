@@ -10,6 +10,7 @@
 const AFFILIATE_LINKS = {
   booking: "https://booking.tpk.lu/qRvIBvba",
   trip: "https://trip.tpk.lu/RWP6CDNv",
+  tripFlights: "https://trip.tpk.lu/MNHzbzCf",
   tripAuroraCruise: "https://www.trip.com/things-to-do/list?pagetype=city&keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E6%A5%B5%E5%85%89%E9%81%8A%E8%88%B9&Allianceid=15214&sid=1209576",
   viator: "https://viator.tpk.lu/KrJ8bIUq",
   expedia: "https://expedia.tpk.lu/PTbOX3Xd",
