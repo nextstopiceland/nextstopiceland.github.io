@@ -5,8 +5,8 @@
 (function (globalScope) {
   'use strict';
 
-  const BANNER_BG_PRIMARY = 'https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2000&q=85';
-  const BANNER_BG_FALLBACK = 'images/banners/arctic-expeditions-glacier-banner.jpg';
+  const BANNER_BG_PRIMARY = 'images/banners/arctic-expeditions-glacier-banner.jpg';
+  const BANNER_BG_FALLBACK = 'https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=2000&q=85';
 
   const ALL_ESIM_LINKS = [
     { name: 'Trip.com', url: 'https://trip.tpk.lu/DryyaJzj' },
@@ -81,14 +81,14 @@
 
     container.innerHTML = `
       <section aria-labelledby="${escapeHtml(headingId)}"
-               class="w-full relative overflow-hidden border-y border-white/20 bg-[#06101c] my-12">
+               class="w-full relative overflow-hidden border-y border-white/20 bg-[#06101c] my-12 min-h-[260px] sm:min-h-[320px] flex items-center">
         <img src="${BANNER_BG_PRIMARY}"
              onerror="this.onerror=null;this.src='${BANNER_BG_FALLBACK}';"
-             alt="Iceland Aurora"
+             alt="Iceland Glacier"
              loading="lazy"
              class="absolute inset-0 w-full h-full object-cover object-center opacity-80" />
         <div class="absolute inset-0 bg-gradient-to-r from-[#06101c]/80 via-[#06101c]/45 to-[#06101c]/70"></div>
-        <div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-10 py-14 sm:py-16 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 py-20 sm:py-24 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
           <h2 id="${escapeHtml(headingId)}" class="font-editorial text-3xl sm:text-4xl text-white tracking-wide drop-shadow">
             Iceland eSIM
           </h2>
