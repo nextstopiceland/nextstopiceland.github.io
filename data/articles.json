@@ -3330,6 +3330,31 @@
       ],
       "url": "article-seasonal-duel.html",
       "readMoreUrl": "article-seasonal-duel.html"
+    },
+    {
+      "id": "vol-51-iceland-sim-esim-guide",
+      "volNumber": "Vol. 51",
+      "volume": "VOL. 51",
+      "titleEn": "Iceland SIM & eSIM Guide: Staying Online on the Road",
+      "titleZh": "冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測",
+      "title": "冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "seriesNameZh": "行前籌備、多國順遊與機票簽證",
+      "categoryZh": "行前籌備、多國順遊與機票簽證",
+      "categoryEn": "Pre-Trip Planning, Multi-City Routing & Visas",
+      "category": "行前籌備、多國順遊與機票簽證",
+      "readTime": "7 MIN READ",
+      "readTimeZh": "7 分鐘閱讀",
+      "readTimeEn": "7 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80",
+      "summaryEn": "Compare Síminn and Vodafone coverage, physical SIM vs. eSIM, and 4 major eSIM providers for Road.is weather checks and European stopovers.",
+      "summaryZh": "深入比較冰島 Síminn 與 Vodafone 訊號覆蓋、實體卡與 eSIM 差異，並整理 4 大主力 eSIM 方案與環島自駕行前設定指南。",
+      "summary": "深入比較冰島 Síminn 與 Vodafone 訊號覆蓋、實體卡與 eSIM 差異，並整理 4 大主力 eSIM 方案與環島自駕行前設定指南。",
+      "readMoreText": "Read",
+      "url": "article-iceland-sim-esim.html",
+      "readMoreUrl": "article-iceland-sim-esim.html"
     }
   ],
   "stormAlertConfig": {

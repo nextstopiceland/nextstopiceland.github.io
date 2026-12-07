@@ -18,6 +18,8 @@ const AFFILIATE_LINKS = {
   yesim: "https://yesim.tpk.lu/uxKeJN2v",
   discovercars: "https://discovercars.tpk.lu/4aAHhYDx",
   airalo: "https://airalo.tpk.lu/PPPaQvcZ",
+  tripEsim: "https://trip.tpk.lu/DryyaJzj",
+  klookEsim: "https://klook.tpk.lu/4PYLPC8Z",
   wegotrip: "https://wegotrip.tpk.lu/E7qXXs9u",
   saily: "https://saily.tpk.lu/3CCy5L7C",
   goCampers: "https://www.gocampers.is/?ref=himydream",
@@ -266,7 +268,13 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return AFFILIATE_LINKS.viator;
   }
 
-  // 3.3 【國際 eSIM 網卡 (airalo / saily / yesim / esim / sim)】
+  // 3.3 【國際 eSIM 網卡 (trip-esim / klook-esim / airalo / saily / yesim / esim / sim)】
+  if (['trip-esim', 'tripesim'].includes(t)) {
+    return AFFILIATE_LINKS.tripEsim;
+  }
+  if (['klook-esim', 'klookesim'].includes(t)) {
+    return AFFILIATE_LINKS.klookEsim;
+  }
   if (t === 'airalo') {
     return AFFILIATE_LINKS.airalo;
   }
@@ -280,7 +288,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     if (options.provider && AFFILIATE_LINKS[options.provider]) {
       return AFFILIATE_LINKS[options.provider];
     }
-    return AFFILIATE_LINKS.airalo;
+    return AFFILIATE_LINKS.tripEsim;
   }
 
   // 3.4 【點對點交通 / 渡輪 (transit / ferry / 12go)】

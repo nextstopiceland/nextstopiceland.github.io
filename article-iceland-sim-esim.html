@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Iceland SIM &amp; eSIM Guide | 冰島網卡與 eSIM 完整比較 | NEXT STOP: ICELAND</title>
+  <meta name="description" content="冰島網卡與 eSIM 完整比較：當地電信 Síminn 與 Vodafone 覆蓋差異、Trip.com / Klook / Yesim / Airalo 方案實測、歐洲轉機多國選擇與行前安裝指南。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="./js/affiliate-router.js"></script>
+  <script src="./js/favorites.js"></script>
+  <style>
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+    body { font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif; background-color: #06101c; }
+    .glass-dark {
+      background: rgba(6, 16, 28, 0.85);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .glass-frosted {
+      background: rgba(255, 255, 255, 0.10);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .glass-alert {
+      background: rgba(239, 68, 68, 0.15);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Iceland SIM & eSIM Guide: Staying Online on the Road",
+    "alternativeHeadline": "冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測",
+    "description": "完整比較冰島實體 SIM 卡（Síminn / Vodafone）與 Trip.com、Klook、Yesim、Airalo 四大 eSIM 方案，整理冰島自駕挑網卡 4 大黃金法則。",
+    "inLanguage": ["zh-Hant", "en"],
+    "author": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NEXT STOP: ICELAND"
+    },
+    "mainEntityOfPage": "https://himydream.github.io/article-iceland-sim-esim.html"
+  }
+  </script>
+</head>
+<body class="bg-[#06101c] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
+
+  <!-- HERO BANNER -->
+  <section class="relative min-h-[58vh] flex items-end px-4 sm:px-6 lg:px-8 pt-24 pb-14 overflow-hidden border-b border-white/15">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2400&q=85"
+           alt="Iceland SIM and eSIM Connectivity Guide"
+           class="w-full h-full object-cover object-center brightness-60 contrast-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-[#06101c] via-[#06101c]/70 to-[#06101c]/40"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto w-full space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <span class="px-3 py-1 rounded-none border border-cyan-400/40 bg-cyan-950/70 text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-300">
+          ARCTIC CONNECTIVITY · FIELD GUIDE
+        </span>
+        <!-- 內頁雙語切換 [ 中文 | EN ] -->
+        <div class="inline-flex items-center border border-white/20 bg-[#06101c]/80 backdrop-blur-md rounded-none" role="group" aria-label="Article Language Switch">
+          <button type="button" id="esim-art-lang-zh" onclick="setArticleLang('zh')" class="px-3 py-1.5 rounded-none text-xs font-mono font-bold bg-cyan-400 text-[#06101c] cursor-pointer">中文</button>
+          <span class="text-white/25 text-xs select-none">|</span>
+          <button type="button" id="esim-art-lang-en" onclick="setArticleLang('en')" class="px-3 py-1.5 rounded-none text-xs font-mono font-bold text-slate-300 hover:text-white cursor-pointer">EN</button>
+        </div>
+      </div>
+
+      <div class="space-y-2.5">
+        <h1 class="font-editorial text-3xl sm:text-5xl md:text-6xl font-normal text-white tracking-[0.03em] leading-tight">
+          Iceland SIM &amp; eSIM Guide: Staying Online on the Road
+        </h1>
+        <p class="text-sm sm:text-base text-cyan-200/90 font-sans font-light leading-relaxed max-w-3xl"
+           data-zh="冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測"
+           data-en="Complete comparison of local Icelandic carriers, European transit multi-country plans, and pre-trip eSIM installation.">
+          冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN ARTICLE CONTENT -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-16">
+
+    <!-- 1. 實體 SIM 卡 vs 免換卡 eSIM 比較 -->
+    <section class="space-y-6">
+      <header class="space-y-1 border-b border-white/15 pb-4">
+        <span class="text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-400 block">01 / PHYSICAL SIM VS ESIM</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em]">
+          Local Physical SIM vs. Instant Travel eSIM
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/80 font-light"
+           data-zh="冰島當地電信實體 SIM 卡（Síminn / Vodafone）與免換卡 eSIM 差異比較"
+           data-en="Key differences between local Síminn / Vodafone physical SIM cards and digital eSIMs">
+          冰島當地電信實體 SIM 卡（Síminn / Vodafone）與免換卡 eSIM 差異比較
+        </p>
+      </header>
+
+      <div class="overflow-x-auto border border-white/15 bg-white/[0.04] backdrop-blur-md rounded-none">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse">
+          <thead>
+            <tr class="border-b border-white/15 bg-black/40 font-mono text-[11px] uppercase tracking-wider text-cyan-300">
+              <th class="p-4">比較項目</th>
+              <th class="p-4">冰島實體 SIM（Síminn / Vodafone）</th>
+              <th class="p-4">免換卡旅遊 eSIM</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/10 text-slate-200 font-light">
+            <tr>
+              <td class="p-4 font-medium text-white">開通與取得方式</td>
+              <td class="p-4">抵達 KEF 機場便利商店或免稅店購買，需退針換卡</td>
+              <td class="p-4 text-cyan-200">出發前 1 天在家掃描 QR Code 安裝，落地開啟漫遊即連</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-white">原門號簡訊收發</td>
+              <td class="p-4">換卡後無法接收台灣／香港原門號銀行 OTP 簡訊</td>
+              <td class="p-4 text-cyan-200">保留原實體 SIM 卡，同時接收信用卡刷卡驗證簡訊</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-white">冰島門號通話功能</td>
+              <td class="p-4">含冰島當地通話分鐘數，可直接撥打飯店與救援電話</td>
+              <td class="p-4">多數為純數據流量卡，通話需透過 Wi-Fi 通話或網路電話</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-medium text-white">歐洲轉機跨國使用</td>
+              <td class="p-4">僅落地冰島後才能購買啟用，歐洲轉機段無網路</td>
+              <td class="p-4 text-cyan-200">選擇歐洲多國方案，倫敦／阿姆斯特丹／法蘭克福轉機同步連網</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. 四大主力 eSIM 平台實測對照 -->
+    <section class="space-y-6">
+      <header class="space-y-1 border-b border-white/15 pb-4">
+        <span class="text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-400 block">02 / ESIM PROVIDER COMPARISON</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em]">
+          Four Trusted eSIM Platforms for Iceland
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/80 font-light"
+           data-zh="Trip.com、Klook、Yesim、Airalo 四大 eSIM 平台特色與適用旅客對照"
+           data-en="Compare Trip.com, Klook, Yesim, and Airalo for Iceland and European multi-stop travel">
+          Trip.com、Klook、Yesim、Airalo 四大 eSIM 平台特色與適用旅客對照
+        </p>
+      </header>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- Trip.com eSIM -->
+        <article class="bg-white/[0.04] backdrop-blur-md border border-white/15 hover:border-cyan-400/60 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2.5">
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-300">01 / 繁中友善・多元天數</span>
+            <h3 class="font-editorial text-2xl text-white">Trip.com Iceland eSIM</h3>
+            <p class="text-xs text-cyan-200/90">Trip.com 冰島 eSIM</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              提供 3 至 30 天多元流量包與每日高速方案，台幣計價與 24 小時繁中客服，適合習慣一站搞定機票、住宿與網卡的旅人。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://trip.tpk.lu/DryyaJzj" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 transition-colors">
+              前往查看 Trip.com 冰島 eSIM 方案
+            </a>
+          </div>
+        </article>
+
+        <!-- Klook eSIM -->
+        <article class="bg-white/[0.04] backdrop-blur-md border border-white/15 hover:border-cyan-400/60 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2.5">
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-300">02 / App 一鍵開通・高 CP 值</span>
+            <h3 class="font-editorial text-2xl text-white">Klook Iceland eSIM</h3>
+            <p class="text-xs text-cyan-200/90">Klook 冰島 eSIM</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              支援 App 內免掃碼一鍵安裝，歐洲 30 餘國通用且價格透明，特別適合歐洲轉機接駁冰島、追求高 CP 值的小資與自由行旅客。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://klook.tpk.lu/4PYLPC8Z" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 transition-colors">
+              前往查看 Klook 冰島 eSIM 方案
+            </a>
+          </div>
+        </article>
+
+        <!-- Yesim eSIM -->
+        <article class="bg-white/[0.04] backdrop-blur-md border border-white/15 hover:border-cyan-400/60 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2.5">
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-300">03 / 雙網備援・支援吃到飽</span>
+            <h3 class="font-editorial text-2xl text-white">Yesim Iceland &amp; Europe eSIM</h3>
+            <p class="text-xs text-cyan-200/90">Yesim 冰島／歐洲 eSIM</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              提供按日吃到飽與固定流量選項，適合需要高頻率上傳極光照片、查閱衛星雲圖或與旅伴建置「雙手機雙電信備援」的自駕隊伍。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://yesim.tpk.lu/uxKeJN2v" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 transition-colors">
+              前往查看 Yesim 冰島／歐洲 eSIM 方案
+            </a>
+          </div>
+        </article>
+
+        <!-- Airalo eSIM -->
+        <article class="bg-white/[0.04] backdrop-blur-md border border-white/15 hover:border-cyan-400/60 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2.5">
+            <span class="text-[10px] font-mono uppercase tracking-widest text-cyan-300">04 / 全球主流・隨時線上加值</span>
+            <h3 class="font-editorial text-2xl text-white">Airalo Iceland eSIM</h3>
+            <p class="text-xs text-cyan-200/90">Airalo 冰島 eSIM</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              全球最多旅人使用的老牌 eSIM 商店，提供冰島單國（Ísland）與歐洲跨國方案，流量用完可直接透過 App 即時線上加值續用。
+            </p>
+          </div>
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://airalo.tpk.lu/PPPaQvcZ" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4 transition-colors">
+              前往查看 Airalo 冰島 eSIM 方案
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. 冰島自駕 4 大挑網卡黃金法則 -->
+    <section class="space-y-6">
+      <header class="space-y-1 border-b border-white/15 pb-4">
+        <span class="text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-400 block">03 / SELF-DRIVE GOLDEN RULES</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl text-white font-normal tracking-[0.02em]">
+          Four Golden Rules for Choosing an Iceland eSIM
+        </h2>
+        <p class="text-xs sm:text-sm text-cyan-200/80 font-light"
+           data-zh="冰島環島自駕必知的 4 大挑網卡黃金法則"
+           data-en="Four essential rules for staying safely connected on the Ring Road">
+          冰島環島自駕必知的 4 大挑網卡黃金法則
+        </p>
+      </header>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none p-6 space-y-2">
+          <span class="text-[11px] font-mono text-cyan-300 font-bold">RULE 01</span>
+          <h3 class="text-base font-medium text-white">優先連上 Síminn 或 Vodafone 網路</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            冰島 1 號環島公路、東部峽灣與米湖荒原以 Síminn 與 Vodafone 基地台覆蓋最廣，選購 eSIM 時優先確認支援此兩大當地電信漫遊。
+          </p>
+        </div>
+
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none p-6 space-y-2">
+          <span class="text-[11px] font-mono text-cyan-300 font-bold">RULE 02</span>
+          <h3 class="text-base font-medium text-white">純流量卡務必開啟 Wi-Fi 通話與 112 備援</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            純數據 eSIM 無法直接撥打當地傳統語音電話；建議下載 112 Iceland App、保留原門號開啟 Wi-Fi 通話，緊急時可發送 GPS 定位求救。
+          </p>
+        </div>
+
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none p-6 space-y-2">
+          <span class="text-[11px] font-mono text-cyan-300 font-bold">RULE 03</span>
+          <h3 class="text-base font-medium text-white">歐洲轉機優先選擇歐洲多國通用方案</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            亞洲飛冰島多需經倫敦、阿姆斯特丹、法蘭克福或赫爾辛基轉機；直接選購歐洲多國 eSIM，候機查登機門與改票資訊全程不斷線。
+          </p>
+        </div>
+
+        <div class="bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none p-6 space-y-2">
+          <span class="text-[11px] font-mono text-cyan-300 font-bold">RULE 04</span>
+          <h3 class="text-base font-medium text-white">出發前一天先在家中 Wi-Fi 完成安裝</h3>
+          <p class="text-xs text-slate-300 font-light leading-relaxed">
+            掃描 QR Code 綁定 eSIM 需要穩定網路，請務必於出發前一天在家完成加入行動方案，抵達冰島凱夫拉維克機場開啟數據漫遊即可秒連。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 站內必備自駕與極光工具導覽 -->
+    <section class="bg-white/[0.04] backdrop-blur-md border border-white/15 rounded-none p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="space-y-1.5">
+        <span class="text-[11px] font-mono uppercase tracking-[0.22em] text-cyan-400 block">NEXT STEPS ON THE ROAD</span>
+        <h2 class="font-editorial text-2xl text-white font-normal">Essential Live Tools for Your Iceland Trip</h2>
+        <p class="text-xs sm:text-sm text-slate-300 font-light">
+          連上網路後，建議將本站自駕路況攻略與全島即時極光雷達加入手機書籤。
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 shrink-0 text-xs font-mono">
+        <a href="routes-drive.html" class="px-4 py-2.5 rounded-none border border-cyan-400/60 bg-cyan-950/50 hover:bg-cyan-400 hover:text-[#06101c] text-cyan-300 transition-colors">
+          冰島自駕與路況指南
+        </a>
+        <a href="aurora.html" class="px-4 py-2.5 rounded-none border border-white/20 bg-white/[0.04] hover:border-cyan-400 text-white transition-colors">
+          全島即時極光雷達
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function setArticleLang(lang) {
+      const isEn = lang === 'en';
+      const zhBtn = document.getElementById('esim-art-lang-zh');
+      const enBtn = document.getElementById('esim-art-lang-en');
+      if (zhBtn && enBtn) {
+        zhBtn.className = isEn
+          ? 'px-3 py-1.5 rounded-none text-xs font-mono font-bold text-slate-300 hover:text-white cursor-pointer'
+          : 'px-3 py-1.5 rounded-none text-xs font-mono font-bold bg-cyan-400 text-[#06101c] cursor-pointer';
+        enBtn.className = isEn
+          ? 'px-3 py-1.5 rounded-none text-xs font-mono font-bold bg-cyan-400 text-[#06101c] cursor-pointer'
+          : 'px-3 py-1.5 rounded-none text-xs font-mono font-bold text-slate-300 hover:text-white cursor-pointer';
+      }
+      document.querySelectorAll('[data-zh][data-en]').forEach(el => {
+        el.textContent = isEn ? el.getAttribute('data-en') : el.getAttribute('data-zh');
+      });
+    }
+  </script>
+
+
+  <!-- ======================================================== -->
+  <!-- 全站文章底部編輯精選 eSIM 廣告橫幅 (#article-bottom-esim-banner) -->
+  <!-- ======================================================== -->
+  <section id="article-bottom-esim-banner" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 my-16">
+    <div class="relative overflow-hidden border border-white/15 rounded-none bg-[#06101c]">
+      <img
+        src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1600&q=80"
+        alt="Iceland Aurora and Arctic Highway"
+        loading="lazy"
+        class="absolute inset-0 w-full h-full object-cover object-center opacity-40"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-[#06101c]/95 via-[#06101c]/85 to-[#06101c]/70"></div>
+      <div class="relative z-10 p-7 sm:p-10 md:p-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-7 border-b border-white/15">
+          <div>
+            <p class="text-[10px] font-mono tracking-[0.28em] uppercase text-cyan-400 mb-2">
+              ARCTIC CONNECTIVITY · ESIM
+            </p>
+            <h2 class="font-editorial text-2xl sm:text-3xl md:text-4xl text-white tracking-wide">
+              STAY CONNECTED ACROSS ICELAND
+            </h2>
+            <p class="text-sm sm:text-base text-slate-300 font-light mt-2" data-zh="落地即連的冰島與歐洲高速 eSIM 方案" data-en="High-Speed Iceland &amp; Europe eSIM Plans Ready on Arrival">
+              落地即連的冰島與歐洲高速 eSIM 方案
+            </p>
+          </div>
+          <a href="article-iceland-sim-esim.html" class="inline-block shrink-0 border border-white/25 hover:border-cyan-400 text-white hover:text-cyan-300 text-xs tracking-[0.16em] uppercase px-4 py-2.5 rounded-none transition-colors" data-zh="冰島網卡與 eSIM 完整比較" data-en="Full SIM &amp; eSIM Guide">
+            冰島網卡與 eSIM 完整比較
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 mt-7">
+          <a href="https://trip.tpk.lu/DryyaJzj" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between bg-[#06101c]/75 backdrop-blur-md hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/60 rounded-none p-4 transition-colors">
+            <div>
+              <p class="font-editorial text-lg text-white">Trip.com</p>
+              <p class="text-xs text-slate-300 font-light mt-1" data-zh="繁中友善 · 多元天數" data-en="Flexible Day Plans">繁中友善 · 多元天數</p>
+            </div>
+            <span class="mt-4 inline-block text-xs text-cyan-300 border-b border-cyan-400/50 pb-0.5 self-start group-hover:text-white group-hover:border-white transition-colors" data-zh="查看方案" data-en="View Plans">查看方案</span>
+          </a>
+
+          <a href="https://klook.tpk.lu/4PYLPC8Z" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between bg-[#06101c]/75 backdrop-blur-md hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/60 rounded-none p-4 transition-colors">
+            <div>
+              <p class="font-editorial text-lg text-white">Klook</p>
+              <p class="text-xs text-slate-300 font-light mt-1" data-zh="App 一鍵開通 · 高 CP 值" data-en="One-Tap App Activation">App 一鍵開通 · 高 CP 值</p>
+            </div>
+            <span class="mt-4 inline-block text-xs text-cyan-300 border-b border-cyan-400/50 pb-0.5 self-start group-hover:text-white group-hover:border-white transition-colors" data-zh="查看方案" data-en="View Plans">查看方案</span>
+          </a>
+
+          <a href="https://yesim.tpk.lu/uxKeJN2v" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between bg-[#06101c]/75 backdrop-blur-md hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/60 rounded-none p-4 transition-colors">
+            <div>
+              <p class="font-editorial text-lg text-white">Yesim</p>
+              <p class="text-xs text-slate-300 font-light mt-1" data-zh="雙網備援 · 支援吃到飽" data-en="Dual-Network Unlimited">雙網備援 · 支援吃到飽</p>
+            </div>
+            <span class="mt-4 inline-block text-xs text-cyan-300 border-b border-cyan-400/50 pb-0.5 self-start group-hover:text-white group-hover:border-white transition-colors" data-zh="查看方案" data-en="View Plans">查看方案</span>
+          </a>
+
+          <a href="https://airalo.tpk.lu/PPPaQvcZ" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between bg-[#06101c]/75 backdrop-blur-md hover:bg-white/[0.08] border border-white/15 hover:border-cyan-400/60 rounded-none p-4 transition-colors">
+            <div>
+              <p class="font-editorial text-lg text-white">Airalo</p>
+              <p class="text-xs text-slate-300 font-light mt-1" data-zh="全球主流 · 隨時加值" data-en="Global Top-Up Ready">全球主流 · 隨時加值</p>
+            </div>
+            <span class="mt-4 inline-block text-xs text-cyan-300 border-b border-cyan-400/50 pb-0.5 self-start group-hover:text-white group-hover:border-white transition-colors" data-zh="查看方案" data-en="View Plans">查看方案</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-10 items-start">
+      
+      <!-- 第一欄：品牌專區與旅行資訊 (TRAVEL INFORMATION) -->
+      <div class="space-y-6 md:col-span-1">
+        <!-- 品牌識別 -->
+        <div class="space-y-3.5">
+          <div class="flex items-center gap-3.5">
+            <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-14 h-14 object-contain rounded-none shrink-0">
+            <div>
+              <span class="tracking-widest font-extrabold text-base text-white uppercase block leading-tight font-sans">NEXT STOP: ICELAND</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 pt-1">
+            <p class="text-white/90 font-medium text-xs leading-snug" data-i18n="footerBrandTagline">
+              Definitive Arctic Field &amp; Self-Drive Authority.
+            </p>
+            <p class="text-slate-400 text-xs leading-relaxed font-light" data-i18n="footerBrandDesc">
+              走到世界盡頭的極地，踏入冰川、追尋極光
+            </p>
+          </div>
+          <div class="pt-1 text-cyan-300 tracking-wider text-[11px] font-mono">
+            Reykjavík • Akureyri • Vík • Höfn
+          </div>
+        </div>
+      </div>
+
+      <!-- 官方權威安全連線 -->
+      <div class="space-y-3.5">
+        <div class="space-y-1">
+          <span class="text-[10px] font-mono tracking-widest uppercase text-cyan-400 block font-semibold">SAFETY & ROAD AUTHORITY</span>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="officialLinks">冰島官方權威連線</h4>
+        </div>
+        <ul class="space-y-2.5 text-xs text-slate-400 font-sans">
+          <li>
+            <a href="https://safetravel.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
+              <i data-lucide="shield" class="w-3.5 h-3.5 text-red-400 shrink-0"></i>
+              <span>SafeTravel.is (官方安全警示)</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.road.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
+              <i data-lucide="navigation" class="w-3.5 h-3.5 text-amber-400 shrink-0"></i>
+              <span>Road.is (即時道路封閉狀態)</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://en.vedur.is" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-300 transition-colors flex items-center gap-2">
+              <i data-lucide="cloud-snow" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+              <span>Vedur.is (氣象局極光雲層預測)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- 應急求救工具與即時座標 -->
+      <div class="space-y-3.5">
+        <div class="space-y-1">
+          <span class="text-[10px] font-mono tracking-widest uppercase text-red-400 block font-semibold">EMERGENCY SOS & GPS</span>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="emergencyTools">緊急求救與座標</h4>
+        </div>
+        <div class="space-y-2.5 font-sans">
+          <button onclick="copyCurrentGps()" class="w-full text-left px-3 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center justify-between transition-colors cursor-pointer group">
+            <span class="flex items-center gap-1.5 truncate">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
+              <span id="footer-gps-coords" class="truncate font-mono">64.1466° N, 21.9426° W</span>
+            </span>
+            <span id="copy-badge" class="text-[10px] text-cyan-400 font-mono shrink-0 ml-1">點擊複製</span>
+          </button>
+          <div class="flex items-center justify-between text-[10px] font-mono px-0.5">
+            <span id="footer-gps-status" class="text-slate-400">點擊授權即時 GPS</span>
+            <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-cyan-400 hover:text-white underline underline-offset-2">重新定位 ↺</a>
+          </div>
+          <a href="tel:112" class="w-full block text-center px-3 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors">
+            🚨 直撥 112 (冰島唯一緊急救援專線)
+          </a>
+        </div>
+      </div>
+      <!-- 旅行資訊 (TRAVEL INFORMATION) -->
+      <div class="space-y-3.5">
+        <div class="space-y-1">
+          <span class="text-[10px] font-mono tracking-widest uppercase text-cyan-400 block font-semibold">TRAVEL INFORMATION</span>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="footerTravelInfoTitle">旅行資訊與指南</h4>
+        </div>
+        <ul class="space-y-2 text-xs text-slate-300 font-sans">
+          <li>
+            <a href="expeditions.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkNature">冰島的自然風光</a>
+          </li>
+          <li>
+            <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkEssentials">旅行資訊</a>
+          </li>
+          <li>
+            <a href="reykjavik-guide.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指南</a>
+          </li>
+          <li>
+            <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkAurora">北極光資訊</a>
+          </li>
+          <li>
+            <a href="routes-drive.html#itineraries" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkRoutes">冰島精選路線</a>
+          </li>
+          <li>
+            <a href="articles.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkArticles">行程安排與文章</a>
+          </li>
+          <li>
+            <a href="aurora.html#forecast-map" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkForecast">北極光預報</a>
+          </li>
+          <li>
+            <a href="weather-road.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkWeather">天氣和路況</a>
+          </li>
+          <li>
+            <a href="dining.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkDining">冰島餐廳與美食</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+        <!-- 品牌合作 (BRAND PARTNERSHIPS) -->
+    <div class="border-t border-white/10 pt-6 mt-8">
+      <div class="flex flex-col items-center justify-center text-center gap-3.5">
+        <div>
+          <h4 class="font-editorial text-sm tracking-widest uppercase text-white font-normal">
+            BRAND PARTNERSHIPS
+          </h4>
+          <span class="text-xs text-white/60 block mt-0.5" data-i18n="footerPartnersTitle">
+            品牌合作
+          </span>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs sm:text-sm text-white/75 font-mono">
+          <a href="https://trip.tpk.lu/RWP6CDNv" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Trip.com</a>
+          <span class="text-white/20">|</span>
+          <a href="https://booking.tpk.lu/qRvIBvba" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Booking.com</a>
+          <span class="text-white/20">|</span>
+          <a href="https://getyourguide.tpk.lu/ZQUxsS4Q" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">GetYourGuide</a>
+          <span class="text-white/20">|</span>
+          <a href="https://viator.tpk.lu/KrJ8bIUq" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Viator</a>
+          <span class="text-white/20">|</span>
+          <a href="https://klook.tpk.lu/EkxDQluo" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Klook</a>
+          <span class="text-white/20">|</span>
+          <a href="https://wegotrip.tpk.lu/E7qXXs9u" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">WeGoTrip</a>
+          <span class="text-white/20">|</span>
+          <a href="https://kkday.tpk.lu/SZ7kd8Gl" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">KKday</a>
+          <span class="text-white/20">|</span>
+          <a href="https://discovercars.tpk.lu/4aAHhYDx" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">DiscoverCars</a>
+          <span class="text-white/20">|</span>
+          <a href="https://www.gocampers.is/?ref=himydream" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Go Campers</a>
+          <span class="text-white/20">|</span>
+          <a href="https://www.gocarrental.is/?ref=himydream" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Go Car Rental</a>
+          <span class="text-white/20">|</span>
+          <a href="https://www.campervanplanet.com/iceland-rv-rental" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">CampervanPlanet</a>
+          <span class="text-white/20">|</span>
+          <a href="https://expedia.tpk.lu/PTbOX3Xd" target="_blank" rel="noopener noreferrer" class="underline underline-offset-4 hover:text-cyan-300 transition-colors">Expedia</a>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs sm:text-sm font-mono pt-1">
+          <span class="text-[11px] uppercase tracking-wider text-slate-400">ICELAND eSIM 行動上網</span>
+          <span class="text-white/20">|</span>
+          <a href="https://airalo.tpk.lu/PPPaQvcZ" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">Airalo eSIM</a>
+          <span class="text-white/20">|</span>
+          <a href="https://saily.tpk.lu/3CCy5L7C" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">Saily eSIM</a>
+          <span class="text-white/20">|</span>
+          <a href="https://yesim.tpk.lu/uxKeJN2v" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">Yesim eSIM</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 pt-6 border-t border-white/10 text-center text-xs text-slate-500 flex flex-col items-center justify-center gap-2.5 font-sans">
+      <div class="flex flex-wrap items-center justify-center gap-3 text-center">
+        <span>© 2026 NEXT STOP: ICELAND. All rights reserved.</span>
+        <span class="text-slate-700">|</span>
+        <a href="mailto:himydream.studio0220@gmail.com" class="text-cyan-300 hover:text-white underline underline-offset-4 flex items-center gap-1.5 transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span>聯繫我們：himydream.studio0220@gmail.com</span>
+        </a>
+        <span class="text-slate-700">|</span>
+        <a href="privacy-terms.html" class="text-slate-400 hover:text-cyan-300 underline underline-offset-4 transition-colors">隱私權政策・著作權與免責聲明 (Privacy &amp; Terms)</a>
+      </div>
+      <div class="text-[11px] font-mono text-slate-500 text-center">
+        Designed with Nordic Arctic Luxury Aesthetic
+      </div>
+    </div>
+  </footer>
+
+    <script src="./js/comments-module.js"></script>
+    <script src="./js/article-navigation.js"></script>
+  <script>lucide.createIcons();</script>
+  <script src="js/live-weather-aurora.js"></script>
+</body>
+</html>
