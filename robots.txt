@@ -21,4 +21,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://himydream.github.io/sitemap.xml
+Sitemap: https://nextstopiceland.github.io/sitemap.xml
