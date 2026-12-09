@@ -107,7 +107,7 @@
       name: 'GetYourGuide',
       category: 'tours',
       featured: true,
-      trackingUrl: 'https://getyourguide.tpk.lu/ZQUxsS4Q',
+      trackingUrl: 'https://www.getyourguide.com/s/?q=Iceland&partner_id=0P5GPUI&utm_medium=online_publisher',
       fallbackUrl: 'https://www.getyourguide.com/iceland-l169025/',
       badgeZh: '極地體驗平台',
       badgeEn: 'Arctic Experiences',

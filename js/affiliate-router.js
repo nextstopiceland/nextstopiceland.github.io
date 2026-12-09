@@ -2,7 +2,7 @@
  * 全站共用分潤自動分流與超連結渲染模組
  * All-in-One Global Affiliate Router & In-Text Link Engine
  * 專為歐美與全球高端探險客群配置
- * 核心合作夥伴：GetYourGuide (Partner ID: OP5GPUI) / Booking.com / DiscoverCars / Skyscanner / Google Flights
+ * 核心合作夥伴：GetYourGuide (Partner ID: 0P5GPUI) / Booking.com / DiscoverCars / Google Flights
  */
 
 // 1. 全域分潤設定檔（來源標記 Sub ID: iceland）
@@ -14,7 +14,7 @@ const AFFILIATE_LINKS = {
   tripAuroraCruise: "https://www.trip.com/things-to-do/list?pagetype=city&keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E6%A5%B5%E5%85%89%E9%81%8A%E8%88%B9&Allianceid=15214&sid=1209576",
   viator: "https://viator.tpk.lu/KrJ8bIUq",
   expedia: "https://expedia.tpk.lu/PTbOX3Xd",
-  getyourguide: "https://getyourguide.tpk.lu/ZQUxsS4Q",
+  getyourguide: "https://www.getyourguide.com/s/?q=Iceland&partner_id=0P5GPUI&utm_medium=online_publisher",
   klook: "https://klook.tpk.lu/EkxDQluo",
   yesim: "https://yesim.tpk.lu/uxKeJN2v",
   discovercars: "https://discovercars.tpk.lu/4aAHhYDx",
@@ -36,7 +36,7 @@ const AFFILIATE_LINKS = {
 
 const AFFILIATE_CONFIG = {
   // 1. GetYourGuide 官方合作夥伴 ID（已開通分潤追蹤碼）
-  gygPartnerId: "OP5GPUI",
+  gygPartnerId: "0P5GPUI",
   gygMedium: "online_publisher",
 
   // 2. Booking.com 官方聯盟合作變數（預留填入例如 "aid=XXXXXXX" 或 "XXXXXXX"）
@@ -83,11 +83,11 @@ const TRIP_ICELAND_ALL_URL = "https://trip.tpk.lu/RWP6CDNv";
 // 冰島極地探索 8 大自然奇觀專屬分潤直達連結（Sub ID: iceland）
 const ARCTIC_EXPEDITION_LINKS = {
   gullfossGeysir: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   seljalandsfossWaterfall: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   skogafossWaterfall: {
@@ -103,15 +103,15 @@ const ARCTIC_EXPEDITION_LINKS = {
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   fagradalsfjallVolcano: {
-    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   vestmannaeyjarVolcanoIsland: {
-    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   dettifossDiamondCircle: {
-    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   }
 };
@@ -315,20 +315,32 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return AFFILIATE_LINKS.wegotrip;
   }
 
-  // 3.8 【GetYourGuide 冰島體驗直連 (getyourguide)】
-  if (t === 'getyourguide') {
-    return AFFILIATE_LINKS.getyourguide;
+  // 3.8 【GetYourGuide 冰島體驗直連 (getyourguide / gyg)】
+  if (t === 'getyourguide' || t === 'gyg') {
+    return buildGygSearchUrl(kwEn || kwZh || 'Iceland', options.gygSpecificUrl || options.directUrl);
   }
 
   // 4. 【體驗與探險行程 (activity / tour / spa / aurora / glacier / expedition - 預設)】
-  // 通用關鍵字導向 GetYourGuide 冰島專屬追蹤短鏈（Sub ID: iceland），特定精準搜尋保留關鍵字直連
-  const gygQuery = kwEn || kwZh || '';
-  if (!gygQuery || ['iceland', 'iceland tours', '冰島', '冰島行程'].includes(gygQuery.toLowerCase())) {
-    return AFFILIATE_LINKS.getyourguide;
+  const gygQuery = kwEn || kwZh || 'Iceland';
+  return buildGygSearchUrl(gygQuery, options.gygSpecificUrl || options.directUrl);
+}
+
+/**
+ * GetYourGuide 動態搜尋深連結產生器 (Partner ID: 0P5GPUI)
+ * @param {string} keyword - 英文搜尋關鍵字
+ * @param {string} [gygSpecificUrl] - 若已有明確設定的專屬 GetYourGuide 網址則優先使用
+ * @returns {string}
+ */
+function buildGygSearchUrl(keyword, gygSpecificUrl) {
+  if (gygSpecificUrl && typeof gygSpecificUrl === 'string' && gygSpecificUrl.trim()) {
+    return gygSpecificUrl.trim();
   }
-  const gygHost = (lang === 'zh') ? 'https://www.getyourguide.com/zh-tw/s/' : 'https://www.getyourguide.com/s/';
-  const gygParams = `partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
-  return `${gygHost}?q=${encodeURIComponent(gygQuery).replace(/%20/g, '+')}&${gygParams}`;
+  const q = (keyword && typeof keyword === 'string' && keyword.trim()) ? keyword.trim() : 'Iceland';
+  return `https://www.getyourguide.com/s/?q=${encodeURIComponent(q)}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+}
+
+if (typeof window !== 'undefined') {
+  window.buildGygSearchUrl = buildGygSearchUrl;
 }
 
 /**
