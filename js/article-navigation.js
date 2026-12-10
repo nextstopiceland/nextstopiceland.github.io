@@ -23,12 +23,11 @@
     navContainer.innerHTML = `
       <button onclick="smartGoBack()" 
               class="px-4 py-2.5 bg-[#06101c]/95 hover:bg-[#0c1f36] border border-cyan-400/50 text-cyan-300 hover:text-white backdrop-blur-md shadow-2xl text-xs font-mono tracking-wider flex items-center gap-2 transition-all group">
-        <i data-lucide="arrow-left" class="w-4 h-4 text-cyan-400 group-hover:-translate-x-1 transition-transform"></i>
         <span>返回文章列表 Back</span>
       </button>
       <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
               class="p-2.5 bg-[#06101c]/95 hover:bg-[#0c1f36] border border-white/20 text-slate-300 hover:text-white backdrop-blur-md shadow-2xl text-xs transition-all">
-        <i data-lucide="chevron-up" class="w-4 h-4"></i>
+        <span>回頂部</span>
       </button>
     `;
     document.body.appendChild(navContainer);
@@ -69,23 +68,21 @@
           <a href="${prevArticle.url || '#'}" 
              class="group p-5 bg-white/[0.02] hover:bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 transition-all flex items-center justify-between">
             <div class="space-y-1">
-              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest flex items-center gap-1">
-                <i data-lucide="arrow-left" class="w-3 h-3"></i> PREVIOUS ISSUE
+              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest block">
+                PREVIOUS ISSUE
               </span>
               <h4 class="text-sm font-editorial text-white group-hover:text-cyan-200 transition-colors line-clamp-1">
                 ${prevArticle.volNumber || prevArticle.volume} · ${prevArticle.titleZh || prevArticle.titleEn}
               </h4>
             </div>
-            <i data-lucide="chevron-left" class="w-4 h-4 text-slate-500 group-hover:text-cyan-400 group-hover:-translate-x-1 transition-all"></i>
           </a>
 
           <!-- 下一篇 -->
           <a href="${nextArticle.url || '#'}" 
              class="group p-5 bg-white/[0.02] hover:bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 transition-all flex items-center justify-between text-right">
-            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-1 transition-all"></i>
             <div class="space-y-1">
-              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest flex items-center justify-end gap-1">
-                NEXT ISSUE <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest block text-right">
+                NEXT ISSUE
               </span>
               <h4 class="text-sm font-editorial text-white group-hover:text-cyan-200 transition-colors line-clamp-1">
                 ${nextArticle.volNumber || nextArticle.volume} · ${nextArticle.titleZh || nextArticle.titleEn}

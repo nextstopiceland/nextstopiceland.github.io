@@ -1610,8 +1610,8 @@
       "id": "vol-25-emergency-112-sos-and-exact-gp",
       "volNumber": "Vol. 25",
       "volume": "VOL. 25",
-      "titleEn": "What to Do When You Miss a Turn or Need to U-Turn",
-      "titleZh": "在冰島開過頭怎麼辦？別在窄路或盲彎硬迴轉，順著路開找安全處掉頭",
+      "titleEn": "Vol. 25 | Emergency 112 SOS & Exact GPS Coordinates Broadcast",
+      "titleZh": "直撥 112 求救與 SMS 報案：離線獲取經緯度通報冰島救難隊（ICE-SAR）",
       "title": "直撥 112 求救與 SMS 報案：離線獲取經緯度通報冰島救難隊（ICE-SAR）",
       "seriesId": "series-4",
       "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
@@ -1625,13 +1625,13 @@
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1000&q=80",
       "summaryEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately.",
-      "summaryZh": "看著導航突然跳出『請在 50 公尺後右轉』，結果車速太快咻一下開過頭！分享在冰島單線雙向公路上千萬別原地硬迴轉的理由，兩側路基鬆軟容易陷車，順順往前開找農場叉路或大避車彎掉頭最穩當。",
+      "summaryZh": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
       "summary": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "冰島一號公路很多路段路肩非常狹窄且路基較高，原地三點掉頭只要後輪一滑下邊坡，整台車就會卡死在苔原上。",
-        "錯過景點入口或叉路請保持冷靜，往前順順開通常在 1 到 2 公里內就會遇到鋪柏油的觀景避車彎或農場交會口。",
-        "在盲彎或坡頂前絕對不能減速停車看導航，後方來車視線死角極大，一定要開到視線開闊的直路再做打算。"
+        "冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。",
+        "向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。",
+        "打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。"
       ],
       "keyTakeawaysEn": [
         "Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.",
@@ -1653,9 +1653,9 @@
           "bodyEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately."
         },
         {
-          "headingZh": "三大關鍵實戰步驟與應對守則",
+          "headingZh": "三大關鍵實戰步驟與應對要點",
           "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。\n • 向接線員通報資訊優先順序：1. 人員受傷狀況與人數 ➔ 2. 當前精確經緯度（如 64.0163° N, 16.9667° W）➔ 3. 車型車號與外觀顏色。\n • 打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。",
+          "bodyZh": " • 冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。\n • 向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。\n • 打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。",
           "bodyEn": " • Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.\n • Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.\n • Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
         },
         {
@@ -1665,15 +1665,16 @@
           "bodyEn": "Recommended field trip integration: Katla Super Jeep Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
       ],
-      "url": "article-miss-turn-u-turn.html"
+      "url": "article-112-emergency.html",
+      "readMoreUrl": "article-112-emergency.html"
     },
     {
       "id": "vol-26-f-road-river-crossings:-wading",
       "volNumber": "Vol. 26",
       "volume": "VOL. 26",
-      "titleEn": "112 Emergency, SafeTravel.is & Roadside Breakdown Help",
-      "titleZh": "在冰島遇到車況或緊急狀況怎麼求救？記住 112、SafeTravel 與回報位置",
-      "title": "夏季 F-Road 渡河實戰指南：水深探測、排氣管涉水線與順水斜向切入法",
+      "titleEn": "F-Road River Crossings: Wading Depth & Current Evaluation",
+      "titleZh": "夏季 F-Road 渡河實戰要領：水深探測、排氣管涉水線與順水斜向切入法",
+      "title": "夏季 F-Road 渡河實戰要領：水深探測、排氣管涉水線與順水斜向切入法",
       "seriesId": "series-4",
       "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
       "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
@@ -1686,13 +1687,13 @@
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
       "summaryEn": "Navigating unbridged glacial torrents en route to Landmannalaugar demands rigorous technical acumen. Standard rental insurances universally exclude water ingestion damage, leaving drivers on the hook for €30,000 engine replacements.",
-      "summaryZh": "出門在極地自駕，最希望這篇永遠用不上，但萬一真的車輛拋錨或遇到突發天候，心裡一定要有底！教你怎麼在手機只有一格訊號時傳 112 簡訊求救、用 Google Maps 報出精準經緯度，以及冰島救難隊的運作方式。",
-      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面嚴禁一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+      "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面禁止一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面禁止一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "遇到危及生命安全狀況撥打 112；如果訊號微弱打不通電話，直接傳 SMS 簡訊到 112 同樣可以成功通報救援。",
-        "求救時報地名救難隊很難定位，打開手機地圖長按目前位置複製『數字經緯度座標』（例如 64.1234, -21.5678）最精準。",
-        "出門前在 SafeTravel.is 填寫自駕行程備案（Travel Plan），萬一長時間失聯，冰島搜救隊能第一時間掌握你的大略路線。"
+        "一般都市 SUV 禁止渡河，全險亦不賠償：即便租用核准走 F-Road 的高底盤越野車，引擎吸入河水（Hydro-lock）與底盤損壞在全島所有車險（含零自負額全險）皆列為不理賠項目，修復費動輒 €15,000–€35,000 歐元。",
+        "排氣管與進氣口涉水紅線：水深一旦超過輪胎高度的一半（約 35–40 cm）或接近引擎蓋下緣進氣口，原廠四驅車必須立即折返，不可冒險下水。",
+        "順水斜向（下游 30–45 度）低速等速推進：切入 4L 低速四驅並鎖定一檔，沿前車胎痕朝下游方向呈 30–45 度斜角以 5–10 km/h 穩定推進，忌河中央停車或換檔。"
       ],
       "keyTakeawaysEn": [
         "Compact/urban SUVs are strictly prohibited from fording. Even for approved 4x4s, water damage and engine hydro-lock are 100% excluded across all Icelandic insurance policies, leaving renters personally liable for €15,000 to €35,000 in damages.",

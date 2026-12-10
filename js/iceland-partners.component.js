@@ -13,7 +13,7 @@
     { name: 'Klook', url: 'https://klook.tpk.lu/4PYLPC8Z' },
     { name: 'Airalo', url: 'https://airalo.tpk.lu/PPPaQvcZ' },
     { name: 'Saily', url: 'https://saily.tpk.lu/3CCy5L7C' },
-    { name: 'Yesim', url: 'https://yesim.tpk.lu/uxKeJN2v' }
+    { name: 'Yesim', url: 'https://yesim.tpk.lu/uMFlbh7Z' }
   ];
 
   function escapeHtml(str) {
