@@ -18,7 +18,7 @@
       },
       "highlightsZh": "初學者與家庭首選！親身踏上歐陸最大瓦特納冰原分支，穿梭冰脊、冰洞口與藍冰裂隙，由 AIMG 認證嚮導解說冰川消融史。",
       "highlightsEn": "Ideal for beginners and families. Walk atop Europe's largest ice cap outlet, traversing ice ridges, deep crevasses, and glacial moulins led by certified AIMG guides.",
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Skaftafell+Vatnajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -39,7 +39,7 @@
       },
       "highlightsZh": "結合火山黑灰層與晶藍冰壁的獨特地貌！手持技術雙冰斧、腳踩高規格冰爪，在垂直冰牆上挑戰攀爬，冒險感十足。",
       "highlightsEn": "Where volcanic tephra meets crystalline blue ice. Learn two-axe ice climbing on a vertical glacial wall with full safety harness and belay systems.",
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Solheimajokull+Glacier+Hike&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -60,7 +60,7 @@
       },
       "highlightsZh": "每年由冰川融水天然雕琢、冬季凝固重生的全天然水晶藍冰洞。乘坐特製大腳越野車深入冰川腹地，光影折射如同身處藍寶石宮殿。",
       "highlightsEn": "Naturally carved by summertime subglacial rivers and frozen solid in winter. Ride a modified Superjeep into the ice cap interior for otherworldly sapphire-blue light.",
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Vatnajokull+Crystal+Blue+Ice+Cave&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -81,7 +81,7 @@
       },
       "highlightsZh": "隱匿於活躍的卡特拉活火山之下！黑白藍交織的火山灰熔岩冰洞，夏季不融化且不受汛期限制，沿途穿越《星際效應》般的黑砂原野。",
       "highlightsEn": "Formed underneath the formidable Katla Volcano. Contrasting layers of dark volcanic tephra and electric blue ice accessible year-round through glacial moraines.",
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Katla+Ice+Cave+Super+Jeep&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80"
     }
   ],
@@ -125,13 +125,13 @@
         {
           "nameZh": "B2/B3 高筒硬底登山鞋 (Rigid Ankle-Support Mountain Boots)",
           "nameEn": "B2/B3 Stiff-Soled Ankle-High Hiking Boots",
-          "descZh": "嚴禁運動鞋、軟底球鞋、雪靴或雨鞋！鞋底必須極為堅硬抗扭曲且能包覆腳踝，否則無法穩固扣牢冰爪。未達標者現場需付費租借專用靴。",
+          "descZh": "不可運動鞋、軟底球鞋、雪靴或雨鞋！鞋底必須極為堅硬抗扭曲且能包覆腳踝，否則無法穩固扣牢冰爪。未達標者現場需付費租借專用靴。",
           "descEn": "Strictly NO sneakers, soft trainers, or UGG boots! Boots must possess stiff soles and rigid ankle collars to hold steel crampons securely."
         },
         {
           "nameZh": "底層：美麗諾羊毛排汗衣褲 (Merino Wool Base Layer)",
           "nameEn": "Base Layer: 100% Merino Wool Thermal Top & Bottom",
-          "descZh": "嚴禁純棉與牛仔褲！純棉吸汗吸水後在低溫強風下無法排乾，會引發致命失溫（Hypothermia）。羊毛能在潮濕下持續蓄熱。",
+          "descZh": "不可純棉與牛仔褲！純棉吸汗吸水後在低溫強風下無法排乾，會引發致命失溫（Hypothermia）。羊毛能在潮濕下持續蓄熱。",
           "descEn": "STRICTLY NO JEANS OR COTTON. Cotton absorbs sweat, stays wet, and triggers rapid hypothermia under arctic wind chills."
         },
         {
@@ -167,7 +167,7 @@
         "lat": 63.8804,
         "lng": -22.4495
       },
-      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Blue+Lagoon+Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -187,7 +187,7 @@
         "lat": 64.1147,
         "lng": -21.9472
       },
-      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Sky+Lagoon+Iceland&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Sky+Lagoon+Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -207,7 +207,7 @@
         "lat": 64.2181,
         "lng": -20.7303
       },
-      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=800&q=80"
     },
     {
@@ -227,7 +227,7 @@
         "lat": 65.6308,
         "lng": -16.8478
       },
-      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Myvatn+Nature+Baths&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "gygPackageUrl": "https://www.getyourguide.com/s/?q=Myvatn+Nature+Baths&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80"
     }
   ],
@@ -313,7 +313,7 @@
         },
         "descriptionZh": "冰島最具代表性的天然熱河！整條溪流溫度從上游滾燙至下游漸溫，可沿著木棧道自由挑選最舒適的水深與水溫浸泡。",
         "descriptionEn": "A genuine geothermal stream where cold river water mixes with boiling thermal runoff. Find your ideal soaking spot along wooden decks.",
-        "amenityNoticeZh": "現場僅有簡易無頂木隔板遮擋，無封閉更衣室與洗手間；冬季健行山徑多結冰，務必穿著冰爪鞋套並攜帶防水袋。",
+        "amenityNoticeZh": "現場僅有簡易無頂木隔板遮擋，無封閉更衣室與洗手間；冬季健行山徑多結冰，請穿著冰爪鞋套並攜帶防水袋。",
         "amenityNoticeEn": "Only basic wooden divider screens on site; no enclosed changing rooms or toilets. Trail is icy in winter—crampons required."
       },
       {
@@ -373,7 +373,7 @@
         "ruleNumber": "03",
         "titleZh": "極地夜泡頭部保暖防結冰與鏡頭防霧",
         "titleEn": "Sub-Zero Aurora Soak: Beanie Protection & Lens De-Fogging",
-        "descZh": "冬季夜間室外氣溫常降至 -5°C 至 -15°C，泡在 39°C 熱水中若濕髮暴露於寒風，頭髮會在 30 秒內結成冰條，引發血管收縮劇烈頭痛！夜間泡湯請務必佩戴乾爽毛帽（Beanie）。攜帶手機拍攝極光請務必使用防水密封袋掛於頸部，並隨身攜帶乾拭鏡布，防止熱水蒸氣凝結在低溫手機鏡頭上導致模糊。",
+        "descZh": "冬季夜間室外氣溫常降至 -5°C 至 -15°C，泡在 39°C 熱水中若濕髮暴露於寒風，頭髮會在 30 秒內結成冰條，引發血管收縮劇烈頭痛！夜間泡湯請佩戴乾爽毛帽（Beanie）。攜帶手機拍攝極光請使用防水密封袋掛於頸部，並隨身攜帶乾拭鏡布，防止熱水蒸氣凝結在低溫手機鏡頭上導致模糊。",
         "descEn": "Winter air temperatures plunge below -10°C while water is 39°C. Wet hair will freeze solid within 30 seconds, causing severe cold headaches. Always wear a warm dry beanie while soaking at night. Seal phones in waterproof pouches and bring a dry lens wipe against steam condensation."
       },
       {

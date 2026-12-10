@@ -106,7 +106,7 @@
     const item = {
       id: 'page:' + path,
       title: titleEl ? titleEl.textContent.replace(/\s+/g, ' ').trim() : document.title,
-      category: '冰島攻略文章',
+      category: '冰島旅行整理',
       location: 'Iceland',
       url: path,
       imageUrl: heroImg ? heroImg.src : ''

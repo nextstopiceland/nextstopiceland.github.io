@@ -85,9 +85,9 @@
       <div>
         <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-1">MY SAVED COLLECTION</span>
         <h1 class="font-editorial text-3xl sm:text-4xl text-white">我的冰島收藏清單</h1>
-        <p class="text-xs sm:text-sm text-slate-400 mt-1">點擊收藏項目即可查看詳細攻略，並針對該景點位置直接比價住宿飯店、機票、包車與 4x4 租車。</p>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1">點擊收藏項目即可查看詳細整理，並針對該景點位置直接比價住宿飯店、機票、包車與 4x4 租車。</p>
       </div>
-      <a href="index.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">← 返回首頁探索更多</a>
+      <a href="index.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">返回首頁探索更多</a>
     </div>
 
     <div id="favorites-container" class="space-y-6"></div>
@@ -175,7 +175,7 @@
       <div class="space-y-3.5">
         <div class="space-y-1">
           <span class="text-[10px] font-mono tracking-widest uppercase text-cyan-400 block font-semibold">TRAVEL INFORMATION</span>
-          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="footerTravelInfoTitle">旅行資訊與指南</h4>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-200" data-i18n="footerTravelInfoTitle">旅行資訊與指引</h4>
         </div>
         <ul class="space-y-2 text-xs text-slate-300 font-sans">
           <li>
@@ -185,7 +185,7 @@
             <a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkEssentials">旅行資訊</a>
           </li>
           <li>
-            <a href="reykjavik-guide.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指南</a>
+            <a href="reykjavik-guide.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkReykjavik">雷克雅未克指引</a>
           </li>
           <li>
             <a href="aurora.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/20 hover:decoration-cyan-300 transition-colors" data-i18n="footerLinkAurora">北極光資訊</a>
@@ -308,7 +308,7 @@
             <h2 class="font-editorial text-xl sm:text-2xl text-white">${item.title}</h2>
             <p class="text-xs text-slate-400">地點關鍵字：${item.location || 'Iceland'}</p>
             <div class="pt-2 flex flex-wrap gap-3">
-              <a href="${item.url || 'index.html'}" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white">查看詳細攻略／行程</a>
+              <a href="${item.url || 'index.html'}" style="color: #67e8f9;" class="text-xs font-mono underline underline-offset-4 hover:text-white">查看詳細整理／行程</a>
               <button type="button" onclick="window.IcelandFavorites.remove('${item.id.replace(/'/g, "\\'")}'); renderFavoritesPage();" class="text-xs font-mono text-rose-300 hover:text-rose-200 underline underline-offset-4 cursor-pointer">移除收藏</button>
             </div>
           </div>

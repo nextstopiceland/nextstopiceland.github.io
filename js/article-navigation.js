@@ -99,7 +99,7 @@
               <h3 class="font-editorial text-2xl text-white">延伸深度閱讀推薦 (Recommended Dispatches)</h3>
             </div>
             <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">
-              瀏覽全部 50 篇專刊
+              瀏覽全部 51 篇專刊
             </a>
           </div>
 

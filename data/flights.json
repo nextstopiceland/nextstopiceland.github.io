@@ -203,7 +203,7 @@
       "airportCode": "CDG (戴高樂 Charles de Gaulle)",
       "flightDurationZh": "約 3 小時 35 分",
       "flightDurationEn": "Approx. 3h 35m",
-      "minTransitTimeZh": "建議預留 2.5–3.5 小時（航廈間需搭乘輕軌穿梭車 CDGVAL，切勿壓線）",
+      "minTransitTimeZh": "建議預留 2.5–3.5 小時（航廈間需搭乘輕軌穿梭車 CDGVAL，不要壓線）",
       "minTransitTimeEn": "2.5–3.5h recommended (Terminal transfers require CDGVAL shuttle train)",
       "schengenNoticeZh": "申根第一入境國！在戴高樂機場排隊入境蓋章，早班機抵達排隊人潮較多。",
       "schengenNoticeEn": "First Schengen entry. Passport control at CDG; queues can be longer during early morning long-haul arrivals.",
@@ -212,7 +212,7 @@
       "airlinesZh": "冰島航空 (Icelandair)、法國航空 (Air France)、PLAY Airlines",
       "airlinesEn": "Icelandair, Air France, PLAY Airlines",
       "tripUrl": "https://tw.trip.com/flights/showfarefirst?dcity=PAR&acity=REK&Allianceid=15214&sid=1209576",
-      "highlightZh": "長榮航空直飛巴黎班次穩定，可安排花都法式浪漫順遊，但戴高樂機場腹地巨大，轉機請務必拉長安全餘裕。",
+      "highlightZh": "長榮航空直飛巴黎班次穩定，可安排花都法式浪漫順遊，但戴高樂機場腹地巨大，轉機請拉長安全餘裕。",
       "highlightEn": "Consistent direct long-haul flights from Asia with chance to explore Paris, but allow ample buffer for terminal transit."
     },
     {
@@ -273,7 +273,7 @@
       "id": "through-ticket-vs-self-transfer",
       "titleZh": "一本票聯程（Through-Ticket） vs 分開購票：暴風雪季保命關鍵",
       "titleEn": "Through-Ticket vs. Self-Transfer: Vital Winter Blizzard Defense",
-      "badgeZh": "風險最高地雷",
+      "badgeZh": "風險最高提醒",
       "badgeEn": "Highest Risk Warning",
       "contentZh": "亞洲飛冰島強烈建議購買『同一航空公司聯程一本票（如長榮/華航＋冰島航空）』。若分開兩張票購買，前段長途航班延誤導致錯過飛冰島航班，後段航空公司有權直接作廢機票且不負任何賠償責任！特別在 10 月至 4 月暴風雪季節，一本票可享有免費改簽下一班與提供食宿的法律保障。",
       "contentEn": "Always book a single through-ticket itinerary with interline agreements. If self-transferring on separate tickets, missing the Iceland leg due to long-haul delays forfeits your flight without compensation. Winter blizzards (Oct–Apr) necessitate through-ticket protection for free rebooking and hotel accommodations.",
@@ -286,18 +286,18 @@
       "titleEn": "First Schengen Arrival Border Buffer: Allow At Least 2.5–3 Hours",
       "badgeZh": "時間控管必讀",
       "badgeEn": "Time Management",
-      "contentZh": "冰島為申根公約國。若從非申根區（台灣/香港/英國/亞洲）出發經歐洲轉機（如阿姆斯特丹、法蘭克福、巴黎），在『歐洲第一個轉機機場』就會進行申根入境證照查驗（排隊蓋護照章與檢查電子通關），之後飛往冰島則算『境內航線』抵達 KEF 免再蓋章。清晨亞洲航班集中抵達歐洲時，邊防排隊常需 40–80 分鐘，轉機時間切勿低於 2 小時！",
+      "contentZh": "冰島為申根公約國。若從非申根區（台灣/香港/英國/亞洲）出發經歐洲轉機（如阿姆斯特丹、法蘭克福、巴黎），在『歐洲第一個轉機機場』就會進行申根入境證照查驗（排隊蓋護照章與檢查電子通關），之後飛往冰島則算『境內航線』抵達 KEF 免再蓋章。清晨亞洲航班集中抵達歐洲時，邊防排隊常需 40–80 分鐘，轉機時間不要低於 2 小時！",
       "contentEn": "Iceland is within the Schengen Area. When transiting via AMS, FRA, CDG, or CPH from Asia, passport control and immigration stamps happen at your FIRST European airport. Morning long-haul arrivals often create 40–80 min border queues. Ensure your transfer buffer exceeds 2 to 2.5 hours.",
       "actionTipZh": "出發前備齊英文行程單、回程機票與冰島住宿證明，隨身攜帶以利第一轉機點海關抽檢。",
       "actionTipEn": "Keep return flight proof, hotel vouchers, and English itinerary handy in your carry-on for first port border inspections."
     },
     {
       "id": "cross-airport-transfer-trap",
-      "titleZh": "同城不同機場（Cross-Airport）地雷：千萬別選 LHR 轉 LGW！",
+      "titleZh": "同城不同機場（Cross-Airport）提醒：千萬別選 LHR 轉 LGW！",
       "titleEn": "Beware Cross-Airport Connections: Avoid LHR to LGW Pitfalls",
       "badgeZh": "購票易疏忽",
       "badgeEn": "Common Booking Error",
-      "contentZh": "比價機票時常看到超便宜的倫敦轉機組合，但務必看清機場代碼！若前段飛抵希斯洛（LHR），後段卻要從蓋威克（LGW）或史坦斯特（STN）起飛，旅客必須自行提領所有行李、入境英國、搭乘昂貴的跨機場大巴或火車穿過倫敦市區，車程至少 2–3 小時加上塞車風險，極易失接！除非預計在倫敦停留 1–2 天，否則強烈避開跨機場轉機。",
+      "contentZh": "比價機票時常看到超便宜的倫敦轉機組合，但請看清機場代碼！若前段飛抵希斯洛（LHR），後段卻要從蓋威克（LGW）或史坦斯特（STN）起飛，旅客必須自行提領所有行李、入境英國、搭乘昂貴的跨機場大巴或火車穿過倫敦市區，車程至少 2–3 小時加上塞車風險，極易失接！除非預計在倫敦停留 1–2 天，否則強烈避開跨機場轉機。",
       "contentEn": "Budget fares often mix London Heathrow (LHR) with Gatwick (LGW) or Stansted (STN). Cross-airport transfers require UK immigration clearance, luggage collection, and navigating across London traffic via costly airport coaches. Unless spending a couple of days in London, never book cross-airport connections on the same day.",
       "actionTipZh": "搜尋機票時勾選『同機場轉機（Same Airport Transfer）』過濾掉跨機場跳轉票。",
       "actionTipEn": "Filter flight searches with 'Same Airport Transfer' to exclude treacherous multi-airport combinations."

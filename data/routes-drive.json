@@ -57,7 +57,7 @@
         "Dark-Sky Lodging: Carefully selected rural accommodations maximizing aurora sighting opportunities",
         "Small-Group Intimacy: Premium Mercedes minibus capped at 16 travelers for unhurried exploration"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+5+Day+South+Coast+Ice+Cave+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+5+Day+South+Coast+Ice+Cave+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80",
       "bookingLabelZh": "前往 GetYourGuide 查看 5 日南岸極光與藍冰洞小團行程",
       "bookingLabelEn": "View Official Itinerary & Availability on GetYourGuide"
@@ -123,7 +123,7 @@
         "World-Class Geothermal Wellness: Blue Lagoon and lakeside Fontana thermal waters soothing tired muscles for all generations",
         "Delightful Interactive Fun: Geothermal earth-baked bread tasting, greenhouse tomato picking and petting friendly Icelandic horses"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+7+Day+Ring+Road+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+7+Day+Ring+Road+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200&q=80",
       "bookingLabelZh": "前往 GetYourGuide 查看 7 日冰島精華探索團行程",
       "bookingLabelEn": "View Official Itinerary & Availability on GetYourGuide"
@@ -191,7 +191,7 @@
         "Dual Glacier Landscapes: Sólheimajökull volcanic black ice hike and Vatnajökull crystalline ice cave",
         "Seafood & Spa Rejuvenation: Höfn coastal langoustine feast, Blue Lagoon soak and cozy cabin geothermal hot tubs"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+8+Day+Ring+Road+Complete+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+8+Day+Ring+Road+Complete+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
       "bookingLabelZh": "前往 GetYourGuide 查看 8 日一號公路完整環島團行程",
       "bookingLabelEn": "View Official Itinerary & Availability on GetYourGuide"
@@ -271,7 +271,7 @@
         "Rich Arctic Wildlife Encounters: Puffin nesting colonies, humpback whale watching in Húsavík, and seals along northern shores",
         "Ideal Counter-Clockwise Flow: Progresses from dramatic southern blockbusters to serene fjords and surreal northern volcanic craters"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Multi+Day+Expedition+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Multi+Day+Expedition+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "image": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1200&q=80",
       "bookingLabelZh": "前往 GetYourGuide 查看全島多日深度探險行程",
       "bookingLabelEn": "View Official Itinerary & Availability on GetYourGuide"
@@ -291,10 +291,10 @@
       "modelsExampleZh": "Toyota Yaris, VW Polo, Hyundai i20, Kia Rio",
       "modelsExampleEn": "Toyota Yaris, VW Polo, Hyundai i20, Kia Rio",
       "fRoadAllowed": false,
-      "fRoadStatusZh": "✕ 法律明文嚴禁進入所有 F-Road 山路",
+      "fRoadStatusZh": "✕ 法律明文不可進入所有 F-Road 山路",
       "fRoadStatusEn": "✕ Strictly prohibited on all F-roads",
       "riverCrossingAllowed": false,
-      "riverCrossingStatusZh": "✕ 嚴禁涉水渡河，保險全數失效且罰款高昂",
+      "riverCrossingStatusZh": "✕ 不可涉水渡河，保險全數失效且罰款高昂",
       "riverCrossingStatusEn": "✕ River crossing void all insurances",
       "recommendedSeasonZh": "5月中旬至9月（全島無雪季最佳）",
       "recommendedSeasonEn": "Mid-May to September (Snow-free)",
@@ -303,7 +303,7 @@
       "priceEurMax": 75,
       "bestForZh": "夏季1號公路柏油路面、黃金圈一日遊、單人或雙人情侶背包預算旅行",
       "bestForEn": "Summer Ring Road asphalt, Golden Circle day-trips, budget solo/couples",
-      "warningsZh": "嚴禁冬季雪季或結冰時段行駛！底盤低、無雪釘，一旦遭遇路面暗冰或積雪極易打滑落溝，拖車起跳價約 €1,500 起。",
+      "warningsZh": "不可冬季雪季或結冰時段行駛！底盤低、無雪釘，一旦遭遇路面暗冰或積雪極易打滑落溝，拖車起跳價約 €1,500 起。",
       "warningsEn": "Never drive in winter snow/ice. Low clearance and lack of studded tires make it vulnerable to black ice.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
       "image": "images/vehicles/campervan-2wd-summer.png",
@@ -322,10 +322,10 @@
       "modelsExampleZh": "Toyota RAV4, Dacia Duster 4x4, Kia Sportage, Nissan Qashqai",
       "modelsExampleEn": "Toyota RAV4, Dacia Duster 4x4, Kia Sportage, Nissan Qashqai",
       "fRoadAllowed": false,
-      "fRoadStatusZh": "▲ 僅限行駛部分初級無涉水碎石支線，嚴禁深谷 F-Road",
-      "fRoadStatusEn": "▲ Light gravel roads only; forbidden on deep highland F-roads",
+      "fRoadStatusZh": "僅限行駛部分初級無涉水碎石支線，不可深谷 F-Road",
+      "fRoadStatusEn": "Light gravel roads only; forbidden on deep highland F-roads",
       "riverCrossingAllowed": false,
-      "riverCrossingStatusZh": "✕ 嚴禁涉水深河（車身高度不足，易引發引擎進水熄火）",
+      "riverCrossingStatusZh": "✕ 不可涉水深河（車身高度不足，易引發引擎進水熄火）",
       "riverCrossingStatusEn": "✕ River crossing strictly forbidden",
       "recommendedSeasonZh": "全年皆宜（冬季 10月至4月強制配備金屬鋼釘雪胎）",
       "recommendedSeasonEn": "Year-round (Metal-studded winter tires mandated in winter)",
@@ -365,7 +365,7 @@
       "priceEurMax": 290,
       "bestForZh": "深入蘭曼納勞卡 (F208)、索斯莫克 (Þórsmörk)、阿斯恰火山、深冬極地追光遠征",
       "bestForEn": "Expeditions to Landmannalaugar, Thórsmörk, Askja caldera, deep winter blizzards",
-      "warningsZh": "雖然車體強悍，但租車合約皆明文排除「渡河進水損壞」，涉水前務必下車踏勘水深、順水流斜向前進，切勿盲目衝水。",
+      "warningsZh": "雖然車體強悍，但租車合約皆明文排除「渡河進水損壞」，涉水前請下車踏勘水深、順水流斜向前進，不要盲目衝水。",
       "warningsEn": "River water damage is excluded from standard insurance. Always wade and inspect depth before crossing.",
       "rentalUrl": "https://discovercars.tpk.lu/sUldB222",
       "image": "images/vehicles/vehicle-land-cruiser-prado.png",
@@ -384,10 +384,10 @@
       "modelsExampleZh": "VW Caravelle 4Motion, Ford Tourneo Custom, Renault Trafic 9-Seater",
       "modelsExampleEn": "VW Caravelle 4Motion, Ford Tourneo Custom, Renault Trafic 9-Seater",
       "fRoadAllowed": false,
-      "fRoadStatusZh": "▲ 僅限 1 號環島公路與鋪裝路面，禁止進入 F-Road 高地",
-      "fRoadStatusEn": "▲ Main asphalt roads & paved gravel only; strictly no F-roads",
+      "fRoadStatusZh": "僅限 1 號環島公路與鋪裝路面，禁止進入 F-Road 高地",
+      "fRoadStatusEn": "Main asphalt roads & paved gravel only; strictly no F-roads",
       "riverCrossingAllowed": false,
-      "riverCrossingStatusZh": "✕ 嚴禁涉水渡河，重心較高且車長較長",
+      "riverCrossingStatusZh": "✕ 不可涉水渡河，重心較高且車長較長",
       "riverCrossingStatusEn": "✕ River crossing strictly forbidden",
       "recommendedSeasonZh": "全年皆宜（冬季標配金屬雪釘胎＋加熱後視鏡）",
       "recommendedSeasonEn": "Year-round with winter studded tires & heated mirrors",
@@ -406,7 +406,7 @@
       "id": "vehicle-4x4-rooftop-tent",
       "nameZh": "Isuzu D-Max 4x4 重裝越野硬殼露營車 (Go 4x4 Truck Camper)",
       "nameEn": "Isuzu D-Max 4x4 Off-Road Truck Camper (Hard-Shell Cabin)",
-      "categoryZh": "高地 F-Road 終極利器 ★ 4x4 皮卡硬殼露營車",
+      "categoryZh": "高地 F-Road 完整利器 ★ 4x4 皮卡硬殼露營車",
       "categoryEn": "Highland F-Road Authority • 4x4 Off-Road Truck Camper",
       "badgeTextZh": "全地形四驅越野底盤 • 升頂保暖硬殼生活艙",
       "badgeTextEn": "Rugged 4x4 Pickup Chassis • Pop-Up Hard-Shell Cabin",
@@ -418,7 +418,7 @@
       "fRoadStatusZh": "✓ 法律許可直攻夏季開放之全島高地 F-Road 山路與沙石碎石路",
       "fRoadStatusEn": "✓ Fully permitted on Iceland highland F-roads & gravel tracks",
       "riverCrossingAllowed": false,
-      "riverCrossingStatusZh": "✕ 嚴禁深河涉水（僅限極淺無水流碎石灘，違者保險不賠）",
+      "riverCrossingStatusZh": "✕ 不可深河涉水（僅限極淺無水流碎石灘，違者保險不賠）",
       "riverCrossingStatusEn": "✕ River crossing forbidden; standard insurance exclusions apply",
       "recommendedSeasonZh": "5月至10月（高地開放季節首選，配備 Webasto 駐車暖氣全天候保暖）",
       "recommendedSeasonEn": "May to October (Highland season champion with integrated night heater)",
@@ -449,7 +449,7 @@
       "fRoadStatusZh": "✓ 許可行駛合規開放之高地 F-Road 與環島碎石路（4Motion 全時四驅）",
       "fRoadStatusEn": "✓ Cleared for open summer F-roads with 4Motion AWD grip",
       "riverCrossingAllowed": false,
-      "riverCrossingStatusZh": "✕ 嚴禁涉水渡河（車體龐大自重大，涉水必卡且罰金天價）",
+      "riverCrossingStatusZh": "✕ 不可涉水渡河（車體龐大自重大，涉水必卡且罰金天價）",
       "riverCrossingStatusEn": "✕ Strictly forbidden to ford any rivers or deep water",
       "recommendedSeasonZh": "全年適用（4Motion 四驅＋原廠獨立駐車暖氣，冬季配備雪地防滑釘胎）",
       "recommendedSeasonEn": "Year-round ready (4Motion AWD, studded winter tires & Webasto heating)",
@@ -458,7 +458,7 @@
       "priceEurMax": 260,
       "bestForZh": "3-4 人好友、小家庭或重視高質感操控與星空露營樂趣的自駕旅客",
       "bestForEn": "Families or friends of 3-4 wanting legendary drive quality, warmth & stargazing",
-      "warningsZh": "強風警報（>15 m/s）時請勿升起車頂帳篷；過夜請務必停駐合法露營區並善用駐車暖氣。",
+      "warningsZh": "強風警報（>15 m/s）時請勿升起車頂帳篷；過夜請停駐合法露營區並善用駐車暖氣。",
       "warningsEn": "Do not raise pop-up roof in winds >15 m/s. Overnight strictly at official campsites.",
       "rentalUrl": "https://www.gocampers.is/?ref=himydream",
       "image": "images/vehicles/go-camper-vw-california-beach.jpg",
@@ -477,7 +477,7 @@
       "coverageEn": "Covers vehicle body damage in traffic collisions, lowering maximum personal liability.",
       "deductibleZh": "標準 CDW 自負額約 €1,500–€3,000；升級至 SCDW 自負額降至約 €300–€500 甚至 €0。",
       "deductibleEn": "Standard CDW excess ~€1,500–€3,000; upgraded SCDW drops excess to ~€300–€500 or €0.",
-      "proTipZh": "租車附贈的往往只有基本 CDW，隨便一條小擦傷就可能賠滿 €2,000 自負額，強烈建議務必加購升級 SCDW。",
+      "proTipZh": "租車附贈的往往只有基本 CDW，隨便一條小擦傷就可能賠滿 €2,000 自負額，強烈建議請加購升級 SCDW。",
       "proTipEn": "Basic included CDW carries huge deductibles; always upgrade to SCDW to prevent out-of-pocket shocks.",
       "riskWithoutInsuranceZh": "若未升級，即使是停車場被旁車擦撞，仍需全額支付高達數千歐元的自負額才能離境。",
       "riskWithoutInsuranceEn": "Without SCDW, minor scrapes in parking lots can deduct up to €3,000 from your security deposit.",
@@ -522,7 +522,7 @@
       "abbreviation": "ZERO EXCESS",
       "nameZh": "白金級零自負額超級全險 (Platinum Zero-Excess)",
       "nameEn": "Platinum Zero-Excess Comprehensive Coverage",
-      "importanceZh": "無後顧之憂終極安心首選",
+      "importanceZh": "無後顧之憂完整安心首選",
       "importanceEn": "Ultimate Total Peace of Mind",
       "coverageZh": "全方位整合 SCDW、GP、SAAP、TP（竊盜險）以及底盤保護，將絕大多數行車個人賠償責任直接降為「€0 零歐元」。",
       "coverageEn": "Combines SCDW, GP, SAAP, and Theft Protection, reducing driver damage excess down to flat €0.",
@@ -545,7 +545,7 @@
       "riskDescZh": "冰島開闊地帶瞬間下沉暴風（Katabatic Winds）陣風常飆破 25–35 m/s（相當於 10–12 級中度至強烈颱風）。若單手隨意推開車門，強風會像拔樹一樣瞬間將車門鉸鏈扯斷反折，甚至撕裂前葉子板與門柱骨架！",
       "riskDescEn": "Sudden localized wind gusts frequently exceed 25–35 m/s. Pushing a door open with one casual hand allows fierce gales to wrench the door backward, snapping hinges and tearing chassis pillars.",
       "sopStepsZh": [
-        "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，務必觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
+        "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
         "2. 開窗微縫測風壓：解開安全帶後，先將車窗搖下 2-3 公分，親手感受外界空氣吸力與風壓強弱。",
         "3. 雙手死握門把緩衝：左手緊握內門把、右手死抓車門邊緣金屬凹槽，雙手施力緩慢向外推開一道小縫，絕不可直接鬆手放開車門！",
         "4. 提醒同車乘客與孩童：駕駛下車後必須主動協助後座與副駕乘客扶門，特別是力氣較小的長輩與兒童。"
@@ -562,16 +562,16 @@
     },
     {
       "id": "sop-blizzard-whiteout",
-      "titleZh": "暴風雪防追撞與車內避難：嚴禁下車滯留車道",
+      "titleZh": "暴風雪防追撞與車內避難：不可下車滯留車道",
       "titleEn": "Blizzard Whiteout Lockdown: Stay Inside & Avoid Rear-End Collisions",
       "subtitleZh": "能見度歸零時，車廂就是極地中最安全的生命堡壘",
       "subtitleEn": "When visibility drops to zero, your vehicle cabin is your ultimate arctic fortress",
       "riskDescZh": "冬季強暴風雪（Blizzard）常在幾分鐘內帶來「白矇天（Whiteout）」，地平線、路面與天空融為一體，能見度小於 2 公尺。此時盲目下車站在車道旁拍照或查看，極容易失溫凍死或遭到後方失控車輛高速撞飛！",
       "riskDescEn": "Arctic blizzards induce zero-visibility whiteouts within minutes. Abandoning the car or standing near the lane dramatically increases risk of fatal rear-end strikes from unseen traffic.",
       "sopStepsZh": [
-        "1. 點亮所有警示燈光：能見度驟降時立即開啟危險雙黃警示燈（Hazard Lights）與前後霧燈，切勿突然緊急重踩煞車以免後車追撞。",
+        "1. 點亮所有警示燈光：能見度驟降時立即開啟危險雙黃警示燈（Hazard Lights）與前後霧燈，不要突然緊急重踩煞車以免後車追撞。",
         "2. 平穩減速靠向路側：緊盯右側黃色反光警示柱，緩緩將車輛移至路肩安全寬闊處，打入 P 檔拉起手煞車。",
-        "3. 全員繫好安全帶留守車內：所有人嚴禁下車！全數留在車廂內保持繫緊安全帶狀態（防後車追撞緩衝），車廂是抵禦零下十幾度刺骨狂風的唯一防護。",
+        "3. 全員繫好安全帶留守車內：所有人不可下車！全數留在車廂內保持繫緊安全帶狀態（防後車追撞緩衝），車廂是抵禦零下十幾度刺骨狂風的唯一防護。",
         "4. 強制穿戴反光背心：若因爆胎或車況異常萬不得已必須下車，下車前所有人必須穿上車內常備的高可見度螢光反光背心，並「一律從遠離車道的右側車門」下車。",
         "5. 即刻撥打 112 求援：撥打冰島國家緊急救難電話 112，並開啟 SafeTravel.is 回報即時 GPS 座標等待搜救隊（ICE-SAR）前來引導。"
       ],
@@ -595,8 +595,8 @@
       "riskDescZh": "當車輛受困雪堆、滑落路邊或在暴風雪中停等開暖氣時，車尾捲起的飄雪會迅速將排氣管堵塞。引擎排放的高濃度一氧化碳（CO）將順著車體縫隙逆流入車廂內，導致車內人員在睡夢中於 15–20 分鐘內昏迷中毒死亡！",
       "riskDescEn": "When trapped in deep snow with the engine idling for warmth, drifting snow blocks the tailpipe. Lethal carbon monoxide leaks into the passenger cabin, causing painless unconsciousness and death within 15–20 minutes.",
       "sopStepsZh": [
-        "1. 開暖氣前務必下車鏟雪：任何陷雪或受困停車期間，發動引擎吹暖氣前，駕駛必須先下車將「車尾排氣管出口周遭至少半公尺積雪完全挖空」。",
-        "2. 車窗保留 1–2 公分通風縫：切勿將所有車窗緊閉！即使外頭狂風暴雪，車內背風側車窗也必須微開 1-2 公分保持車廂內外空氣對流。",
+        "1. 開暖氣前請下車鏟雪：任何陷雪或受困停車期間，發動引擎吹暖氣前，駕駛必須先下車將「車尾排氣管出口周遭至少半公尺積雪完全挖空」。",
+        "2. 車窗保留 1–2 公分通風縫：不要將所有車窗緊閉！即使外頭狂風暴雪，車內背風側車窗也必須微開 1-2 公分保持車廂內外空氣對流。",
         "3. 定時每 45–60 分鐘重新巡檢：外頭持續降雪時，積雪會迅速重新封死排氣孔，必須定期下車再次清理車尾雪堆。",
         "4. 暖氣間歇開啟不通宵：避免讓引擎整夜怠速運轉；建議開暖氣 20 分鐘讓車廂回暖後即熄火，搭配車載保暖毯、防寒羽絨大衣與保溫瓶熱水維持體溫。"
       ],
@@ -620,10 +620,10 @@
       "riskDescEn": "Iceland's rural highways are completely unlit. Sub-zero moisture creates invisible black ice looking identical to wet asphalt, multiplying stopping distances by 8x. High beams reflect blinding glare back into the driver's eyes.",
       "sopStepsZh": [
         "1. 大雪夜間改開近光燈＋霧燈（忌開遠光燈）：遠光燈光束會被漫天雪花強烈反光，形成一片眩目白牆遮蔽視線；切至近光燈搭配前霧燈向下照明路面輪廓才最清晰。",
-        "2. 緊盯兩側黃色反光柱（Road Markers）：公路兩側每隔數十公尺設有黃色螢光反光柱，夜間視線務必聚焦在兩排反光柱中央，確保車輛行駛在路幅正中央。",
+        "2. 緊盯兩側黃色反光柱（Road Markers）：公路兩側每隔數十公尺設有黃色螢光反光柱，夜間視線請聚焦在兩排反光柱中央，確保車輛行駛在路幅正中央。",
         "3. 遇暗冰失控打滑「禁急煞、禁急轉」：車輛出現微小側滑時，絕對不可重踩煞車（會直接導致四輪抱死旋轉），應平穩鬆開油門，方向盤順著車尾甩動方向輕微回正，輕點煞車待輪胎咬合。",
         "4. 橋面與背陽陰影處必有暗冰：高架單線橋樑下方透風降溫快、山背陰影處長年無日照，是暗冰重災區，駛入前必須提前 100 公尺提早輕柔減速。",
-        "5. 冬季天黑前（16:30 前）抵達住宿：冬季最明智的安全法則是「下午四點半日落前抵達當日飯店」，切勿在深夜疲勞駕駛於結冰山隘公路上。"
+        "5. 冬季天黑前（16:30 前）抵達住宿：冬季最明智的安全法則是「下午四點半日落前抵達當日飯店」，不要在深夜疲勞駕駛於結冰山隘公路上。"
       ],
       "sopStepsEn": [
         "1. Dipped Low Beams + Fog Lamps (NO High Beams): High beams illuminate falling flakes into an impenetrable white glare wall. Dip headlights to illuminate the road surface.",
@@ -632,7 +632,7 @@
         "4. Bridges & Shaded Cliffs are Black Ice Hotspots: Winds cool bridge decks faster than solid earth; mountain shade prevents ice thaw. Decelerate 100m in advance.",
         "5. Arrive Before 16:30 Dusk: The ultimate safety rule in winter is finishing your drive before nightfall; never tackle mountain passes in the dark."
       ],
-      "criticalWarningZh": "⚠️ 行前求生工具最後確認：冬季出車前務必確認車廂內備妥「高可見度反光背心」、「長柄除雪除冰刷」、保溫熱水瓶、高熱量乾糧與充滿電的行動電源（防止手機在低溫下瞬間關機斷訊）。",
+      "criticalWarningZh": "⚠️ 行前求生工具最後確認：冬季出車前請確認車廂內備妥「高可見度反光背心」、「長柄除雪除冰刷」、保溫熱水瓶、高熱量乾糧與充滿電的行動電源（防止手機在低溫下瞬間關機斷訊）。",
       "criticalWarningEn": "⚠️ Pre-Drive Survival Checklist: Ensure reflective vests, heavy-duty ice scraper/brush, hot water thermos, dry rations, and insulated power banks are inside the warm cabin.",
       "icon": "eye-off"
     }
@@ -650,7 +650,7 @@
         "coverageEn": "Covers vehicle body damage in traffic collisions, lowering maximum personal liability.",
         "deductibleZh": "標準 CDW 自負額約 €1,500–€3,000；升級至 SCDW 自負額降至約 €300–€500 甚至 €0。",
         "deductibleEn": "Standard CDW excess ~€1,500–€3,000; upgraded SCDW drops excess to ~€300–€500 or €0.",
-        "proTipZh": "租車附贈的往往只有基本 CDW，隨便一條小擦傷就可能賠滿 €2,000 自負額，強烈建議務必加購升級 SCDW。",
+        "proTipZh": "租車附贈的往往只有基本 CDW，隨便一條小擦傷就可能賠滿 €2,000 自負額，強烈建議請加購升級 SCDW。",
         "proTipEn": "Basic included CDW carries huge deductibles; always upgrade to SCDW to prevent out-of-pocket shocks.",
         "riskWithoutInsuranceZh": "若未升級，即使是停車場被旁車擦撞，仍需全額支付高達數千歐元的自負額才能離境。",
         "riskWithoutInsuranceEn": "Without SCDW, minor scrapes in parking lots can deduct up to €3,000 from your security deposit.",
@@ -695,7 +695,7 @@
         "abbreviation": "ZERO EXCESS",
         "nameZh": "白金級零自負額超級全險 (Platinum Zero-Excess)",
         "nameEn": "Platinum Zero-Excess Comprehensive Coverage",
-        "importanceZh": "無後顧之憂終極安心首選",
+        "importanceZh": "無後顧之憂完整安心首選",
         "importanceEn": "Ultimate Total Peace of Mind",
         "coverageZh": "全方位整合 SCDW、GP、SAAP、TP（竊盜險）以及底盤保護，將絕大多數行車個人賠償責任直接降為「€0 零歐元」。",
         "coverageEn": "Combines SCDW, GP, SAAP, and Theft Protection, reducing driver damage excess down to flat €0.",
@@ -718,7 +718,7 @@
         "riskDescZh": "冰島開闊地帶瞬間下沉暴風（Katabatic Winds）陣風常飆破 25–35 m/s（相當於 10–12 級中度至強烈颱風）。若單手隨意推開車門，強風會像拔樹一樣瞬間將車門鉸鏈扯斷反折，甚至撕裂前葉子板與門柱骨架！",
         "riskDescEn": "Sudden localized wind gusts frequently exceed 25–35 m/s. Pushing a door open with one casual hand allows fierce gales to wrench the door backward, snapping hinges and tearing chassis pillars.",
         "sopStepsZh": [
-          "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，務必觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
+          "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
           "2. 開窗微縫測風壓：解開安全帶後，先將車窗搖下 2-3 公分，親手感受外界空氣吸力與風壓強弱。",
           "3. 雙手死握門把緩衝：左手緊握內門把、右手死抓車門邊緣金屬凹槽，雙手施力緩慢向外推開一道小縫，絕不可直接鬆手放開車門！",
           "4. 提醒同車乘客與孩童：駕駛下車後必須主動協助後座與副駕乘客扶門，特別是力氣較小的長輩與兒童。"
@@ -735,16 +735,16 @@
       },
       {
         "id": "sop-blizzard-whiteout",
-        "titleZh": "暴風雪防追撞與車內避難：嚴禁下車滯留車道",
+        "titleZh": "暴風雪防追撞與車內避難：不可下車滯留車道",
         "titleEn": "Blizzard Whiteout Lockdown: Stay Inside & Avoid Rear-End Collisions",
         "subtitleZh": "能見度歸零時，車廂就是極地中最安全的生命堡壘",
         "subtitleEn": "When visibility drops to zero, your vehicle cabin is your ultimate arctic fortress",
         "riskDescZh": "冬季強暴風雪（Blizzard）常在幾分鐘內帶來「白矇天（Whiteout）」，地平線、路面與天空融為一體，能見度小於 2 公尺。此時盲目下車站在車道旁拍照或查看，極容易失溫凍死或遭到後方失控車輛高速撞飛！",
         "riskDescEn": "Arctic blizzards induce zero-visibility whiteouts within minutes. Abandoning the car or standing near the lane dramatically increases risk of fatal rear-end strikes from unseen traffic.",
         "sopStepsZh": [
-          "1. 點亮所有警示燈光：能見度驟降時立即開啟危險雙黃警示燈（Hazard Lights）與前後霧燈，切勿突然緊急重踩煞車以免後車追撞。",
+          "1. 點亮所有警示燈光：能見度驟降時立即開啟危險雙黃警示燈（Hazard Lights）與前後霧燈，不要突然緊急重踩煞車以免後車追撞。",
           "2. 平穩減速靠向路側：緊盯右側黃色反光警示柱，緩緩將車輛移至路肩安全寬闊處，打入 P 檔拉起手煞車。",
-          "3. 全員繫好安全帶留守車內：所有人嚴禁下車！全數留在車廂內保持繫緊安全帶狀態（防後車追撞緩衝），車廂是抵禦零下十幾度刺骨狂風的唯一防護。",
+          "3. 全員繫好安全帶留守車內：所有人不可下車！全數留在車廂內保持繫緊安全帶狀態（防後車追撞緩衝），車廂是抵禦零下十幾度刺骨狂風的唯一防護。",
           "4. 強制穿戴反光背心：若因爆胎或車況異常萬不得已必須下車，下車前所有人必須穿上車內常備的高可見度螢光反光背心，並「一律從遠離車道的右側車門」下車。",
           "5. 即刻撥打 112 求援：撥打冰島國家緊急救難電話 112，並開啟 SafeTravel.is 回報即時 GPS 座標等待搜救隊（ICE-SAR）前來引導。"
         ],
@@ -768,8 +768,8 @@
         "riskDescZh": "當車輛受困雪堆、滑落路邊或在暴風雪中停等開暖氣時，車尾捲起的飄雪會迅速將排氣管堵塞。引擎排放的高濃度一氧化碳（CO）將順著車體縫隙逆流入車廂內，導致車內人員在睡夢中於 15–20 分鐘內昏迷中毒死亡！",
         "riskDescEn": "When trapped in deep snow with the engine idling for warmth, drifting snow blocks the tailpipe. Lethal carbon monoxide leaks into the passenger cabin, causing painless unconsciousness and death within 15–20 minutes.",
         "sopStepsZh": [
-          "1. 開暖氣前務必下車鏟雪：任何陷雪或受困停車期間，發動引擎吹暖氣前，駕駛必須先下車將「車尾排氣管出口周遭至少半公尺積雪完全挖空」。",
-          "2. 車窗保留 1–2 公分通風縫：切勿將所有車窗緊閉！即使外頭狂風暴雪，車內背風側車窗也必須微開 1-2 公分保持車廂內外空氣對流。",
+          "1. 開暖氣前請下車鏟雪：任何陷雪或受困停車期間，發動引擎吹暖氣前，駕駛必須先下車將「車尾排氣管出口周遭至少半公尺積雪完全挖空」。",
+          "2. 車窗保留 1–2 公分通風縫：不要將所有車窗緊閉！即使外頭狂風暴雪，車內背風側車窗也必須微開 1-2 公分保持車廂內外空氣對流。",
           "3. 定時每 45–60 分鐘重新巡檢：外頭持續降雪時，積雪會迅速重新封死排氣孔，必須定期下車再次清理車尾雪堆。",
           "4. 暖氣間歇開啟不通宵：避免讓引擎整夜怠速運轉；建議開暖氣 20 分鐘讓車廂回暖後即熄火，搭配車載保暖毯、防寒羽絨大衣與保溫瓶熱水維持體溫。"
         ],
@@ -793,10 +793,10 @@
         "riskDescEn": "Iceland's rural highways are completely unlit. Sub-zero moisture creates invisible black ice looking identical to wet asphalt, multiplying stopping distances by 8x. High beams reflect blinding glare back into the driver's eyes.",
         "sopStepsZh": [
           "1. 大雪夜間改開近光燈＋霧燈（忌開遠光燈）：遠光燈光束會被漫天雪花強烈反光，形成一片眩目白牆遮蔽視線；切至近光燈搭配前霧燈向下照明路面輪廓才最清晰。",
-          "2. 緊盯兩側黃色反光柱（Road Markers）：公路兩側每隔數十公尺設有黃色螢光反光柱，夜間視線務必聚焦在兩排反光柱中央，確保車輛行駛在路幅正中央。",
+          "2. 緊盯兩側黃色反光柱（Road Markers）：公路兩側每隔數十公尺設有黃色螢光反光柱，夜間視線請聚焦在兩排反光柱中央，確保車輛行駛在路幅正中央。",
           "3. 遇暗冰失控打滑「禁急煞、禁急轉」：車輛出現微小側滑時，絕對不可重踩煞車（會直接導致四輪抱死旋轉），應平穩鬆開油門，方向盤順著車尾甩動方向輕微回正，輕點煞車待輪胎咬合。",
           "4. 橋面與背陽陰影處必有暗冰：高架單線橋樑下方透風降溫快、山背陰影處長年無日照，是暗冰重災區，駛入前必須提前 100 公尺提早輕柔減速。",
-          "5. 冬季天黑前（16:30 前）抵達住宿：冬季最明智的安全法則是「下午四點半日落前抵達當日飯店」，切勿在深夜疲勞駕駛於結冰山隘公路上。"
+          "5. 冬季天黑前（16:30 前）抵達住宿：冬季最明智的安全法則是「下午四點半日落前抵達當日飯店」，不要在深夜疲勞駕駛於結冰山隘公路上。"
         ],
         "sopStepsEn": [
           "1. Dipped Low Beams + Fog Lamps (NO High Beams): High beams illuminate falling flakes into an impenetrable white glare wall. Dip headlights to illuminate the road surface.",
@@ -805,7 +805,7 @@
           "4. Bridges & Shaded Cliffs are Black Ice Hotspots: Winds cool bridge decks faster than solid earth; mountain shade prevents ice thaw. Decelerate 100m in advance.",
           "5. Arrive Before 16:30 Dusk: The ultimate safety rule in winter is finishing your drive before nightfall; never tackle mountain passes in the dark."
         ],
-        "criticalWarningZh": "⚠️ 行前求生工具最後確認：冬季出車前務必確認車廂內備妥「高可見度反光背心」、「長柄除雪除冰刷」、保溫熱水瓶、高熱量乾糧與充滿電的行動電源（防止手機在低溫下瞬間關機斷訊）。",
+        "criticalWarningZh": "⚠️ 行前求生工具最後確認：冬季出車前請確認車廂內備妥「高可見度反光背心」、「長柄除雪除冰刷」、保溫熱水瓶、高熱量乾糧與充滿電的行動電源（防止手機在低溫下瞬間關機斷訊）。",
         "criticalWarningEn": "⚠️ Pre-Drive Survival Checklist: Ensure reflective vests, heavy-duty ice scraper/brush, hot water thermos, dry rations, and insulated power banks are inside the warm cabin.",
         "icon": "eye-off"
       }
@@ -834,7 +834,7 @@
         "Generous Luggage Allowance: 2x 23kg checked bags + 1 carry-on included per passenger",
         "Cabin Comfort: High-speed onboard Wi-Fi, USB charging ports & climate-controlled heating"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Keflavik+Airport+Flybus+Transfer&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Keflavik+Airport+Flybus+Transfer&partner_id=OP5GPUI&utm_medium=online_publisher",
       "icon": "bus"
     },
     {
@@ -875,7 +875,7 @@
       "priceRangeZh": "單程約 €75 – €98 / 來回約 €145 – €180",
       "priceRangeEn": "From €75–€98 one-way / €145–€180 round-trip pass",
       "featuresZh": [
-        "深水涉水專武怪獸車：配備加高輪胎與深喉進氣管，輕鬆渡過自駕租車嚴禁之深河",
+        "深水涉水專武怪獸車：配備加高輪胎與深喉進氣管，輕鬆渡過自駕租車不可之深河",
         "Laugavegur 健行必備：全球頂級 Laugavegur 55km 徒步路線兩端起終點接駁唯一無車解方",
         "免去承擔涉水引擎損壞高達百萬台幣的租車風險，安全抵達火山溫泉荒原"
       ],
@@ -884,7 +884,7 @@
         "Laugavegur Trail Lifeline: Essential point-to-point connector for the world-renowned 55km hike",
         "Zero Insurance Liability: Avoid €20,000+ out-of-pocket engine flood risks by taking certified transit"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Landmannalaugar+Highland+Bus+Transfer&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Landmannalaugar+Highland+Bus+Transfer&partner_id=OP5GPUI&utm_medium=online_publisher",
       "icon": "mountain-snow"
     }
   ]

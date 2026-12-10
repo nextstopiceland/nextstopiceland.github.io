@@ -12,10 +12,10 @@
 
     // 1. 追蹤識別碼與動態深連結參數
     tracking: Object.freeze({
-      gygPartnerId: '0P5GPUI',
+      gygPartnerId: 'OP5GPUI',
       gygUtmMedium: 'online_publisher',
       gygAnalyticsScript:
-        '<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="0P5GPUI"></script>',
+        '<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="OP5GPUI"></script>',
       tripAllianceId: '15214',
       tripSid: '1209576'
     }),
@@ -25,18 +25,18 @@
       booking: 'https://booking.tpk.lu/qRvIBvba',
       trip: 'https://trip.tpk.lu/RWP6CDNv',
       tripFlights: 'https://trip.tpk.lu/MNHzbzCf',
-      expedia: 'https://expedia.tpk.lu/PTbOX3Xd',
+      expedia: 'https://expedia.tpk.lu/64QomGwo',
       expediaFlights: 'https://expedia.tpk.lu/64QomGwo',
-      viator: 'https://viator.tpk.lu/KrJ8bIUq',
+      viator: 'https://viator.tpk.lu/j9gLhFjQ',
       klook: 'https://klook.tpk.lu/EkxDQluo',
-      discovercars: 'https://discovercars.tpk.lu/4aAHhYDx',
+      discovercars: 'https://discovercars.tpk.lu/sUldB222',
       wegotrip: 'https://wegotrip.tpk.lu/E7qXXs9u',
       esim: Object.freeze({
         trip: 'https://trip.tpk.lu/DryyaJzj',
         klook: 'https://klook.tpk.lu/4PYLPC8Z',
         airalo: 'https://airalo.tpk.lu/PPPaQvcZ',
         saily: 'https://saily.tpk.lu/3CCy5L7C',
-        yesim: 'https://yesim.tpk.lu/uxKeJN2v'
+        yesim: 'https://yesim.tpk.lu/uMFlbh7Z'
       })
     }),
 

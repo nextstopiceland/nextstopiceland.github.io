@@ -1,7 +1,7 @@
 {
   "name": "Next Stop: Iceland",
   "short_name": "NextStopIceland",
-  "description": "冰島極地奢華探險與自駕指南 (Nordic Luxury Arctic Expeditions & Guide)",
+  "description": "冰島極地奢華探險與自駕指引 (Nordic Luxury Arctic Expeditions & Guide)",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#06090e",

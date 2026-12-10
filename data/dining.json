@@ -107,7 +107,7 @@
       "specialtyEn": "Pan-fried Arctic char in butter & honey glaze with almonds, fried Wolffish with potatoes, and traditional baked fish mash (Plokkfiskur)",
       "openingHoursZh": "午餐 11:30 - 15:00，晚餐 17:00 - 22:00",
       "openingHoursEn": "Lunch 11:30 - 15:00, Dinner 17:00 - 22:00",
-      "reservationTipZh": "極受歐美旅客與在地人歡迎！晚餐時段務必提早 1-2 週官網預約，午餐時段常有高性價比商業套餐。",
+      "reservationTipZh": "極受歐美旅客與在地人歡迎！晚餐時段請提早 1-2 週官網預約，午餐時段常有高性價比商業套餐。",
       "reservationTipEn": "Heavily booked for dinner. Reserve 1-2 weeks in advance online. Lunch specials offer stellar value.",
       "coordinates": {
         "lat": 64.1465,
@@ -383,7 +383,7 @@
       "specialtyEn": "Artisan thin-crust pizzas right by the Rainbow Street, pan-fried Eastfjords cod with seasonal roots & local microbrew draft",
       "openingHoursZh": "每日 12:00 - 21:00（冬季因山道暴風雪可能縮減營業時間）",
       "openingHoursEn": "Daily 12:00 - 21:00 (Subject to winter mountain pass weather)",
-      "reservationTipZh": "夏季白日夢彩虹步道旅客多，建議中午或傍晚提早入座；越過 93 號公路山隘前務必確認路況與營業狀態。",
+      "reservationTipZh": "夏季白日夢彩虹步道旅客多，建議中午或傍晚提早入座；越過 93 號公路山隘前請確認路況與營業狀態。",
       "reservationTipEn": "Casual seating inside visual arts center. Arrive early after traversing Route 93 mountain pass from Egilsstaðir.",
       "coordinates": {
         "lat": 65.2604,
@@ -793,7 +793,7 @@
       "id": "hakarl-brennivin",
       "nameZh": "發酵鯊魚肉 Hákarl ＋ 黑死酒 Brennivín",
       "nameEn": "Fermented Shark (Hákarl) & Brennivín Aquavit",
-      "badgeZh": "終極勇者挑戰",
+      "badgeZh": "完整勇者挑戰",
       "badgeEn": "Ultimate Viking Dare",
       "flavorZh": "格陵蘭睡鯊經數月土埋發酵風乾，入口帶有強烈阿摩尼亞（氨水）與濃縮起司衝擊氣味；配上一口冰鎮「黑死酒（葛縷子烈酒）」可瞬間化解氣味。",
       "flavorEn": "Greenland shark cured and air-dried for months, packing a pungent ammonia punch. Paired with an icy shot of caraway-infused Brennivín.",
@@ -806,7 +806,7 @@
   "budgetTips": [
     {
       "id": "bonus-kronan-supermarket",
-      "categoryZh": "超市採買攻略",
+      "categoryZh": "超市採買整理",
       "categoryEn": "Supermarket Secrets",
       "titleZh": "認明小粉紅豬 Bónus 與黃笑臉 Krónan，自駕餐費省下 70%",
       "titleEn": "Save 70% Food Budget at Bónus Piggy & Krónan Supermarkets",
@@ -819,9 +819,9 @@
       "id": "tap-water-coffee-refill",
       "categoryZh": "飲水與咖啡文化",
       "categoryEn": "Water & Coffee Norms",
-      "titleZh": "冰島自來水是世界最純淨山泉（嚴禁買瓶裝水）＋ 咖啡免費續杯文化",
+      "titleZh": "冰島自來水是世界最純淨山泉（不可買瓶裝水）＋ 咖啡免費續杯文化",
       "titleEn": "Drink Straight from the Tap (Never Buy Water) & Free Coffee Refills",
-      "contentZh": "冰島自來水直接汲取自冰川融雪與地下玄武岩層過濾，是世界上純淨度頂級的天然礦泉水。請自備水壺直接開冷水龍頭生飲（切勿飲用熱水，因熱水含地熱硫磺味）；在冰島購買瓶裝水被在地人視為繳『智商稅』。此外，許多鄉間麵包店、咖啡店與加油站均有『Kaffi Ábót』文化（黑咖啡免費或低價自助續杯）。",
+      "contentZh": "冰島自來水直接汲取自冰川融雪與地下玄武岩層過濾，是世界上純淨度頂級的天然礦泉水。請自備水壺直接開冷水龍頭生飲（不要飲用熱水，因熱水含地熱硫磺味）；在冰島購買瓶裝水被在地人視為繳『智商稅』。此外，許多鄉間麵包店、咖啡店與加油站均有『Kaffi Ábót』文化（黑咖啡免費或低價自助續杯）。",
       "contentEn": "Icelandic cold tap water is pure, unfiltered glacial spring water sourced from deep basalt layers—100% free and superior to bottled brands (buying bottled water is considered a tourist blunder). Turn tap fully cold to avoid geothermal sulfur odors. Many rural bakeries and cafes offer 'Kaffi Ábót' (free self-serve coffee refills).",
       "icon": "coffee",
       "imageUrl": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=800&q=80"
@@ -832,7 +832,7 @@
       "categoryEn": "Tipping & Remote Hours",
       "titleZh": "冰島 100% 零小費制度 ＋ 偏遠小鎮餐廳晚間 20:00 準時打烊警報",
       "titleEn": "100% No-Tipping Policy & Strict 20:00 Early Closures in Remote Towns",
-      "contentZh": "冰島餐廳帳單已依法內含服務費（Service Charge）與 11-24% 增值稅（VAT），刷卡機若跳出小費選項直接按 0 或 Skip 即可，服務人員完全不會感到冒犯。最重要自駕地雷：離開雷克雅維克後，東部峽灣與北部鄉間小鎮的餐廳廚房通常『晚間 20:00 - 20:30 就準時關火截單』，若夜間追極光才抵達小鎮將面臨無處用餐，車內必須常備乾糧泡麵。",
+      "contentZh": "冰島餐廳帳單已依法內含服務費（Service Charge）與 11-24% 增值稅（VAT），刷卡機若跳出小費選項直接按 0 或 Skip 即可，服務人員完全不會感到冒犯。最重要自駕提醒：離開雷克雅維克後，東部峽灣與北部鄉間小鎮的餐廳廚房通常『晚間 20:00 - 20:30 就準時關火截單』，若夜間追極光才抵達小鎮將面臨無處用餐，車內必須常備乾糧泡麵。",
       "contentEn": "Tipping is never expected in Iceland—service and taxes (11-24% VAT) are legally built into menu prices; always select 'Skip' or '0' on card terminals without hesitation. Crucial warning: outside Reykjavík, rural village restaurant kitchens close promptly at 20:00 or 20:30. Always eat early or keep emergency groceries in your trunk.",
       "icon": "clock",
       "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=800&q=80"

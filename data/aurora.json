@@ -136,7 +136,7 @@
         "lng": -19.0494,
         "formatted": "63.4044° N, 19.0494° W"
       },
-      "photoTipsZh": "將大西洋海浪上的雷尼斯德蘭格（Reynisdrangar）黑玄武岩石柱群作為剪影，配合浩瀚夜空極光簾幕極為震撼。嚴禁靠近潮水線（瘋狗浪極度致命），務必站在高處安全沙堤拍攝。",
+      "photoTipsZh": "將大西洋海浪上的雷尼斯德蘭格（Reynisdrangar）黑玄武岩石柱群作為剪影，配合浩瀚夜空極光簾幕極為震撼。不可靠近潮水線（瘋狗浪極度致命），請站在高處安全沙堤拍攝。",
       "photoTipsEn": "Align the dramatic Reynisdrangar basalt sea needles against the northern auroral arc. Strictly maintain safe distance from sneaker waves.",
       "recommendedForegroundZh": "海中玄武岩海蝕柱群、六角柱玄武岩石壁、黑色砂礫紋理",
       "recommendedForegroundEn": "Reynisdrangar sea stacks, hexagonal basalt columns, and reflective wet black volcanic sand",
@@ -248,7 +248,7 @@
       "iso": "自動夜景測光計算 (Auto Night Mode)",
       "focusModeZh": "點擊夜空明亮星點或地景對焦，手動向下滑動測光條略微降曝 0.7EV 壓制噪點",
       "focusModeEn": "Tap screen on stars/horizon, drag exposure slider down -0.7EV to eliminate sensor grain",
-      "gearTipsZh": "切勿以手持晃動拍攝；強烈建議使用手機夾固定於三腳架，手機偵測完全靜止時會自動解鎖 30 秒星空超長曝光模式。",
+      "gearTipsZh": "不要以手持晃動拍攝；強烈建議使用手機夾固定於三腳架，手機偵測完全靜止時會自動解鎖 30 秒星空超長曝光模式。",
       "gearTipsEn": "Never shoot purely handheld. Mount on a phone tripod to unlock the full 30-second astrophotography exposure profile."
     }
   ],
@@ -411,7 +411,7 @@
         "Live satellite radar tracking & Free re-booking if no lights",
         "Steaming cocoa, cinnamon biscuits & hotel pickup"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Bus+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Bus+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂雷克雅維克極光巴士",
       "bookLabelEn": "Book Northern Lights Minibus",
       "imageUrl": "https://images.unsplash.com/photo-1579033461380-adb47c3eb938?auto=format&fit=crop&w=1200&q=80"
@@ -440,7 +440,7 @@
         "44-inch tire superjeep river crossing away from tour buses",
         "Professional camera calibration & Free high-res portraits"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Superjeep+Northern+Lights+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Superjeep+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂超級吉普極光攝影團",
       "bookLabelEn": "Book 4x4 Superjeep Aurora Tour",
       "imageUrl": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1200&q=80"
@@ -469,7 +469,7 @@
         "360° unobstructed ocean sky & mirrored sea reflections",
         "Heated panoramic indoor saloon & Complimentary thermal suits"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Boat+Cruise&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Reykjavik+Northern+Lights+Boat+Cruise&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂海上極光巡遊船票",
       "bookLabelEn": "Book Aurora Ocean Cruise",
       "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1200&q=80"
@@ -498,7 +498,7 @@
         "Laugarvatn Fontana geothermal bath soak & rye bread tasting",
         "Dark-sky Golden Circle aurora hunt & Reykjavík hotel pickup"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Fontana+Northern+Lights+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Fontana+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂溫泉與極光一日雙享團",
       "bookLabelEn": "Book Golden Circle & Aurora Spa Tour",
       "imageUrl": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80"
@@ -527,7 +527,7 @@
         "Includes natural crystal blue ice cave expedition & gear",
         "Bortle Class 1 dark-sky country hotel stay with breakfast"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+2+Day+South+Coast+Blue+Ice+Cave+Northern+Lights&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Iceland+2+Day+South+Coast+Blue+Ice+Cave+Northern+Lights&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂南岸藍冰洞 2 日極光團",
       "bookLabelEn": "Book 2-Day Ice Cave & Aurora Tour",
       "imageUrl": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=1200&q=80"
@@ -556,7 +556,7 @@
         "Covers both Kirkjufell waterfall and Búðir Black Church",
         "Includes tripod loan, hot Icelandic soup & framing guidance"
       ],
-      "bookingUrl": "https://www.getyourguide.com/s/?q=Snaefellsnes+Northern+Lights+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+      "bookingUrl": "https://www.getyourguide.com/s/?q=Snaefellsnes+Northern+Lights+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
       "bookLabelZh": "預訂斯奈山教會山極光專線",
       "bookLabelEn": "Book Snæfellsnes Aurora Tour",
       "imageUrl": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1200&q=80"
