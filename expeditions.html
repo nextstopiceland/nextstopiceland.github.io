@@ -172,6 +172,20 @@
         document.head.appendChild(script);
     })();
   </script>
+  <style id="mobile-optimize">
+    html, body { overflow-x: hidden; max-width: 100%; }
+    header a.glass-alert, header .glass-alert span { white-space: nowrap; }
+    @media (max-width: 767px) {
+      header a.glass-alert { display: none !important; }
+      header nav { gap: 0.5rem !important; padding-left: 1rem !important; padding-right: 1rem !important; }
+      header nav > a span.uppercase { font-size: 0.8rem !important; letter-spacing: 0.14em !important; white-space: nowrap; }
+      #nav-quick-icons { gap: 0.375rem !important; }
+      footer .flex-wrap { row-gap: 0.5rem; }
+      footer .flex-wrap > span.text-white\/15 { display: none; }
+      footer .flex-wrap > a { padding: 0.15rem 0.35rem; }
+      body { padding-bottom: 76px; }
+    }
+  </style>
 </head>
 <body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
 
