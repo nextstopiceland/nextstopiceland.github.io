@@ -1,28 +1,6 @@
-const CACHE_NAME = 'iceland-travel-offline-v7';
-const OFFLINE_URLS = [
-  './',
-  './index.html',
-  './expeditions.html',
-  './aurora.html',
-  './glacier.html',
-  './glaciers-spas.html',
-  './self-drive.html',
-  './dining.html',
-  './manifest.json',
-  './data/articles.json',
-  './data/expeditions.json',
-  './data/aurora.json',
-  './data/glacier.json',
-  './data/self-drive.json',
-  './data/dining.json'
-];
+const CACHE_NAME = 'iceland-travel-offline-v8';
 
-self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(OFFLINE_URLS);
-    })
-  );
+self.addEventListener('install', () => {
   self.skipWaiting();
 });
 
@@ -32,23 +10,25 @@ self.addEventListener('activate', (event) => {
       return Promise.all(
         keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
       );
-    })
+    }).then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
+// Network-First: 永遠優先抓取最新線上版本，僅在離線時退回快取
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
+
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      return fetch(event.request).catch(() => {
-        if (event.request.headers.get('accept')?.includes('text/html')) {
-          return caches.match('./index.html');
+    fetch(event.request)
+      .then((networkResponse) => {
+        if (networkResponse && networkResponse.ok) {
+          const clone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
         }
-      });
-    })
+        return networkResponse;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
