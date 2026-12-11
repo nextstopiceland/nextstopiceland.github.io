@@ -19,7 +19,7 @@
 
     const navContainer = document.createElement('div');
     navContainer.id = 'floating-quick-nav';
-    navContainer.className = 'fixed bottom-6 left-6 z-40 flex items-center gap-2 transition-all duration-300';
+    navContainer.className = 'mx-auto flex max-w-6xl items-center gap-5 px-4 pb-8 lg:fixed lg:bottom-6 lg:left-6 lg:z-40 lg:w-fit lg:border lg:border-white/15 lg:bg-slate-950 lg:py-2';
     navContainer.innerHTML = `
       <a href="articles.html" onclick="smartGoBack(); return false;"
          class="text-cyan-300 hover:text-white text-xs underline underline-offset-4">
@@ -30,7 +30,8 @@
         回頂部
       </button>
     `;
-    document.body.appendChild(navContainer);
+    const footer = document.querySelector("footer");
+    if (footer) footer.before(navContainer);
   }
 
   // 3. 自動渲染延伸閱讀 (Next / Prev Articles & Related Recommendations)

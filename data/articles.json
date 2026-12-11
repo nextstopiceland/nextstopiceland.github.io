@@ -137,14 +137,14 @@
         {
           "questionZh": "行程時間不夠時，入境文件有哪些安排可跳過？",
           "questionEn": "What can I skip when time is short?",
-          "answerZh": "若適用短期免簽，可跳過簽證遞件準備，保留護照、回程與住宿證明。",
-          "answerEn": "If eligible for a visa-free short stay, skip the visa application and keep your passport, onward travel and lodging confirmations."
+          "answerZh": "持有身分證字號的台灣護照旅客，符合短期停留條件時，可在任意 180 天內於申根區累計停留最多 90 天。其他護照、長期停留或工作請另查資格。",
+          "answerEn": "Taiwan passports that include a national ID number qualify for short-stay visa exemption under the applicable conditions, up to 90 days in any rolling 180-day period across Schengen. Check separately for other passports, long stays or work."
         },
         {
-          "questionZh": "親子或多人同行，入境文件要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "經阿姆斯特丹入境，同行者免簽資格不同怎麼準備？",
+          "questionEn": "How should a group with different visa requirements prepare for entry at Schiphol?",
+          "answerZh": "每人依自己使用的護照檢查資格。把全程訂房與回程證明各存一份，遇到分流查驗也拿得到。",
+          "answerEn": "Check each traveler’s passport separately. Keep separate copies of lodging and onward-travel records in case the group is split at passport control."
         },
         {
           "questionZh": "安排入境文件前，要先確認哪些補給與安全條件？",
@@ -245,10 +245,10 @@
           "answerEn": "If baggage is near the limit, leave out duplicate midlayers and keep the weather shell and one dry change."
         },
         {
-          "questionZh": "親子或多人同行，行李限重要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "孩子的隨身包和大人的手提額度可以合併嗎？",
+          "questionEn": "Can child and adult cabin baggage allowances be combined?",
+          "answerZh": "看每一航段的票種與兒童行李政策，分開核對手提包尺寸、重量和推車交運方式。",
+          "answerEn": "Check the fare and child allowance on each leg, including bag dimensions, weight and stroller handover."
         },
         {
           "questionZh": "安排行李限重前，要先確認哪些補給與安全條件？",
@@ -349,10 +349,10 @@
           "answerEn": "For a mostly urban trip with a backup card, skip exchanging a large amount of cash and check payment options at remote stops."
         },
         {
-          "questionZh": "親子或多人同行，信用卡與預授權要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "同行只帶一張信用卡，在無人加油機不能刷怎麼辦？",
+          "questionEn": "What if the group’s only card fails at an unattended pump?",
+          "answerZh": "先找有店員的站或已確認接受其他付款方式的站。同行者可各帶一張不同發卡行的備用卡。",
+          "answerEn": "Find a staffed station or one with a confirmed alternative payment method. Carry backup cards from different issuers where possible."
         },
         {
           "questionZh": "安排信用卡與預授權前，要先確認哪些補給與安全條件？",
@@ -453,10 +453,10 @@
           "answerEn": "For a city-based trip, skip a second plan and reserve backup coverage for remote routes or essential connectivity."
         },
         {
-          "questionZh": "親子或多人同行，高地手機訊號要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "多人同行時，可讓兩部手機各自存地圖與住宿地址，走散時也能找到會合點。",
-          "answerEn": "Save maps and lodging addresses on two devices so the group can still meet if separated."
+          "questionZh": "兩部手機用同一種漫遊方案，進高地還需要備援嗎？",
+          "questionEn": "Do two phones on the same roaming plan give backup coverage in the Highlands?",
+          "answerZh": "若兩張方案連到同一個當地網路，收訊死角可能相同。每部手機先存離線地圖和會合地址。",
+          "answerEn": "Both plans may use the same local network and share its dead zones. Save offline maps and meeting addresses on both phones."
         },
         {
           "questionZh": "安排高地手機訊號前，要先確認哪些補給與安全條件？",
@@ -559,10 +559,10 @@
           "answerEn": "On a one-night stopover, skip the Ring Road and stay near the capital or airport with ample time for the next flight."
         },
         {
-          "questionZh": "親子或多人同行，冰島航空中停要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "帶孩子只在冰島中停一晚，住宿放在哪裡？",
+          "questionEn": "Where should families stay on a one-night Iceland stopover?",
+          "answerZh": "隔天早班機時先比機場周邊住宿的接駁與報到時間；隔天晚飛且交通有餘裕，再考慮首都。",
+          "answerEn": "For an early next flight, check airport-area transfers and check-in times. Consider Reykjavík when the next flight and transport allow it."
         },
         {
           "questionZh": "安排冰島航空中停前，要先確認哪些補給與安全條件？",
@@ -663,10 +663,10 @@
           "answerEn": "If your policy excludes the planned Highland activity, skip going independently and consider a tour after checking its coverage."
         },
         {
-          "questionZh": "親子或多人同行，冰島旅平險要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "同行者的旅遊保單不同，救援條款可以一起看嗎？",
+          "questionEn": "Can companions rely on the same rescue cover if their policies differ?",
+          "answerZh": "每人逐份查看活動除外、緊急聯絡方式和事先同意條件，車輛拖吊另外查租車契約。",
+          "answerEn": "Review each policy’s exclusions, emergency number and prior-approval rules. Check the rental contract separately for towing."
         },
         {
           "questionZh": "安排冰島旅平險前，要先確認哪些補給與安全條件？",
@@ -767,10 +767,10 @@
           "answerEn": "With a short cross-airport connection in London, skip central London and head straight to check-in."
         },
         {
-          "questionZh": "親子或多人同行，倫敦換機場要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "親子從希斯洛換到蓋威克，接駁時間怎麼估？",
+          "questionEn": "What should families allow when transferring from Heathrow to Gatwick?",
+          "answerZh": "用下一段報到截止時間倒推，把取行李、接駁班次、推車交運與洗手間休息都算進去。",
+          "answerEn": "Work back from the next check-in deadline and allow for luggage, ground transport, stroller handover and breaks."
         },
         {
           "questionZh": "安排倫敦換機場前，要先確認哪些補給與安全條件？",
@@ -871,10 +871,10 @@
           "answerEn": "If you cannot stay airside overnight at Schiphol, skip the airside hotel and check landside lodging and morning security."
         },
         {
-          "questionZh": "親子或多人同行，史基浦過夜要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "史基浦轉機過夜，孩子先睡還是先找登機門？",
+          "questionEn": "How should families plan sleep at Schiphol on an overnight connection?",
+          "answerZh": "先核對翌日登機區域和住宿可進入的範圍，睡前設定起床時間，保留早餐和過安檢的餘裕。",
+          "answerEn": "Confirm the next gate area and access to your accommodation first, then allow time for breakfast and any screening."
         },
         {
           "questionZh": "安排史基浦過夜前，要先確認哪些補給與安全條件？",
@@ -975,10 +975,10 @@
           "answerEn": "If your Frankfurt connection shrinks, skip the shower and get through any checks to the gate."
         },
         {
-          "questionZh": "親子或多人同行，法蘭克福聯程要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "法蘭克福轉機時，行動較慢的同行者怎麼安排？",
+          "questionEn": "How can travelers with reduced mobility plan a Frankfurt connection?",
+          "answerZh": "訂票後向航空公司確認轉機協助。抵達後先核對登機門和查驗動線，再看用餐或淋浴的時間。",
+          "answerEn": "Request transfer assistance from the airline after booking. Prioritize the gate and checks before planning a meal or shower."
         },
         {
           "questionZh": "安排法蘭克福聯程前，要先確認哪些補給與安全條件？",
@@ -1079,10 +1079,10 @@
           "answerEn": "Skip Nyhavn if there is little margin for the return to Copenhagen Airport, and eat or rest at the terminal."
         },
         {
-          "questionZh": "親子或多人同行，哥本哈根轉機要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "哥本哈根轉機帶孩子，還要特地進新港嗎？",
+          "questionEn": "Should families visit Nyhavn on a Copenhagen layover?",
+          "answerZh": "只在入境、來回交通和再安檢都留得出時間時進城。睡眠或用餐時間更緊時，留在機場。",
+          "answerEn": "Go into town only when immigration, round-trip transport and return security fit. Stay at the terminal if rest or meals take priority."
         },
         {
           "questionZh": "安排哥本哈根轉機前，要先確認哪些補給與安全條件？",
@@ -1183,10 +1183,10 @@
           "answerEn": "After a delay at Charles de Gaulle, skip shopping and find the terminal transfer and security entrance."
         },
         {
-          "questionZh": "親子或多人同行，戴高樂換航廈要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "戴高樂換航廈時，同行有人走得慢怎麼辦？",
+          "questionEn": "How should groups pace a Charles de Gaulle terminal transfer?",
+          "answerZh": "從轉機接駁入口到下一個登機區一起走，先查是否有接駁或協助服務，再安排休息。",
+          "answerEn": "Stay together from the transfer entrance to the next gate area. Check shuttle or assistance options before planning a break."
         },
         {
           "questionZh": "安排戴高樂換航廈前，要先確認哪些補給與安全條件？",
@@ -1287,10 +1287,10 @@
           "answerEn": "If you need security again at Helsinki, skip the sauna or lounge until you clear the checkpoint."
         },
         {
-          "questionZh": "親子或多人同行，赫爾辛基轉機要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子或同行者需要休息時，會合點選在同一航廈，留出洗手間和用餐時間。",
-          "answerEn": "With children or anyone needing a break, agree on a meeting point in the same terminal and allow time for bathrooms and food."
+          "questionZh": "赫爾辛基轉機遇夜間班機，孩子能去哪裡休息？",
+          "questionEn": "Where can families rest on a late Helsinki connection?",
+          "answerZh": "先核對可進入的候機區與營業時間，休息點選在前往登機門方便的位置。",
+          "answerEn": "Check which gate areas you can access and what is open, then rest somewhere with an easy route to the gate."
         },
         {
           "questionZh": "安排赫爾辛基轉機前，要先確認哪些補給與安全條件？",
@@ -1391,10 +1391,10 @@
           "answerEn": "In poor light after a Keflavík pickup, skip the distant sight and finish the inspection and control checks."
         },
         {
-          "questionZh": "親子或多人同行，凱夫拉維克取車要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "凱夫拉維克取車帶兒童座椅，什麼時候檢查？",
+          "questionEn": "When should families check a rental child seat at Keflavík?",
+          "answerZh": "在租車場先核對尺寸、固定方式與使用手冊。同行者可分工安裝座椅與拍照驗車。",
+          "answerEn": "Check fit, mounting and instructions in the rental lot. Divide up seat installation and vehicle inspection photographs."
         },
         {
           "questionZh": "安排凱夫拉維克取車前，要先確認哪些補給與安全條件？",
@@ -1495,10 +1495,10 @@
           "answerEn": "For an itinerary on open ordinary roads, skip a Highland-specific upgrade and choose a car for the season and rental terms."
         },
         {
-          "questionZh": "親子或多人同行，冰島二驅與四驅要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "冬季載小孩環島，四驅車能補足行程時間嗎？",
+          "questionEn": "Can a four-wheel-drive rental make up time on a winter family trip?",
+          "answerZh": "四驅無法抵銷結冰、強風或封路。用白天能安全開完的路段排住宿，給休息和改線留空間。",
+          "answerEn": "Four-wheel drive cannot offset ice, gusts or closures. Book lodging within a safe daylight leg with room for breaks and rerouting."
         },
         {
           "questionZh": "安排冰島二驅與四驅前，要先確認哪些補給與安全條件？",
@@ -1547,12 +1547,12 @@
       "summary": "冰島冬季自駕之所以能在薄冰上穩定行駛，全靠輪胎表面數百顆鎢合金鋼釘。認識每年 11 月至 4 月的鋼釘胎法定配備標準與限速原則。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。",
+        "取車時向業者確認當地當季的輪胎要求與實際配胎。鋼釘胎也可能在光滑冰面打滑。",
         "鋼釘胎並非無敵！遇到鏡面黑冰時應依路況大幅減速並增加跟車距離，任何固定時速都不能保證安全。",
         "冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。"
       ],
       "keyTakeawaysEn": [
-        "Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.",
+        "At pickup, ask about the current seasonal tire rules and confirm what is fitted. Studded tires can still lose grip.",
         "Studded tires cannot guarantee grip on black ice. Slow down substantially for conditions and increase following distance; no fixed speed guarantees safety.",
         "Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
       ],
@@ -1573,8 +1573,8 @@
         {
           "headingZh": "三大關鍵實戰步驟與應對原則",
           "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。\n • 鋼釘胎並非無敵！遇到鏡面黑冰時應依路況大幅減速並增加跟車距離，任何固定時速都不能保證安全。\n • 冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。",
-          "bodyEn": " • Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.\n • Studded tires cannot guarantee grip on black ice. Slow down substantially for conditions and increase following distance; no fixed speed guarantees safety.\n • Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
+          "bodyZh": "取車時向業者確認當地當季的輪胎要求與實際配胎。鋼釘胎也可能在光滑冰面打滑。",
+          "bodyEn": "At pickup, ask about the current seasonal tire rules and confirm what is fitted. Studded tires can still lose grip."
         },
         {
           "headingZh": "裝備、行程與自駕連動建議",
@@ -1599,10 +1599,10 @@
           "answerEn": "Even with studded tires, skip a detour during an ice alert and wait for conditions to improve."
         },
         {
-          "questionZh": "親子或多人同行，鋼釘胎與黑冰要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "一家人租冬季用車，領車時輪胎看哪裡？",
+          "questionEn": "What should a family check on rental tires at pickup?",
+          "answerZh": "請業者確認當季配胎、規格與備胎或補胎設備；胎況不明時先請櫃檯處理再出發。",
+          "answerEn": "Have the rental desk confirm seasonal fitment, tire specifications and spare or repair equipment before departure."
         },
         {
           "questionZh": "安排鋼釘胎與黑冰前，要先確認哪些補給與安全條件？",
@@ -1671,28 +1671,16 @@
       },
       "paragraphs": [
         {
-          "headingZh": "F-Road 內陸高地法規與季節開放時程",
-          "headingEn": "Highland F-Road Regulations & Seasonal Openings",
-          "bodyZh": "冰島高地山路（F-Road）每年僅在盛夏 6 月中旬至 9 月初短暫開放，其餘月份由公路局全面封閉。法律明文禁止 2WD 駛入，違者面臨巨額罰金且保險自動作廢。",
-          "bodyEn": "Highland F-roads open exclusively in summer from mid-June to early September. Icelandic law prohibits 2WD cars, with heavy fines and total loss of insurance coverage."
+          "headingZh": "渡河前的決定",
+          "headingEn": "When to turn back",
+          "bodyZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
+          "bodyEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
         },
         {
-          "headingZh": "為什麼「零自負額全險」也絕對不賠涉水進水？",
-          "headingEn": "Why Zero-Excess Insurance Excludes River Submersion",
-          "bodyZh": "全島租車合約將「底盤撞擊」與「涉水進水」列為絕對除外責任。引擎吸水導致水錘壞死需由駕駛 100% 自行負擔，連同偏遠高地拖吊總帳單常超過 15,000 至 30,000 歐元。",
-          "bodyEn": "Chassis and water flooding damages are universal contract exclusions across all rental tiers. Hydro-lock engine destruction and remote towing fees exceed 15,000–30,000 EUR out of pocket."
-        },
-        {
-          "headingZh": "河道水深與「V 字型水流波紋」現場判讀法",
-          "headingEn": "Reading Riverbed Depths & V-Shaped Water Ripple Dynamics",
-          "bodyZh": "鏡面平靜水面往往是深潭陷阱，而向下游開展的 V 字型波紋才是碎石淺灘。午後冰川融雪會使水位暴漲 30-50cm，普通 4WD 涉水極限僅限輪胎半高（30-40cm）。",
-          "bodyEn": "Deceptively calm surfaces conceal deep gouged pools; gentle V-shaped ripples reveal shallow gravel bars. Afternoon glacial runoff raises water levels rapidly."
-        },
-        {
-          "headingZh": "涉水渡河 5 步驟安全操作 SOP",
-          "headingEn": "Step-by-Step 5-Phase River Fording Safety SOP",
-          "bodyZh": "下車徒步探勘 4WD/4L 低速檔並關閉 A/C 順水流 30-45 度斜切 5-10 km/h 等速推波禁止中途停車換檔 上岸連續點煞烘乾碟盤。",
-          "bodyEn": "Scout on foot, lock 4WD/low-range with A/C off, angle 30-45 degrees downstream, maintain 5-10 km/h bow wave without shifting/braking, and pump brakes repeatedly after crossing."
+          "headingZh": "租約與救援條款",
+          "headingEn": "Rental and recovery terms",
+          "bodyZh": "出發前向租車公司確認涉水、底盤與拖吊的條款。若人員受困或受傷，聯絡 112 並回報所在位置。",
+          "bodyEn": "Ask the rental company about water, underbody and towing terms before departure. For injuries or stranded people in danger, call 112 and report your location."
         }
       ],
       "url": "article-froad-fording.html",
@@ -1711,16 +1699,16 @@
           "answerEn": "If the rental agreement bars Highland roads, skip driving into the Highlands and choose an open lowland stop."
         },
         {
-          "questionZh": "親子或多人同行，冰島高地道路要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "帶孩子首次進冰島高地，何時改搭專業團？",
+          "questionEn": "When should families choose a professional Highland tour?",
+          "answerZh": "若不熟碎石路或無橋河流，或租約不允許，就選業者確認適合年齡且路線開放的團。",
+          "answerEn": "If rough roads, unbridged rivers or rental restrictions are an issue, look for an operating tour suitable for the children’s ages."
         },
         {
           "questionZh": "安排冰島高地道路前，要先確認哪些補給與安全條件？",
           "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+          "answerZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
+          "answerEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
         },
         {
           "questionZh": "冰島高地道路有哪些預約或移動細節要先確認？",
@@ -1732,12 +1720,12 @@
       "preDepartureChecklistZh": [
         "高地道路的開放與渡河水況會變動；租約、車型或水況有一項不確定，就先折返。",
         "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+        "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。"
       ],
       "preDepartureChecklistEn": [
         "Highland road openings and river conditions change. Turn back if the rental permission, vehicle or crossing conditions are unclear.",
         "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
       ]
     },
     {
@@ -1821,10 +1809,10 @@
           "answerEn": "If you need available credit for lodging, skip the full-tank hold and look for a preset amount or staffed payment."
         },
         {
-          "questionZh": "親子或多人同行，無人加油站要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "帶小孩自駕，怎麼把加油和上廁所排在一起？",
+          "questionEn": "How can families combine fuel and restroom stops?",
+          "answerZh": "跨偏遠路段前找有營業時間、廁所與可用付款方式的加油站，一次完成補油和休息。",
+          "answerEn": "Before a remote stretch, choose an open station with restrooms and a confirmed payment option."
         },
         {
           "questionZh": "安排無人加油站前，要先確認哪些補給與安全條件？",
@@ -1931,10 +1919,10 @@
           "answerEn": "If the contract only requires ordinary cleanliness, skip a car-wash detour and leave time for fuel and drop-off."
         },
         {
-          "questionZh": "親子或多人同行，凱夫拉維克還車要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "清晨還車，同車的人怎麼分工？",
+          "questionEn": "How should companions split tasks for an early rental return?",
+          "answerZh": "前晚整理行李。當天一人保留油量與車況紀錄，另一人確認接駁、航廈與報到時間。",
+          "answerEn": "Pack the night before. At drop-off, one person records fuel and condition while the other checks the shuttle and check-in deadline."
         },
         {
           "questionZh": "安排凱夫拉維克還車前，要先確認哪些補給與安全條件？",
@@ -2041,10 +2029,10 @@
           "answerEn": "If gusts are too strong at a car park, skip the photo and move to a more sheltered legal parking area."
         },
         {
-          "questionZh": "親子或多人同行，陣風與車門要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "陣風中打開後座門，怎麼接孩子下車？",
+          "questionEn": "How should families unload children when gusts are strong?",
+          "answerZh": "若車門無法穩定控制，留在車內等風勢變化或移到合法避風處，安頓後再由成人協助。",
+          "answerEn": "If the door cannot be controlled, wait or move to a legal sheltered spot, then have an adult help the child."
         },
         {
           "questionZh": "安排陣風與車門前，要先確認哪些補給與安全條件？",
@@ -2151,10 +2139,10 @@
           "answerEn": "Skip a planned steep or winding detour on black ice and wait for safer conditions."
         },
         {
-          "questionZh": "親子或多人同行，黑冰與雪泥要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "遇黑冰又有同行者暈車，在哪裡休息？",
+          "questionEn": "Where can a group stop if someone feels carsick on icy roads?",
+          "answerZh": "先找已開放、可安全進出的加油站或停車區，避免直接停在彎道、坡頂或車道上。",
+          "answerEn": "Use an open station or parking area with safe access. Avoid stopping in a bend, over a crest or in the travel lane."
         },
         {
           "questionZh": "安排黑冰與雪泥前，要先確認哪些補給與安全條件？",
@@ -2261,10 +2249,10 @@
           "answerEn": "If there is falling ice or snow clearance, skip the spot nearest your room and follow the parking signs."
         },
         {
-          "questionZh": "親子或多人同行，冬季過夜停車要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "冬季民宿停車，怎麼讓全家少搬一趟行李？",
+          "questionEn": "How can families unload once at winter lodging?",
+          "answerZh": "先詢問指定停車與卸行李處，保暖衣、藥品和隔天必用品裝成可一次提進房的包。",
+          "answerEn": "Ask about designated unloading and parking, then pack warm clothes, medication and overnight essentials together."
         },
         {
           "questionZh": "安排冬季過夜停車前，要先確認哪些補給與安全條件？",
@@ -2295,8 +2283,8 @@
       "volNumber": "Vol. 22",
       "volume": "VOL. 22",
       "titleEn": "Whiteouts and closures",
-      "titleZh": "突然遇上白矇天看不到路怎麼辦？跟著黃色標桿開與安全靠邊停",
-      "title": "突然遇上白矇天看不到路怎麼辦？跟著黃色標桿開與安全靠邊停",
+      "titleZh": "冰島暴雪白矇怎麼辦？封路資訊、安全停靠和求援",
+      "title": "冰島暴雪白矇怎麼辦？封路資訊、安全停靠和求援",
       "seriesId": "series-4",
       "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
       "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
@@ -2308,19 +2296,17 @@
       "readTimeEn": "7 MIN READ",
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "When ground blizzards obliterate horizons into total whiteout, vision drops to zero. Navigate by roadside yellow reflector marker poles (stikur) and locate emergency pullouts safely.",
-      "summaryZh": "前一分鐘還是多雲，轉個彎突然天地一片雪白，連引擎蓋邊緣都快看不見！還原第一次在冰島遇上白矇天的緊張感，如何靠著路旁一根根黃色反光柱穩住車身，什麼時候該果斷打開雙黃燈找安全處避難。",
-      "summary": "當強風將地面積雪吹起形成地吹雪（Ground Blizzard），天地將瞬間化為無邊白茫，能見度降至 2 公尺。利用冰島公路兩側的黃色反光柱（Stikan）自我定位與避難判斷。",
+      "summaryEn": "In a whiteout, avoid driving blind. If a safe pull-off is visible, slow smoothly and exit the lane. Contact 112 if you cannot move safely.",
+      "summaryZh": "白矇若已無法辨認車道或障礙物，避免盲目前進；若仍可辨認一處安全停靠點，平順減速駛離車道，無法安全移動時通報 112。",
+      "summary": "白矇若已無法辨認車道或障礙物，避免盲目前進；若仍可辨認一處安全停靠點，平順減速駛離車道，無法安全移動時通報 112。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "白矇天發生時視線完全失去地平線對照，立刻放慢車速至 20-30 km/h，目光鎖定公路兩側的黃色反光警示標桿。",
-        "打開前後霧燈與大燈，千萬不要隨意踩死煞車停在車道正中央，後方車輛很容易因為視線不佳直接追撞上來。",
-        "如果能見度真的降到零，順著黃色標桿緩慢開到路肩避車彎或加油站，熄火留在車內等待風雪減弱，別下車盲目亂走。"
+        "白矇若已無法辨認車道或障礙物，避免盲目前進；若仍可辨認一處安全停靠點，平順減速駛離車道，無法安全移動時通報 112。",
+        "出發前先查道路通行資訊與氣象警報；道路封閉就改線或延後。"
       ],
       "keyTakeawaysEn": [
-        "Yellow roadside reflector posts (stikur) every 50m delineate road edges; in whiteouts, slow to 20 km/h and track right-side posts.",
-        "If visibility drops below 2 meters, never halt in travel lanes; crawl gently onto the downwind shoulder edge.",
-        "Activate emergency hazard flashers, remain in the cabin, and report your kilometer marker position to 112."
+        "In a whiteout, avoid driving blind. If a safe pull-off is visible, slow smoothly and exit the lane. Contact 112 if you cannot move safely.",
+        "Check road conditions and weather alerts before leaving; delay or reroute around closures."
       ],
       "inlineAffiliate": {
         "type": "hotel",
@@ -2331,22 +2317,16 @@
       },
       "paragraphs": [
         {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "當強風將地面積雪吹起形成地吹雪（Ground Blizzard），天地將瞬間化為無邊白茫，能見度降至 2 公尺。利用冰島公路兩側的黃色反光柱（Stikan）自我定位與避難判斷。",
-          "bodyEn": "When ground blizzards obliterate horizons into total whiteout, vision drops to zero. Navigate by roadside yellow reflector marker poles (stikur) and locate emergency pullouts safely."
+          "headingZh": "白矇與封路",
+          "headingEn": "Whiteouts and closures",
+          "bodyZh": "白矇若已無法辨認車道或障礙物，避免盲目前進；若仍可辨認一處安全停靠點，平順減速駛離車道，無法安全移動時通報 112。",
+          "bodyEn": "In a whiteout, avoid driving blind. If a safe pull-off is visible, slow smoothly and exit the lane. Contact 112 if you cannot move safely."
         },
         {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島公路兩側每隔 50 公尺豎立黃色反光標桿（Stika），白矇天時減速至 20km/h，緊盯右側黃桿邊界前行。\n • 若能見度完全歸零無法看清下一根黃桿，請勿在車道中央停下，應以超低速將車輛開向順風側路肩外緣。\n • 開啟雙黃危險警告燈，留在車內，並隨時透過 SafeTravel.is 或手機撥打 112 回報目前公里數標記。",
-          "bodyEn": " • Yellow roadside reflector posts (stikur) every 50m delineate road edges; in whiteouts, slow to 20 km/h and track right-side posts.\n • If visibility drops below 2 meters, never halt in travel lanes; crawl gently onto the downwind shoulder edge.\n • Activate emergency hazard flashers, remain in the cabin, and report your kilometer marker position to 112."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：赫本景觀飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: Hofn Stays. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+          "headingZh": "出發前核對",
+          "headingEn": "Checks before departure",
+          "bodyZh": "出發前先查道路通行資訊與氣象警報；道路封閉就改線或延後。",
+          "bodyEn": "Check road conditions and weather alerts before leaving; delay or reroute around closures."
         }
       ],
       "url": "article-whiteout-blizzard.html",
@@ -2365,10 +2345,10 @@
           "answerEn": "In a whiteout, skip the sightseeing leg and prioritize safe shelter and road updates."
         },
         {
-          "questionZh": "親子或多人同行，白矇與封路要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "白矇時同行慌張，車內怎麼分工？",
+          "questionEn": "What should passengers do when a whiteout causes panic?",
+          "answerZh": "駕駛專注路面，乘客查看封路和安全停靠資訊、聯絡住宿，無法安全前進時優先通報。",
+          "answerEn": "Let the driver focus on the road while a passenger checks closures, reachable shelter and lodging. Report the situation if travel is unsafe."
         },
         {
           "questionZh": "安排白矇與封路前，要先確認哪些補給與安全條件？",
@@ -2475,10 +2455,10 @@
           "answerEn": "Skip self-recovery near traffic or if the vehicle could tip, and call for help."
         },
         {
-          "questionZh": "親子或多人同行，車輪陷雪要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "陷雪時要請所有乘客下車推嗎？",
+          "questionEn": "Should all passengers get out and push a snowbound car?",
+          "answerZh": "先看周圍車流、地面和風雪。有人站立不安全、車有滑動風險或已失溫時，停止自行推車並求援。",
+          "answerEn": "Check traffic, footing and weather first. If passengers cannot stand safely, the car could slide, or anyone is hypothermic, stop and seek help."
         },
         {
           "questionZh": "安排車輪陷雪前，要先確認哪些補給與安全條件？",
@@ -2573,10 +2553,10 @@
           "answerEn": "If stranded, skip an idling-based heating plan, address exhaust risk and report your position."
         },
         {
-          "questionZh": "親子或多人同行，暴雪受困與一氧化碳要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "孩子在受困車內突然嗜睡，怎麼向 112 說？",
+          "questionEn": "What should you tell 112 if a child becomes unusually sleepy in a snowbound car?",
+          "answerZh": "報出現在位置、車上人數、症狀與排氣口是否可能受堵；疑似廢氣進車時先熄火並遵照接線員指示。",
+          "answerEn": "Report your location, group size, symptoms and possible exhaust blockage. Shut off the engine if fumes may be entering and follow dispatch instructions."
         },
         {
           "questionZh": "安排暴雪受困與一氧化碳前，要先確認哪些補給與安全條件？",
@@ -2677,10 +2657,10 @@
           "answerEn": "Skip the long backstory on an emergency call. Lead with location, injuries, people and immediate hazards."
         },
         {
-          "questionZh": "親子或多人同行，冰島 112 通報要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "車上多人受傷，最先報哪些資訊？",
+          "questionEn": "What should you report first when several passengers are hurt?",
+          "answerZh": "聯絡 112 時先給可辨認的位置、受傷與受困人數，以及車流、風雪或失溫等立即風險。",
+          "answerEn": "Give 112 a usable location, the number of injured or trapped people, and immediate hazards such as traffic, weather or cold."
         },
         {
           "questionZh": "安排冰島 112 通報前，要先確認哪些補給與安全條件？",
@@ -2711,8 +2691,8 @@
       "volNumber": "Vol. 26",
       "volume": "VOL. 26",
       "titleEn": "Unbridged Highland rivers",
-      "titleZh": "夏季 F-Road 渡河實戰指引：水深探測、排氣管涉水線與順水斜向切入法",
-      "title": "夏季 F-Road 渡河實戰指引：水深探測、排氣管涉水線與順水斜向切入法",
+      "titleZh": "冰島高地 F-Road 無橋渡河：道路開放、租車條款與折返時機",
+      "title": "冰島高地 F-Road 無橋渡河：道路開放、租車條款與折返時機",
       "seriesId": "series-4",
       "seriesNameEn": "Snow Parking, Blizzard Navigation & Wilderness SAR",
       "seriesNameZh": "雪地停車、暴風雪駕駛與荒野救援 SOP",
@@ -2747,28 +2727,16 @@
       },
       "paragraphs": [
         {
-          "headingZh": "一、租車合約裡的「禁渡河條款」與重裝 4x4 涉水極限",
-          "headingEn": "1. Insurance Exclusions: Why Water Damage is 100% Uninsured",
-          "contentZh": "租車合約最殘酷的現實是：涉水造成的任何機械損壞，全險一律不賠！引擎進水導致的活塞連桿彎曲爆裂（水錘），修復帳單全由租車人 100% 自負。原廠車進氣口高度有限，衝水湧浪極易導致引擎報廢。",
-          "contentEn": "Almost all rental agreements state unequivocally: river crossing damage is considered gross driver negligence. Ingested water creates catastrophic hydrostatic lock, destroying blocks instantly."
+          "headingZh": "渡河前的決定",
+          "headingEn": "When to turn back",
+          "bodyZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
+          "bodyEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
         },
         {
-          "headingZh": "二、下車探測 4 步驟：水深、流速與 V 字型河床判讀",
-          "headingEn": "2. Pre-Fording Recon: Gauging Water Depth, Current & Riverbeds",
-          "contentZh": "抵達河岸時不要直接衝下水。選擇上午水位低時渡河、判讀水面 V 字規律碎波淺灘、觀察兩岸對向車痕與大車軌跡、親自穿涉水鞋探測水深（過膝約 40 公分必須立即折返）。",
-          "contentEn": "Never drive into unbridged rivers sight-unseen. Cross in morning hours, read surface ripples for hidden boulders, follow local tire tracks, and wade on foot—turning back if water rises above knees."
-        },
-        {
-          "headingZh": "三、順水斜向切入法（Downstream Diagonal Crossing）操駕 SOP",
-          "headingEn": "3. The Downstream Diagonal Crossing Technique",
-          "contentZh": "切入 4L 低速四驅鎖定 1 檔。車頭順著下游方向呈 30–45 度斜角切入推進，維持 5–10 km/h 步巡等速形成推水湧浪。河中央不可換檔或煞停，上岸後連續輕點煞車蒸發碟盤水分。",
-          "contentEn": "Lock into 4L 1st gear. Angle 30–45 degrees downstream to let the current assist momentum, pushing a gentle continuous bow wave at 5–10 km/h. Pump brakes on dry gravel to restore friction bite."
-        },
-        {
-          "headingZh": "四、不想拿數萬歐元賭渡河？蘭曼納勞卡與高地推薦行程",
-          "headingEn": "4. Highland Alternatives: Certified Superjeep Expeditions",
-          "contentZh": "對於缺乏極限越野經驗者，把渡河交給專業嚮導是最划算的方案。預約蘭曼納勞卡超級吉普健行團或索斯莫克峽谷巨輪一日遊，安心穿梭狂野河流，入住高地門戶景觀木屋。",
-          "contentEn": "Delegate dangerous river crossings to certified local Superjeep operators on GetYourGuide and Viator, visiting Landmannalaugar and Þórsmörk without personal vehicle liabilities."
+          "headingZh": "租約與救援條款",
+          "headingEn": "Rental and recovery terms",
+          "bodyZh": "出發前向租車公司確認涉水、底盤與拖吊的條款。若人員受困或受傷，聯絡 112 並回報所在位置。",
+          "bodyEn": "Ask the rental company about water, underbody and towing terms before departure. For injuries or stranded people in danger, call 112 and report your location."
         }
       ],
       "url": "article-froad-river-crossing.html",
@@ -2787,16 +2755,16 @@
           "answerEn": "If an unbridged river is difficult to assess, skip the crossing and turn back or use a professional tour to an accessible stop."
         },
         {
-          "questionZh": "親子或多人同行，高地無橋河流要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "同行不願渡過無橋河流，行程怎麼改？",
+          "questionEn": "How should a group reroute if someone is uncomfortable crossing an unbridged river?",
+          "answerZh": "在安全處折返，選可走的替代路線；若整段行程依賴渡河，重新確認住宿與集合時間。",
+          "answerEn": "Turn back at a safe point and use an open alternative. Reconfirm accommodation and meeting times if the crossing was essential."
         },
         {
           "questionZh": "安排高地無橋河流前，要先確認哪些補給與安全條件？",
           "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+          "answerZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
+          "answerEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
         },
         {
           "questionZh": "高地無橋河流有哪些預約或移動細節要先確認？",
@@ -2808,12 +2776,12 @@
       "preDepartureChecklistZh": [
         "同一個渡河點的水深、流速和河床會變，沒把握就折返或改搭專業高地團。",
         "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+        "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。"
       ],
       "preDepartureChecklistEn": [
         "Depth, current and riverbeds can change at the same crossing. Turn back or use a professional Highland tour if unsure.",
         "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
       ]
     },
     {
@@ -2897,10 +2865,10 @@
           "answerEn": "If someone needs a restroom, skip the next remote photo stop and go to the nearest open facility."
         },
         {
-          "questionZh": "親子或多人同行，環島廁所補給要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "帶孩子環島，多久安排一次洗手間？",
+          "questionEn": "How should families plan restroom breaks on the Ring Road?",
+          "answerZh": "依孩子需求與下一處開放廁所的距離安排，離開大城鎮前先停一次。",
+          "answerEn": "Plan around the child and the distance to the next open restroom. Make a stop before leaving a larger town."
         },
         {
           "questionZh": "安排環島廁所補給前，要先確認哪些補給與安全條件？",
@@ -3007,10 +2975,10 @@
           "answerEn": "If you cannot stop legally and safely, skip the roadside stop and use the next facility."
         },
         {
-          "questionZh": "親子或多人同行，戶外如廁與垃圾要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行有孩子時，在下一個有室內空間的城鎮先排廁所和暖身休息。",
-          "answerEn": "With children, plan a restroom and warm-up break at the next town with indoor facilities."
+          "questionZh": "同行急需如廁但路肩狹窄，能短停嗎？",
+          "questionEn": "Can the group stop briefly on a narrow shoulder for a restroom emergency?",
+          "answerZh": "若無法完全離開車流，繼續到可安全合法停靠的位置。先查前方加油站或公共設施。",
+          "answerEn": "If you cannot clear traffic, continue to a legal safe stop. Check ahead for a station or public facility."
         },
         {
           "questionZh": "安排戶外如廁與垃圾前，要先確認哪些補給與安全條件？",
@@ -3119,10 +3087,10 @@
           "answerEn": "If your boots are unsuitable and rentals are unavailable, skip the glacier hike and choose an open viewpoint."
         },
         {
-          "questionZh": "親子或多人同行，冰川健行鞋要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "同團有人穿球鞋，冰川健行還能一起參加嗎？",
+          "questionEn": "Can the group hike a glacier if one traveler is wearing sneakers?",
+          "answerZh": "在集合前問業者是否租鞋、尺寸是否有庫存。裝備不符時改選開放的觀景點。",
+          "answerEn": "Ask the operator about rental stock and sizes before meeting. Use an open viewpoint if someone lacks approved equipment."
         },
         {
           "questionZh": "安排冰川健行鞋前，要先確認哪些補給與安全條件？",
@@ -3229,10 +3197,10 @@
           "answerEn": "If wind makes your fingers numb, skip the photo stop and return somewhere warm and dry."
         },
         {
-          "questionZh": "親子或多人同行，冬季分層穿衣要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "孩子一下車就喊冷，怎麼調整停留？",
+          "questionEn": "How should families adjust stops when a child gets cold immediately?",
+          "answerZh": "縮短戶外停留，回到有遮蔽的暖處再加乾燥保暖層；把遠離車輛的步道留到天氣較穩時。",
+          "answerEn": "Shorten the outdoor stop, return to shelter and add dry layers. Save walks far from the car for calmer weather."
         },
         {
           "questionZh": "安排冬季分層穿衣前，要先確認哪些補給與安全條件？",
@@ -3339,10 +3307,10 @@
           "answerEn": "If the tripod is unstable in gusts, skip long exposures and lens changes and put the gear away."
         },
         {
-          "questionZh": "親子或多人同行，極光攝影電池要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "同行不想等極光，怎麼安排拍照與休息？",
+          "questionEn": "How can aurora photographers pace the evening with companions?",
+          "answerZh": "選合法停車且有可暖身空間的位置，先約好離開時間；雲遮住天空時就收工。",
+          "answerEn": "Use legal parking near a warm waiting spot, agree on a departure time and wrap up if clouds block the sky."
         },
         {
           "questionZh": "安排極光攝影電池前，要先確認哪些補給與安全條件？",
@@ -3449,10 +3417,10 @@
           "answerEn": "If the shared kitchen is busy, skip a long-cooking meal and make something quick to clear away."
         },
         {
-          "questionZh": "親子或多人同行，民宿共用廚房要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "多人住有共用廚房的民宿，晚餐怎麼錯開？",
+          "questionEn": "How can groups use a shared guesthouse kitchen without crowding?",
+          "answerZh": "先看房東公告的時段和空間，一部分人備餐、其餘在餐區等候，用完清理再換下一組。",
+          "answerEn": "Check the house hours and space. Let part of the group cook, keep others clear and clean up before the next group."
         },
         {
           "questionZh": "安排民宿共用廚房前，要先確認哪些補給與安全條件？",
@@ -3559,10 +3527,10 @@
           "answerEn": "If you do not know the recipient’s dietary needs, skip food gifts and leave a short thank-you note."
         },
         {
-          "questionZh": "親子或多人同行，給房東的小禮物要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "同行想合送房東一份禮物，怎麼挑？",
+          "questionEn": "What can a group give a guesthouse host together?",
+          "answerZh": "一張全團簽名的卡片最容易分工。若想送食品，先查入境、過敏與保存條件。",
+          "answerEn": "A card signed by the group is easy to organize. If giving food, check customs, allergies and storage first."
         },
         {
           "questionZh": "安排給房東的小禮物前，要先確認哪些補給與安全條件？",
@@ -3669,10 +3637,10 @@
           "answerEn": "If you are unsure of pronunciation, skip memorizing full sentences and show a written address or request."
         },
         {
-          "questionZh": "親子或多人同行，冰島語與英文要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "同行者不敢開口講英文，怎麼在雷克雅維克點餐？",
+          "questionEn": "How can a shy traveler order food in Reykjavík?",
+          "answerZh": "先準備餐點名稱和過敏需求的書面版本，同行者可協助確認，但讓本人也能出示資訊。",
+          "answerEn": "Write down the dish and allergy information. A companion can clarify, while the traveler keeps a copy to show."
         },
         {
           "questionZh": "安排冰島語與英文前，要先確認哪些補給與安全條件？",
@@ -3779,10 +3747,10 @@
           "answerEn": "If someone is uncomfortable with communal showers, skip that pool and ask another facility about private stalls."
         },
         {
-          "questionZh": "親子或多人同行，冰島公共泳池要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "孩子在公共泳池需要成人協助，怎麼安排更衣？",
+          "questionEn": "How can families arrange changing at an Icelandic public pool?",
+          "answerZh": "進場前問親子更衣間、獨立淋浴與兒童監護規則。依場館公告安排負責陪同的人。",
+          "answerEn": "Ask about family changing rooms, private showers and supervision rules before entry."
         },
         {
           "questionZh": "安排冰島公共泳池前，要先確認哪些補給與安全條件？",
@@ -3889,10 +3857,10 @@
           "answerEn": "With thick cloud or unreliable winter access, skip the remote cabin detour planned solely for aurora."
         },
         {
-          "questionZh": "親子或多人同行，極光木屋與熱水池要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "訂極光木屋帶孩子，能讓一人先睡嗎？",
+          "questionEn": "Can part of a family sleep while others watch aurora at a cabin?",
+          "answerZh": "選窗邊或門口就能看天的住宿，先約好喚醒方式。車程較遠的觀測點留給願意熬夜的人。",
+          "answerEn": "Choose lodging where the sky is visible from the window or door and agree on how to wake people. Save longer drives for those who want them."
         },
         {
           "questionZh": "安排極光木屋與熱水池前，要先確認哪些補給與安全條件？",
@@ -3999,10 +3967,10 @@
           "answerEn": "If you leave before breakfast service starts, skip the add-on and prepare something portable the night before."
         },
         {
-          "questionZh": "親子或多人同行，冰島飯店早餐要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "小孩早起但早餐晚開，怎麼安排出發？",
+          "questionEn": "What if the hotel breakfast opens after the children are up?",
+          "answerZh": "先問是否能準備外帶，或把簡單早餐留在房內；上車前吃完再依光照安排首站。",
+          "answerEn": "Ask about an early takeaway or keep a simple breakfast in the room. Eat before driving and plan the first stop around daylight."
         },
         {
           "questionZh": "安排冰島飯店早餐前，要先確認哪些補給與安全條件？",
@@ -4109,10 +4077,10 @@
           "answerEn": "Skip the Reykjadalur hike in heavy wind or rain or with little daylight left, and choose an open geothermal pool."
         },
         {
-          "questionZh": "親子或多人同行，野溪溫泉步道要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "帶孩子走雷恰達盧爾，折返點如何選？",
+          "questionEn": "How should families choose a turnaround point on the Reykjadalur hike?",
+          "answerZh": "按最慢的人估時間，預留回程光照。孩子鞋襪濕透、發冷或風勢變強時就提前回頭。",
+          "answerEn": "Budget for the slowest hiker and reserve daylight. Turn back early if socks soak through, someone gets cold or wind increases."
         },
         {
           "questionZh": "安排野溪溫泉步道前，要先確認哪些補給與安全條件？",
@@ -4219,10 +4187,10 @@
           "answerEn": "With limited time, skip doing both lagoons in one day and choose the one on your route."
         },
         {
-          "questionZh": "親子或多人同行，藍湖與天空之湖要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "同行有人不泡湯，藍湖和天空之湖怎麼取捨？",
+          "questionEn": "How should a group choose between Blue Lagoon and Sky Lagoon if some won’t swim?",
+          "answerZh": "先問設施是否有能等候的區域，再按所在地與交通安排選一處。帶孩子時另外核對年齡門檻。",
+          "answerEn": "Check whether companions can wait on site, then pick the lagoon that fits your location and transport. Check age limits separately."
         },
         {
           "questionZh": "安排藍湖與天空之湖前，要先確認哪些補給與安全條件？",
@@ -4329,10 +4297,10 @@
           "answerEn": "If you are unsure about using the sauna, skip a prepaid package that cannot be canceled."
         },
         {
-          "questionZh": "親子或多人同行，桑拿與地熱住宿要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "多人住桑拿飯店，需要同一時段預約嗎？",
+          "questionEn": "Do all companions need the same sauna slot at a hotel?",
+          "answerZh": "先問同一時段容納人數與可用設施。對冷熱交替不舒服者可以在休息區集合。",
+          "answerEn": "Check slot capacity and facilities. Anyone uncomfortable with temperature changes can meet the group in the rest area."
         },
         {
           "questionZh": "安排桑拿與地熱住宿前，要先確認哪些補給與安全條件？",
@@ -4439,10 +4407,10 @@
           "answerEn": "Skip the outdoor pool if changing areas are slippery, weather is severe or someone is already cold."
         },
         {
-          "questionZh": "親子或多人同行，冬季戶外泡湯要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "戶外泡湯後孩子一直發抖，還要再泡嗎？",
+          "questionEn": "Should a child who keeps shivering go back into an outdoor pool?",
+          "answerZh": "先結束泡湯，到暖處擦乾換衣。症狀持續或人不清醒時立刻求助。",
+          "answerEn": "End the session, dry off and change in a warm place. Seek help promptly if symptoms persist or alertness is impaired."
         },
         {
           "questionZh": "安排冬季戶外泡湯前，要先確認哪些補給與安全條件？",
@@ -4549,10 +4517,10 @@
           "answerEn": "If west Iceland is off your route, skip Krauma and consider Secret Lagoon nearer the Golden Circle."
         },
         {
-          "questionZh": "親子或多人同行，秘密溫泉與克勞馬要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "帶孩子同行時，訂位前查年齡限制、更衣設備及同行者可休息的位置。",
-          "answerEn": "When traveling with children, check age limits, changing facilities and where companions can wait."
+          "questionZh": "同行有長者，秘密溫泉和克勞馬怎麼選？",
+          "questionEn": "How should a group with an older traveler choose Secret Lagoon or Krauma?",
+          "answerZh": "把更衣處到池邊的距離、扶手和休息空間列為優先，確認當天路況再選。",
+          "answerEn": "Prioritize the route from changing rooms to the pool, handrails and resting areas, then check access that day."
         },
         {
           "questionZh": "安排秘密溫泉與克勞馬前，要先確認哪些補給與安全條件？",
@@ -4659,10 +4627,10 @@
           "answerEn": "With limited refrigerator space, skip bulk chilled food and buy enough for your next meal or two."
         },
         {
-          "questionZh": "親子或多人同行，冰島超市採買要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "全家逛冰島超市，怎麼避免採買拖延出發？",
+          "questionEn": "How can families keep an Iceland grocery stop short?",
+          "answerZh": "先列完接下來兩餐的品項，進店後分工拿主食和冷藏品，離開前再核對保存方式。",
+          "answerEn": "List the next two meals, split staples and refrigerated items, and check storage needs before leaving."
         },
         {
           "questionZh": "安排冰島超市採買前，要先確認哪些補給與安全條件？",
@@ -4763,10 +4731,10 @@
           "answerEn": "With one burner, skip dishes that need several pans and cook a one-pot meal."
         },
         {
-          "questionZh": "親子或多人同行，冰島民宿自炊要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "民宿自炊遇同行有人過敏，怎麼分開備餐？",
+          "questionEn": "How can a group cook in a guesthouse when someone has a food allergy?",
+          "answerZh": "先核對配料與共用器具，清洗後分開砧板和食材。條件不足時用完整標示的餐食。",
+          "answerEn": "Check ingredients and shared equipment, and separate clean boards and ingredients. Use fully labeled food if separation is not practical."
         },
         {
           "questionZh": "安排冰島民宿自炊前，要先確認哪些補給與安全條件？",
@@ -4867,10 +4835,10 @@
           "answerEn": "Without room in your liquids allowance, skip a large bottle of cod liver oil and choose a compliant size or salt."
         },
         {
-          "questionZh": "親子或多人同行，冰島魚油與海鹽要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "一家人要分送伴手禮，魚油和海鹽怎麼分裝？",
+          "questionEn": "How should families pack cod liver oil and salt as gifts?",
+          "answerZh": "保留原包裝和成分標示，液體另用密封袋，分裝前核對每位旅客的航空與入境限制。",
+          "answerEn": "Keep original packaging and labels, bag liquids separately and check each traveler’s airline and import limits."
         },
         {
           "questionZh": "安排冰島魚油與海鹽前，要先確認哪些補給與安全條件？",
@@ -4971,10 +4939,10 @@
           "answerEn": "If fiber or origin is unclear, skip the purchase until you can read the label or ask the shop."
         },
         {
-          "questionZh": "親子或多人同行，冰島羊毛與巧克力要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "親子或多人同行時，先排一處可休息的會合點，再分頭採買。",
-          "answerEn": "For families or larger groups, agree on a place to rest and meet before splitting up."
+          "questionZh": "帶孩子逛羊毛衣店，怎麼選尺寸才不趕？",
+          "questionEn": "How can families shop for Icelandic sweaters without rushing sizing?",
+          "answerZh": "先量胸圍和袖長，挑一間在原路線上的店試穿；買之前確認標籤與退換貨。",
+          "answerEn": "Measure chest and sleeves first, try on at a shop already on the route and check labels and returns."
         },
         {
           "questionZh": "安排冰島羊毛與巧克力前，要先確認哪些補給與安全條件？",
@@ -5075,10 +5043,10 @@
           "answerEn": "If the trip is too short for the full Ring Road, skip the loop and focus on either the south or north."
         },
         {
-          "questionZh": "親子或多人同行，一號環島公路要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "帶孩子環島，順時針或逆時針怎麼排比較鬆？",
+          "questionEn": "How can families choose a less rushed Ring Road direction?",
+          "answerZh": "先找有廁所和用餐點的日間路段，再把長途拆成可在天黑前抵達住宿的兩段。",
+          "answerEn": "Start with daylight legs that offer food and bathrooms. Split long days so you reach lodging before dark."
         },
         {
           "questionZh": "安排一號環島公路前，要先確認哪些補給與安全條件？",
@@ -5181,10 +5149,10 @@
           "answerEn": "If Westfjords access closes or fuel runs low, skip Látrabjarg and stop in a town for supplies."
         },
         {
-          "questionZh": "親子或多人同行，西峽灣自駕要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "西峽灣帶孩子，丁堅地和拉特拉爾角能排同天嗎？",
+          "questionEn": "Can families visit Dynjandi and Látrabjarg on the same Westfjords day?",
+          "answerZh": "依實際道路開放、峽灣車程和停靠時間估算。若返程會拖到天黑，選一站並在城鎮補給。",
+          "answerEn": "Use actual openings, fjord drive times and stop lengths. If the return runs past daylight, choose one stop and stock up in town."
         },
         {
           "questionZh": "安排西峽灣自駕前，要先確認哪些補給與安全條件？",
@@ -5285,10 +5253,10 @@
           "answerEn": "If rain or closures affect access on the South Coast, skip going behind the falls and use an open viewpoint."
         },
         {
-          "questionZh": "親子或多人同行，冰島南岸瀑布與黑沙灘要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "冰島南岸黑沙灘封閉，帶孩子從維克往西怎麼改？",
+          "questionEn": "Where can families go west of Vík if the black-sand beach is closed?",
+          "answerZh": "先看一號公路與景點入口是否開放。路況允許時可改排斯科加瀑布的低處觀景區；遇強風仍優先回鎮上。",
+          "answerEn": "Check Route 1 and attraction access. If conditions allow, consider the lower viewpoint at Skógafoss; in strong wind prioritize returning to town."
         },
         {
           "questionZh": "安排冰島南岸瀑布與黑沙灘前，要先確認哪些補給與安全條件？",
@@ -5391,10 +5359,10 @@
           "answerEn": "On a cloudy winter night, skip the long aurora drive and save your energy for daylight driving."
         },
         {
-          "questionZh": "親子或多人同行，冰島極晝與極夜要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "同行體力不同時，以走得最慢的人估算時間，先約定折返點。",
-          "answerEn": "Plan around the slowest person in the group and agree on a turnaround point."
+          "questionZh": "夏季極晝帶孩子，還要把景點排到深夜嗎？",
+          "questionEn": "Should families sightsee late during the midnight sun?",
+          "answerZh": "沿用平常的睡眠和用餐時間，長日照拿來吸收延誤；只加一站有清楚回程動線的短行程。",
+          "answerEn": "Keep normal meals and sleep. Use extra daylight as a buffer and add at most a short stop with an easy return."
         },
         {
           "questionZh": "安排冰島極晝與極夜前，要先確認哪些補給與安全條件？",
@@ -5458,10 +5426,10 @@
           "answerEn": "If one plan covers Iceland and the transit countries, skip buying separate plans and verify its data and validity."
         },
         {
-          "questionZh": "親子或多人同行，冰島和歐洲 eSIM要怎麼留休息時間？",
-          "questionEn": "How should families or groups pace this part of the trip?",
-          "answerZh": "多人同行時，可讓兩部手機各自存地圖與住宿地址，走散時也能找到會合點。",
-          "answerEn": "Save maps and lodging addresses on two devices so the group can still meet if separated."
+          "questionZh": "eSIM 在轉機地連線後就開始計日，怎麼選？",
+          "questionEn": "What if eSIM validity starts when it connects during the layover?",
+          "answerZh": "先確認生效是由安裝、手動啟用或首次接上支援網路觸發。會在轉機地起算時，把轉機當天列入天數。",
+          "answerEn": "Check whether installation, manual activation or the first supported connection starts validity. Count the transit day if it activates there."
         },
         {
           "questionZh": "安排冰島和歐洲 eSIM前，要先確認哪些補給與安全條件？",

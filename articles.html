@@ -154,13 +154,13 @@
   <!-- 1. TOP GLOBAL NAVBAR (全站 6 大純文字選單 + 直角無多餘 ICON) -->
   <!-- ======================================================== -->
   <header class="sticky top-0 z-40 w-full glass-dark border-b border-white/10 transition-all duration-300">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+    <nav class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 lg:gap-4">
       
       <!-- 品牌 LOGO -->
-      <a href="index.html" class="flex items-center gap-3 group shrink-0 underline underline-offset-4">
+      <a href="index.html" aria-label="Next Stop: Iceland" class="flex items-center gap-2 group shrink-0 underline underline-offset-4">
         <img src="images/brand-logo.png" alt="NEXT STOP: ICELAND" class="w-9 h-9 object-contain rounded-none">
         <div class="flex flex-col">
-          <span class="tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
+          <span class="hidden sm:inline tracking-[0.22em] font-extrabold text-sm md:text-base text-white group-hover:text-cyan-300 transition-colors uppercase">
             NEXT STOP: ICELAND
           </span>
         </div>
@@ -178,11 +178,11 @@
       </div>
 
             <!-- 右側功能區: 路況警報 + 語言切換 + 手機漢堡 -->
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2 sm:gap-3">
         <!-- 路況警報膠囊 -->
-        <a href="weather-road.html" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer underline underline-offset-4">
+        <a href="weather-road.html" aria-label="冰島路況警報" class="glass-alert animate-pulse-glow text-amber-300 hover:text-white px-3 py-1.5 rounded-none text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer underline underline-offset-4">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span data-i18n="blizzardBtn">⚠️ 路況警報</span>
+          <span class="hidden sm:inline whitespace-nowrap" data-i18n="blizzardBtn">⚠️ 路況警報</span>
         </a>
 
         <!-- 雙語切換按鈕膠囊 -->
@@ -206,7 +206,7 @@
         </div>
 
         <!-- 手機端漢堡按鈕 -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
+        <button type="button" onclick="toggleMobileMenu()" aria-label="開啟選單" class="lg:hidden p-2 text-slate-300 hover:text-white hover:bg-white/10 transition-colors">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -713,11 +713,11 @@
           <li><a href="article-wind-door-protocol.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">下車雙手握門黃金法則：冰島風門險（Car Door Wind Damage）保險不理賠真相</a></li>
           <li><a href="article-black-ice-tactics.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修</a></li>
           <li><a href="article-overnight-parking.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">冬天在外面過夜停車要注意什麼？雨刷立起、手煞車結凍與避開屋簷落冰</a></li>
-          <li><a href="article-whiteout-blizzard.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">突然遇上白矇天看不到路怎麼辦？跟著黃色標桿開與安全靠邊停</a></li>
+          <li><a href="article-whiteout-blizzard.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">冰島暴雪白矇怎麼辦？封路資訊、安全停靠和求援</a></li>
           <li><a href="article-stuck-in-snow.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">車輪陷進厚雪空轉怎麼脫困？關掉防滑循跡、前後微動與腳踏墊救援</a></li>
           <li><a href="article-co-safety.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">冰島暴雪受困車內：排氣管積雪、一氧化碳與求援</a></li>
           <li><a href="article-miss-turn-u-turn.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">直撥 112 求救與 SMS 報案：離線獲取經緯度通報冰島救難隊（ICE-SAR）</a></li>
-          <li><a href="article-froad-river-crossing.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">夏季 F-Road 渡河實戰指引：水深探測、排氣管涉水線與順水斜向切入法</a></li>
+          <li><a href="article-froad-river-crossing.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">冰島高地 F-Road 無橋渡河：道路開放、租車條款與折返時機</a></li>
           <li><a href="article-toilet-survival.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">冰島荒野沒廁所怎麼辦？沿途找洗手間技巧與暴風雪應急備案實測</a></li>
           <li><a href="article-outdoor-toilet-lnt.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">荒野沒廁所的緊急處理方式：背風車門遮蔽與夾鏈袋無痕帶走</a></li>
           <li><a href="article-glacier-footwear.html" class="text-cyan-300 underline underline-offset-4 hover:text-white">為什麼穿球鞋會被拒絕登冰？冰川健行鞋底硬度與冰爪扣合實況</a></li>
