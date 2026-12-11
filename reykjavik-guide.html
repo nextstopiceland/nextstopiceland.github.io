@@ -686,25 +686,18 @@
       </div>
     </div>
 
-        <!-- 緊急求救與座標 (EMERGENCY SOS & GPS - 底部單列) -->
+        <!-- 緊急求救與座標 (極簡單列) -->
     <div class="mt-8 pt-6 border-t border-white/10">
-      <div class="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div class="flex items-center gap-3 shrink-0">
-          <span class="text-[10px] font-mono tracking-widest uppercase text-red-400 font-semibold">EMERGENCY SOS &amp; GPS</span>
-          <span class="text-xs font-semibold text-slate-200">緊急求救與座標</span>
-        </div>
-        <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5 flex-1 md:justify-end">
-          <button onclick="copyCurrentGps()" class="px-3 py-2 rounded-none bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-300 flex items-center gap-2 transition-colors cursor-pointer">
-            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400 shrink-0"></i>
-            <span id="footer-gps-coords" class="font-mono">64.1466° N, 21.9426° W</span>
-            <span id="copy-badge" class="text-[10px] text-cyan-400 font-mono shrink-0">點擊複製</span>
-          </button>
-          <span id="footer-gps-status" class="text-[10px] font-mono text-slate-400 hidden sm:inline">點擊授權即時 GPS</span>
-          <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-[10px] font-mono text-cyan-400 hover:text-white underline underline-offset-2 shrink-0">重新定位</a>
-          <a href="tel:112" class="px-3.5 py-2 rounded-none bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-xs text-red-300 font-bold transition-colors whitespace-nowrap shrink-0">
-            直撥 112 (冰島緊急救援專線)
-          </a>
-        </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-mono text-slate-400">
+        <a href="tel:112" class="text-red-400/90 hover:text-red-300 underline underline-offset-4 decoration-red-400/30 transition-colors whitespace-nowrap">112 緊急救援</a>
+        <span class="text-white/15">|</span>
+        <button onclick="copyCurrentGps()" class="inline-flex items-center gap-2 text-slate-400 hover:text-slate-200 transition-colors cursor-pointer">
+          <span id="footer-gps-coords">64.1466° N, 21.9426° W</span>
+          <span id="copy-badge" class="text-[11px] text-slate-500 underline underline-offset-4">複製</span>
+        </button>
+        <span id="footer-gps-status" class="sr-only">GPS</span>
+        <span class="text-white/15">|</span>
+        <a href="javascript:void(0)" onclick="requestGpsPosition(true)" class="text-slate-400 hover:text-slate-200 underline underline-offset-4 decoration-white/20 transition-colors whitespace-nowrap">重新定位</a>
       </div>
     </div>
 
