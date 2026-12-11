@@ -960,12 +960,12 @@
       "readMoreText": "Read",
       "keyTakeawaysZh": [
         "冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。",
-        "鋼釘胎並非無敵！在遭遇鏡面黑冰（Black Ice）時，行車時速應主動降至 50-60km/h，並拉開 3 倍跟車距離。",
+        "鋼釘胎並非無敵！遇到鏡面黑冰時應依路況大幅減速並增加跟車距離，任何固定時速都不能保證安全。",
         "冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。"
       ],
       "keyTakeawaysEn": [
         "Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.",
-        "Studded tires cannot defy physics on black ice; reduce cruising speed to 50-60 km/h and triple following distance.",
+        "Studded tires cannot guarantee grip on black ice. Slow down substantially for conditions and increase following distance; no fixed speed guarantees safety.",
         "Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
       ],
       "inlineAffiliate": {
@@ -985,8 +985,8 @@
         {
           "headingZh": "三大關鍵實戰步驟與應對原則",
           "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。\n • 鋼釘胎並非無敵！在遭遇鏡面黑冰（Black Ice）時，行車時速應主動降至 50-60km/h，並拉開 3 倍跟車距離。\n • 冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。",
-          "bodyEn": " • Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.\n • Studded tires cannot defy physics on black ice; reduce cruising speed to 50-60 km/h and triple following distance.\n • Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
+          "bodyZh": " • 冰島法律規定每年 11 月 1 日至 4 月 15 日間，租車公司必須配備冬季合格雪胎或金屬鋼釘雪胎。\n • 鋼釘胎並非無敵！遇到鏡面黑冰時應依路況大幅減速並增加跟車距離，任何固定時速都不能保證安全。\n • 冰島租車通常不提供且不建議一般觀光客自行安裝雪鏈，因斷裂雪鏈會直接擊碎煞車油管與輪拱。",
+          "bodyEn": " • Icelandic law mandates winter tires or studded tires from Nov 1 to Apr 15 across all rental fleets.\n • Studded tires cannot guarantee grip on black ice. Slow down substantially for conditions and increase following distance; no fixed speed guarantees safety.\n • Rental companies discourage loose snow chains, as broken links often sever brake lines and wheel arches."
         },
         {
           "headingZh": "裝備、行程與自駕連動建議",
@@ -1624,19 +1624,19 @@
       "readTimeEn": "6 MIN READ",
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately.",
-      "summaryZh": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
-      "summary": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
+      "summaryEn": "Contact 112 for accidents, injuries or hypothermia risk. Prepare for emergency SMS and offline GPS reporting; weak reception does not guarantee delivery, so check for a reply.",
+      "summaryZh": "遇到車輛事故、人員受傷或失溫風險，先聯絡 112。本文整理 SMS 報案、離線 GPS 定位與通報範例；弱訊號不代表簡訊一定送達，報案後仍需確認回覆。",
+      "summary": "遇到車輛事故、人員受傷或失溫風險，先聯絡 112。本文整理 SMS 報案、離線 GPS 定位與通報範例；弱訊號不代表簡訊一定送達，報案後仍需確認回覆。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。",
-        "向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。",
-        "打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。"
+        "112 可免費撥打，也接受 SMS；無法維持通話時可嘗試簡訊，但完全沒有行動網路覆蓋時仍可能無法送出。純數據 eSIM 不一定支援電話或 SMS。",
+        "先說明傷者狀況與總人數，再報精確經緯度、道路或地標，以及車型、車號與顏色；座標範例 64.0163° N, 16.9667° W 不能當作目前位置。",
+        "開啟定位權限，在手機指南針或支援離線定位的地圖查看 GPS 座標；無行動數據仍可接收衛星訊號，但定位需要時間，室內與峽谷可能不準。"
       ],
       "keyTakeawaysEn": [
-        "Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.",
-        "Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.",
-        "Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
+        "Try calling 112 first. SMS may help when a call cannot be sustained, but still requires cellular coverage; data-only eSIMs may not support standard calls or SMS.",
+        "Report injuries and head count, current coordinates, road or landmark, and vehicle details. Example coordinates are for format only; report your current position.",
+        "Enable location permissions and check coordinates in a compass or an offline-capable map. GPS reception does not require mobile data, but a fix can take time and accuracy may be poor indoors or in canyons."
       ],
       "inlineAffiliate": {
         "type": "activity",
@@ -1649,14 +1649,14 @@
         {
           "headingZh": "實戰背景與核心原則",
           "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "當車輛翻出路基、暖氣故障或人員受傷，撥打 112 是唯一的救命熱線。如何在手機微弱訊號下發送 112 簡訊，並向救難隊準確報出 GPS 經緯度小數點點位。",
-          "bodyEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately."
+          "bodyZh": "遇到車輛事故、人員受傷或失溫風險，先聯絡 112。本文整理 SMS 報案、離線 GPS 定位與通報範例；弱訊號不代表簡訊一定送達，報案後仍需確認回覆。",
+          "bodyEn": "Contact 112 for accidents, injuries or hypothermia risk. Prepare for emergency SMS and offline GPS reporting; weak reception does not guarantee delivery, so check for a reply."
         },
         {
           "headingZh": "三大關鍵實戰步驟與應對原則",
           "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。\n • 向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。\n • 打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。",
-          "bodyEn": " • Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.\n • Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.\n • Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
+          "bodyZh": " • 112 可免費撥打，也接受 SMS；無法維持通話時可嘗試簡訊，但完全沒有行動網路覆蓋時仍可能無法送出。純數據 eSIM 不一定支援電話或 SMS。\n • 先說明傷者狀況與總人數，再報精確經緯度、道路或地標，以及車型、車號與顏色；座標範例 64.0163° N, 16.9667° W 不能當作目前位置。\n • 開啟定位權限，在手機指南針或支援離線定位的地圖查看 GPS 座標；無行動數據仍可接收衛星訊號，但定位需要時間，室內與峽谷可能不準。",
+          "bodyEn": " • Try calling 112 first. SMS may help when a call cannot be sustained, but still requires cellular coverage; data-only eSIMs may not support standard calls or SMS.\n • Report injuries and head count, current coordinates, road or landmark, and vehicle details. Example coordinates are for format only; report your current position.\n • Enable location permissions and check coordinates in a compass or an offline-capable map. GPS reception does not require mobile data, but a fix can take time and accuracy may be poor indoors or in canyons."
         },
         {
           "headingZh": "裝備、行程與自駕連動建議",
@@ -1665,8 +1665,8 @@
           "bodyEn": "Recommended field trip integration: Katla Super Jeep Tour. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
         }
       ],
-      "url": "article-112-emergency.html",
-      "readMoreUrl": "article-112-emergency.html"
+      "url": "article-miss-turn-u-turn.html",
+      "readMoreUrl": "article-miss-turn-u-turn.html"
     },
     {
       "id": "vol-26-f-road-river-crossings:-wading",
@@ -1686,19 +1686,19 @@
       "readTimeEn": "6 MIN READ",
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Navigating unbridged glacial torrents en route to Landmannalaugar demands rigorous technical acumen. Standard rental insurances universally exclude water ingestion damage, leaving drivers on the hook for €30,000 engine replacements.",
-      "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面不可一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
-      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。租車公司全面不可一般 SUV 渡河，即便特准 Super Jeep 涉水引擎進水保險亦不理賠！",
+      "summaryEn": "Highland routes may involve unbridged rivers. Check rental permission, vehicle suitability and current conditions. Water-related engine damage is commonly excluded; turn back if uncertain or choose a professional Highland tour.",
+      "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
+      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "一般都市 SUV 不可渡河＋全險絕對免責：即便租用核准走 F-Road 的高底盤越野車，引擎吸入河水（Hydro-lock）與底盤損壞在全島所有車險（含零自負額全險）皆列為絕對不理賠項目，修復費動輒 €15,000–€35,000 歐元。",
-        "排氣管與進氣口涉水紅線：水深一旦超過輪胎高度的一半（約 35–40 cm）或接近引擎蓋下緣進氣口，原廠四驅車必須立即折返，不可冒險下水。",
-        "順水斜向（下游 30–45 度）低速等速推進：切入 4L 低速四驅並鎖定一檔，沿前車胎痕朝下游方向呈 30–45 度斜角以 5–10 km/h 穩定推進，忌河中央停車或換檔。"
+        "一般都市 SUV 不適合渡河；即便車輛獲准行駛 F-Road，仍需逐項確認租車合約與涉水損壞的除外條款。",
+        "水深、流速與河床每天都可能改變，不能把固定水深或前車路線當成安全保證；無法判讀就折返，也不要徒步進入急流探測。",
+        "只有在路線開放、租車合約允許且具備合適車輛與經驗時才考慮通行；缺乏經驗者可改搭專業高地吉普車行程。"
       ],
       "keyTakeawaysEn": [
-        "Compact/urban SUVs are strictly prohibited from fording. Even for approved 4x4s, water damage and engine hydro-lock are 100% excluded across all Icelandic insurance policies, leaving renters personally liable for €15,000 to €35,000 in damages.",
-        "The half-wheel wading redline: if water depth exceeds halfway up the wheel rim (approx. 35–40 cm) or laps near the engine air intake, standard 4x4 vehicles must abort and turn back immediately.",
-        "Drive downstream at a 30–45 degree angle in low-range 4L (1st gear). Maintain a constant 5–10 km/h bow-wave speed following previous tire tracks; never stop or shift gears mid-river."
+        "Urban SUVs are unsuitable for river crossings. F-road approval alone does not establish permission to ford; check the rental agreement and water-damage exclusions.",
+        "Depth, current and riverbeds can change daily. Neither a fixed depth nor another vehicle path guarantees safety; turn back if unsure and do not enter fast water on foot.",
+        "Consider proceeding only when the road is open, the rental agreement permits it, and you have suitable equipment and experience. Inexperienced travelers can choose a professional Highland tour."
       ],
       "inlineAffiliate": {
         "type": "activity",
