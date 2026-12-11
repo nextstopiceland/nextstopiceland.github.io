@@ -1122,10 +1122,30 @@
       updateStatusText();
     }
 
+    const TRIP_FLIGHT_ROUTES = {
+      'TPE': { slug: 'taipei-to-reykjavik', code: 'tpe' },
+      'HKG': { slug: 'hong-kong-to-reykjavik', code: 'hkg' },
+      'TYO': { slug: 'tokyo-to-reykjavik', code: 'tyo' },
+      'ICN': { slug: 'seoul-to-reykjavik', code: 'sel' },
+      'SIN': { slug: 'singapore-to-reykjavik', code: 'sin' },
+      'KUL': { slug: 'kuala-lumpur-to-reykjavik', code: 'kul' },
+      'LON': { slug: 'london-to-reykjavik', code: 'lon' },
+      'AMS': { slug: 'amsterdam-to-reykjavik', code: 'ams' },
+      'FRA': { slug: 'frankfurt-to-reykjavik', code: 'fra' },
+      'CPH': { slug: 'copenhagen-to-reykjavik', code: 'cph' },
+      'PAR': { slug: 'paris-to-reykjavik', code: 'par' },
+      'HEL': { slug: 'helsinki-to-reykjavik', code: 'hel' }
+    };
+
+    function buildTripFlightUrl(cityCode) {
+      const route = TRIP_FLIGHT_ROUTES[cityCode] || TRIP_FLIGHT_ROUTES['TPE'];
+      const host = currentLang === 'en' ? 'https://www.trip.com' : 'https://tw.trip.com';
+      const localeParams = currentLang === 'en' ? 'locale=en-US' : 'curr=TWD&locale=zh-TW';
+      return `${host}/flights/${route.slug}/tickets-${route.code}-rek?dcity=${route.code}&acity=rek&${localeParams}&Allianceid=15214&sid=1209576`;
+    }
+
     function submitFlightSearch() {
-      const targetUrl = selectedMode === 'B'
-        ? 'https://expedia.tpk.lu/64QomGwo'
-        : 'https://trip.tpk.lu/RWP6CDNv';
+      const targetUrl = buildTripFlightUrl(selectedCityCode);
       window.open(targetUrl, '_blank', 'noopener,noreferrer');
     }
 
