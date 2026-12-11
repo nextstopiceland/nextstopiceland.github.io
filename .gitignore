@@ -1,0 +1,19 @@
+# ---- IDE（Android Studio / IntelliJ / VS Code）----
+.idea/
+*.iml
+.vscode/
+
+# ---- 作業系統 ----
+.DS_Store
+Thumbs.db
+*~
+
+# ---- 相依與建置產物 ----
+node_modules/
+dist/
+build/
+
+# ---- 本機環境與暫存 ----
+.env
+.env.local
+*.log
