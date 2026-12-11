@@ -21,13 +21,13 @@
     navContainer.id = 'floating-quick-nav';
     navContainer.className = 'fixed bottom-6 left-6 z-40 flex items-center gap-2 transition-all duration-300';
     navContainer.innerHTML = `
-      <button onclick="smartGoBack()" 
-              class="px-4 py-2.5 bg-[#06101c]/95 hover:bg-[#0c1f36] border border-cyan-400/50 text-cyan-300 hover:text-white backdrop-blur-md shadow-2xl text-xs font-mono tracking-wider flex items-center gap-2 transition-all group">
-        <span>返回文章列表 Back</span>
-      </button>
-      <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-              class="p-2.5 bg-[#06101c]/95 hover:bg-[#0c1f36] border border-white/20 text-slate-300 hover:text-white backdrop-blur-md shadow-2xl text-xs transition-all">
-        <span>回頂部</span>
+      <a href="articles.html" onclick="smartGoBack(); return false;"
+         class="text-cyan-300 hover:text-white text-xs underline underline-offset-4">
+        文章列表
+      </a>
+      <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+              class="text-slate-300 hover:text-white text-xs underline underline-offset-4">
+        回頂部
       </button>
     `;
     document.body.appendChild(navContainer);
@@ -45,90 +45,44 @@
 
     if (articles.length === 0) return;
 
-    // 找到當前文章索引
-    const currentIndex = articles.findIndex(a => {
-      const u = a.url || a.readMoreUrl || '';
-      return u.includes(currentFilename);
-    });
+    const currentIndex = articles.findIndex(article => article.url === currentFilename);
+    if (currentIndex < 0) return;
 
-    const prevArticle = currentIndex > 0 ? articles[currentIndex - 1] : articles[articles.length - 1];
-    const nextArticle = currentIndex < articles.length - 1 ? articles[currentIndex + 1] : articles[0];
-
-    // 隨機選出 2 篇同系列或精選延伸推薦
-    const currentMeta = currentIndex >= 0 ? articles[currentIndex] : articles[0];
-    const otherArticles = articles.filter(a => a.id !== currentMeta.id);
-    const related1 = otherArticles[(currentIndex + 3) % otherArticles.length];
-    const related2 = otherArticles[(currentIndex + 7) % otherArticles.length];
+    const current = articles[currentIndex];
+    const previous = articles[(currentIndex + articles.length - 1) % articles.length];
+    const next = articles[(currentIndex + 1) % articles.length];
+    const remaining = articles.filter(article => article !== current);
+    const sameSeries = remaining.filter(article => article.seriesId === current.seriesId);
+    const related = [...new Set([...sameSeries, ...remaining])].slice(0, 2);
+    const linkClass = 'text-cyan-300 hover:text-white underline underline-offset-4';
 
     root.innerHTML = `
-      <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 border-t border-white/10 space-y-10" id="related-reading-section">
-        <!-- 頂部上一篇 / 下一篇快速切換 -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <!-- 上一篇 -->
-          <a href="${prevArticle.url || '#'}" 
-             class="group p-5 bg-white/[0.02] hover:bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 transition-all flex items-center justify-between">
-            <div class="space-y-1">
-              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest block">
-                PREVIOUS ISSUE
-              </span>
-              <h4 class="text-sm font-editorial text-white group-hover:text-cyan-200 transition-colors line-clamp-1">
-                ${prevArticle.volNumber || prevArticle.volume} · ${prevArticle.titleZh || prevArticle.titleEn}
-              </h4>
-            </div>
-          </a>
-
-          <!-- 下一篇 -->
-          <a href="${nextArticle.url || '#'}" 
-             class="group p-5 bg-white/[0.02] hover:bg-white/[0.05] border border-white/10 hover:border-cyan-400/40 transition-all flex items-center justify-between text-right">
-            <div class="space-y-1">
-              <span class="text-[10px] font-mono text-cyan-400 uppercase tracking-widest block text-right">
-                NEXT ISSUE
-              </span>
-              <h4 class="text-sm font-editorial text-white group-hover:text-cyan-200 transition-colors line-clamp-1">
-                ${nextArticle.volNumber || nextArticle.volume} · ${nextArticle.titleZh || nextArticle.titleEn}
-              </h4>
-            </div>
-          </a>
-        </div>
-
-        <!-- 延伸閱讀深度專題 (2 篇圖文大卡) -->
-        <div class="space-y-4">
-          <div class="flex items-center justify-between pb-3 border-b border-white/10">
+      <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-white/10 space-y-6"
+               id="related-reading-section">
+        <h2 class="font-editorial text-2xl text-white" lang="en">Continue Reading</h2>
+        <p class="text-sm text-slate-300" lang="zh-Hant">延伸閱讀</p>
+        <nav class="grid gap-5 sm:grid-cols-2" aria-label="上一篇與下一篇">
+          ${[[previous, '上一篇'], [next, '下一篇']].map(([article, label]) => `
             <div>
-              <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block">CONTINUE EXPEDITION</span>
-              <h3 class="font-editorial text-2xl text-white">延伸深度閱讀推薦 (Recommended Dispatches)</h3>
+              <p class="text-xs text-slate-400">${label}</p>
+              <a class="${linkClass} text-sm" href="${article.url}">${article.titleZh}</a>
             </div>
-            <a href="articles.html" class="text-xs font-mono text-cyan-300 hover:text-white underline underline-offset-4">
-              瀏覽全部 51 篇專刊
-            </a>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- 推薦 1 -->
-            <a href="${related1.url || '#'}" class="group border border-white/15 bg-white/[0.03] hover:border-cyan-400/50 transition-all overflow-hidden flex flex-col justify-between">
-              <div class="aspect-[16/9] overflow-hidden bg-slate-900">
-                <img src="${related1.coverImage}" alt="${related1.titleZh}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          `).join('')}
+        </nav>
+        <div class="grid gap-4 sm:grid-cols-2">
+          ${related.map(article => `
+            <div class="border border-white/15">
+              <img src="${article.coverImage}" alt="" loading="lazy" class="w-full aspect-video object-cover">
+              <div class="p-4">
+                <h3 class="font-editorial text-xl text-white" lang="en">${article.titleEn}</h3>
+                <p class="mt-1 text-sm" lang="zh-Hant">
+                  <a class="${linkClass}" href="${article.url}">${article.titleZh}</a>
+                </p>
               </div>
-              <div class="p-5 space-y-2">
-                <span class="text-[10px] font-mono text-cyan-400 uppercase">${related1.volNumber || related1.volume} · ${related1.categoryZh || '極地專刊'}</span>
-                <h4 class="font-editorial text-lg text-white group-hover:text-cyan-200 transition-colors line-clamp-1">${related1.titleZh}</h4>
-                <p class="text-xs text-slate-400 font-light line-clamp-2">${related1.summaryZh}</p>
-              </div>
-            </a>
-
-            <!-- 推薦 2 -->
-            <a href="${related2.url || '#'}" class="group border border-white/15 bg-white/[0.03] hover:border-cyan-400/50 transition-all overflow-hidden flex flex-col justify-between">
-              <div class="aspect-[16/9] overflow-hidden bg-slate-900">
-                <img src="${related2.coverImage}" alt="${related2.titleZh}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-              </div>
-              <div class="p-5 space-y-2">
-                <span class="text-[10px] font-mono text-cyan-400 uppercase">${related2.volNumber || related2.volume} · ${related2.categoryZh || '極地專刊'}</span>
-                <h4 class="font-editorial text-lg text-white group-hover:text-cyan-200 transition-colors line-clamp-1">${related2.titleZh}</h4>
-                <p class="text-xs text-slate-400 font-light line-clamp-2">${related2.summaryZh}</p>
-              </div>
-            </a>
-          </div>
+            </div>
+          `).join('')}
         </div>
+        <a href="articles.html" class="${linkClass} text-sm">瀏覽全部文章</a>
       </section>
     `;
 

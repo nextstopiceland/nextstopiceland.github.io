@@ -2,7 +2,7 @@
  * 全站共用分潤自動分流與超連結渲染模組
  * All-in-One Global Affiliate Router & In-Text Link Engine
  * 專為歐美與全球高端探險客群配置
- * 核心合作夥伴：GetYourGuide (Partner ID: 0P5GPUI) / Booking.com / DiscoverCars / Google Flights
+ * 核心合作夥伴：GetYourGuide (Partner ID: OP5GPUI) / Booking.com / DiscoverCars / Google Flights
  */
 
 // 1. 全域分潤設定檔（來源標記 Sub ID: iceland）
@@ -14,7 +14,7 @@ const AFFILIATE_LINKS = {
   tripAuroraCruise: "https://www.trip.com/things-to-do/list?pagetype=city&keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E6%A5%B5%E5%85%89%E9%81%8A%E8%88%B9&Allianceid=15214&sid=1209576",
   viator: "https://viator.tpk.lu/KrJ8bIUq",
   expedia: "https://expedia.tpk.lu/PTbOX3Xd",
-  getyourguide: "https://www.getyourguide.com/s/?q=Iceland&partner_id=0P5GPUI&utm_medium=online_publisher",
+  getyourguide: "https://www.getyourguide.com/s/?q=Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
   klook: "https://klook.tpk.lu/EkxDQluo",
   yesim: "https://yesim.tpk.lu/uxKeJN2v",
   discovercars: "https://discovercars.tpk.lu/4aAHhYDx",
@@ -36,7 +36,7 @@ const AFFILIATE_LINKS = {
 
 const AFFILIATE_CONFIG = {
   // 1. GetYourGuide 官方合作夥伴 ID（已開通分潤追蹤碼）
-  gygPartnerId: "0P5GPUI",
+  gygPartnerId: "OP5GPUI",
   gygMedium: "online_publisher",
 
   // 2. Booking.com 官方聯盟合作變數（預留填入例如 "aid=XXXXXXX" 或 "XXXXXXX"）
@@ -83,11 +83,11 @@ const TRIP_ICELAND_ALL_URL = "https://trip.tpk.lu/RWP6CDNv";
 // 冰島極地探索 8 大自然奇觀專屬分潤直達連結（Sub ID: iceland）
 const ARCTIC_EXPEDITION_LINKS = {
   gullfossGeysir: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   seljalandsfossWaterfall: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   skogafossWaterfall: {
@@ -103,15 +103,15 @@ const ARCTIC_EXPEDITION_LINKS = {
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   fagradalsfjallVolcano: {
-    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   vestmannaeyjarVolcanoIsland: {
-    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
     hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   dettifossDiamondCircle: {
-    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=0P5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=OP5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   }
 };
@@ -199,6 +199,17 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   const kwEn = (keywordEn || '').trim();
   const kwZh = (keywordZh || '').trim() || kwEn;
   const t = (type || 'activity').toLowerCase();
+
+  if (isArticleSurface()) {
+    if (['hotel', 'stay', 'cabin', 'cottage', 'accommodation', 'booking'].includes(t)) return 'https://hotels.tpk.lu/uK6ia0Jf';
+    if (['car', 'rental', '4x4', 'drive', 'discovercars', 'campervan', 'motorhome', 'camper', 'gocampers'].includes(t)) return 'https://discovercars.tpk.lu/sUldB222';
+    if (['flight', 'airline', 'airfare', 'expedia'].includes(t)) return 'https://expedia.tpk.lu/64QomGwo';
+    if (['yesim', 'esim', 'sim'].includes(t)) return 'https://yesim.tpk.lu/uMFlbh7Z';
+    if (['charter', 'private-tour', 'viator'].includes(t)) return 'https://viator.tpk.lu/j9gLhFjQ';
+    if (['transfer', 'private-transfer', 'chauffeur', 'activity', 'tour', 'spa', 'glacier', 'aurora', 'getyourguide'].includes(t)) {
+      return buildGygSearchUrl(kwEn || 'Iceland tours and experiences', options.gygSpecificUrl || options.directUrl);
+    }
+  }
 
   // 若外部 options 直接傳入官方直連網址（如 Guide to Iceland / Arctic Adventures / GetYourGuide 直連）
   if (options.directUrl || options.operatorUrl || options.guideToIcelandUrl || options.arcticAdventuresUrl) {
@@ -326,17 +337,21 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
 }
 
 /**
- * GetYourGuide 動態搜尋深連結產生器 (Partner ID: 0P5GPUI)
+ * GetYourGuide 動態搜尋深連結產生器 (Partner ID: OP5GPUI)
  * @param {string} keyword - 英文搜尋關鍵字
  * @param {string} [gygSpecificUrl] - 若已有明確設定的專屬 GetYourGuide 網址則優先使用
  * @returns {string}
  */
 function buildGygSearchUrl(keyword, gygSpecificUrl) {
   if (gygSpecificUrl && typeof gygSpecificUrl === 'string' && gygSpecificUrl.trim()) {
-    return gygSpecificUrl.trim();
+    return gygSpecificUrl.trim().replace(/([?&]partner_id=)0P5GPUI(?=&|$)/, '$1OP5GPUI');
   }
   const q = (keyword && typeof keyword === 'string' && keyword.trim()) ? keyword.trim() : 'Iceland';
-  return `https://www.getyourguide.com/s/?q=${encodeURIComponent(q)}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+  return `https://www.getyourguide.com/s/?q=${encodeURIComponent(q)}&partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
+}
+
+function isArticleSurface() {
+  return typeof window !== 'undefined' && /\/(?:articles|article-[^/]+)\.html$/i.test(window.location.pathname);
 }
 
 if (typeof window !== 'undefined') {
@@ -418,7 +433,7 @@ function bindAffiliateTextLinks(root = document) {
 
 // 支援全域掛載與自動監聽
 /**
- * 文章內文重點景點與體驗自動連結（以 GetYourGuide partner_id=0P5GPUI 為主）
+ * 文章內文重點景點與體驗自動連結（以 GetYourGuide partner_id=OP5GPUI 為主）
  * 每篇文章對每個關鍵景點僅自動轉換首次出現的純文字，避免過度干擾閱讀
  */
 const ARTICLE_LANDMARK_GYG_MAP = [
@@ -434,7 +449,22 @@ const ARTICLE_LANDMARK_GYG_MAP = [
   { term: '冰河湖', kw: 'Jokulsarlon Glacier Lagoon Tour Iceland' },
   { term: '藍湖溫泉', kw: 'Blue Lagoon Iceland Admission Transfer' },
   { term: '天空之湖', kw: 'Sky Lagoon Iceland Admission' },
-  { term: '米湖溫泉', kw: 'Myvatn Nature Baths Iceland' }
+  { term: '米湖溫泉', kw: 'Myvatn Nature Baths Iceland' },
+  { term: '秘密溫泉', kw: 'Secret Lagoon Iceland admission' },
+  { term: '克勞馬溫泉', kw: 'Krauma Iceland admission' },
+  { term: '直升機', kw: 'Iceland helicopter tour' },
+  { term: '自然風光', url: 'expeditions.html' },
+  { term: '自駕路線', url: 'routes-drive.html' },
+  { term: '天氣路況', url: 'routes-drive.html' },
+  { term: '極光預報', url: 'aurora.html' },
+  { term: '冰川與溫泉', url: 'glaciers-spas.html' },
+  { term: '超市', url: 'dining.html' },
+  { term: '歷史文化', url: 'articles.html' },
+  { term: '露營車', type: 'campervan' },
+  { term: '租車比價', type: 'car' },
+  { term: '機票比價', type: 'flight' },
+  { term: '極光木屋', type: 'hotel' },
+  { term: 'eSIM 網卡', type: 'esim' }
 ];
 
 function autoLinkArticleLandmarks() {
@@ -442,12 +472,13 @@ function autoLinkArticleLandmarks() {
   const path = (window.location && window.location.pathname) ? window.location.pathname : '';
   if (!/article-[^/]+\.html$/i.test(path)) return;
 
-  const containers = document.querySelectorAll('article p, main p');
+  const containers = document.querySelectorAll('body > section p, article p, main p');
   if (!containers.length) return;
 
   const linkedTerms = new Set();
   containers.forEach((p) => {
-    if (p.closest('header, footer, nav, #article-bottom-esim-banner')) return;
+    if (p.closest('header, footer, nav, #article-travel-resources, #article-faq, #article-geo-checklist, #article-bottom-esim-banner')) return;
+    if (p.closest('[data-i18n], [data-en], [data-zh]')) return;
     const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null);
     const textNodes = [];
     let node;
@@ -471,9 +502,11 @@ function autoLinkArticleLandmarks() {
         if (before) frag.appendChild(document.createTextNode(before));
 
         const a = document.createElement('a');
-        a.href = buildGygSearchUrl(entry.kw);
-        a.target = '_blank';
-        a.rel = 'noopener noreferrer';
+        a.href = entry.url || (entry.type ? getAffiliateUrl(entry.type) : buildGygSearchUrl(entry.kw));
+        if (!entry.url) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
         a.className = 'text-cyan-300 underline underline-offset-4 decoration-cyan-400/50 hover:text-white hover:decoration-white transition-colors';
         a.textContent = entry.term;
         frag.appendChild(a);
