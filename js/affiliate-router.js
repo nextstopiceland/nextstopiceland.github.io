@@ -1,23 +1,23 @@
 /**
- * 全站共用合作自動分流與超連結渲染模組
+ * 全站共用分潤自動分流與超連結渲染模組
  * All-in-One Global Affiliate Router & In-Text Link Engine
  * 專為歐美與全球高端探險客群配置
- * 核心合作夥伴：GetYourGuide (Partner ID: OP5GPUI) / Hotels.com / DiscoverCars
+ * 核心合作夥伴：GetYourGuide (Partner ID: 0P5GPUI) / Booking.com / DiscoverCars / Google Flights
  */
 
-// 1. 全域合作設定檔（來源標記 Sub ID: iceland）
-// 全域合作直連對照表 (AFFILIATE_LINKS)
+// 1. 全域分潤設定檔（來源標記 Sub ID: iceland）
+// 全域分潤直連對照表 (AFFILIATE_LINKS)
 const AFFILIATE_LINKS = {
-  booking: "https://hotels.tpk.lu/uK6ia0Jf",
+  booking: "https://booking.tpk.lu/qRvIBvba",
   trip: "https://trip.tpk.lu/RWP6CDNv",
   tripFlights: "https://trip.tpk.lu/MNHzbzCf",
   tripAuroraCruise: "https://www.trip.com/things-to-do/list?pagetype=city&keyword=%E9%9B%B7%E5%85%8B%E9%9B%85%E7%B6%AD%E5%85%8B%E6%A5%B5%E5%85%89%E9%81%8A%E8%88%B9&Allianceid=15214&sid=1209576",
-  viator: "https://viator.tpk.lu/j9gLhFjQ",
-  expedia: "https://expedia.tpk.lu/64QomGwo",
-  getyourguide: "https://www.getyourguide.com/s/?q=Iceland&partner_id=OP5GPUI&utm_medium=online_publisher",
+  viator: "https://viator.tpk.lu/KrJ8bIUq",
+  expedia: "https://expedia.tpk.lu/PTbOX3Xd",
+  getyourguide: "https://www.getyourguide.com/s/?q=Iceland&partner_id=0P5GPUI&utm_medium=online_publisher",
   klook: "https://klook.tpk.lu/EkxDQluo",
-  yesim: "https://yesim.tpk.lu/uMFlbh7Z",
-  discovercars: "https://discovercars.tpk.lu/sUldB222",
+  yesim: "https://yesim.tpk.lu/uxKeJN2v",
+  discovercars: "https://discovercars.tpk.lu/4aAHhYDx",
   airalo: "https://airalo.tpk.lu/PPPaQvcZ",
   tripEsim: "https://trip.tpk.lu/DryyaJzj",
   klookEsim: "https://klook.tpk.lu/4PYLPC8Z",
@@ -28,15 +28,15 @@ const AFFILIATE_LINKS = {
   goRentals: "https://www.gorentals.is/?ref=himydream",
   campervanPlanet: "https://www.campervanplanet.com/iceland-rv-rental",
   // 向後相容別名
-  discoverCars: "https://discovercars.tpk.lu/sUldB222",
-  hotels: "https://hotels.tpk.lu/uK6ia0Jf",
+  discoverCars: "https://discovercars.tpk.lu/4aAHhYDx",
+  hotels: "https://booking.tpk.lu/qRvIBvba",
   tripadvisor: "https://tripadvisor.tpk.lu/EaPQmZiF",
   kkday: "https://kkday.tpk.lu/SZ7kd8Gl"
 };
 
 const AFFILIATE_CONFIG = {
-  // 1. GetYourGuide 官方合作夥伴 ID（已開通合作追蹤碼）
-  gygPartnerId: "OP5GPUI",
+  // 1. GetYourGuide 官方合作夥伴 ID（已開通分潤追蹤碼）
+  gygPartnerId: "0P5GPUI",
   gygMedium: "online_publisher",
 
   // 2. Booking.com 官方聯盟合作變數（預留填入例如 "aid=XXXXXXX" 或 "XXXXXXX"）
@@ -64,10 +64,10 @@ const AFFILIATE_CONFIG = {
   tripParams: ""
 };
 
-// Trip.com 飯店合作專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
+// Trip.com 飯店分潤專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
 let TRIP_AFFILIATE_QUERY = 'Allianceid=15214&sid=1209576';
 
-// Trip.com 冰島冰川與冰洞體驗專屬合作連結（Sub ID: iceland）
+// Trip.com 冰島冰川與冰洞體驗專屬分潤連結（Sub ID: iceland）
 const TRIP_GLACIER_LINKS = {
   skaftafell: "https://trip.tpk.lu/RWP6CDNv",
   detail114372473: "https://trip.tpk.lu/RWP6CDNv",
@@ -77,54 +77,54 @@ const TRIP_GLACIER_LINKS = {
   snaefellsjokull: "https://trip.tpk.lu/RWP6CDNv"
 };
 
-// Trip.com 冰島全區飯店搜尋合作總覽頁（Sub ID: iceland）
+// Trip.com 冰島全區飯店搜尋分潤總覽頁（Sub ID: iceland）
 const TRIP_ICELAND_ALL_URL = "https://trip.tpk.lu/RWP6CDNv";
 
-// 冰島極地探索 8 大自然奇觀專屬合作直達連結（Sub ID: iceland）
+// 冰島極地探索 8 大自然奇觀專屬分潤直達連結（Sub ID: iceland）
 const ARCTIC_EXPEDITION_LINKS = {
   gullfossGeysir: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   seljalandsfossWaterfall: {
-    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Iceland+South+Coast+Waterfalls+Day+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   skogafossWaterfall: {
     tour: "https://trip.tpk.lu/RWP6CDNv",
-    hotel: "https://hotels.tpk.lu/uK6ia0Jf"
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   reynisfjaraBlackBeach: {
     tour: "https://trip.tpk.lu/RWP6CDNv",
-    hotel: "https://hotels.tpk.lu/uK6ia0Jf"
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   jokulsarlonDiamondBeach: {
     tour: "https://trip.tpk.lu/RWP6CDNv",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   fagradalsfjallVolcano: {
-    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Fagradalsfjall+Volcano+Hike+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   },
   vestmannaeyjarVolcanoIsland: {
-    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
-    hotel: "https://hotels.tpk.lu/uK6ia0Jf"
+    tour: "https://www.getyourguide.com/s/?q=Westman+Islands+Vestmannaeyjar+Tour&partner_id=0P5GPUI&utm_medium=online_publisher",
+    hotel: "https://booking.tpk.lu/qRvIBvba"
   },
   dettifossDiamondCircle: {
-    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=OP5GPUI&utm_medium=online_publisher",
+    tour: "https://www.getyourguide.com/s/?q=Diamond+Circle+Dettifoss+Tour+Akureyri&partner_id=0P5GPUI&utm_medium=online_publisher",
     charter: "https://trip.tpk.lu/RWP6CDNv"
   }
 };
 
-// Booking.com 4 大極光旅宿專屬直達合作搜尋連結（Sub ID: iceland）
+// Booking.com 4 大極光旅宿專屬直達分潤搜尋連結（Sub ID: iceland）
 const BOOKING_AURORA_LODGE_LINKS = {
-  panoramaGlassLodge: "https://hotels.tpk.lu/uK6ia0Jf",
-  theRetreatBlueLagoon: "https://hotels.tpk.lu/uK6ia0Jf",
-  torfhusRetreat: "https://hotels.tpk.lu/uK6ia0Jf",
-  bubble5MillionStar: "https://hotels.tpk.lu/uK6ia0Jf"
+  panoramaGlassLodge: "https://booking.tpk.lu/qRvIBvba",
+  theRetreatBlueLagoon: "https://booking.tpk.lu/qRvIBvba",
+  torfhusRetreat: "https://booking.tpk.lu/qRvIBvba",
+  bubble5MillionStar: "https://booking.tpk.lu/qRvIBvba"
 };
 
-// Trip.com 冰島「亞洲精選」4 大熱門行程專屬合作連結（Allianceid=15214&sid=1209576）
+// Trip.com 冰島「亞洲精選」4 大熱門行程專屬分潤連結（Allianceid=15214&sid=1209576）
 const TRIP_ASIA_TOUR_LINKS = {
   southCoastWaterfallsBlackBeach: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E5%8D%97%E5%B2%B8%E7%80%91%E5%B8%83%E8%88%87%E9%BB%91%E6%B2%99%E7%81%98%E4%B8%80%E6%97%A5%E9%81%8A&Allianceid=15214&sid=1209576",
   skaftafellGlacierHike: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%8D%A1%E5%A4%AB%E5%A1%94%E5%B1%B1%E5%86%B0%E5%B7%9D%E5%81%A5%E8%A1%8C&Allianceid=15214&sid=1209576",
@@ -132,7 +132,7 @@ const TRIP_ASIA_TOUR_LINKS = {
   winterSouthCoast3DayIceCaveAurora: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E8%97%8D%E5%86%B0%E6%B4%9E%EF%BC%8B%E5%86%B0%E6%B2%B3%E6%B9%96%EF%BC%8B%E6%A5%B5%E5%85%89&Allianceid=15214&sid=1209576"
 };
 
-// Trip.com 8 大頂級極光小屋專屬直達合作連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
+// Trip.com 8 大頂級極光小屋專屬直達分潤連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
 const TRIP_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   theRetreatBlueLagoon: "https://tw.trip.com/hotels/list?keyword=The%20Retreat%20at%20Blue%20Lagoon%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
@@ -145,7 +145,7 @@ const TRIP_AURORA_LODGE_LINKS = {
 };
 
 /**
- * 取得 Trip.com 冰島飯店專屬追蹤合作 URL（Sub ID: iceland）
+ * 取得 Trip.com 冰島飯店專屬追蹤分潤 URL（Sub ID: iceland）
  * @param {string} hotelNameEn - 飯店英文或正式官方名稱
  * @returns {string} Trip.com 專屬追蹤 URL
  */
@@ -185,14 +185,14 @@ function appendQueryParams(baseUrl, paramsStr) {
 }
 
 /**
- * 核心分流函式：依照分類輸出對應平台的搜尋直達與合作連結
+ * 核心分流函式：依照分類輸出對應平台的搜尋直達與分潤連結
  * 全站中英文雙語統一導向歐美與冰島權威平台
  * 
  * @param {'activity' | 'tour' | 'spa' | 'aurora' | 'glacier' | 'hotel' | 'stay' | 'car' | 'campervan' | 'flight'} type - 類別
  * @param {string} keywordEn - 英文搜尋關鍵字（例如 "Solheimajokull Glacier Hike"、"Vik"、"TPE"）
  * @param {string} keywordZh - 繁體中文搜尋關鍵字（例如 "索爾黑馬冰川健行"、"維克"、"台北"）
  * @param {object} [options] - 可選擴充設定（例如指定 directUrl, engine, lang 等）
- * @returns {string} 完整的直達搜尋與合作 URL
+ * @returns {string} 完整的直達搜尋與分潤 URL
  */
 function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   const lang = options.lang || getActiveLang();
@@ -241,7 +241,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 3.6. 【專車接送與包車 (transfer / private-transfer / chauffeur)】
-  // 導向冰島權威租車與專車比價（DiscoverCars / Trip.com），英文跳轉 GetYourGuide 帶入專屬合作參數
+  // 導向冰島權威租車與專車比價（DiscoverCars / Trip.com），英文跳轉 GetYourGuide 帶入專屬分潤參數
   if (['transfer', 'private-transfer', 'chauffeur'].includes(t)) {
     if (lang === 'zh') {
       if (options.platform === 'trip') {
@@ -315,20 +315,32 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
     return AFFILIATE_LINKS.wegotrip;
   }
 
-  // 3.8 【GetYourGuide 冰島體驗直連 (getyourguide)】
-  if (t === 'getyourguide') {
-    return AFFILIATE_LINKS.getyourguide;
+  // 3.8 【GetYourGuide 冰島體驗直連 (getyourguide / gyg)】
+  if (t === 'getyourguide' || t === 'gyg') {
+    return buildGygSearchUrl(kwEn || kwZh || 'Iceland', options.gygSpecificUrl || options.directUrl);
   }
 
   // 4. 【體驗與探險行程 (activity / tour / spa / aurora / glacier / expedition - 預設)】
-  // 通用關鍵字導向 GetYourGuide 冰島專屬追蹤短鏈（Sub ID: iceland），特定精準搜尋保留關鍵字直連
-  const gygQuery = kwEn || kwZh || '';
-  if (!gygQuery || ['iceland', 'iceland tours', '冰島', '冰島行程'].includes(gygQuery.toLowerCase())) {
-    return AFFILIATE_LINKS.getyourguide;
+  const gygQuery = kwEn || kwZh || 'Iceland';
+  return buildGygSearchUrl(gygQuery, options.gygSpecificUrl || options.directUrl);
+}
+
+/**
+ * GetYourGuide 動態搜尋深連結產生器 (Partner ID: 0P5GPUI)
+ * @param {string} keyword - 英文搜尋關鍵字
+ * @param {string} [gygSpecificUrl] - 若已有明確設定的專屬 GetYourGuide 網址則優先使用
+ * @returns {string}
+ */
+function buildGygSearchUrl(keyword, gygSpecificUrl) {
+  if (gygSpecificUrl && typeof gygSpecificUrl === 'string' && gygSpecificUrl.trim()) {
+    return gygSpecificUrl.trim();
   }
-  const gygHost = (lang === 'zh') ? 'https://www.getyourguide.com/zh-tw/s/' : 'https://www.getyourguide.com/s/';
-  const gygParams = `partner_id=${AFFILIATE_CONFIG.gygPartnerId}&utm_medium=${AFFILIATE_CONFIG.gygMedium}`;
-  return `${gygHost}?q=${encodeURIComponent(gygQuery).replace(/%20/g, '+')}&${gygParams}`;
+  const q = (keyword && typeof keyword === 'string' && keyword.trim()) ? keyword.trim() : 'Iceland';
+  return `https://www.getyourguide.com/s/?q=${encodeURIComponent(q)}&partner_id=0P5GPUI&utm_medium=online_publisher`;
+}
+
+if (typeof window !== 'undefined') {
+  window.buildGygSearchUrl = buildGygSearchUrl;
 }
 
 /**
@@ -347,8 +359,8 @@ function renderInlineLink(label, type, keywordEn, keywordZh, options = {}) {
   
   // 支援深色主題 (如 glass-dark) 或預設北歐極簡文字底線樣式
   const baseClass = options.theme === 'dark'
-    ? "font-medium text-cyan-300 underline decoration-cyan-400/50 underline-offset-4 hover:text-cyan-100 hover:decoration-cyan-300 transition-colors"
-    : "font-medium text-[#0e2439] underline decoration-sky-600/50 underline-offset-4 hover:text-sky-700 hover:decoration-sky-700 transition-colors";
+    ? "inline-flex items-center gap-0.5 font-medium text-cyan-300 underline decoration-cyan-400/50 underline-offset-4 hover:text-cyan-100 hover:decoration-cyan-300 transition-colors"
+    : "inline-flex items-center gap-0.5 font-medium text-[#0e2439] underline decoration-sky-600/50 underline-offset-4 hover:text-sky-700 hover:decoration-sky-700 transition-colors";
   
   const finalClass = customClass ? `${baseClass} ${customClass}` : baseClass;
   const cleanLabel = (label || '').replace(/[\s\u2197\u2192]+$/, '');
@@ -384,8 +396,8 @@ function bindAffiliateTextLinks(root = document) {
       el.setAttribute('rel', 'noopener noreferrer');
       
       const isDark = el.classList.contains('theme-dark') || el.closest('.glass-dark') !== null || el.closest('#hot-springs-section') !== null;
-      if (!el.classList.contains('underline')) {
-        el.classList.add('font-medium', 'underline', 'underline-offset-4', 'transition-colors');
+      if (!el.classList.contains('inline-flex')) {
+        el.classList.add('inline-flex', 'items-center', 'gap-0.5', 'font-medium', 'underline', 'underline-offset-4', 'transition-colors');
         if (isDark) {
           el.classList.add('text-cyan-300', 'decoration-cyan-400/50', 'hover:text-cyan-100', 'hover:decoration-cyan-300');
         } else {
@@ -405,6 +417,75 @@ function bindAffiliateTextLinks(root = document) {
 }
 
 // 支援全域掛載與自動監聽
+/**
+ * 文章內文重點景點與體驗自動連結（以 GetYourGuide partner_id=0P5GPUI 為主）
+ * 每篇文章對每個關鍵景點僅自動轉換首次出現的純文字，避免過度干擾閱讀
+ */
+const ARTICLE_LANDMARK_GYG_MAP = [
+  { term: '傑古沙龍冰河湖', kw: 'Jokulsarlon Glacier Lagoon Tour Iceland' },
+  { term: '水晶藍冰洞', kw: 'Vatnajokull Crystal Blue Ice Cave Tour Iceland' },
+  { term: '藍冰洞', kw: 'Iceland Blue Ice Cave Tour' },
+  { term: '冰川健行', kw: 'Iceland Glacier Hike Tour' },
+  { term: '索爾黑馬冰川', kw: 'Solheimajokull Glacier Hike Iceland' },
+  { term: '斯卡夫塔山', kw: 'Skaftafell Glacier Hike Vatnajokull' },
+  { term: '黃金圈', kw: 'Iceland Golden Circle Day Tour' },
+  { term: '南岸瀑布', kw: 'Iceland South Coast Waterfalls Day Tour' },
+  { term: '黑沙灘', kw: 'Reynisfjara Black Sand Beach South Coast Tour' },
+  { term: '冰河湖', kw: 'Jokulsarlon Glacier Lagoon Tour Iceland' },
+  { term: '藍湖溫泉', kw: 'Blue Lagoon Iceland Admission Transfer' },
+  { term: '天空之湖', kw: 'Sky Lagoon Iceland Admission' },
+  { term: '米湖溫泉', kw: 'Myvatn Nature Baths Iceland' }
+];
+
+function autoLinkArticleLandmarks() {
+  if (typeof document === 'undefined' || typeof window === 'undefined') return;
+  const path = (window.location && window.location.pathname) ? window.location.pathname : '';
+  if (!/article-[^/]+\.html$/i.test(path)) return;
+
+  const containers = document.querySelectorAll('article p, main p');
+  if (!containers.length) return;
+
+  const linkedTerms = new Set();
+  containers.forEach((p) => {
+    if (p.closest('header, footer, nav, #article-bottom-esim-banner')) return;
+    const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.parentElement && node.parentElement.closest('a, button, script, style, code')) continue;
+      if (node.nodeValue && node.nodeValue.trim().length > 1) textNodes.push(node);
+    }
+
+    textNodes.forEach((textNode) => {
+      let text = textNode.nodeValue;
+      for (let i = 0; i < ARTICLE_LANDMARK_GYG_MAP.length; i++) {
+        const entry = ARTICLE_LANDMARK_GYG_MAP[i];
+        if (linkedTerms.has(entry.term)) continue;
+        const idx = text.indexOf(entry.term);
+        if (idx === -1) continue;
+
+        linkedTerms.add(entry.term);
+        const before = text.slice(0, idx);
+        const after = text.slice(idx + entry.term.length);
+        const frag = document.createDocumentFragment();
+        if (before) frag.appendChild(document.createTextNode(before));
+
+        const a = document.createElement('a');
+        a.href = buildGygSearchUrl(entry.kw);
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'text-cyan-300 underline underline-offset-4 decoration-cyan-400/50 hover:text-white hover:decoration-white transition-colors';
+        a.textContent = entry.term;
+        frag.appendChild(a);
+
+        if (after) frag.appendChild(document.createTextNode(after));
+        textNode.parentNode.replaceChild(frag, textNode);
+        break;
+      }
+    });
+  });
+}
+
 if (typeof window !== 'undefined') {
   window.AFFILIATE_LINKS = AFFILIATE_LINKS;
   window.AFFILIATE_CONFIG = AFFILIATE_CONFIG;
@@ -419,6 +500,7 @@ if (typeof window !== 'undefined') {
   window.getTripHotelUrl = getTripHotelUrl;
   window.renderInlineLink = renderInlineLink;
   window.bindAffiliateTextLinks = bindAffiliateTextLinks;
+  window.autoLinkArticleLandmarks = autoLinkArticleLandmarks;
   window.AffiliateRouter = {
     LINKS: AFFILIATE_LINKS,
     CONFIG: AFFILIATE_CONFIG,
@@ -430,14 +512,19 @@ if (typeof window !== 'undefined') {
     getUrl: getAffiliateUrl,
     getTripHotelUrl: getTripHotelUrl,
     renderInlineLink: renderInlineLink,
-    bindAll: bindAffiliateTextLinks
+    bindAll: bindAffiliateTextLinks,
+    autoLinkArticleLandmarks: autoLinkArticleLandmarks
   };
 
   if (typeof document !== 'undefined') {
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', () => bindAffiliateTextLinks());
-    } else {
+    const runInit = () => {
       bindAffiliateTextLinks();
+      autoLinkArticleLandmarks();
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', runInit);
+    } else {
+      runInit();
     }
   }
 }
