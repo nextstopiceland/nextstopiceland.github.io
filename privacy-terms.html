@@ -101,77 +101,113 @@
     </nav>
   </header>
 
-  <main class="max-w-4xl mx-auto px-6 py-14 space-y-10 flex-1">
-    <div class="pb-6 border-b border-white/10">
-      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">LEGAL • PRIVACY • COPYRIGHT PROTECTION</span>
-      <h1 class="text-2xl sm:text-3xl font-bold text-white">隱私權政策、著作權保護與免責聲明</h1>
-      <p class="text-xs sm:text-sm text-slate-400 mt-2">Privacy Policy, Intellectual Property &amp; Good-Faith Takedown Notice</p>
+  <main class="max-w-4xl mx-auto px-6 py-14 space-y-8 flex-1">
+    <div class="pb-6 border-b border-white/10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div>
+        <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 block mb-2">LEGAL • PRIVACY • COPYRIGHT PROTECTION</span>
+        <h1 class="font-editorial text-3xl sm:text-4xl text-white tracking-wide" data-en="Privacy Policy, Copyright &amp; Terms of Use" data-zh="隱私權政策、著作權保護與使用條款">Privacy Policy, Copyright &amp; Terms of Use</h1>
+        <p class="text-xs sm:text-sm text-slate-400 mt-2" data-en="NEXT STOP: ICELAND · HiMyDream Studio" data-zh="NEXT STOP: ICELAND · HiMyDream Studio 法律與授權聲明">NEXT STOP: ICELAND · HiMyDream Studio</p>
+      </div>
+      <!-- Bilingual Toggle [ EN | 中文 ] -->
+      <div class="inline-flex items-center border border-white/20 bg-white/[0.03] rounded-none shrink-0 self-start sm:self-end" role="group" aria-label="Language Switch">
+        <button type="button" id="pt-btn-en" onclick="setPrivacyLang('en')" class="px-3.5 py-1.5 text-xs font-mono tracking-wider bg-cyan-400 text-[#05070B] font-semibold transition-colors cursor-pointer">EN</button>
+        <button type="button" id="pt-btn-zh" onclick="setPrivacyLang('zh')" class="px-3.5 py-1.5 text-xs font-mono tracking-wider text-slate-300 hover:text-white transition-colors cursor-pointer">中文</button>
+      </div>
     </div>
 
-    <!-- 1. 智慧財產權與資料整理請勿抄襲 -->
-    <section class="p-6 bg-white/[0.03] border border-cyan-500/30 space-y-3">
+    <!-- 1. Intellectual Property & Anti-Plagiarism -->
+    <section class="p-6 bg-white/[0.03] border border-cyan-500/30 rounded-none space-y-3">
       <div class="flex items-center gap-2 text-cyan-300 font-bold text-base">
         <i data-lucide="shield-check" class="w-5 h-5 shrink-0"></i>
-        <h2>一、原創資料整理與智慧財產權聲明（請勿抄襲與未經授權轉載）</h2>
+        <h2 data-en="1. Intellectual Property &amp; Anti-Plagiarism Notice" data-zh="一、原創資料整理與智慧財產權聲明（請勿抄襲與未經授權轉載）">1. Intellectual Property &amp; Anti-Plagiarism Notice</h2>
       </div>
-      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        本網站（<strong>NEXT STOP: ICELAND / HiMyDream Studio</strong>）內所呈現之所有原創文案、雙語翻譯、冰島自駕路線規劃、冰川健行分級整理、極光觀測指引、餐廳與住宿評比彙整、UI 互動架構與程式碼，均為本團隊耗費大量時間與心血進行資料查證、整理與編輯之智慧財產。
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"
+         data-en="All original editorial copy, bilingual translations, Iceland self-drive route frameworks, glacier safety classifications, aurora viewing notes, curated dining and lodging reviews, interactive UI layouts, and source code presented on NEXT STOP: ICELAND / HiMyDream Studio are the intellectual property of our team."
+         data-zh="本網站（NEXT STOP: ICELAND / HiMyDream Studio）內所呈現之所有原創文案、雙語翻譯、冰島自駕路線規劃、冰川健行分級整理、極光觀測指引、餐廳與住宿評比彙整、UI 互動架構與程式碼，均為本團隊耗費大量時間與心血進行資料查證、整理與編輯之智慧財產。">
+        All original editorial copy, bilingual translations, Iceland self-drive route frameworks, glacier safety classifications, aurora viewing notes, curated dining and lodging reviews, interactive UI layouts, and source code presented on NEXT STOP: ICELAND / HiMyDream Studio are the intellectual property of our team.
       </p>
-      <p class="text-xs sm:text-sm text-amber-200/90 leading-relaxed bg-amber-950/30 border border-amber-500/30 p-3.5">
-        <strong>⚠️ 請勿抄襲聲明：</strong>未經本網站及 HiMyDream Studio 團隊書面授權，任何個人、自媒體、部落客、旅行社或商業機構均不得以任何形式進行複製、抄襲、洗稿、爬蟲抓取（Web Scraping）、鏡像站台或商業轉載。若經發現侵權抄襲情事，本團隊將完整留存證據並保留依法追究民刑事責任之權利。
+      <p class="text-xs sm:text-sm text-amber-200/90 leading-relaxed bg-amber-950/30 border border-amber-500/30 p-3.5"
+         data-en="Strict Anti-Plagiarism Policy: Without prior written authorization from NEXT STOP: ICELAND and HiMyDream Studio, no individual, creator, travel agency, or commercial entity may copy, plagiarize, rewrite, scrape, mirror, or republish any content from this website. We reserve all legal rights to pursue civil and criminal remedies against infringement."
+         data-zh="請勿抄襲聲明：未經本網站及 HiMyDream Studio 團隊書面授權，任何個人、自媒體、部落客、旅行社或商業機構均不得以任何形式進行複製、抄襲、洗稿、爬蟲抓取（Web Scraping）、鏡像站台或商業轉載。若經發現侵權抄襲情事，本團隊將完整留存證據並保留依法追究民刑事責任之權利。">
+        Strict Anti-Plagiarism Policy: Without prior written authorization from NEXT STOP: ICELAND and HiMyDream Studio, no individual, creator, travel agency, or commercial entity may copy, plagiarize, rewrite, scrape, mirror, or republish any content from this website. We reserve all legal rights to pursue civil and criminal remedies against infringement.
       </p>
     </section>
 
-    <!-- 2. 圖片與文案善意使用及快速下架承諾 -->
-    <section class="p-6 bg-white/[0.03] border border-emerald-500/30 space-y-3">
+    <!-- 2. Good-Faith Media Use & Takedown Policy -->
+    <section class="p-6 bg-white/[0.03] border border-emerald-500/30 rounded-none space-y-3">
       <div class="flex items-center gap-2 text-emerald-300 font-bold text-base">
         <i data-lucide="image-off" class="w-5 h-5 shrink-0"></i>
-        <h2>二、圖片與文案善意使用及快速下架／改善承諾（DMCA / Takedown Policy）</h2>
+        <h2 data-en="2. Good-Faith Media Use &amp; Prompt Takedown Policy (DMCA)" data-zh="二、圖片與文案善意使用及快速下架／改善承諾（DMCA / Takedown Policy）">2. Good-Faith Media Use &amp; Prompt Takedown Policy (DMCA)</h2>
       </div>
-      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        本網站極度尊重每一位創作者與攝影師的著作權。網站內部分風景示意圖源自合法授權圖庫（如 Unsplash 等公開授權資源）或團隊編輯整理。
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"
+         data-en="We deeply respect the copyright of every photographer and creator. Scenic visuals on this website are sourced from licensed media libraries (such as Unsplash) or produced and curated by our editorial team."
+         data-zh="本網站極度尊重每一位創作者與攝影師的著作權。網站內部分風景示意圖源自合法授權圖庫（如 Unsplash 等公開授權資源）或團隊編輯整理。">
+        We deeply respect the copyright of every photographer and creator. Scenic visuals on this website are sourced from licensed media libraries (such as Unsplash) or produced and curated by our editorial team.
       </p>
       <p class="text-xs sm:text-sm text-slate-200 leading-relaxed bg-emerald-950/25 border border-emerald-500/30 p-3.5">
-        <strong>快速處理與下架機制：</strong>若本網站因資料疏漏或不慎使用到您的攝影圖片、商標或文字內容，絕非出於惡意。請隨時透過電子郵件聯繫我們（<a href="https://mail.google.com/mail/?view=cm&fs=1&to=himydream.studio0220@gmail.com&su=Copyright%20%2F%20Takedown%20Notice%20-%20Next%20Stop%20Iceland" target="_blank" rel="noopener noreferrer" class="text-cyan-300 underline">himydream.studio0220@gmail.com</a>）並附上相關連結與說明，我們承諾於收到通知後<strong>第一時間立即下架、移除或改善替換</strong>，全力配合權利人維護權益。
+        <span data-en="Prompt Takedown Commitment: If any photograph, trademark, or text on this site inadvertently infringes your rights, please contact us at " data-zh="快速處理與下架機制：若本網站因資料疏漏或不慎使用到您的攝影圖片、商標或文字內容，絕非出於惡意。請隨時透過電子郵件聯繫我們（">Prompt Takedown Commitment: If any photograph, trademark, or text on this site inadvertently infringes your rights, please contact us at </span>
+        <a href="mailto:himydream.studio0220@gmail.com?subject=Copyright%20%2F%20Takedown%20Notice%20-%20Next%20Stop%20Iceland" class="text-cyan-300 underline underline-offset-4">himydream.studio0220@gmail.com</a>
+        <span data-en=" with the relevant URL and details. We commit to removing or replacing the material immediately upon verification." data-zh="）並附上相關連結與說明，我們承諾於收到通知後第一時間立即下架、移除或改善替換，全力配合權利人維護權益。"> with the relevant URL and details. We commit to removing or replacing the material immediately upon verification.</span>
       </p>
     </section>
 
-    <!-- 3. 隱私權與個人資料保護 -->
-    <section class="p-6 bg-white/[0.03] border border-white/10 space-y-3">
+    <!-- 3. Privacy Policy & Data Handling -->
+    <section class="p-6 bg-white/[0.03] border border-white/10 rounded-none space-y-3">
       <div class="flex items-center gap-2 text-white font-bold text-base">
         <i data-lucide="lock" class="w-5 h-5 text-cyan-400 shrink-0"></i>
-        <h2>三、隱私權政策與數據使用說明（Privacy Policy）</h2>
+        <h2 data-en="3. Privacy Policy &amp; Data Handling" data-zh="三、隱私權政策與數據使用說明（Privacy Policy）">3. Privacy Policy &amp; Data Handling</h2>
       </div>
       <ul class="space-y-2 text-xs sm:text-sm text-slate-300 leading-relaxed list-disc pl-5">
-        <li><strong>無主動蒐集個人資料：</strong>本網站不設會員註冊系統，亦不會主動蒐集、儲存或販售您的姓名、電話、信用卡或身分證件等個人隱私資料。</li>
-        <li><strong>瀏覽器本地功能：</strong>網站內的語系切換（中文／EN）、裝備打包勾選狀態及緊急 GPS 座標顯示，僅於您的瀏覽器端即時運算或暫存，不會回傳至任何第三方伺服器。</li>
-        <li><strong>合作夥伴與第三方連結：</strong>本網站部分行程、住宿與租車連結包含官方合作夥伴追蹤碼（如 GetYourGuide、Booking.com、DiscoverCars 等）。當您點擊跳轉至第三方平台時，該平台可能會記錄來源資訊以提供預訂服務，其隱私權規範適用該第三方平台之政策。</li>
+        <li data-en="No Active Collection of Personal Data: This website does not require user registration and does not actively collect, store, or sell your name, phone number, credit card, or government ID details." data-zh="無主動蒐集個人資料：本網站不設會員註冊系統，亦不會主動蒐集、儲存或販售您的姓名、電話、信用卡或身分證件等個人隱私資料。">No Active Collection of Personal Data: This website does not require user registration and does not actively collect, store, or sell your name, phone number, credit card, or government ID details.</li>
+        <li data-en="Local Browser Features: Language preferences (EN / 中文), saved favorites, packing checklists, and emergency GPS coordinates are processed locally in your browser and are not transmitted to external servers." data-zh="瀏覽器本地功能：網站內的語系切換（中文／EN）、裝備打包勾選狀態及緊急 GPS 座標顯示，僅於您的瀏覽器端即時運算或暫存，不會回傳至任何第三方伺服器。">Local Browser Features: Language preferences (EN / 中文), saved favorites, packing checklists, and emergency GPS coordinates are processed locally in your browser and are not transmitted to external servers.</li>
+        <li data-en="Partner &amp; Third-Party Links: Selected tour, lodging, car rental, and eSIM links direct you to official partner platforms (such as GetYourGuide, Booking.com, DiscoverCars, Trip.com, and eSIM providers). Once you navigate to a third-party platform, that platform's own privacy policy applies." data-zh="合作夥伴與第三方連結：本網站部分行程、住宿、租車與 eSIM 連結將導向官方合作平台（如 GetYourGuide、Booking.com、DiscoverCars、Trip.com 等）。當您點擊跳轉至第三方平台時，其隱私權規範適用該第三方平台之政策。">Partner &amp; Third-Party Links: Selected tour, lodging, car rental, and eSIM links direct you to official partner platforms (such as GetYourGuide, Booking.com, DiscoverCars, Trip.com, and eSIM providers). Once you navigate to a third-party platform, that platform's own privacy policy applies.</li>
       </ul>
     </section>
 
-    <!-- 4. 團隊保護與免責聲明 -->
-    <section class="p-6 bg-white/[0.03] border border-white/10 space-y-3">
+    <!-- 4. Disclaimer & Safety Responsibility -->
+    <section class="p-6 bg-white/[0.03] border border-white/10 rounded-none space-y-3">
       <div class="flex items-center gap-2 text-white font-bold text-base">
         <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-400 shrink-0"></i>
-        <h2>四、免責聲明與安全責任歸屬（Disclaimer）</h2>
+        <h2 data-en="4. Disclaimer &amp; Safety Responsibility" data-zh="四、免責聲明與安全責任歸屬（Disclaimer）">4. Disclaimer &amp; Safety Responsibility</h2>
       </div>
-      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-        冰島極地氣候、火山活動與道路狀況（如 F-Road 封閉、暴風雪警報）變化極快。本網站提供之所有行程時間、票價估算、路況建議與安全原則僅供旅遊規劃參考；實際出行前，旅客請自行核對冰島官方即時系統（<strong>SafeTravel.is</strong>、<strong>Road.is</strong>、<strong>Vedur.is</strong>）並遵守當地持證嚮導（AIMG）指示。本網站、經營者個人及 HiMyDream Studio 團隊不對因天候、不可抗力或第三方預訂平台所衍生之任何行程變更、損失或意外承擔法律或賠償責任。
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"
+         data-en="Iceland's arctic weather, volcanic activity, and road conditions (including F-Road closures and blizzard warnings) can change rapidly. All travel times, price estimates, route notes, and safety recommendations on this site are for planning reference only. Before departing, travelers must verify live official Icelandic portals (SafeTravel.is, Road.is, Vedur.is) and follow certified local guide instructions. NEXT STOP: ICELAND and HiMyDream Studio assume no legal or financial liability for itinerary changes, losses, or incidents arising from weather, force majeure, or third-party booking platforms."
+         data-zh="冰島極地氣候、火山活動與道路狀況（如 F-Road 封閉、暴風雪警報）變化極快。本網站提供之所有行程時間、票價估算、路況建議與安全原則僅供旅遊規劃參考；實際出行前，旅客請自行核對冰島官方即時系統（SafeTravel.is、Road.is、Vedur.is）並遵守當地持證嚮導（AIMG）指示。本網站、經營者個人及 HiMyDream Studio 團隊不對因天候、不可抗力或第三方預訂平台所衍生之任何行程變更、損失或意外承擔法律或賠償責任。">
+        Iceland's arctic weather, volcanic activity, and road conditions (including F-Road closures and blizzard warnings) can change rapidly. All travel times, price estimates, route notes, and safety recommendations on this site are for planning reference only. Before departing, travelers must verify live official Icelandic portals (SafeTravel.is, Road.is, Vedur.is) and follow certified local guide instructions. NEXT STOP: ICELAND and HiMyDream Studio assume no legal or financial liability for itinerary changes, losses, or incidents arising from weather, force majeure, or third-party booking platforms.
       </p>
     </section>
 
-    <!-- 5. 使用者分享內容授權條款 -->
-    <section class="p-6 bg-white/[0.03] border border-white/10 space-y-3">
+    <!-- 5. User-Generated Content & Perpetual License -->
+    <section class="p-6 bg-white/[0.03] border border-white/10 rounded-none space-y-3">
       <div class="flex items-center gap-2 text-white font-bold text-base">
         <i data-lucide="file-check" class="w-5 h-5 text-cyan-400 shrink-0"></i>
-        <h2>五、使用者分享內容之終身免費授權條款（User-Generated Content &amp; Perpetual License）</h2>
+        <h2 data-en="5. User-Generated Content &amp; Perpetual Royalty-Free License" data-zh="五、使用者分享內容之終身免費授權條款（User-Generated Content &amp; Perpetual License）">5. User-Generated Content &amp; Perpetual Royalty-Free License</h2>
       </div>
       <ul class="space-y-2 text-xs sm:text-sm text-slate-300 leading-relaxed list-disc pl-5">
-        <li><strong>全球終身免費使用與再利用授權：</strong>凡使用者於本網站（包含社群討論區、心得投稿、表單或任何互動管道）主動分享、發布或上傳之任何文章、文字心得、評論、照片、圖片、影音或其他素材，即視為無條件授予本網站（<strong>NEXT STOP: ICELAND</strong>）及 <strong>HiMyDream Studio</strong> 團隊一項<strong>全球性、永久性（終身有效）、不可撤銷、完全免費（免權利金）、非專屬且可再授權</strong>之使用權利，得以重製、編輯、改作、公開展示、散布、收錄及再利用於本網站各頁面、精選專題與相關推廣內容，且無須另行支付任何費用或報酬。</li>
-        <li><strong>原創與合法授權保證：</strong>分享者保證所提供之文章、照片與所有素材均為其本人原創或已取得完整合法授權，且未侵害任何第三方之著作權、肖像權或隱私權；如因侵權衍生任何法律爭議，由分享者自行承擔全部責任。</li>
-        <li><strong>English Summary:</strong> By submitting, posting, or sharing any text, articles, reviews, photographs, or media on <strong>NEXT STOP: ICELAND</strong>, you grant us and <strong>HiMyDream Studio</strong> a <strong>worldwide, perpetual (lifetime), irrevocable, royalty-free, non-exclusive, sublicensable license</strong> to use, reproduce, edit, adapt, publish, display, and repurpose such content across this website and related channels without compensation. You warrant that you hold all necessary rights to the shared content.</li>
+        <li data-en="Worldwide, Perpetual &amp; Royalty-Free License: By voluntarily submitting, posting, uploading, or sharing any articles, written notes, reviews, photographs, images, videos, or other media on NEXT STOP: ICELAND (including community boards, submission forms, or interactive channels), you grant NEXT STOP: ICELAND and HiMyDream Studio a worldwide, perpetual (lifetime), irrevocable, royalty-free, non-exclusive, and sublicensable license to use, reproduce, edit, adapt, publish, display, distribute, and repurpose such content across this website, featured editorials, and related promotional channels without any fee or compensation." data-zh="全球終身免費使用與再利用授權：凡使用者於本網站（包含社群討論區、心得投稿、表單或任何互動管道）主動分享、發布或上傳之任何文章、文字心得、評論、照片、圖片、影音或其他素材，即視為無條件授予本網站（NEXT STOP: ICELAND）及 HiMyDream Studio 團隊一項全球性、永久性（終身有效）、不可撤銷、完全免費（免權利金）、非專屬且可再授權之使用權利，得以重製、編輯、改作、公開展示、散布、收錄及再利用於本網站各頁面、精選專題與相關推廣內容，且無須另行支付任何費用或報酬。">Worldwide, Perpetual &amp; Royalty-Free License: By voluntarily submitting, posting, uploading, or sharing any articles, written notes, reviews, photographs, images, videos, or other media on NEXT STOP: ICELAND (including community boards, submission forms, or interactive channels), you grant NEXT STOP: ICELAND and HiMyDream Studio a worldwide, perpetual (lifetime), irrevocable, royalty-free, non-exclusive, and sublicensable license to use, reproduce, edit, adapt, publish, display, distribute, and repurpose such content across this website, featured editorials, and related promotional channels without any fee or compensation.</li>
+        <li data-en="Warranty of Ownership &amp; Lawful Rights: You represent and warrant that all shared articles, photographs, and media are your original work or that you hold all necessary legal rights and permissions, and that such content does not infringe any third-party copyright, portrait rights, or privacy rights. Contributors bear sole legal responsibility for any claims arising from infringement." data-zh="原創與合法授權保證：分享者保證所提供之文章、照片與所有素材均為其本人原創或已取得完整合法授權，且未侵害任何第三方之著作權、肖像權或隱私權；如因侵權衍生任何法律爭議，由分享者自行承擔全部責任。">Warranty of Ownership &amp; Lawful Rights: You represent and warrant that all shared articles, photographs, and media are your original work or that you hold all necessary legal rights and permissions, and that such content does not infringe any third-party copyright, portrait rights, or privacy rights. Contributors bear sole legal responsibility for any claims arising from infringement.</li>
       </ul>
     </section>
+
+    <script>
+      function setPrivacyLang(lang) {
+        const isZh = lang === 'zh';
+        document.documentElement.setAttribute('lang', isZh ? 'zh-Hant' : 'en');
+        const btnEn = document.getElementById('pt-btn-en');
+        const btnZh = document.getElementById('pt-btn-zh');
+        if (btnEn && btnZh) {
+          btnEn.className = !isZh
+            ? 'px-3.5 py-1.5 text-xs font-mono tracking-wider bg-cyan-400 text-[#05070B] font-semibold transition-colors cursor-pointer'
+            : 'px-3.5 py-1.5 text-xs font-mono tracking-wider text-slate-300 hover:text-white transition-colors cursor-pointer';
+          btnZh.className = isZh
+            ? 'px-3.5 py-1.5 text-xs font-mono tracking-wider bg-cyan-400 text-[#05070B] font-semibold transition-colors cursor-pointer'
+            : 'px-3.5 py-1.5 text-xs font-mono tracking-wider text-slate-300 hover:text-white transition-colors cursor-pointer';
+        }
+        document.querySelectorAll('main [data-en][data-zh]').forEach(function (el) {
+          el.textContent = el.getAttribute(isZh ? 'data-zh' : 'data-en');
+        });
+      }
+    </script>
   </main>
 
   <footer class="border-t border-white/10 bg-slate-950/80 backdrop-blur-md pt-16 pb-12 px-4 sm:px-6 lg:px-8">
