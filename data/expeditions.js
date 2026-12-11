@@ -1,6 +1,6 @@
 /**
  * 冰島探險主力行程資料集 (Expeditions Dataset)
- * 全線綁定 GetYourGuide 聯盟分潤追蹤碼: partner_id=OP5GPUI&utm_medium=online_publisher
+ * 全線綁定 GetYourGuide 合作追蹤碼: partner_id=OP5GPUI&utm_medium=online_publisher
  */
 
 const EXPEDITIONS_DATA = [

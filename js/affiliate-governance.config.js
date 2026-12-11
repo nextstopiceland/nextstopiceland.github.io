@@ -1,6 +1,6 @@
 /**
  * NEXT STOP: ICELAND — Affiliate & Link Governance Config
- * 全站共用分潤追蹤與連結規範設定（冰島專案獨立設定檔，嚴格隔離其他國家站點）
+ * 全站共用合作追蹤與連結規範設定（冰島專案獨立設定檔，嚴格隔離其他國家站點）
  */
 (function (globalScope) {
   'use strict';
@@ -20,9 +20,9 @@
       tripSid: '1209576'
     }),
 
-    // 2. 冰島專案專屬分潤連結（禁止混入其他國家／專案短鏈）
+    // 2. 冰島專案專屬合作連結（禁止混入其他國家／專案短鏈）
     links: Object.freeze({
-      booking: 'https://booking.tpk.lu/qRvIBvba',
+      booking: 'https://hotels.tpk.lu/uK6ia0Jf',
       trip: 'https://trip.tpk.lu/RWP6CDNv',
       tripFlights: 'https://trip.tpk.lu/MNHzbzCf',
       expedia: 'https://expedia.tpk.lu/64QomGwo',
@@ -51,7 +51,7 @@
       'check_out'
     ]),
 
-    // 4. 前台文案與符號禁用清單
+    // 4. 前台文案與符號排除清單
     forbiddenVisibleTerms: Object.freeze([
       '分潤',
       '聯盟行銷',
@@ -66,9 +66,23 @@
       '懶人包',
       '攻略',
       '手把手',
-      '終極'
+      '終極',
+      '守則',
+      '切勿',
+      '務必',
+      '嚴禁',
+      '鐵則',
+      '鐵律',
+      '切忌',
+      '禁用'
     ]),
-    forbiddenSymbols: Object.freeze(['↗', '→', '←', '↑', '↓', '▶', '▸', '►', '▾', '▼', '▲']),
+    forbiddenSymbols: Object.freeze([
+      '↗', '↘', '↙', '↖',
+      '→', '←', '↑', '↓', '↔', '⇄', '↕',
+      '▶', '▸', '▹', '►', '‣', '⁃', '▴', '▾', '▼', '▲',
+      '➔', '➜', '➝', '➞', '➡', '➢', '➣', '⇨', '⇒',
+      '⟶', '⟹', '⟾', '⤳', '➤', '➥', '➦', '»'
+    ]),
 
     // 5. 前台排版與外部連結標準
     uiStandards: Object.freeze({
@@ -120,7 +134,7 @@
   }
 
   /**
-   * 檢查前台文案是否違反禁用字詞或禁用符號規範
+   * 檢查前台文案是否符合用字與符號規範
    * @param {string} text
    * @returns {{ valid: boolean, violations: string[] }}
    */

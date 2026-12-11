@@ -563,7 +563,7 @@
 
           <!-- 原則 3 -->
           <div class="p-3 bg-white/5 border border-white/10 rounded-none space-y-1">
-            <strong class="text-white font-medium block">燃油控管循環：暖車運轉 15 分鐘 ➔ 熄火保溫 30 分鐘</strong>
+            <strong class="text-white font-medium block">燃油控管循環：暖車運轉 15 分鐘，接著熄火保溫 30 分鐘</strong>
             <p class="text-[11px] text-slate-300 leading-relaxed font-light">
               不要持續不間斷運轉引擎以節省燃油。採循環供暖，並立即穿妥美麗諾羊毛底層、羽絨衣帽與急救鋁箔保溫毯，避免體溫散失。
             </p>
@@ -588,7 +588,7 @@
               <i data-lucide="shield-alert" class="w-3.5 h-3.5 text-cyan-400"></i>
               雪地打滑陷車自救實戰 6 步驟 (Arctic Unstuck SOP)
             </span>
-            <span class="text-[10px] font-mono text-amber-400 border border-amber-500/30 px-1.5 py-0.5 bg-amber-500/10">切忌原地猛踩油門空轉</span>
+            <span class="text-[10px] font-mono text-amber-400 border border-amber-500/30 px-1.5 py-0.5 bg-amber-500/10">不要原地猛踩油門空轉</span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
             <!-- 步驟 1 -->
@@ -1093,7 +1093,7 @@
       }
     }
 
-    // 渲染 50 篇雜誌特刊卡片 (嚴格遵守最新極夜深色磨砂、雙語分段排印與文內分潤超連結規範)
+    // 渲染 50 篇雜誌特刊卡片 (嚴格遵守最新極夜深色磨砂、雙語分段排印與文內合作超連結規範)
     function renderFieldArticles() {
       const container = document.getElementById('field-articles-grid');
       const countBadge = document.getElementById('articles-count-badge');
@@ -1152,7 +1152,7 @@
         const favId = 'article:' + (art.id || vol);
         const isFav = (typeof IcelandFavorites !== 'undefined' && typeof IcelandFavorites.isFavorited === 'function') ? IcelandFavorites.isFavorited(favId) : false;
 
-        // 文內分潤超連結 (帶 符號，綁定 js/affiliate-router.js)
+        // 文內合作超連結 (帶 符號，綁定 js/affiliate-router.js)
         let affiliateHtml = '';
         if (art.inlineAffiliate) {
           const aff = art.inlineAffiliate;
@@ -1225,7 +1225,7 @@
                 </p>
               </div>
 
-              <!-- 文內分潤超連結 (帶 符號，無外框背景) -->
+              <!-- 文內合作超連結 (帶 符號，無外框背景) -->
               ${affiliateHtml}
 
               <!-- 底部操作按鈕 -->
@@ -1330,7 +1330,7 @@
         `;
       }
 
-      // 閱讀器內部推薦分潤橫幅
+      // 閱讀器內部推薦合作橫幅
       let affiliateBannerHtml = '';
       if (art.inlineAffiliate) {
         const aff = art.inlineAffiliate;

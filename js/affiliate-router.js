@@ -1,12 +1,12 @@
 /**
- * 全站共用分潤自動分流與超連結渲染模組
+ * 全站共用合作自動分流與超連結渲染模組
  * All-in-One Global Affiliate Router & In-Text Link Engine
  * 專為歐美與全球高端探險客群配置
  * 核心合作夥伴：GetYourGuide (Partner ID: OP5GPUI) / Hotels.com / DiscoverCars
  */
 
-// 1. 全域分潤設定檔（來源標記 Sub ID: iceland）
-// 全域分潤直連對照表 (AFFILIATE_LINKS)
+// 1. 全域合作設定檔（來源標記 Sub ID: iceland）
+// 全域合作直連對照表 (AFFILIATE_LINKS)
 const AFFILIATE_LINKS = {
   booking: "https://hotels.tpk.lu/uK6ia0Jf",
   trip: "https://trip.tpk.lu/RWP6CDNv",
@@ -35,7 +35,7 @@ const AFFILIATE_LINKS = {
 };
 
 const AFFILIATE_CONFIG = {
-  // 1. GetYourGuide 官方合作夥伴 ID（已開通分潤追蹤碼）
+  // 1. GetYourGuide 官方合作夥伴 ID（已開通合作追蹤碼）
   gygPartnerId: "OP5GPUI",
   gygMedium: "online_publisher",
 
@@ -64,10 +64,10 @@ const AFFILIATE_CONFIG = {
   tripParams: ""
 };
 
-// Trip.com 飯店分潤專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
+// Trip.com 飯店合作專屬參數（已帶入專屬聯盟參數 Allianceid=15214&sid=1209576）
 let TRIP_AFFILIATE_QUERY = 'Allianceid=15214&sid=1209576';
 
-// Trip.com 冰島冰川與冰洞體驗專屬分潤連結（Sub ID: iceland）
+// Trip.com 冰島冰川與冰洞體驗專屬合作連結（Sub ID: iceland）
 const TRIP_GLACIER_LINKS = {
   skaftafell: "https://trip.tpk.lu/RWP6CDNv",
   detail114372473: "https://trip.tpk.lu/RWP6CDNv",
@@ -77,10 +77,10 @@ const TRIP_GLACIER_LINKS = {
   snaefellsjokull: "https://trip.tpk.lu/RWP6CDNv"
 };
 
-// Trip.com 冰島全區飯店搜尋分潤總覽頁（Sub ID: iceland）
+// Trip.com 冰島全區飯店搜尋合作總覽頁（Sub ID: iceland）
 const TRIP_ICELAND_ALL_URL = "https://trip.tpk.lu/RWP6CDNv";
 
-// 冰島極地探索 8 大自然奇觀專屬分潤直達連結（Sub ID: iceland）
+// 冰島極地探索 8 大自然奇觀專屬合作直達連結（Sub ID: iceland）
 const ARCTIC_EXPEDITION_LINKS = {
   gullfossGeysir: {
     tour: "https://www.getyourguide.com/s/?q=Iceland+Golden+Circle+Day+Tour&partner_id=OP5GPUI&utm_medium=online_publisher",
@@ -116,7 +116,7 @@ const ARCTIC_EXPEDITION_LINKS = {
   }
 };
 
-// Booking.com 4 大極光旅宿專屬直達分潤搜尋連結（Sub ID: iceland）
+// Booking.com 4 大極光旅宿專屬直達合作搜尋連結（Sub ID: iceland）
 const BOOKING_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://hotels.tpk.lu/uK6ia0Jf",
   theRetreatBlueLagoon: "https://hotels.tpk.lu/uK6ia0Jf",
@@ -124,7 +124,7 @@ const BOOKING_AURORA_LODGE_LINKS = {
   bubble5MillionStar: "https://hotels.tpk.lu/uK6ia0Jf"
 };
 
-// Trip.com 冰島「亞洲精選」4 大熱門行程專屬分潤連結（Allianceid=15214&sid=1209576）
+// Trip.com 冰島「亞洲精選」4 大熱門行程專屬合作連結（Allianceid=15214&sid=1209576）
 const TRIP_ASIA_TOUR_LINKS = {
   southCoastWaterfallsBlackBeach: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E5%86%B0%E5%B3%B6%E5%8D%97%E5%B2%B8%E7%80%91%E5%B8%83%E8%88%87%E9%BB%91%E6%B2%99%E7%81%98%E4%B8%80%E6%97%A5%E9%81%8A&Allianceid=15214&sid=1209576",
   skaftafellGlacierHike: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E6%96%AF%E5%8D%A1%E5%A4%AB%E5%A1%94%E5%B1%B1%E5%86%B0%E5%B7%9D%E5%81%A5%E8%A1%8C&Allianceid=15214&sid=1209576",
@@ -132,7 +132,7 @@ const TRIP_ASIA_TOUR_LINKS = {
   winterSouthCoast3DayIceCaveAurora: "https://tw.trip.com/global-search/searchlist/search/?keyword=%E8%97%8D%E5%86%B0%E6%B4%9E%EF%BC%8B%E5%86%B0%E6%B2%B3%E6%B9%96%EF%BC%8B%E6%A5%B5%E5%85%89&Allianceid=15214&sid=1209576"
 };
 
-// Trip.com 8 大頂級極光小屋專屬直達分潤連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
+// Trip.com 8 大頂級極光小屋專屬直達合作連結（無日期、鎖定冰島/繁中/台幣，Allianceid=15214&sid=1209576）
 const TRIP_AURORA_LODGE_LINKS = {
   panoramaGlassLodge: "https://tw.trip.com/hotels/list?keyword=Panorama%20Glass%20Lodge%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
   theRetreatBlueLagoon: "https://tw.trip.com/hotels/list?keyword=The%20Retreat%20at%20Blue%20Lagoon%20Iceland&curr=TWD&locale=zh-TW&Allianceid=15214&sid=1209576",
@@ -145,7 +145,7 @@ const TRIP_AURORA_LODGE_LINKS = {
 };
 
 /**
- * 取得 Trip.com 冰島飯店專屬追蹤分潤 URL（Sub ID: iceland）
+ * 取得 Trip.com 冰島飯店專屬追蹤合作 URL（Sub ID: iceland）
  * @param {string} hotelNameEn - 飯店英文或正式官方名稱
  * @returns {string} Trip.com 專屬追蹤 URL
  */
@@ -185,14 +185,14 @@ function appendQueryParams(baseUrl, paramsStr) {
 }
 
 /**
- * 核心分流函式：依照分類輸出對應平台的搜尋直達與分潤連結
+ * 核心分流函式：依照分類輸出對應平台的搜尋直達與合作連結
  * 全站中英文雙語統一導向歐美與冰島權威平台
  * 
  * @param {'activity' | 'tour' | 'spa' | 'aurora' | 'glacier' | 'hotel' | 'stay' | 'car' | 'campervan' | 'flight'} type - 類別
  * @param {string} keywordEn - 英文搜尋關鍵字（例如 "Solheimajokull Glacier Hike"、"Vik"、"TPE"）
  * @param {string} keywordZh - 繁體中文搜尋關鍵字（例如 "索爾黑馬冰川健行"、"維克"、"台北"）
  * @param {object} [options] - 可選擴充設定（例如指定 directUrl, engine, lang 等）
- * @returns {string} 完整的直達搜尋與分潤 URL
+ * @returns {string} 完整的直達搜尋與合作 URL
  */
 function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   const lang = options.lang || getActiveLang();
@@ -241,7 +241,7 @@ function getAffiliateUrl(type, keywordEn, keywordZh, options = {}) {
   }
 
   // 3.6. 【專車接送與包車 (transfer / private-transfer / chauffeur)】
-  // 導向冰島權威租車與專車比價（DiscoverCars / Trip.com），英文跳轉 GetYourGuide 帶入專屬分潤參數
+  // 導向冰島權威租車與專車比價（DiscoverCars / Trip.com），英文跳轉 GetYourGuide 帶入專屬合作參數
   if (['transfer', 'private-transfer', 'chauffeur'].includes(t)) {
     if (lang === 'zh') {
       if (options.platform === 'trip') {

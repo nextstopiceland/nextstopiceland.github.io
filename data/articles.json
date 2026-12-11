@@ -1327,7 +1327,7 @@
         {
           "headingZh": "車輛打滑失控時的「方向盤順修技巧」",
           "headingEn": "Steer into the Skid: Skid Recovery Protocols",
-          "bodyZh": "車尾甩尾時切忌急踩煞車或猛扯方向盤引發鐘擺翻覆。鬆開油門、視線死鎖安全車道，方向盤順著車尾滑動方向輕柔順修 15–30 度，車身擺正瞬間即刻回正。",
+          "bodyZh": "車尾甩尾時不要急踩煞車或猛扯方向盤引發鐘擺翻覆。鬆開油門、視線死鎖安全車道，方向盤順著車尾滑動方向輕柔順修 15–30 度，車身擺正瞬間即刻回正。",
           "bodyEn": "Never brake hard during an oversteer slide. Lift off the throttle, focus on the escape route, and gently steer into the skid (15–30 degrees), straightening as grip returns."
         },
         {
@@ -1587,7 +1587,7 @@
         {
           "headingZh": "二、守護生命的「每 20 分鐘清雪與車窗通風 SOP」",
           "headingEn": "2. Life-Saving SOP: 20-Minute Tailpipe Clearance & Window Cracks",
-          "contentZh": "受困車內切忌全員同時入睡，請輪流守夜；每 20 分鐘下車清空排氣管後方 1 公尺積雪；背風側車窗微開 1–2 公分縫隙通風；採取發動 15 分／熄火 30 分節油循環保暖。",
+          "contentZh": "受困車內不要全員同時入睡，請輪流守夜；每 20 分鐘下車清空排氣管後方 1 公尺積雪；背風側車窗微開 1–2 公分縫隙通風；採取發動 15 分／熄火 30 分節油循環保暖。",
           "contentEn": "Rotate sleep shifts, shovel out exhaust pipes every 20 minutes, crack a leeward window 1–2 cm, and alternate 15 minutes of heating with 30 minutes of blanket insulation."
         },
         {
@@ -1630,7 +1630,7 @@
       "readMoreText": "Read",
       "keyTakeawaysZh": [
         "冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。",
-        "向接線員通報資訊優先順序：1. 人員受傷狀況與人數 ➔ 2. 當前精確經緯度（如 64.0163° N, 16.9667° W）➔ 3. 車型車號與外觀顏色。",
+        "向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。",
         "打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。"
       ],
       "keyTakeawaysEn": [
@@ -1653,7 +1653,7 @@
           "bodyEn": "When a rollover or hypothermia strikes, 112 ICE-SAR is your lifeline. How to transmit emergency SMS with weak signal and format decimal GPS coordinates accurately."
         },
         {
-          "headingZh": "三大關鍵實戰步驟與應對要點",
+          "headingZh": "三大關鍵實戰步驟與應對原則",
           "headingEn": "3 Critical Actionable SOPs & Pitfalls",
           "bodyZh": " • 冰島 112 支援免費直撥與簡訊發送（直接發送 SMS 至號碼 112），在山區單格甚至無通話訊號時簡訊往往仍能成功發送。\n • 向接線員通報資訊優先順序：1. 人員受傷狀況與人數，2. 當前精確經緯度（如 64.0163° N, 16.9667° W），3. 車型車號與外觀顏色。\n • 打開 iPhone 內建指南針或 Google 地圖點擊藍點，即可在完全離線無網路狀態下讀取當前精確 GPS 經緯度。",
           "bodyEn": " • Dialing 112 or sending an SMS text directly to '112' works even when voice signal bars are too weak to maintain a call.\n • Report in strict order: 1. Injuries and head count -> 2. Exact latitude/longitude -> 3. Vehicle make, color, and license plate.\n • Access your exact GPS fix completely offline via the native smartphone Compass app or tap on Google Maps blue dot."
@@ -1759,7 +1759,7 @@
       "summary": "在長達 300 公里的荒涼公路或等待極光漫漫長夜，前不著村後不著店。實測全島公廁分佈、N1/Olís 加油站收費標準與極端氣候成人紙尿褲保命防寒實戰技巧。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "嚴格執行「逢站必上」鐵律：南部熔岩荒原與東部峽灣常連續 80–120 公里無城鎮，看到 N1、Olís 或 Orkan 大型連鎖加油站請下車免費如廁。",
+        "嚴格執行「逢站必上」原則：南部熔岩荒原與東部峽灣常連續 80–120 公里無城鎮，看到 N1、Olís 或 Orkan 大型連鎖加油站請下車免費如廁。",
         "備妥感應信用卡（熱門瀑布公廁刷卡 200 ISK）：連鎖加油站多為免費洗手間，但斯科加瀑布、塞里雅蘭瀑布等景點採感應刷卡閘門（約 200–300 ISK），不收現金。",
         "暴風雪與夜間追極光「成人紙尿褲」最後防線：冬季強風破 25 m/s 或半夜在無光害冰河湖追極光（公廁夜間關閉）時，穿褲型成人紙尿褲或備妥車用應急尿袋，能避免女生在零下強風脫三層雪褲失溫。"
       ],
@@ -1961,8 +1961,8 @@
       "accentColor": "cyan",
       "coverImage": "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=1000&q=80",
       "summaryEn": "Master the 3-layer sub-arctic clothing system. Why cotton denim jeans are lethal hypothermia traps and how merino wool keeps you warm in howling winds.",
-      "summaryZh": "冰島真正讓人失溫的不是低溫，而是夾帶凍雨的 25 m/s 刺骨強風。拆解不臃腫又極致保暖的三層穿衣公式，以及不可穿牛仔褲的鐵律。",
-      "summary": "冰島真正讓人失溫的不是低溫，而是夾帶凍雨的 25 m/s 刺骨強風。拆解不臃腫又極致保暖的三層穿衣公式，以及不可穿牛仔褲的鐵律。",
+      "summaryZh": "冰島真正讓人失溫的不是低溫，而是夾帶凍雨的 25 m/s 刺骨強風。拆解不臃腫又極致保暖的三層穿衣公式，以及不可穿牛仔褲。",
+      "summary": "冰島真正讓人失溫的不是低溫，而是夾帶凍雨的 25 m/s 刺骨強風。拆解不臃腫又極致保暖的三層穿衣公式，以及不可穿牛仔褲。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
         "不可穿著純棉內衣與牛仔褲：棉質布料一旦吸汗或淋到瀑布水霧會瞬間結冰貼在皮膚上，是冰島戶外失溫頭號殺手。",
@@ -1983,7 +1983,7 @@
       },
       "paragraphs": [
         {
-          "headingZh": "一、為什麼冰島零下 5 度體感像零下 20 度？風寒效應與「禁穿牛仔褲」鐵律",
+          "headingZh": "一、為什麼冰島零下 5 度體感像零下 20 度？風寒效應與「不可穿牛仔褲」",
           "headingEn": "1. Wind Chill Mechanics & The Lethal Denim Jeans Rule",
           "bodyZh": "造訪冰島許多旅人常問：『明明氣候預報顯示零下 2 度，為什麼體感會像零下 20 度那麼刺骨？』秘密就在於北大西洋永不停歇的狂風——『風寒效應（Wind Chill）』。當風速達到每秒 20 公尺時，人體周遭的熱氣防護層會在半秒內被徹底吹散。在這種氣候下，穿著牛仔褲或純棉衣物是戶外失溫的頭號罪魁禍首！棉纖維極具親水性，一旦遭遇瀑布水霧、凍雨或出汗，棉質布料會吸收水分且完全無法排出，在零下寒風中迅速硬化結冰，就像在雙腿裹上兩塊冰塊，極易誘發致命的低體溫症。",
           "bodyEn": "Travelers frequently ask why -2°C in Iceland feels like -20°C. The answer lies in relentless North Atlantic gales known as the Wind Chill factor. At wind speeds of 20 m/s, your body's thermal boundary layer is wiped away instantly. Wearing denim jeans or cotton undergarments in these conditions is a fatal mistake: cotton absorbs moisture from sweat or waterfall mist, freezes solid in sub-zero gusts, and functions like blocks of ice wrapped around your limbs, rapidly inducing severe hypothermia."
@@ -2101,7 +2101,7 @@
       "summary": "預訂冰島家庭民宿（Homestay / Guesthouse）時，房東親切允許使用廚房，但面對共用的客廳沙發卻讓人猶豫該不該坐下？解析北歐人的邊界感與廚房潛規則。",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
-        "冰島房東熱情歡迎旅人使用共用廚房自炊，但「用完即刻洗淨擦乾歸位、將料理台水漬與油煙擦拭乾淨」是贏得房東好感的第一鐵律。",
+        "冰島房東熱情歡迎旅人使用共用廚房自炊，但「用完即刻洗淨擦乾歸位、將料理台水漬與油煙擦拭乾淨」是贏得房東好感的第一原則。",
         "北歐社交哲學為「尊重隱私、不主動打擾但有問必答」：房東不會過度熱情寒暄，但只要你主動微笑打招呼並請教極光或路況，他們會非常樂意分享私房秘境。",
         "共用客廳使用原則：若房源標註 Shared Lounge 可自由使用；若與房東家庭同住一個起居室，晚間 21:00 後保持輕聲細語，把空間留給主人休息。"
       ],
@@ -2195,7 +2195,7 @@
         {
           "headingZh": "二、何時送禮最自然？入住 Check-in 寒暄時 vs. 冰川健行結束致謝時機",
           "headingEn": "2. Perfect Timing: Check-In Icebreakers vs. Post-Hike Gratitude",
-          "bodyZh": "送禮的最佳時機在於『自然而不顯負擔』。如果是送給民宿房東，最合適的時機是在辦理入住 Check-in、房東向你介紹完房間與廚房設施之後。你可以微笑拿出小禮盒說：『這是來自我們家鄉的傳統點心，非常感謝你溫馨的接待！』這能瞬間融化北歐人初次見面的拘謹。如果是送給冰川健行或雪地摩托車嚮導，切忌在出發前送（嚮導背包需裝滿安全繩索與急救設備），應在健行結束平安返回集合點、歸還冰爪與安全帽時致贈，並附上一句誠摯的謝意，嚮導往往會感動地給你一個溫暖的北歐式大擁抱！",
+          "bodyZh": "送禮的最佳時機在於『自然而不顯負擔』。如果是送給民宿房東，最合適的時機是在辦理入住 Check-in、房東向你介紹完房間與廚房設施之後。你可以微笑拿出小禮盒說：『這是來自我們家鄉的傳統點心，非常感謝你溫馨的接待！』這能瞬間融化北歐人初次見面的拘謹。如果是送給冰川健行或雪地摩托車嚮導，不要在出發前送（嚮導背包需裝滿安全繩索與急救設備），應在健行結束平安返回集合點、歸還冰爪與安全帽時致贈，並附上一句誠摯的謝意，嚮導往往會感動地給你一個溫暖的北歐式大擁抱！",
           "bodyEn": "Timing is everything: gifts should feel natural and effortless. For guesthouse hosts, offer the gift right after check-in introductions conclude: 'A small treat from my hometown as a token of gratitude for hosting us!' This instantly melts initial Nordic reserve. For glacier or snowmobile guides, never present gifts at departure (their packs are filled with safety gear); hand it over upon returning crampons and helmets with heartfelt thanks—guaranteed to earn a warm bear hug."
         },
         {
@@ -2287,8 +2287,8 @@
       "volNumber": "Vol. 35",
       "volume": "VOL. 35",
       "titleEn": "Vol. 35 | Icelandic Pool & Sauna Culture: The Mandatory Naked Shower Rule",
-      "titleZh": "冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴鐵律、泳衣保護與泡湯禮儀",
-      "title": "冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴鐵律、泳衣保護與泡湯禮儀",
+      "titleZh": "冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴原則、泳衣保護與泡湯禮儀",
+      "title": "冰島人下班後的國民社交場：泳池與地熱溫泉全裸淋浴原則、泳衣保護與泡湯禮儀",
       "seriesId": "series-6",
       "seriesNameEn": "Guesthouse Kitchen Etiquette, Culture & Asian Gifts",
       "seriesNameZh": "冰島民宿共用廚房禮儀、在地人文化與亞洲伴手禮",
@@ -2301,8 +2301,8 @@
       "accentColor": "teal",
       "coverImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80",
       "summaryEn": "Why Iceland enforces mandatory naked soap showers before entering public pools and spas. Master locker room customs, hair protection from silica minerals, and hot pot etiquette.",
-      "summaryZh": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生鐵律，違者會被管理員當場糾正！",
-      "summary": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生鐵律，違者會被管理員當場糾正！",
+      "summaryZh": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生原則，違者會被管理員當場糾正！",
+      "summary": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生原則，違者會被管理員當場糾正！",
       "readMoreText": "Read",
       "keyTakeawaysZh": [
         "全島所有公共泳池（Sundlaug）與藍湖、天空之湖等商業溫泉，入池前強制規定「必須脫光泳衣全裸淋浴，並用肥皂清洗頭髮、腋下、私密處與腳底」，不可穿著泳衣沖水。",
@@ -2323,9 +2323,9 @@
       },
       "paragraphs": [
         {
-          "headingZh": "一、為什麼冰島把「全裸淋浴」視為神聖不可侵犯的公共衛生鐵律？",
+          "headingZh": "一、為什麼冰島把「全裸淋浴」視為神聖不可侵犯的公共衛生原則？",
           "headingEn": "1. Why Naked Soap Showers Are a Sacred Public Health Rule",
-          "bodyZh": "造訪冰島任何公共泳池（Sundlaug）或頂級地熱水療（如 Sky Lagoon、Blue Lagoon），走進淋浴間的第一眼便會看見一張巨大的彩色人體海報，用紅圈標示著頭髮、腋下、鼠蹊部與雙腳，並以多國語言寫著：『入池前必須全裸使用肥皂清洗這四個重點部位』。這在冰島是神聖不可侵犯的衛生鐵律！原因在於冰島地熱溫泉水直接取自天然地下泉脈，水質純淨且絕不添加大量化學氯化物消毒。為了維持公共水質純淨無臭，全島必須仰賴每位泳客在入池前徹底將身上的皮屑、油脂與汗水洗淨。若穿著泳衣沖水，淋浴間內的管理員（Bónus Warden）會毫不留情拍拍你並要求你脫掉重洗！",
+          "bodyZh": "造訪冰島任何公共泳池（Sundlaug）或頂級地熱水療（如 Sky Lagoon、Blue Lagoon），走進淋浴間的第一眼便會看見一張巨大的彩色人體海報，用紅圈標示著頭髮、腋下、鼠蹊部與雙腳，並以多國語言寫著：『入池前必須全裸使用肥皂清洗這四個重點部位』。這在冰島是神聖不可侵犯的衛生原則！原因在於冰島地熱溫泉水直接取自天然地下泉脈，水質純淨且絕不添加大量化學氯化物消毒。為了維持公共水質純淨無臭，全島必須仰賴每位泳客在入池前徹底將身上的皮屑、油脂與汗水洗淨。若穿著泳衣沖水，淋浴間內的管理員（Bónus Warden）會毫不留情拍拍你並要求你脫掉重洗！",
           "bodyEn": "Upon entering any Icelandic public pool (Sundlaug) or spa (Sky Lagoon, Blue Lagoon), you will see an illustrated anatomy poster highlighting the head, armpits, groin, and feet: 'Wash thoroughly naked with soap before entering pools.' This is an uncompromisable public health mandate. Icelandic geothermal pools tap pristine sub-surface hot springs that use almost zero chlorine. To keep water pure and chemical-free, every bather must wash away bodily oils and perspiration naked before donning a swimsuit. Shower wardens will intervene if anyone attempts to shower while wearing swimwear."
         },
         {
@@ -2541,7 +2541,7 @@
         {
           "headingZh": "三、野生溫泉水溫安全測試與藻類濕滑防摔提醒",
           "headingEn": "3. Thermal Safety Testing & Slippery Riverbed Precautions",
-          "bodyZh": "天然地熱水溫隨著季節降雨、雪水融化或地下泉脈壓力而隨時劇烈波動。在跳入野溪之前，切記先用手指與腳尖試探水溫！特別是在 Reykjadalur 上游，部分泉眼直接冒出接近 80°C 至 100°C 的沸騰地熱水，誤入可能造成嚴重燙傷。此外，天然岩石與木棧板上覆蓋有繁茂的地熱嗜熱藻類，遇水極度濕滑，行走時必須緩慢踩穩，切忌奔跑以防滑倒撞擊尖銳火山石骨折。",
+          "bodyZh": "天然地熱水溫隨著季節降雨、雪水融化或地下泉脈壓力而隨時劇烈波動。在跳入野溪之前，切記先用手指與腳尖試探水溫！特別是在 Reykjadalur 上游，部分泉眼直接冒出接近 80°C 至 100°C 的沸騰地熱水，誤入可能造成嚴重燙傷。此外，天然岩石與木棧板上覆蓋有繁茂的地熱嗜熱藻類，遇水極度濕滑，行走時必須緩慢踩穩，不要奔跑以防滑倒撞擊尖銳火山石骨折。",
           "bodyEn": "Wild hot spring water temperatures fluctuate dramatically depending on snowmelt and subterranean pressures. Always test river currents with your hand and toes before submerging your body! In upper Reykjadalur tributaries, thermal vents discharge scalding water up to 80–100°C. Furthermore, thermal riverbeds are lined with thick green thermophilic algae that are slick as ice. Step deliberately on stable gravel beds to avoid catastrophic slip-and-fall injuries."
         },
         {
@@ -2603,7 +2603,7 @@
         {
           "headingZh": "二、藍湖 Comfort vs. Premium 票種差在哪？護髮素使用與防水手機袋提醒",
           "headingEn": "2. Blue Lagoon Ticket Tiers: Comfort vs. Premium & Silica Hair Protection",
-          "bodyZh": "預訂藍湖時最常遇到的難題是 Comfort（基礎票）與 Premium（升級票）的選擇。基礎 Comfort 包含門票、毛巾、1 杯飲料與白矽泥面膜；Premium 則額外增加浴袍、拖鞋、2 種額外功能面膜（海藻/深層修護）以及若在 Lava 餐廳用餐可獲贈氣泡酒一杯。若預算有限，Comfort 票種已足夠完美。下水前最重要的護髮鐵律：藍湖高濃度的二氧化矽礦物會使頭髮毛鱗片張開，若泡進水中會讓頭髮乾硬打結如稻草長達數天！下水前請在淋浴間將頭髮打濕並厚厚塗抹免費提供的免沖洗潤髮乳（Conditioner），並盤起頭髮盡量不碰水。",
+          "bodyZh": "預訂藍湖時最常遇到的難題是 Comfort（基礎票）與 Premium（升級票）的選擇。基礎 Comfort 包含門票、毛巾、1 杯飲料與白矽泥面膜；Premium 則額外增加浴袍、拖鞋、2 種額外功能面膜（海藻/深層修護）以及若在 Lava 餐廳用餐可獲贈氣泡酒一杯。若預算有限，Comfort 票種已足夠完美。下水前最重要的護髮原則：藍湖高濃度的二氧化矽礦物會使頭髮毛鱗片張開，若泡進水中會讓頭髮乾硬打結如稻草長達數天！下水前請在淋浴間將頭髮打濕並厚厚塗抹免費提供的免沖洗潤髮乳（Conditioner），並盤起頭髮盡量不碰水。",
           "bodyEn": "Choosing between Blue Lagoon's Comfort and Premium tiers: Comfort includes entry, towel, 1 drink, and silica mask. Premium adds a plush bathrobe, slippers, 2 additional masks (algae & lava scrub), and complimentary sparkling wine when dining at Lava Restaurant. Comfort is generally the sweet spot. Crucial hair warning: high silica content coats hair shafts, turning locks into stiff straw for days; saturate hair with free leave-in conditioner in the showers and tie it up high out of the water."
         },
         {

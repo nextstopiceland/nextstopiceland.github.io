@@ -330,7 +330,7 @@
           <div class="pt-4 mt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="space-y-1 text-left w-full sm:w-auto">
               <p id="flight-selection-status" class="text-xs font-mono text-cyan-300">
-                已選擇：台北（TPE） ➔ 雷克雅維克冰島（KEF） · 點擊右側按鈕前往比價
+                已選擇：台北（TPE）飛往雷克雅維克冰島（KEF） · 點擊右側按鈕前往比價
               </p>
               <p class="text-[11px] text-slate-400">
                 目的地：<strong class="text-white">冰島雷克雅維克凱夫拉維克國際機場（KEF / REK）</strong>
@@ -907,7 +907,7 @@
       <!-- 核心救援步驟 -->
       <div class="space-y-4 text-xs sm:text-sm">
         <div class="p-3.5 bg-red-950/30 border border-red-500/40 rounded-none space-y-1.5">
-          <span class="font-bold text-red-300 text-xs sm:text-sm block">⚠️ 暴風雪或受困雪地保命鐵律：</span>
+          <span class="font-bold text-red-300 text-xs sm:text-sm block">⚠️ 暴風雪或受困雪地保命原則：</span>
           <p class="text-slate-300 leading-relaxed text-xs">
             1. <strong>絕對不要離開車輛徒步求救！</strong>極地低溫與能見度歸零（Whiteout）會在 15 分鐘內造成致命失溫或迷途。<br>
             2. 定時檢查排氣管積雪，避免一氧化碳中毒；車內保留一扇車窗微開縫隙。<br>
@@ -1046,10 +1046,10 @@
       const submitBtn = document.getElementById('btn-submit-flight');
       if (statusEl) {
         if (currentLang === 'zh') {
-          statusEl.innerHTML = `已選擇：${selectedCityName}（${selectedCityCode}） ➔ 雷克雅維克冰島（KEF） · 點擊右側按鈕前往比價`;
+          statusEl.innerHTML = `已選擇：${selectedCityName}（${selectedCityCode}）飛往雷克雅維克冰島（KEF） · 點擊右側按鈕前往比價`;
         } else {
           const enName = cityNamesEN[selectedCityCode] || selectedCityCode;
-          statusEl.innerHTML = `Selected: ${enName} (${selectedCityCode}) ➔ Reykjavik Iceland (KEF) · Click button to compare`;
+          statusEl.innerHTML = `Selected: ${enName} (${selectedCityCode}) to Reykjavik Iceland (KEF) · Click button to compare`;
         }
       }
       if (submitBtn) {

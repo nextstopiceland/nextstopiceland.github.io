@@ -538,14 +538,14 @@
   "survivalSOP": [
     {
       "id": "sop-wind-blown-door",
-      "titleZh": "防風吹斷車門鐵律：雙手死握門把與逆風停靠",
+      "titleZh": "防風吹斷車門原則：雙手死握門把與逆風停靠",
       "titleEn": "Wind-Blown Door Protocol: Two-Hand Grip & Head-to-Wind Parking",
       "subtitleZh": "冰島最常見的數千歐元天價慘劇，多數保險明文列為不理賠事項",
       "subtitleEn": "Iceland's most costly tourist mishap; excluded by nearly all rental insurances",
       "riskDescZh": "冰島開闊地帶瞬間下沉暴風（Katabatic Winds）陣風常飆破 25–35 m/s（相當於 10–12 級中度至強烈颱風）。若單手隨意推開車門，強風會像拔樹一樣瞬間將車門鉸鏈扯斷反折，甚至撕裂前葉子板與門柱骨架！",
       "riskDescEn": "Sudden localized wind gusts frequently exceed 25–35 m/s. Pushing a door open with one casual hand allows fierce gales to wrench the door backward, snapping hinges and tearing chassis pillars.",
       "sopStepsZh": [
-        "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
+        "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，不要側風或順風停車。",
         "2. 開窗微縫測風壓：解開安全帶後，先將車窗搖下 2-3 公分，親手感受外界空氣吸力與風壓強弱。",
         "3. 雙手死握門把緩衝：左手緊握內門把、右手死抓車門邊緣金屬凹槽，雙手施力緩慢向外推開一道小縫，絕不可直接鬆手放開車門！",
         "4. 提醒同車乘客與孩童：駕駛下車後必須主動協助後座與副駕乘客扶門，特別是力氣較小的長輩與兒童。"
@@ -582,7 +582,7 @@
         "4. Mandatory High-Vis Vest: If leaving the car is unavoidable, wear reflective vests and exit exclusively from the non-traffic curb side.",
         "5. Dial 112 Emergency: Call Iceland's 112 rescue hotline and log coordinates on SafeTravel.is for ICE-SAR coordinates dispatch."
       ],
-      "criticalWarningZh": "⚠️ 冰島搜救隊鐵律：除非車內起火，否則「永遠留在車內」！過去多起悲劇皆因旅客棄車在雪地中徒步尋找農舍，最終在距離公路僅數十公尺處失溫罹難。",
+      "criticalWarningZh": "⚠️ 冰島搜救隊的保命原則：除非車內起火，否則「永遠留在車內」！過去多起悲劇皆因旅客棄車在雪地中徒步尋找農舍，最終在距離公路僅數十公尺處失溫罹難。",
       "criticalWarningEn": "⚠️ ICE-SAR Golden Rule: NEVER abandon your vehicle unless on fire. Straying into whiteouts on foot is the leading cause of fatal hypothermia.",
       "icon": "shield-alert"
     },
@@ -711,14 +711,14 @@
     "survivalSOP": [
       {
         "id": "sop-wind-blown-door",
-        "titleZh": "防風吹斷車門鐵律：雙手死握門把與逆風停靠",
+        "titleZh": "防風吹斷車門原則：雙手死握門把與逆風停靠",
         "titleEn": "Wind-Blown Door Protocol: Two-Hand Grip & Head-to-Wind Parking",
         "subtitleZh": "冰島最常見的數千歐元天價慘劇，多數保險明文列為不理賠事項",
         "subtitleEn": "Iceland's most costly tourist mishap; excluded by nearly all rental insurances",
         "riskDescZh": "冰島開闊地帶瞬間下沉暴風（Katabatic Winds）陣風常飆破 25–35 m/s（相當於 10–12 級中度至強烈颱風）。若單手隨意推開車門，強風會像拔樹一樣瞬間將車門鉸鏈扯斷反折，甚至撕裂前葉子板與門柱骨架！",
         "riskDescEn": "Sudden localized wind gusts frequently exceed 25–35 m/s. Pushing a door open with one casual hand allows fierce gales to wrench the door backward, snapping hinges and tearing chassis pillars.",
         "sopStepsZh": [
-          "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，切忌側風或順風停車。",
+          "1. 車頭逆風停靠：每次靠邊或抵達景點停車時，請觀察路邊草木或車身晃動，讓「車頭直接正對風吹來的方向」停靠，不要側風或順風停車。",
           "2. 開窗微縫測風壓：解開安全帶後，先將車窗搖下 2-3 公分，親手感受外界空氣吸力與風壓強弱。",
           "3. 雙手死握門把緩衝：左手緊握內門把、右手死抓車門邊緣金屬凹槽，雙手施力緩慢向外推開一道小縫，絕不可直接鬆手放開車門！",
           "4. 提醒同車乘客與孩童：駕駛下車後必須主動協助後座與副駕乘客扶門，特別是力氣較小的長輩與兒童。"
@@ -755,7 +755,7 @@
           "4. Mandatory High-Vis Vest: If leaving the car is unavoidable, wear reflective vests and exit exclusively from the non-traffic curb side.",
           "5. Dial 112 Emergency: Call Iceland's 112 rescue hotline and log coordinates on SafeTravel.is for ICE-SAR coordinates dispatch."
         ],
-        "criticalWarningZh": "⚠️ 冰島搜救隊鐵律：除非車內起火，否則「永遠留在車內」！過去多起悲劇皆因旅客棄車在雪地中徒步尋找農舍，最終在距離公路僅數十公尺處失溫罹難。",
+        "criticalWarningZh": "⚠️ 冰島搜救隊的保命原則：除非車內起火，否則「永遠留在車內」！過去多起悲劇皆因旅客棄車在雪地中徒步尋找農舍，最終在距離公路僅數十公尺處失溫罹難。",
         "criticalWarningEn": "⚠️ ICE-SAR Golden Rule: NEVER abandon your vehicle unless on fire. Straying into whiteouts on foot is the leading cause of fatal hypothermia.",
         "icon": "shield-alert"
       },
