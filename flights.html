@@ -493,51 +493,35 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <!-- Airline 1: Icelandair -->
-        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-8 rounded-none space-y-6 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono text-cyan-400 font-bold uppercase">FLAGSHIP FULL-SERVICE</span>
-              <span class="text-xs font-mono px-2 py-0.5 bg-cyan-950/60 border border-cyan-400/40 text-cyan-300">中停 7 天不加價</span>
-            </div>
-            <h3 class="font-editorial text-3xl text-white">Icelandair 冰島航空</h3>
-            <p class="text-xs text-slate-300 leading-relaxed font-light">
-              自 1937 年創立的冰島旗艦傳統航空。歐美航點涵蓋全歐主要大城與北美超過 15 個門戶。具備著名的「冰島中停計劃（Icelandair Stopover）」，往返歐洲與北美途中可免費在冰島停留最多 7 天，機票價格不變。
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/15 hover:border-cyan-400/50 p-7 rounded-none flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2">
+            <h3 class="font-editorial text-2xl sm:text-3xl text-white">Icelandair</h3>
+            <p class="text-xs text-slate-400">冰島傳統旗艦航空 · 歐美中停 7 天不加價</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              含隨身手提行李、支援聯程一本票直掛，暴風雪延誤退改保障完整。
             </p>
-            <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2">
-              <li class="flex items-start gap-2">✓ 票價大多包含隨身與手提行李，座位寬敞舒適</li>
-              <li class="flex items-start gap-2">✓ 支援聯程一本票行李直掛（若與天合或星空協議）</li>
-              <li class="flex items-start gap-2">✓ 航班延誤或極端暴風雪退改簽保障體系完備</li>
-            </ul>
           </div>
           <div class="pt-4 border-t border-white/10">
             <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-              前往 Expedia 比價歐洲線與冰島航空機票
+              Expedia 比價 Icelandair
             </a>
           </div>
         </div>
 
         <!-- Airline 2: PLAY Airlines -->
-        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 p-8 rounded-none space-y-6 flex flex-col justify-between">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-mono text-rose-400 font-bold uppercase">ULTRA LOW-COST CARRIER</span>
-              <span class="text-xs font-mono px-2 py-0.5 bg-rose-950/60 border border-rose-400/40 text-rose-300">極致價格競爭力</span>
-            </div>
-            <h3 class="font-editorial text-3xl text-white">PLAY Airlines</h3>
-            <p class="text-xs text-slate-300 leading-relaxed font-light">
-              2021 年起飛的新一代超低成本航空，機隊全面採用嶄新空中巴士 A320neo/A321neo。航點密集串聯倫敦、巴黎、哥本哈根、阿姆斯特丹、柏林等歐洲大城。票價通常為全市場最低，但所有服務皆為加購制。
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/15 hover:border-cyan-400/50 p-7 rounded-none flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2">
+            <h3 class="font-editorial text-2xl sm:text-3xl text-white">PLAY Airlines</h3>
+            <p class="text-xs text-slate-400">冰島超低成本廉航 · 歐洲線最低價</p>
+            <p class="text-xs text-slate-300 font-light leading-relaxed pt-1">
+              基礎票價僅含小型隨身包，登機箱與託運行李需加購，無行李直掛。
             </p>
-            <ul class="text-xs font-mono text-slate-300 space-y-2 pt-2">
-              <li class="flex items-start gap-2">⚠ 基礎票價僅包含座位與小型個人隨身包（放在前方座下）</li>
-              <li class="flex items-start gap-2">⚠ 登機箱與 20kg 託運行李需全數付費加購，現場補買價格極高</li>
-              <li class="flex items-start gap-2">⚠ 不提供一本票直掛服務，轉機需自行領取行李重新安檢</li>
-            </ul>
           </div>
           <div class="pt-4 border-t border-white/10">
             <a href="https://expedia.tpk.lu/64QomGwo" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-              前往 Expedia 比價歐洲線與 PLAY 廉航機票
+              Expedia 比價 PLAY Airlines
             </a>
           </div>
         </div>
@@ -547,18 +531,16 @@
     <!-- ======================================================== -->
     <!-- 5. KEF AIRPORT FIRST MILE (機場落地第一哩路接駁) -->
     <!-- ======================================================== -->
-    <section class="relative py-24 px-4 sm:px-6 lg:px-8 border-t border-white/10 overflow-hidden">
-      <!-- 沉浸式冰島極地機場公路背景圖與極地暗黑漸層遮罩 -->
+    <section class="relative py-20 px-4 sm:px-6 lg:px-8 border-t border-white/10 overflow-hidden">
       <div class="absolute inset-0 z-0">
         <img src="https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=2400&q=85"
              alt="KEF Airport Ground Logistics & Winter Highway"
              class="w-full h-full object-cover object-center filter brightness-50 contrast-110">
         <div class="absolute inset-0 bg-gradient-to-b from-[#05070B] via-[#05070B]/80 to-[#05070B]"></div>
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.12)_0%,_transparent_70%)]"></div>
       </div>
 
       <div class="relative z-10 max-w-7xl mx-auto">
-      <div class="mb-12 text-center max-w-3xl mx-auto space-y-2">
+      <div class="mb-10 text-center max-w-3xl mx-auto space-y-2">
         <span class="text-xs font-mono uppercase tracking-[0.25em] text-cyan-400 block font-semibold">
           KEF GROUND LOGISTICS
         </span>
@@ -566,70 +548,52 @@
           Arrival &amp; First-Mile Connections at KEF
         </h2>
         <p class="text-xs sm:text-sm text-cyan-200/90 font-sans font-light" data-i18n="transitSub">
-          凱夫拉維克國際機場（KEF）落地第一哩路：租車自駕、機場巴士與極地網卡
+          凱夫拉維克國際機場（KEF）落地接駁：租車、機場巴士與 eSIM
         </p>
       </div>
 
-      <!-- 3 張等高落地接駁卡 (grid-cols-1 md:grid-cols-3 gap-6) -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-        <!-- Card 1: 租車自駕 -->
-        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-          <div class="space-y-3">
-            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">01 / AIRPORT CAR RENTAL</span>
-            <h3 class="font-editorial text-2xl text-white">4x4 機場租車取車</h3>
-            <p class="text-xs text-slate-300 leading-relaxed font-light">
-              下機取行李後直接於航廈內或免費接駁車至周邊租車中心。冬季環島強烈建議預訂高底盤 4WD 越野休旅車，並加保全險以抗碎石與極端強風。
-            </p>
-            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
-              💡 推薦：比價全島 30+ 家租車商，確認防風門險與黑冰輪胎配置。
-            </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Card 1: Car Rental -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/15 hover:border-cyan-400/50 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2">
+            <h3 class="font-editorial text-2xl text-white">4x4 Car Rental</h3>
+            <p class="text-xs text-slate-400">KEF 機場租車取車</p>
+            <p class="text-xs text-slate-300 font-light pt-1">冬季建議 4WD 並加保碎石與風沙險。</p>
           </div>
-          <div class="pt-5 mt-4 border-t border-white/10">
+          <div class="pt-4 border-t border-white/10">
             <a href="https://discovercars.tpk.lu/sUldB222" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-              DiscoverCars 冰島 KEF 機場 4x4 租車比價
+              DiscoverCars 比價
             </a>
           </div>
         </div>
 
-        <!-- Card 2: 機場巴士 -->
-        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-          <div class="space-y-3">
-            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">02 / AIRPORT SHUTTLE</span>
-            <h3 class="font-editorial text-2xl text-white">Flybus 機場直達快線</h3>
-            <p class="text-xs text-slate-300 leading-relaxed font-light">
-              不租車的首選！Flybus 與全天抵達航班時刻緊密連動，出航廈門口即上車，45 分鐘直達雷克雅維克市區 BSI 轉運總站或指定飯店站牌。
-            </p>
-            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
-              💡 推薦：提早於線上預訂電子車票，抵達時掃描 QR Code 即可上車。
-            </div>
+        <!-- Card 2: Flybus -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/15 hover:border-cyan-400/50 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2">
+            <h3 class="font-editorial text-2xl text-white">Flybus Transfer</h3>
+            <p class="text-xs text-slate-400">機場直達市區巴士</p>
+            <p class="text-xs text-slate-300 font-light pt-1">配合航班時刻，45 分鐘直達雷克雅維克市區。</p>
           </div>
-          <div class="pt-5 mt-4 border-t border-white/10">
-            <a href="https://www.getyourguide.com/s/?q=Keflavik+Airport+Flybus+Transfer&partner_id=OP5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-              GetYourGuide 預訂 Flybus 機場巴士直達市區
+          <div class="pt-4 border-t border-white/10">
+            <a href="https://www.getyourguide.com/s/?q=Keflavik+Airport+Flybus+Transfer&partner_id=0P5GPUI&utm_medium=online_publisher" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
+              GetYourGuide 預訂 Flybus
             </a>
           </div>
         </div>
 
-        <!-- Card 3: 跨國網卡 -->
-        <div class="bg-white/[0.04] backdrop-blur-md border border-white/10 hover:border-cyan-400/50 rounded-none p-6 text-slate-200 shadow-xl flex flex-col justify-between transition-all">
-          <div class="space-y-3">
-            <span class="text-[10px] font-mono font-bold text-cyan-400 uppercase tracking-widest block">03 / ARCTIC CONNECTIVITY</span>
-            <h3 class="font-editorial text-2xl text-white">極地高速 eSIM 網卡</h3>
-            <p class="text-xs text-slate-300 leading-relaxed font-light">
-              極地自駕查閱 Road.is 即時路況與 Vedur.is 氣象風速之保命關鍵！支援歐洲多國與冰島全境 5G/4G 漫遊，免換實體卡秒速啟動。
-            </p>
-            <div class="p-3 bg-black/40 border border-white/5 text-[11px] font-mono text-slate-400">
-              💡 推薦：出發前掃描 QR Code 安裝，落地歐洲或冰島立即連線。
-            </div>
+        <!-- Card 3: eSIM -->
+        <div class="bg-white/[0.03] backdrop-blur-md border border-white/15 hover:border-cyan-400/50 rounded-none p-6 flex flex-col justify-between gap-5 transition-colors">
+          <div class="space-y-2">
+            <h3 class="font-editorial text-2xl text-white">Iceland eSIM</h3>
+            <p class="text-xs text-slate-400">落地即連行動上網</p>
+            <p class="text-xs text-slate-300 font-light pt-1">出發前掃碼安裝，落地即時查 Road.is 與導航。</p>
           </div>
-          <div class="pt-5 mt-4 border-t border-white/10">
+          <div class="pt-4 border-t border-white/10">
             <a href="#flights-esim-partners" class="text-xs font-mono text-cyan-300 underline underline-offset-4 hover:text-white transition-colors">
-              查看 Airalo / Saily / Yesim 冰島 eSIM 方案
+              查看 eSIM 方案
             </a>
           </div>
         </div>
-
       </div>
       </div>
     </section>
