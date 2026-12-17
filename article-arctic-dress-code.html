@@ -90,6 +90,41 @@
       body { padding-bottom: 76px; }
     }
   </style>
+  <style id="editorial-blog-layout">
+    /* 單欄精品部落格排版：一段文字＋大圖垂直流動 */
+    main .grid.lg\:grid-cols-12,
+    section .grid.lg\:grid-cols-12 {
+      display: flex !important;
+      flex-direction: column !important;
+      max-width: 56rem !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      gap: 2.25rem !important;
+    }
+    main .grid.lg\:grid-cols-12 > div,
+    section .grid.lg\:grid-cols-12 > div {
+      width: 100% !important;
+      max-width: 100% !important;
+      order: 0 !important;
+    }
+    main .grid.lg\:grid-cols-12 img,
+    section .grid.lg\:grid-cols-12 img {
+      width: 100% !important;
+      height: auto !important;
+      max-height: 78vh !important;
+      object-fit: cover !important;
+    }
+    main .grid.lg\:grid-cols-12 .border-l,
+    section .grid.lg\:grid-cols-12 .border-l {
+      border-left: none !important;
+      padding-left: 0 !important;
+    }
+    main .grid.lg\:grid-cols-12 p,
+    section .grid.lg\:grid-cols-12 p {
+      font-size: 0.95rem;
+      line-height: 2.05;
+    }
+  </style>
 </head>
 <body class="bg-[#06101c] text-slate-100 antialiased selection:bg-cyan-500 selection:text-white">
 
