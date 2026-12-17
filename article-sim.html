@@ -186,7 +186,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋大圖垂直流動 */
+    /* 單欄精品部落格排版：一段文字＋完整原比例大圖（絕不裁切） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -202,12 +202,20 @@
       max-width: 100% !important;
       order: 0 !important;
     }
+    main .grid.lg\:grid-cols-12 [class*="aspect-"],
+    section .grid.lg\:grid-cols-12 [class*="aspect-"],
+    article [class*="aspect-"] {
+      aspect-ratio: auto !important;
+      height: auto !important;
+    }
     main .grid.lg\:grid-cols-12 img,
-    section .grid.lg\:grid-cols-12 img {
+    section .grid.lg\:grid-cols-12 img,
+    article img {
       width: 100% !important;
       height: auto !important;
-      max-height: 78vh !important;
-      object-fit: cover !important;
+      max-height: none !important;
+      object-fit: contain !important;
+      aspect-ratio: auto !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
     section .grid.lg\:grid-cols-12 .border-l {
