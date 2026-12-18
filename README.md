@@ -150,3 +150,10 @@ Iceland_travel/
 ## 📄 授權條款
 
 本專案採用 [MIT License](LICENSE) 授權。
+
+## 搜尋與流量追蹤
+
+- 正式站使用 `https://nextstopiceland.github.io`。新增頁面時，請同步檢查 canonical、分享網址及 sitemap。只有希望被索引的頁面才加入 sitemap，並在內容有實質更新時調整該頁的 `lastmod`。
+- 全站共用 GTM 容器 `GTM-KD2TK9WJ`，GA4 資料串流為 `G-7GEJ4E09Q4`。瀏覽事件交由 GTM 發送。更新容器時可用 Tag Assistant 和 GA4 DebugView 確認每次進頁只有一次 `page_view`。
+- `affiliate_click` 的 `partner_domain` 記錄合作平台網域。`partnership_email_open` 代表網站請求開啟預填郵件，無法確認是否寄出。兩個事件由 `js/analytics.js` 送往既有 Google tag，無需在 GTM 重複建立同名事件。
+- 上線後可在 Search Console 提交 `https://nextstopiceland.github.io/sitemap.xml`，並用網址審查確認首頁與極光頁的 Google 所選標準網址。若需要在 GA4 報表依平台分組，將 `partner_domain` 登記為事件範圍的自訂維度。
