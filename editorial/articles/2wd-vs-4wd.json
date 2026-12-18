@@ -1,0 +1,1448 @@
+{
+  "slug": "2wd-vs-4wd",
+  "type": "existing",
+  "meta": {
+    "titleZh": "冰島租二驅還是四驅車？依季節路況與高地 F-Road 規定挑選",
+    "titleEn": "2WD vs. 4WD in Iceland: Choosing by Season & F-Roads",
+    "summaryZh": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+    "summaryEn": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
+    "seriesId": "series-3",
+    "coverImage": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1000&q=80"
+  },
+  "hero": 0,
+  "slots": [
+    {
+      "kind": "image",
+      "label": "文章大圖",
+      "src": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=2400&q=85",
+      "alt": "2WD vs 4WD: Seasonal Vehicle Selection Matrix"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "VOL. 14 · SELF-DRIVE & VEHICLE SELECTION"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "自駕指引、保險與救援｜6 分鐘閱讀",
+      "zh": "自駕指引、保險與救援｜6 分鐘閱讀",
+      "en": "Self-Drive & Vehicle Selection | 6 MIN READ"
+    },
+    {
+      "kind": "text",
+      "label": "文章大標題",
+      "text": "Two-wheel versus four-wheel drive"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "二驅轎車還是四驅越野？四季車型抉擇矩陣與 F-Road 法定准入標準"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+      "zh": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+      "en": "Outside of summer (October to May), Iceland's volatile climate demands a 4WD SUV to guarantee vital ground clearance, crosswind stability, and traction over snow and gravel."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "SUMMER 2WD WINDOW"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "6–8 月純柏油路可選 2WD",
+      "zh": "6–8 月純柏油路可選 2WD",
+      "en": "Jun–Aug Paved Ring Road"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "遇碎石支線仍需嚴防刮底盤",
+      "zh": "遇碎石支線仍需嚴防刮底盤",
+      "en": "Mind low clearance on gravel"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "F-ROAD LEGAL RULE"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "F 開頭高地千萬不要 2WD 進入",
+      "zh": "F 開頭高地千萬不要 2WD 進入",
+      "en": "F-Roads Mandate 4x4 by Law"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "違規駛入保險失效並處重罰",
+      "zh": "違規駛入保險失效並處重罰",
+      "en": "Violators face void insurance"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "WINTER CLEARANCE"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "10–4 月必選離地 >20cm 4WD",
+      "zh": "10–4 月必選離地 >20cm 4WD",
+      "en": "Oct–Apr >20cm 4WD SUV"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "如 RAV4 或 Land Cruiser",
+      "zh": "如 RAV4 或 Land Cruiser",
+      "en": "RAV4 or Land Cruiser class"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "HIGH-RISK DAMAGES"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "嚴防強風折斷車門與碎石擊窗",
+      "zh": "嚴防強風折斷車門與碎石擊窗",
+      "en": "Wind-Blown Doors & Gravel"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "迎風停車雙手抓門＋全險防護",
+      "zh": "迎風停車雙手抓門＋全險防護",
+      "en": "Park into wind + Zero Excess"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FIELD TRAVELER NOTES · Vol. 14"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FIELD VERIFIED NOTES"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "✦"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "二驅轎車還是四驅越野？四季車型抉擇矩陣與 F-Road 法定准入標準"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "KEY TAKEAWAYS & NOTES"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "KEY ACTIONABLE TAKEAWAYS"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Three Core Vehicle Selection Rules"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "核心實戰要點：下訂冰島租車前決定二驅或四驅的三大關鍵基準",
+      "zh": "核心實戰要點：下訂冰島租車前決定二驅或四驅的三大關鍵基準",
+      "en": "Three decisive benchmarks when choosing between a 2WD hatchback and a 4WD SUV in Iceland."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。",
+      "zh": "夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。",
+      "en": "2WD economy cars are suitable strictly during peak summer (Jun–Aug) on paved Route 1, though drivers must still watch for oil pan scrapes on gravel detours."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。",
+      "zh": "內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。",
+      "en": "All highland roads prefixed with 'F' legally prohibit 2WD vehicles; violators face immediate insurance cancellation and heavy police fines."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。",
+      "zh": "冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。",
+      "en": "From October through April, always rent a 4WD SUV with over 20cm ground clearance (such as a Toyota RAV4 or Land Cruiser) regardless of your route."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "ARCTIC DRIVETRAIN MATRIX & TERRAIN REALITY"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "在冰島租車，選錯車型不只是舒適度的問題，更直接決定你能不能合法開進景點，以及遇到突發暴風雪時能否平安脫身。許多人為了節省每天幾十歐元的租車價差而選擇低底盤二驅小車，卻在駛入碎石支線或遭遇十月早雪時付出數十萬克朗的修車與拖吊代價。以下從四季氣候、F-Road 法規、底盤離地高度與側風穩定度四大維度完整拆解。",
+      "zh": "在冰島租車，選錯車型不只是舒適度的問題，更直接決定你能不能合法開進景點，以及遇到突發暴風雪時能否平安脫身。許多人為了節省每天幾十歐元的租車價差而選擇低底盤二驅小車，卻在駛入碎石支線或遭遇十月早雪時付出數十萬克朗的修車與拖吊代價。以下從四季氣候、F-Road 法規、底盤離地高度與側風穩定度四大維度完整拆解。",
+      "en": "Selecting the right drivetrain in Iceland determines both where you can legally drive and whether you can recover from sudden Arctic squalls. Saving a few Euros on a low-slung 2WD compact outside summer often leads to costly undercarriage damage or highland fines."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01 / SEASONAL VEHICLE SELECTION MATRIX"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Four-Season Drivetrain Matrix"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "一、四季車型抉擇矩陣：何時能租 2WD？何時必選 4WD？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "盛夏期（6 月至 8 月）："
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "春秋過渡期（4–5 月與 9 月）"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "廣義冬季（10 月至隔年 4 月）："
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "離地間隙高於 20 公分以上的 4WD 四輪驅動 SUV"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島四驅休旅車租賃"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1600&q=85",
+      "alt": "4WD SUV Driving in Iceland Winter Mountains"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "10 月至 4 月全島氣候多變，高底盤 4WD 四驅休旅車是應對積雪山路的唯一首選",
+      "zh": "10 月至 4 月全島氣候多變，高底盤 4WD 四驅休旅車是應對積雪山路的唯一首選",
+      "en": "High-clearance 4WD SUVs are essential from October to April across Iceland"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=80",
+      "alt": "4x4 Vehicle on Snowy Tundra"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "離地間隙超過 20cm 可防止車底卡在路中央的結冰雪脊上",
+      "zh": "離地間隙超過 20cm 可防止車底卡在路中央的結冰雪脊上",
+      "en": "20cm+ ground clearance prevents high-centering on frozen snow ridges"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80",
+      "alt": "Summer Paved Ring Road in Iceland"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "6 至 8 月盛夏若僅行駛一號柏油主線才適合租賃 2WD 小車",
+      "zh": "6 至 8 月盛夏若僅行駛一號柏油主線才適合租賃 2WD 小車",
+      "en": "2WD economy cars are only recommended for paved summer Ring Road trips"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1600&q=85",
+      "alt": "Iceland Highland F-Road River Crossing"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "僅於盛夏開放的內陸高地 F-Road 遍布火山碎石與無橋冰川河，法定僅准許 4x4 越野車進入",
+      "zh": "僅於盛夏開放的內陸高地 F-Road 遍布火山碎石與無橋冰川河，法定僅准許 4x4 越野車進入",
+      "en": "Highland F-Roads feature volcanic rock and unbridged glacial rivers, legally requiring 4x4 vehicles"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=900&q=80",
+      "alt": "F208 Landmannalaugar Highland Trail"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "通往彩虹山蘭曼納勞卡的 F208 與貫穿高地的 F35 / F26 千萬不要 2WD",
+      "zh": "通往彩虹山蘭曼納勞卡的 F208 與貫穿高地的 F35 / F26 千萬不要 2WD",
+      "en": "F208 to Landmannalaugar, F35, and F26 strictly prohibit 2WD cars"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=80",
+      "alt": "Land Cruiser Heavy 4x4 Fording River"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "面對無橋冰河渡河路段，需選配進氣口較高的 Land Cruiser 等重裝四驅車",
+      "zh": "面對無橋冰河渡河路段，需選配進氣口較高的 Land Cruiser 等重裝四驅車",
+      "en": "Unbridged river crossings demand high-intake 4x4s like the Toyota Land Cruiser"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02 / F-ROAD LEGAL MANDATES & RIVER FORDING"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Highland F-Road Legal Entry Standards"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "二、冰島 F-Road（內陸高地道路）法定准入標準與涉水規範"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「F」開頭的道路"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "F208"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "F35"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "F26"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「100% 立即失效」"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Toyota Land Cruiser"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島高地超級吉普車一日遊"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03 / GROUND CLEARANCE & GRAVEL DETOURS"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Ground Clearance & Oil Pan Protection"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "三、離地間隙（Ground Clearance）與碎石支線底盤風險"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「碎石公路（Gravel Roads）」"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「油底殼（Oil Pan）」"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "第三方租車零自負額全險"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1600&q=85",
+      "alt": "Gravel Detour Road with Potholes in Iceland"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "通往犀牛石、峽灣與瀑布景點的碎石支線常有深坑，高底盤 SUV 能有效避免油底殼撞擊",
+      "zh": "通往犀牛石、峽灣與瀑布景點的碎石支線常有深坑，高底盤 SUV 能有效避免油底殼撞擊",
+      "en": "High ground clearance prevents costly oil pan impacts on potholed gravel access roads"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=80",
+      "alt": "Gravel Transition Sign on Route 1"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "看到柏油轉碎石（Malbik Endar）標誌請立即將時速降至 60km/h 以下",
+      "zh": "看到柏油轉碎石（Malbik Endar）標誌請立即將時速降至 60km/h 以下",
+      "en": "Slow down below 60 km/h immediately upon seeing the 'Malbik Endar' (Paved Road Ends) sign"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80",
+      "alt": "Flying Gravel Chips on Windshield"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "碎石會車時記得減速拉開距離，防止對向車輪彈飛石子擊裂擋風玻璃",
+      "zh": "碎石會車時記得減速拉開距離，防止對向車輪彈飛石子擊裂擋風玻璃",
+      "en": "Increase distance when passing oncoming traffic on gravel to prevent windshield chips"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1600&q=85",
+      "alt": "South Coast Crosswinds and Ice Traction"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "南岸冰川山麓下沉狂風常達 15–25 m/s，四驅系統能即時分配四輪扭力維持循跡不偏航",
+      "zh": "南岸冰川山麓下沉狂風常達 15–25 m/s，四驅系統能即時分配四輪扭力維持循跡不偏航",
+      "en": "4WD torque vectoring keeps the vehicle planted during 15–25 m/s South Coast katabatic gusts"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+      "alt": "Snowy Shoulder Recovery with 4WD"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "會車壓到路肩鬆雪時，四輪驅動能藉由內側有抓地力的車輪將車拉回柏油路",
+      "zh": "會車壓到路肩鬆雪時，四輪驅動能藉由內側有抓地力的車輪將車拉回柏油路",
+      "en": "When right wheels touch snowy shoulders while passing, 4WD pulls the car safely back on track"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=80",
+      "alt": "Uphill Icy Fjord Climb"
+    },
+    {
+      "kind": "text",
+      "label": "圖說",
+      "text": "薄冰陡坡起步時，四輪輸出能徹底避免二驅車前輪空轉倒滑的窘境",
+      "zh": "薄冰陡坡起步時，四輪輸出能徹底避免二驅車前輪空轉倒滑的窘境",
+      "en": "4WD prevents front-wheel spin and backward sliding on icy fjord inclines"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "04 / CROSSWIND STABILITY & 4WD TRACTION RECOVERY"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Crosswind Stability & Snow Shoulder Recovery"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四、強側風穩定度與四驅循跡脫困優勢"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "15–25 m/s（相當於輕度颱風）"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「會車壓上積雪路肩」與「薄冰陡坡起步」"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島高速 eSIM 網卡"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "05 / HIGH-RISK VEHICLE DAMAGES, LAW ENFORCEMENT & 112 POLICE SOP"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Wind-Blown Doors, Speed Cameras & How to Call Police"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "在冰島租車最容易壞什麼？為什麼狂風一吹車門就會直接斷掉？遇到警察開單、科技執法、違法事項以及發生事故時該怎麼報警與聯絡車行？這份實戰保命專區一次講清楚。",
+      "zh": "在冰島租車最容易壞什麼？為什麼狂風一吹車門就會直接斷掉？遇到警察開單、科技執法、違法事項以及發生事故時該怎麼報警與聯絡車行？這份實戰保命專區一次講清楚。",
+      "en": "What breaks most often on rental cars in Iceland? Why do gusts snap car doors off their hinges, how do speed cameras work, and how do you report accidents to 112 police and rental agencies?"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "一、冰島租車 4 大高頻車損排行榜（第一名：強風直接把車門吹斷！）",
+      "zh": "一、冰島租車 4 大高頻車損排行榜（第一名：強風直接把車門吹斷！）",
+      "en": "A. Top 4 Most Common Rental Car Damages in Iceland (#1: Wind-Snapped Car Doors!)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "DAMAGE #01 · WIND-BLOWN DOORS"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "車行基礎險 100% 不賠",
+      "zh": "車行基礎險 100% 不賠",
+      "en": "Excluded by Basic CDW"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Snapped Car Door Hinges"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "1. 狂風瞬間扯斷車門鉸鏈（賠償金額：300,000 – 600,000 ISK，約台幣 7 萬至 14 萬元）",
+      "zh": "1. 狂風瞬間扯斷車門鉸鏈（賠償金額：300,000 – 600,000 ISK，約台幣 7 萬至 14 萬元）",
+      "en": "1. Wind-Snapped Car Doors (Repair Cost: 300,000 – 600,000 ISK)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「反折超過 180 度撞爛前葉子板」"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "停車永遠讓「車頭正對迎風方向（Park into the wind）」，並用雙手死死拉住車門把手再緩慢開門！"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "DAMAGE #02 · GRAVEL WINDSHIELD CHIPS"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "需加保 GP 碎石險 / 第三方全險",
+      "zh": "需加保 GP 碎石險 / 第三方全險",
+      "en": "Requires Gravel Protection"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Windshield & Headlight Cracks"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "2. 對向來車彈飛碎石擊裂擋風玻璃（賠償金額：120,000 – 250,000 ISK）",
+      "zh": "2. 對向來車彈飛碎石擊裂擋風玻璃（賠償金額：120,000 – 250,000 ISK）",
+      "en": "2. Flying Gravel Windshield Cracks (Cost: 120,000 – 250,000 ISK)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "對向來車高速會車時，輪胎捲起的火山碎石會像子彈一樣砸向前擋風玻璃與頭燈。米粒大小的裂痕在冬季車內開暖氣、車外零下低溫的溫差下，會瞬間裂成整片蜘蛛網。會車時請主動減速，並記得投保涵蓋擋風玻璃的零自負額全險。",
+      "zh": "冰島公路路肩與支線有大量火山碎石，當對向大卡車或休旅車高速會車時，輪胎捲起的石子會像子彈一樣砸向你的前擋風玻璃、大燈與前保險桿。原本只有米粒大小的玻璃星狀裂痕，到了晚上開暖氣、車外零下低溫時，會因熱脹冷縮瞬間裂成橫跨整片玻璃的長條大裂縫。會車時主動減速靠右，並記得投保涵蓋玻璃的零自負額全險。",
+      "en": "Oncoming trucks launch volcanic pebbles like bullets into your windshield and headlights. Tiny star chips expand rapidly across the glass due to cabin heater vs sub-zero outside temperature differentials."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "DAMAGE #03 · SAND & VOLCANIC ASH"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "需加保 SAAP 風沙險 / 第三方全險",
+      "zh": "需加保 SAAP 風沙險 / 第三方全險",
+      "en": "Requires SAAP / Zero-Excess"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Volcanic Sandstorm Paint Stripping"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "3. 南岸黑沙暴與火山灰刮除全車烤漆（賠償金額：500,000 – 1,500,000 ISK）",
+      "zh": "3. 南岸黑沙暴與火山灰刮除全車烤漆（賠償金額：500,000 – 1,500,000 ISK）",
+      "en": "3. Sand & Ash Blasting Car Paint (Cost: 500,000 – 1,500,000 ISK)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "南岸維克鎮至冰河湖之間的廣袤黑沙平原（Skeiðarársandur），一旦遇上乾燥強風，席捲的火山黑砂會像工業噴砂機一樣把全車烤漆磨光見底、將車窗磨成毛玻璃。這類損失唯有依靠 SAAP 風沙險或第三方全險才能免除百萬克朗烤漆賠償。",
+      "zh": "在南岸維克鎮（Vík）至斯卡夫塔山（Skaftafell）長達數十公里的玄武岩黑沙平原（Skeiðarársandur），一旦遇上乾燥強風，席捲而來的黑色火山砂礫會像工業噴砂機一樣，在短短十分鐘內把整台車迎風面的烤漆完全磨光見底，連車窗玻璃都會被磨成霧面毛玻璃。這項損失必須依靠 SAAP 防風沙險或第三方全額車險才能免除天價重新烤漆費。",
+      "en": "Across the Skeidararsandur black sand plains between Vik and Skaftafell, dry gales whip volcanic ash like an industrial sandblaster, stripping paint down to bare metal and frosting glass windows."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "DAMAGE #04 · UNDERCARRIAGE & TIRE SIDEWALL"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "車行全險通常不含底盤輪胎",
+      "zh": "車行全險通常不含底盤輪胎",
+      "en": "Undercarriage Excluded by CDW"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Undercarriage & Basalt Tire Cuts"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "4. 玄武岩割破輪胎側壁與底盤油底殼破裂（賠償金額：80,000 – 450,000 ISK）",
+      "zh": "4. 玄武岩割破輪胎側壁與底盤油底殼破裂（賠償金額：80,000 – 450,000 ISK）",
+      "en": "4. Punctured Tire Sidewalls & Oil Pans (Cost: 80,000 – 450,000 ISK)"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "第三方 RentalCover 零自負額全險"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "SPEED CAMERAS, POLICE TICKETS & ILLEGAL DRIVING"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Speed Enforcement & Illegal Offenses"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "二、冰島科技執法測速、警察開單與 5 大違法駕駛禁令",
+      "zh": "二、冰島科技執法測速、警察開單與 5 大違法駕駛禁令",
+      "en": "B. Automated Speed Cameras, Police Fines & 5 Illegal Offenses"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "・科技執法測速照相："
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "90 km/h"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "80 km/h"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "30–50 km/h"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "50,000–150,000 ISK"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "・對向警車雷達與現場刷卡開單："
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "・冰島開車 5 大違法禁令："
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "千萬不要駛離道路（Off-Road Driving）"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "HOW TO CALL POLICE & ACCIDENT SOP"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Emergency 112 & Claim Reporting SOP"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "三、在冰島出車禍、暴風雪陷車或車門受損怎麼報警？（5 步標準流程）",
+      "zh": "三、在冰島出車禍、暴風雪陷車或車門受損怎麼報警？（5 步標準流程）",
+      "en": "C. How to Call Police & Handle Accidents in Iceland (5-Step Protocol)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "第一步：穿反光背心、擺放三角警示牌並確認安全",
+      "zh": "第一步：穿反光背心、擺放三角警示牌並確認安全",
+      "en": "Step 1: Put on Reflective Vest & Place Warning Triangle"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "立即開啟雙黃燈，穿上車內必備的反光背心並於車後擺放三角架。暴風雪受困時千萬別棄車離開，並保持排氣管暢通。",
+      "zh": "立即開啟雙黃警示燈，穿上後車廂必備的螢光黃背心，在車後 50–100 公尺處放置三角警示架。若在暴風雪中受困，千萬別棄車走入風雪，並定時清除排氣管積雪防一氧化碳中毒。",
+      "en": "Turn on hazard lights, wear your high-vis vest, and place the warning triangle 50–100m behind the car. In blizzards, stay inside the vehicle and keep the exhaust pipe clear of snow."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "第二步：撥打冰島全國唯一緊急報警與救難專線「112」",
+      "zh": "第二步：撥打冰島全國唯一緊急報警與救難專線「112」",
+      "en": "Step 2: Dial '112' for Police, Ambulance & ICE-SAR Rescue"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "「112」"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "第三步：填寫前座手套箱內的藍黃色「歐盟事故報告書」",
+      "zh": "第三步：填寫前座手套箱內的藍黃色「歐盟事故報告書」",
+      "en": "Step 3: Fill Out the Blue-and-Yellow European Accident Statement"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "每台租賃車手套箱內皆附有藍黃色《European Accident Statement（Tjónstilkynning）》，記得現場填寫事發經過並拍下四面現場全景與車損特寫。",
+      "zh": "每台冰島租賃車的手套箱內都放有一份藍黃配色的《European Accident Statement（冰島語 Tjónstilkynning）》。發生事故時必須與對方駕駛共同填寫車號、駕照、事發草圖並雙方簽名，這是保險理賠的核心憑證。",
+      "en": "Every rental glovebox contains a blue-and-yellow 'European Accident Statement' (Tjonstilkynning). Complete and sign it with the other driver on site."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "第四步：立即撥打租車公司 24H 道路救援專線與保險中心",
+      "zh": "第四步：立即撥打租車公司 24H 道路救援專線與保險中心",
+      "en": "Step 4: Call Your Rental Agency's 24/7 Roadside Assistance"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "可打電話的歐洲網卡"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "COMPLETE SELF-DRIVE, INSURANCE, SIM & TRANSFER DIRECTORY"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Rental, Insurance, Voice SIM & Airport Transfers"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "出發前一次備齊：四季 4x4 四驅租車、零自負額車險、可打電話報警網卡、KEF 機場到租車行/飯店包車接送與延伸自駕整理",
+      "zh": "出發前一次備齊：四季 4x4 四驅租車、零自負額車險、可打電話報警網卡、KEF 機場到租車行/飯店包車接送與延伸自駕資源",
+      "en": "Everything you need in one place: 4x4 seasonal rentals, zero-excess insurance, voice-capable SIM cards for 112/roadside calls, KEF airport transfers, and extended driving guides."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01 / 4WD & F-ROAD RENTAL"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "冰島四季 4x4 四驅租車比價",
+      "zh": "冰島四季 4x4 四驅租車比價",
+      "en": "Iceland 4x4 SUV & F-Road Rental"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "直接篩選離地間隙 >20cm 的高底盤 4WD SUV（RAV4、Duster、Land Cruiser），清楚標示 F-Road 高地准入資格與冬季免費鋼釘胎配置。",
+      "zh": "直接篩選離地間隙 >20cm 的高底盤 4WD SUV（RAV4、Duster、Land Cruiser），清楚標示 F-Road 高地准入資格與冬季免費鋼釘胎配置。",
+      "en": "Filter directly for high-clearance 4WD SUVs certified for Highland F-Roads and equipped with winter studded tires."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "DiscoverCars 冰島四驅車比價預訂"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02 / ZERO-EXCESS CAR INSURANCE"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "租車零自負額全險（RentalCover）",
+      "zh": "租車零自負額全險（RentalCover）",
+      "en": "Zero-Excess Car Rental Insurance"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "補足車行原廠 CDW 不賠的「底盤油底殼、輪胎割裂、擋風玻璃碎石擊穿與風沙打磨」缺口，全額退還自負額，保費比車行櫃檯便宜近 50%。",
+      "zh": "補足車行原廠 CDW 不賠的「底盤油底殼、輪胎割裂、擋風玻璃碎石擊穿與風沙打磨」缺口，全額退還自負額，保費比車行櫃檯便宜近 50%。",
+      "en": "Covers undercarriage, tires, windshields, and sand/ash damage excluded by basic rental CDW at half the counter price."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "查詢 RentalCover 冰島租車零自負額全險"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "閱讀極地 SAR 搜救險與荒野拖吊理賠整理",
+      "zh": "閱讀極地 SAR 搜救險與荒野拖吊理賠整理",
+      "en": "Read Arctic SAR & Towing Insurance Guide"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03 / VOICE SIM & ARCTIC ESIM"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "可打電話歐洲冰島網卡與 eSIM",
+      "zh": "可打電話歐洲冰島網卡與 eSIM",
+      "en": "Voice-Capable SIM & High-Speed eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "遇到爆胎、車門受損或需要撥打 112 報警與聯絡租車公司 24H 救援部時，純流量卡無法撥打一般市話！建議必備一張附歐洲門號可通話網卡，搭配 Yesim 高速 eSIM。",
+      "zh": "遇到爆胎、車門受損或需要撥打 112 報警與聯絡租車公司 24H 救援部時，純流量卡無法撥號！建議必備一張附歐洲門號可通話網卡，搭配 Yesim 高速 eSIM。",
+      "en": "Data-only cards cannot dial rental roadside assistance! Pair a voice-enabled European SIM with a Yesim high-speed eSIM."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "預訂 Yesim 冰島與歐洲高速 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "預訂含歐洲門號可打電話通話網卡",
+      "zh": "預訂含歐洲門號可打電話通話網卡",
+      "en": "Book European SIM Card with Voice Calls"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "04 / KEF TO RENTAL OFFICE & CHARTER"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "機場到租車行交通與私人包車",
+      "zh": "機場到租車行交通與私人包車",
+      "en": "KEF Airport to Rental Depot & Private Charter"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "許多高性價比四驅車行設於凱夫拉維克機場外圍或雷克雅維克市區，可預約專車直達取車處；若冬季不想冒險自駕，亦可直接包車由冰島專業司導帶路。",
+      "zh": "許多高性價比四驅車行設於凱夫拉維克機場外圍或雷克雅維克市區，可預約機場專車直接送達取車處；若冬季不想冒險自駕，亦可直接包車由冰島專業司導帶路。",
+      "en": "Book a direct private transfer from KEF terminal to off-airport/city rental offices, or hire a private Super Jeep driver-guide."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "預約 Viator 冰島私人司導包車"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島機場至市區租車點專車接送"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "05 / KEF AIRPORT TO HOTEL TRANSFERS"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "冰島 KEF 機場到飯店來回交通",
+      "zh": "冰島 KEF 機場到飯店來回交通",
+      "en": "KEF Airport to Hotel Shuttle & Transfers"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "首日抵達或最後一天還車後，可直接預約 Flybus 飯店接駁巴士或私人專車往返 KEF 國際機場與雷克雅維克各大飯店（亦可順路停靠藍湖溫泉）。",
+      "zh": "首日抵達或最後一天還車後，可直接預約 Flybus 飯店接駁巴士或私人專車往返 KEF 國際機場與雷克雅維克各大飯店（亦可順路停靠藍湖溫泉）。",
+      "en": "Reserve Flybus hotel drop-off shuttles or private transfers between KEF Airport, Blue Lagoon, and your Reykjavik hotel."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "GetYourGuide 預訂 KEF 機場至飯店直達接駁",
+      "zh": "GetYourGuide 預訂 KEF 機場至飯店直達接駁",
+      "en": "Book KEF Airport to Hotel Transfer on GetYourGuide"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Trip.com 預訂冰島機場至飯店專車接機",
+      "zh": "Trip.com 預訂冰島機場至飯店專車接機",
+      "en": "Book KEF Private Hotel Pick-Up on Trip.com"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "06 / EXTENDED DRIVING GUIDES"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "冰島自駕延伸必讀資源",
+      "zh": "冰島自駕延伸必讀資源",
+      "en": "Extended Arctic Self-Drive Guides"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "串聯 Vol. 15 冬季鎢合金鋼釘雪胎與黑冰減速 SOP、4 大主力租車圖鑑、無人加油站 4 位數 PIN 碼與高地電信訊號整理。",
+      "zh": "串聯 Vol. 15 冬季鎢合金鋼釘雪胎與黑冰減速 SOP、4 大主力租車圖鑑、無人加油站 4 位數 PIN 碼與高地電信訊號整理。",
+      "en": "Read our companion guides on Vol. 15 studded winter tires, 4x4 vehicle specs, gas station PIN codes, and highland cell signal."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "繼續閱讀",
+      "zh": "繼續閱讀",
+      "en": "Continue Reading"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "繼續閱讀",
+      "zh": "繼續閱讀",
+      "en": "Continue Reading"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "查看 4 大主力租車車型圖鑑與環島路線",
+      "zh": "查看 4 大主力租車車型圖鑑與環島路線",
+      "en": "Explore 4x4 Vehicle Fleet & Ring Road Routes"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "繼續閱讀",
+      "zh": "繼續閱讀",
+      "en": "Continue Reading"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "WHAT'S INCLUDED & LOGISTICS"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Plan & Book Your Iceland 4x4 Journey"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車行程冰島資源總整理：四季四驅租車、飛往冰島機票、極光住宿與專業嚮導行程快速預訂",
+      "zh": "租車行程冰島資源總整理：四季四驅租車、飛往冰島機票、極光住宿與專業嚮導行程快速預訂",
+      "en": "Essential Iceland booking logistics: 4x4 SUV rentals, flights to KEF, aurora stays, and certified glacier tours & eSIMs."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01 / DISCOVERCARS 4X4"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "4x4 & F-Road SUV Rental"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島高底盤四驅車比價",
+      "zh": "冰島高底盤四驅車比價",
+      "en": "High-Clearance 4x4 Rentals"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "一次比價 Toyota RAV4、Dacia Duster 與 Land Cruiser 等離地 >20cm 四驅休旅車，支援 F-Road 與冬季雪地。",
+      "zh": "一次比價 Toyota RAV4、Dacia Duster 與 Land Cruiser 等離地 >20cm 四驅休旅車，支援 F-Road 與冬季雪地。",
+      "en": "Compare RAV4, Duster, and Land Cruiser 4WD SUVs with >20cm ground clearance for F-Roads and winter."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "比價冰島 4x4 四驅租車"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "加購 RentalCover 零自負額車險"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02 / EXPEDIA FLIGHTS"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Arctic Flights to KEF"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "飛往冰島機票與轉機比價",
+      "zh": "飛往冰島機票與轉機比價",
+      "en": "Flights to Keflavik (KEF)"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "搜尋歐洲各大樞紐直飛凱夫拉維克國際機場（KEF）航班，比價最適合銜接取車的抵達時段。",
+      "zh": "搜尋歐洲各大樞紐直飛凱夫拉維克國際機場（KEF）航班，比價最適合銜接取車的抵達時段。",
+      "en": "Search connecting flights via European hubs to Keflavik International Airport (KEF)."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "搜尋飛往冰島特惠機票"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03 / HOTELS.COM STAYS"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Aurora Cabins & Hotels"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "環島極光木屋與免費停車住宿",
+      "zh": "環島極光木屋與免費停車住宿",
+      "en": "Ring Road Hotels & Cabins"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "預訂附設專屬免費停車場的環島飯店與極光木屋，選擇可免費取消方案以保留暴風雪改期彈性。",
+      "zh": "預訂附設專屬免費停車場的環島飯店與極光木屋，選擇可免費取消方案以保留暴風雪改期彈性。",
+      "en": "Book Ring Road hotels and aurora cabins with free parking and flexible cancellation."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "預訂冰島環島飯店與極光木屋"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "04 / TOURS & YESIM ESIM"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Super Jeep Tours & eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "高地吉普車團與極地高速 eSIM",
+      "zh": "高地吉普車團與極地高速 eSIM",
+      "en": "Super Jeep Tours & Yesim eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "不敢親自開 F-Road 涉水？直接預訂 GetYourGuide 專業超級吉普車團，並配備 Yesim 高速 eSIM。",
+      "zh": "不敢親自開 F-Road 涉水？直接預訂 GetYourGuide 專業超級吉普車團，並配備 Yesim 高速 eSIM。",
+      "en": "Skip difficult river crossings by booking a certified Super Jeep tour on GetYourGuide alongside a Yesim eSIM."
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "GetYourGuide 預訂高地與冰川吉普車團"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "購買 Yesim 冰島高速 eSIM 網卡"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Questions Before You Go"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程常見問題"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "How do weather or road changes affect two-wheel versus four-wheel drive?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "規劃冰島二驅與四驅時，路況或天氣變了怎麼調整？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What can I skip when time is short?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程時間不夠時，冰島二驅與四驅有哪些安排可跳過？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "For an itinerary on open ordinary roads, skip a Highland-specific upgrade and choose a car for the season and rental terms."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "只走開放的一般道路時，可跳過為高地路段升級車型，依季節和租約挑可用的車。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Can a four-wheel-drive rental make up time on a winter family trip?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冬季載小孩環島，四驅車能補足行程時間嗎？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Four-wheel drive cannot offset ice, gusts or closures. Book lodging within a safe daylight leg with room for breaks and rerouting."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四驅無法抵銷結冰、強風或封路。用白天能安全開完的路段排住宿，給休息和改線留空間。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What supplies and safety checks should come first?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "安排冰島二驅與四驅前，要先確認哪些補給與安全條件？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What should I check in advance for two-wheel versus four-wheel drive?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島二驅與四驅有哪些預約或移動細節要先確認？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Pre-departure and On-road Checklist"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行前／上路核對點"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland Travel Resources"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車行程冰島資源總整理"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Car Rental"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車與露營車"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "DiscoverCars"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Flights and Connectivity"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "機票與行動上網"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Expedia"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Hotels and Aurora Cabins"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "住宿與極光木屋"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Hotels.com"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Tours and Experiences"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "探險團與體驗"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "GetYourGuide"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Viator"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "KKday"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Tripadvisor"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Trip.com"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Klook"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Airalo"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Saily"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    }
+  ],
+  "pageHash": "ca7c192724e35c91e082d806aeeb2aa2ba227e3917dcbd5924bf89bdcee5a935"
+}

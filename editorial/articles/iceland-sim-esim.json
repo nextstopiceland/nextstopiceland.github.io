@@ -1,0 +1,576 @@
+{
+  "slug": "iceland-sim-esim",
+  "type": "existing",
+  "meta": {
+    "titleZh": "冰島網卡與 eSIM 怎麼選？當地電信覆蓋、歐洲轉機多國方案與行前安裝",
+    "titleEn": "Iceland SIM & eSIM Comparison for Road Trips",
+    "summaryZh": "深入比較冰島 Síminn 與 Vodafone 訊號覆蓋、實體卡與 eSIM 差異，並整理 4 大主力 eSIM 方案與環島自駕行前設定實戰手冊。",
+    "summaryEn": "Compare Síminn and Vodafone coverage, physical SIM vs. eSIM, and 4 major eSIM providers for Road.is weather checks and European stopovers.",
+    "seriesId": "series-1",
+    "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80"
+  },
+  "hero": 0,
+  "slots": [
+    {
+      "kind": "image",
+      "label": "文章大圖",
+      "src": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=2400&q=85",
+      "alt": "Iceland SIM and eSIM Connectivity Guide"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "ARCTIC CONNECTIVITY · FIELD GUIDE"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "|"
+    },
+    {
+      "kind": "text",
+      "label": "文章大標題",
+      "text": "Iceland and Europe eSIMs"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島網卡與 eSIM 完整比較：當地電信覆蓋、歐洲轉機多國方案與行前安裝實測"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "買冰島和歐洲多國方案前，先查手機是否解鎖、轉機國是否涵蓋，以及啟用日如何計算。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "冰島網卡與 eSIM：出發前先確認什麼？",
+      "zh": "冰島網卡與 eSIM：出發前先確認什麼？",
+      "en": "Iceland SIM & eSIM: What to Check Before Departure"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "先確認手機支援 eSIM 且未鎖機，再比較方案涵蓋國家、當地合作電信、天數與流量。純數據 eSIM 通常沒有一般電話或 SMS 功能；保留可用原門號、預先下載離線地圖，並依實際方案設定數據漫遊。",
+      "zh": "先確認手機支援 eSIM 且未鎖機，再比較方案涵蓋國家、當地合作電信、天數與流量。純數據 eSIM 通常沒有一般電話或 SMS 功能；保留可用原門號、預先下載離線地圖，並依實際方案設定數據漫遊。",
+      "en": "Check eSIM compatibility and carrier lock, then compare covered countries, local networks, validity and data. Data-only eSIMs usually lack standard calls and SMS. Keep a working home SIM, download offline maps and configure roaming for your plan."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "比較項目"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島實體 SIM（Síminn / Vodafone）"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "免換卡旅遊 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "開通與取得方式"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "抵達 KEF 機場便利商店或免稅店購買，需退針換卡"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "出發前 1 天在家掃描 QR Code 安裝，落地開啟漫遊即連"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "原門號簡訊收發"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "換卡後無法接收台灣／香港原門號銀行 OTP 簡訊"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "保留原實體 SIM 卡，同時接收信用卡刷卡驗證簡訊"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島門號通話功能"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "含冰島當地通話分鐘數，可直接撥打飯店與救援電話"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "多數為純數據流量卡，通話需透過 Wi-Fi 通話或網路電話"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "歐洲轉機跨國使用"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "僅落地冰島後才能購買啟用，歐洲轉機段無網路"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "選擇歐洲多國方案，倫敦／阿姆斯特丹／法蘭克福轉機同步連網"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01 / 繁中友善・多元天數"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Trip.com Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Trip.com 冰島 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "提供 3 至 30 天多元流量包與每日高速方案，台幣計價與 24 小時繁中客服，適合習慣一站搞定機票、住宿與網卡的旅人。"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "前往查看 Trip.com 冰島 eSIM 方案"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02 / App 一鍵開通・高 CP 值"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Klook Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Klook 冰島 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "支援 App 內免掃碼一鍵安裝，歐洲 30 餘國通用且價格透明，特別適合歐洲轉機接駁冰島、追求高 CP 值的小資與自由行旅客。"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "前往查看 Klook 冰島 eSIM 方案"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03 / 雙網備援・支援吃到飽"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Yesim Iceland & Europe eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Yesim 冰島／歐洲 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "提供按日吃到飽與固定流量選項，適合需要高頻率上傳極光照片、查閱衛星雲圖或與旅伴建置「雙手機雙電信備援」的自駕隊伍。"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "前往查看 Yesim 冰島／歐洲 eSIM 方案"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "04 / 全球主流・隨時線上加值"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Airalo Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Airalo 冰島 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "全球最多旅人使用的老牌 eSIM 商店，提供冰島單國（Ísland）與歐洲跨國方案，流量用完可直接透過 App 即時線上加值續用。"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "前往查看 Airalo 冰島 eSIM 方案"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "RULE 01"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "優先連上 Síminn 或 Vodafone 網路"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島 1 號環島公路、東部峽灣與米湖荒原以 Síminn 與 Vodafone 基地台覆蓋最廣，選購 eSIM 時優先確認支援此兩大當地電信漫遊。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "RULE 02"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "純流量卡請開啟 Wi-Fi 通話與 112 備援"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "純數據 eSIM 無法直接撥打當地傳統語音電話；建議下載 112 Iceland App、保留原門號開啟 Wi-Fi 通話，緊急時可發送 GPS 定位求救。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "RULE 03"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "歐洲轉機優先選擇歐洲多國通用方案"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "亞洲飛冰島多需經倫敦、阿姆斯特丹、法蘭克福或赫爾辛基轉機；直接選購歐洲多國 eSIM，候機查登機門與改票資訊全程不斷線。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "RULE 04"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "出發前一天先在家中 Wi-Fi 完成安裝"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "掃描 QR Code 綁定 eSIM 需要穩定網路，請於出發前一天在家完成加入行動方案，抵達冰島凱夫拉維克機場開啟數據漫遊即可秒連。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "NEXT STEPS ON THE ROAD"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Essential Live Tools for Your Iceland Trip"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "連上網路後，建議將本站自駕路況整理與全島即時極光雷達加入手機書籤。"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島自駕與路況指引"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "全島即時極光雷達"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Questions Before You Go"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程常見問題"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "How do weather or road changes affect iceland and europe esims?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "規劃冰島和歐洲 eSIM時，路況或天氣變了怎麼調整？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Update road closures when you have a signal, and download an offline map before going into patchy coverage."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "路況有變時，有訊號就更新封路資訊；進入收訊不穩地段前先下載可離線使用的地圖。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What can I skip when time is short?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程時間不夠時，冰島和歐洲 eSIM有哪些安排可跳過？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "If one plan covers Iceland and the transit countries, skip buying separate plans and verify its data and validity."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "在冰島和轉機地都有涵蓋時，可跳過為每個國家各買一張方案，先確認單一方案的用量與效期。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What if eSIM validity starts when it connects during the layover?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "eSIM 在轉機地連線後就開始計日，怎麼選？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Check whether installation, manual activation or the first supported connection starts validity. Count the transit day if it activates there."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "先確認生效是由安裝、手動啟用或首次接上支援網路觸發。會在轉機地起算時，把轉機當天列入天數。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What supplies and safety checks should come first?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "安排冰島和歐洲 eSIM前，要先確認哪些補給與安全條件？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "純數據網卡可能不支援一般電話或簡訊。事先保留可用的備援門號。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What should I check in advance for iceland and europe esims?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島和歐洲 eSIM有哪些預約或移動細節要先確認？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Before buying an Iceland or Europe eSIM, check carrier lock, transit-country coverage and when validity starts."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "買冰島和歐洲多國方案前，先查手機是否解鎖、轉機國是否涵蓋，以及啟用日如何計算。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Pre-departure and On-road Checklist"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行前／上路核對點"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "買冰島和歐洲多國方案前，先查手機是否解鎖、轉機國是否涵蓋，以及啟用日如何計算。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "路況有變時，有訊號就更新封路資訊；進入收訊不穩地段前先下載可離線使用的地圖。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "純數據網卡可能不支援一般電話或簡訊。事先保留可用的備援門號。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland Travel Resources"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車行程冰島資源總整理"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Car Rental"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車與露營車"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "DiscoverCars"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Flights and Connectivity"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "機票與行動上網"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Expedia"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Hotels and Aurora Cabins"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "住宿與極光木屋"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Hotels.com"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Tours and Experiences"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "探險團與體驗"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "GetYourGuide"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Viator"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "KKday"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Tripadvisor"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Trip.com"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Klook"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Airalo"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Saily"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    }
+  ],
+  "pageHash": "9ca3da0431f4e41e45bf4295a78fc9fd26b5e34592069025f7e82bee9a654e67"
+}

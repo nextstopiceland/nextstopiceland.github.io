@@ -1990,6 +1990,7 @@
     }
 
     // 首頁精選三篇極致重要的必讀特刊：冰川健行、租車與自駕、極光攝影筆記
+    const WITHDRAWN_ARTICLE_PAGES = [];
     const CURATED_HOMEPAGE_ARTICLES = [
       {
         vol: 'Vol. 01',
@@ -2056,7 +2057,7 @@
         }
       };
 
-      container.innerHTML = CURATED_HOMEPAGE_ARTICLES.map(art => {
+      container.innerHTML = CURATED_HOMEPAGE_ARTICLES.filter(art => !WITHDRAWN_ARTICLE_PAGES.includes(art.href)).map(art => {
         const theme = colorMap[art.accentColor] || colorMap.cyan;
         const category = isEn ? art.categoryEn : art.categoryZh;
         const readLabel = isEn ? 'Read article' : '閱讀特刊';

@@ -17,3 +17,8 @@ build/
 .env
 .env.local
 *.log
+
+# Local editorial drafts and Python caches
+.editorial-drafts/
+__pycache__/
+*.py[cod]

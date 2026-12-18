@@ -1,0 +1,8 @@
+# Local editorial tools and templates are outside the published site.
+exclude:
+  - admin.py
+  - admin.html
+  - editorial/
+  - tests/
+  - README.md
+  - AFFILIATE_GOVERNANCE.md

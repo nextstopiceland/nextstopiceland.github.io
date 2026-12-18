@@ -1,0 +1,1017 @@
+{
+  "slug": "packing",
+  "type": "existing",
+  "meta": {
+    "titleZh": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
+    "titleEn": "Iceland Packing List & Airline Baggage Limits",
+    "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
+    "summaryEn": "15-day multi-country packing guide: PLAY/easyJet baggage limits, vacuum bag rules, layered Arctic style, 23kg allocation, and self-drive survival gear.",
+    "seriesId": "series-1",
+    "coverImage": "images/blog/vol-02/banner.png"
+  },
+  "hero": 0,
+  "slots": [
+    {
+      "kind": "image",
+      "label": "文章大圖",
+      "src": "images/blog/vol-02/bg.png",
+      "alt": "Iceland Airline 23kg Checked Baggage Weight Breakdown for Winter Self-Drive"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "VOL. 02 · ARCTIC CHRONICLES"
+    },
+    {
+      "kind": "text",
+      "label": "文章大標題",
+      "text": "Baggage limits"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四季行李清單與航空行李限重原則：廉航與傳統航空手提托運防超重"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四季行李清單與航空行李限重原則：荷蘭、丹麥、冰島、瑞典半個月順遊實戰，涵蓋歐陸廉航手提托運防超重、真空壓縮禁忌、拍照穿搭與冰川健行機能分層，以及產後哺乳與長途戶外應急準備。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "AIRLINE STANDARD"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "PLAY / easyJet 廉航基準"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "輪子把手全計入尺寸"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "CHECKED BAGGAGE"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "23kg 托運保守抓 21kg"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "預留 1–2kg 緩衝空間"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "LAYERING STRATEGY"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "拍照穿搭 + 穿完回收"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "減輕回程重量兼顧美感"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "SPECIAL NEEDS"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "哺乳、自駕熱食與應急"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "保溫瓶、悶燒鍋與保暖備品"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FIELD TRAVELER NOTES · Vol. 02"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FIELD VERIFIED NOTES"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "✦"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四季行李清單與航空行李限重原則：廉航與傳統航空手提托運防超重"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "KEY TAKEAWAYS & NOTES"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "全程以歐陸廉航（PLAY / easyJet）手提尺寸為上限，23kg 托運保守抓 21kg 留緩衝。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "真空壓縮只用於發熱衣與厚襪，Gore-Tex 防水衝鋒衣不可長時間抽真空。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "兼顧拍照穿搭（穿完回收）與戶外安全，並備齊哺乳器具、成人紙尿褲與自駕悶燒鍋。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "PHASE 01 · BAGGAGE RULES & COMPRESSION"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。這篇是我荷蘭、丹麥、冰島、瑞典半個月多國順遊親自試出來的打包實戰，不只講真空壓縮、衝鋒衣穿身上減重、23kg 托運分配，也包含我專門為拍照穿搭、"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰川健行"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "、"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島自駕"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "，還有產後哺乳、長時間戶外活動設計的行李思路。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "01 / BUDGET VS LEGACY AIRLINES"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Airline Baggage Logic"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "一、先搞懂：廉航 vs 傳統航空，行李規則最大差異"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "很多人犯的第一個錯，是用長途傳統航空的習慣去預設歐洲廉航。PLAY、easyJet 這類歐陸廉航免費額度很小，登機口會拿框現場量、直接秤重。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "easyJet 基礎票免費手提僅能放座椅下方小包（45×36×20cm）；頭頂櫃大登機箱需加購或選特定座位（56×45×25cm）。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "PLAY 航空連輪子、把手全部算進尺寸，塞不進框就會被強制托運，費用非常高。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "每一段航班行李額度分開計算"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "，亞洲飛歐洲的額度不會自動繼承給歐洲境內廉航接駁，預訂"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "歐洲轉機機票"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "時記得逐段確認。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "我的準則：只要行程中有廉航接駁，所有大包、登機箱一律先用廉航標準當上限。這趟因為攜帶不少哺乳、女性生理與應急備品，最後調度老公的行李配額，他全程僅帶一條防水機能褲，遇到連續住宿日再洗衣烘乾輪替。"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-01.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-02.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-03.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "02 / COMPRESSION & PACKING ORDER"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Vacuum Bags & Layers"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "二、真空壓縮袋正確用法與打包順序"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "適合壓縮："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "大量發熱衣、美利奴底層、厚內刷毛褲襪、厚羊毛襪。外衣不洗、只替換內層，用壓縮袋收納最省空間。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "禁止抽真空："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "Gore‑Tex 防水衝鋒衣、防水褲。長時間強力抽真空會損壞防水撥水膜，到冰島遇到風雨就失去防護力。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "箱底："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "壓縮袋收好發熱衣、底層內搭、厚襪子，重物往下放推車較穩。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "中層："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "衝鋒外套、防水褲用折疊收納袋整理，不抽真空。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "上層："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "拍照穿搭毛衣、裙子、女性生理用品、哺乳器具、暖暖包、零食。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "預留空間："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "出發千萬不要塞滿，留位置給回程髒衣物與紀念品。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "重要觀念：真空袋只縮體積，不會減輕重量，壓完一樣要上體重計確認。"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-04.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-05.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-06.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "03 / STYLE, SAFETY & MOM ESSENTIALS"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Style Meets Arctic Safety"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "三、穿搭策略：拍照好看 + 冰川戶外機能 + 媽媽專屬清單"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "我準備幾件好看毛衣、裙子與外衣，採用"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "沿途穿完直接丟棄回收"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "的策略，減輕回程負擔又讓每天照片不重複；再靠圍巾、毛帽、耳罩變化造型。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "雙手套配置："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "厚款防水機能手套（冰川健行專用）＋一般毛線手套（歐陸市區拍照）。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "防風與護眼："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "防風口罩（瀑布區強風必備）、兩副太陽眼鏡（冰川需高防曬係數防雪盲）。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "雙鞋配置："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "雪鞋（冰川雪地＋雪夾玩雪）＋休閒防水鞋（市區逛街不悶腳）。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "媽媽專屬必備："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "因為我是哺乳媽媽，這趟旅行最吃力就是要帶擠奶器、哺乳用品，還有因為我很愛喝水喝飲料，冰島不是隨便能停車，所以有帶很多"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "成人紙尿褲"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "，而且我覺得冰川健行長達八小時真的要帶啊！一路憋尿真的很想哭，還是要帶著包起來。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "失溫應急："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "隨身小包固定放巧克力與高熱量零食。"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-07.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-08.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "04 / 23KG ALLOCATION & CARRY-ON"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "23kg Weight Breakdown"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "四、23kg 托運行李黃金分配 & 五、手提清單"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "單件上限 23kg 我習慣抓 21kg 以內留緩衝："
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "輕殼行李箱自重：2.5–3.2kg"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "發熱衣、毛襪、拍照毛衣裙裝：8–9kg"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "兩雙鞋子＋雪夾：3–4kg"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "機能外套、防水褲與保暖配件：3kg"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "自駕必備："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "保溫熱水瓶、悶燒鍋（中午路上喝熱湯吃熱飯）、行動電源與"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島自駕"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "車充線。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "藥品、盥洗、零食：2kg ＋ 預留 1–2kg 彈性空間。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "手提行李："
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "護照簽證、哺乳用品、相機與"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "超穩腳架"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "（抗冰島強風）、行動電源、車充線、"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "極地不斷網 eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "行內文字",
+      "text": "，以及登機時穿在身上的衝鋒外套。"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-09.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "image",
+      "label": "內文圖片",
+      "src": "images/blog/vol-02/photo-10.png",
+      "alt": "Next Stop Iceland — 2Iceland Packing List & Airline Baggage Limits"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FEATURED LOCATIONS IN THIS DISPATCH"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Featured Locations in This Dispatch"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "本篇提及的核心座標與景點"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Vatnajökull Ice Cap"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "瓦特納冰原 · 東南冰島"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Sólheimajökull Glacier"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "索爾黑馬冰川 · 南岸"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Skógafoss Waterfall"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "斯科加瀑布強風區 · 南岸"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Keflavík Gateway"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "凱夫拉維克國際機場 · 西南"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "06 / PRE-FLIGHT WEIGHING SOP"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Pre-Flight Weighing Protocol"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "六、行前秤重 SOP，避免到機場才出狀況"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "家用體重計逐件秤，不要用感覺判斷。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "分兩次測：原始打包狀態，以及穿上厚外套／雪鞋之後的手提重量。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "每一段航班重新打開訂單截圖留存行李規則，尤其冰島廉航段。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "提前分配好誰要承擔多餘行李，必要時調整同行人的行李額度。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "07 / PACKING PRINCIPLES"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Summary of Packing Principles"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "七、總結我的打包原則"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・以廉航手提規格作為整套行程基準，不依長途航空放鬆標準。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・真空壓縮只用在發熱衣、底層內搭、厚襪，防水 Gore‑Tex 外套禁止長時間抽真空。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・採用「穿完回收」的穿搭策略，搭配毛帽、圍巾、耳罩變化造型。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・戶外防護分級：兩款手套、兩副墨鏡、防風口罩、暖暖包與巧克力應急補給。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・因為我是哺乳媽媽，這趟最吃力就是帶齊擠奶器與哺乳用品；加上我很愛喝水喝飲料，冰島不是隨便能停車，長達八小時的冰川健行一路憋尿真的很想哭，成人紙尿褲真的還是要帶著包起來！"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "・自駕專屬：保溫熱水瓶、悶燒鍋、行動電源與車充線，兼顧熱食與緊急保暖。"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "FIELD NOTES SUMMARY"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "實地筆記重點"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行李基準："
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島機票含行李比價"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "保暖裝備："
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰川健行租借裝備指引"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "冰島住宿："
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "烘衣設備齊全小木屋預訂"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "自駕租車："
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "冰島 4WD 自駕租車預訂"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Questions Before You Go"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程常見問題"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "How do weather or road changes affect baggage limits?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "規劃行李限重時，路況或天氣變了怎麼調整？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What can I skip when time is short?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行程時間不夠時，行李限重有哪些安排可跳過？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "If baggage is near the limit, leave out duplicate midlayers and keep the weather shell and one dry change."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行李快超重時，可先拿掉重複的厚中層，保留防風雨外層與一套乾衣。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Can child and adult cabin baggage allowances be combined?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "孩子的隨身包和大人的手提額度可以合併嗎？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "Check the fare and child allowance on each leg, including bag dimensions, weight and stroller handover."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "看每一航段的票種與兒童行李政策，分開核對手提包尺寸、重量和推車交運方式。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What supplies and safety checks should come first?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "安排行李限重前，要先確認哪些補給與安全條件？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "What should I check in advance for baggage limits?"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行李限重有哪些預約或移動細節要先確認？"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "For separately booked flights, check each allowance and pack to the strictest limits."
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Pre-departure and On-road Checklist"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "行前／上路核對點"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。"
+    },
+    {
+      "kind": "text",
+      "label": "清單項目",
+      "text": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland Travel Resources"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車行程冰島資源總整理"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Car Rental"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "租車與露營車"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "DiscoverCars"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Flights and Connectivity"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "機票與行動上網"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Expedia"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Hotels and Aurora Cabins"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "住宿與極光木屋"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Hotels.com"
+    },
+    {
+      "kind": "text",
+      "label": "小標題",
+      "text": "Tours and Experiences"
+    },
+    {
+      "kind": "text",
+      "label": "內文",
+      "text": "探險團與體驗"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "GetYourGuide"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Viator"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "KKday"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Tripadvisor"
+    },
+    {
+      "kind": "text",
+      "label": "段落標題",
+      "text": "Iceland eSIM"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Trip.com"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Klook"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Airalo"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Saily"
+    },
+    {
+      "kind": "text",
+      "label": "連結文字",
+      "text": "Yesim"
+    }
+  ],
+  "pageHash": "d93ae2531c046641731a6565570126ef16cf6b88de6373d2b0b5d8a8ba0b9ebd"
+}
