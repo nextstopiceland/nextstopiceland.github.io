@@ -138,6 +138,21 @@ class EditorTest(unittest.TestCase):
         self.assertTrue(any(slot.get("text") == "HTML 測試內容" for slot in pilot["slots"]))
         self.assertEqual(self.ws.get_raw("packing")["baseHash"], pilot["pageHash"])
 
+    def test_raw_publish_copies_referenced_uploads_only(self):
+        relative = self.ws.upload(PNG)
+        unused = self.ws.upload(PNG + b"unused")
+        raw = self.ws.get_raw("sim")
+        raw["source"] = raw["source"].replace(
+            "</body>", f'<img src="{relative}" alt="Uploaded photo"></body>')
+        self.ws.write_raw("sim", raw)
+        self.assertEqual(self.ws.asset(relative).read_bytes(), PNG)
+        self.assertIn(relative, self.ws.preview("sim", raw=True))
+        self.assertFalse((self.root / relative).exists())
+        self.ws.write_raw("sim", raw, publish=True)
+        self.assertEqual((self.root / relative).read_bytes(), PNG)
+        self.assertFalse((self.root / unused).exists())
+        self.assertEqual((self.root / "article-sim.html").read_text(), raw["source"])
+
     def test_withdraw_and_restore_preserves_page_and_listing(self):
         for slug in ("sim", "2wd-vs-4wd"):
             original = self.ws.get_raw(slug)

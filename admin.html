@@ -62,6 +62,22 @@ button:disabled{opacity:.5;cursor:wait}
   </aside>
   <div>
     <section id="empty">選擇一篇文章，即可直接編輯整份 HTML。</section>
+    <section class="cover" id="shared-image-upload">
+      <h3>上傳文章圖片</h3>
+      <p class="status">圖片上傳後可複製網址到圖片欄位，或把圖片 HTML 貼到完整 HTML 編輯器。</p>
+      <label>選擇圖片（最多 12 MB） <input id="article-image-picker" type="file" accept="image/png,image/jpeg,image/webp,image/avif,image/gif"></label>
+      <div id="article-image-result" hidden>
+        <img id="article-image-preview" alt="上傳圖片預覽">
+        <label>圖片網址 <input id="article-image-url" readonly></label>
+        <div class="tools">
+          <button type="button" id="copy-image-url">複製網址</button>
+          <button type="button" id="copy-image-html">複製圖片 HTML</button>
+        </div>
+        <label>圖片 HTML <textarea id="article-image-html" readonly spellcheck="false"></textarea></label>
+        <p class="status">貼上後可以填寫 alt 的圖片說明。被文章引用的圖片會在發布時加入網站。</p>
+        <p class="status" id="article-image-status" role="status"></p>
+      </div>
+    </section>
     <form id="raw-form" hidden>
       <section>
         <h2 id="raw-title"></h2>
@@ -350,6 +366,40 @@ function mediaField(label, value, change) {
   show();
   return box;
 }
+
+$('article-image-picker').onchange = async () => {
+  const picker = $('article-image-picker');
+  const file = picker.files[0];
+  if (busy || !file) return;
+  await run(async () => {
+    if (file.size > 12 * 1024 * 1024) throw Error('圖片大小上限是 12 MB。');
+    const {path} = await api('upload', file);
+    $('article-image-url').value = path;
+    $('article-image-html').value = `<img src="${path}" alt="" loading="lazy" decoding="async">`;
+    $('article-image-preview').src = '/preview/' + path;
+    $('article-image-status').textContent = '圖片已上傳，可複製網址或圖片 HTML。';
+    $('article-image-result').hidden = false;
+  });
+  picker.value = '';
+};
+
+async function copyImageField(id, label) {
+  const field = $(id);
+  let copied;
+  try {
+    await navigator.clipboard.writeText(field.value);
+    copied = true;
+  } catch (_) {
+    field.focus();
+    field.select();
+    copied = document.execCommand('copy');
+  }
+  $('article-image-status').textContent = copied
+    ? '已複製' + label + '。'
+    : '已選取' + label + '，請按 ⌘C 或 Ctrl+C 複製。';
+}
+$('copy-image-url').onclick = () => copyImageField('article-image-url','網址');
+$('copy-image-html').onclick = () => copyImageField('article-image-html','圖片 HTML');
 
 function renderCover() {
   const picker = mediaField('文章列表封面',state.meta.coverImage,val => { state.meta.coverImage = val; });

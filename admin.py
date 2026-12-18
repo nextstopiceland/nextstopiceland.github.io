@@ -2,6 +2,7 @@
 """Local editor. Run: python3 admin.py --open"""
 import argparse
 from hashlib import sha256
+from html.parser import HTMLParser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import mimetypes
@@ -54,6 +55,40 @@ def atomic_batch(files):
         for path in pending.values():
             if path is not None:
                 path.unlink(missing_ok=True)
+
+
+EDITORIAL_IMAGE = re.compile(r"images/editorial/[a-f0-9]{64}\.(?:png|jpg|webp|gif|avif)")
+
+
+class UploadedImages(HTMLParser):
+    """Find staged images used by HTML without changing the original markup."""
+
+    def __init__(self):
+        super().__init__()
+        self.paths = set()
+
+    def add(self, value):
+        if not value:
+            return
+        try:
+            url = urlsplit(value.strip())
+        except ValueError:
+            return
+        if (not url.scheme and not url.netloc) or (
+                url.scheme == "https" and url.netloc == urlsplit(content.BASE).netloc):
+            path = unquote(url.path).removeprefix("./").lstrip("/")
+            if EDITORIAL_IMAGE.fullmatch(path):
+                self.paths.add(path)
+
+    def handle_starttag(self, tag, attrs):
+        for name, value in attrs:
+            if (tag, name) in {("img", "src"), ("a", "href"), ("video", "poster")}:
+                self.add(value)
+            elif tag in {"img", "source"} and name == "srcset" and value:
+                for item in value.split(","):
+                    parts = item.split()
+                    if parts:
+                        self.add(parts[0])
 
 
 class Workspace:
@@ -180,7 +215,7 @@ class Workspace:
         if withdrawn and page.exists():
             raise ValueError("網站目錄已有同名文章，請先處理衝突。")
         if digest != updated_hash or withdrawn:
-            files = {page: source}
+            files = {page: source, **self.image_files(source)}
             sitemap = self.root / "sitemap.xml"
             files[sitemap] = content.update_sitemap(sitemap.read_text(encoding="utf-8"), page.name)
             if withdrawn:
@@ -307,16 +342,25 @@ class Workspace:
         public, draft, page = self.paths(slug)
         batch = {self.root / name: data for name, data in files.items()}
         batch.update({page: page_data, public: content.json_text(article) + "\n"})
-        sources = [article["meta"]["coverImage"]] + [slot["src"] for slot in article["slots"] if slot["kind"] == "image"]
-        for src in set(sources):
-            if src.startswith("images/editorial/"):
-                target = self.root / src
-                staged = self.uploads / Path(src).name
-                if staged.exists() and not target.exists():
-                    batch[target] = staged.read_bytes()
+        batch.update(self.image_files(page_data, article["meta"]["coverImage"]))
         atomic_batch(batch)
         draft.unlink(missing_ok=True)
         return article
+
+    def image_files(self, source, cover=None):
+        images = UploadedImages()
+        images.feed(source)
+        images.close()
+        images.add(cover)
+        batch = {}
+        for name in images.paths:
+            target = self.root / name
+            staged = self.uploads / target.name
+            if not target.is_file():
+                if not staged.is_file():
+                    raise ValueError(f"找不到上傳圖片：{name}")
+                batch[target] = staged.read_bytes()
+        return batch
 
     def upload(self, body):
         if body.startswith(b"\x89PNG\r\n\x1a\n"):
@@ -339,7 +383,7 @@ class Workspace:
 
     def asset(self, name):
         # Only public preview assets, never arbitrary files, config or draft JSON.
-        if re.fullmatch(r"images/editorial/[a-f0-9]{64}\.(png|jpg|webp|gif|avif)", name):
+        if EDITORIAL_IMAGE.fullmatch(name):
             staged = self.uploads / Path(name).name
             if staged.is_file():
                 return staged
