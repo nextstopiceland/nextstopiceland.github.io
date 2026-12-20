@@ -185,7 +185,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋完整原比例大圖（絕不裁切） */
+    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -201,20 +201,24 @@
       max-width: 100% !important;
       order: 0 !important;
     }
-    main .grid.lg\:grid-cols-12 [class*="aspect-"],
-    section .grid.lg\:grid-cols-12 [class*="aspect-"],
-    article [class*="aspect-"] {
-      aspect-ratio: auto !important;
-      height: auto !important;
+    main .grid.lg\:grid-cols-12 figure,
+    section .grid.lg\:grid-cols-12 figure,
+    article figure {
+      width: 100% !important;
+      overflow: hidden !important;
     }
+    main .grid.lg\:grid-cols-12 figure img,
+    section .grid.lg\:grid-cols-12 figure img,
+    article figure img,
     main .grid.lg\:grid-cols-12 img,
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
+      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      max-height: none !important;
-      object-fit: contain !important;
-      aspect-ratio: auto !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
     section .grid.lg\:grid-cols-12 .border-l {
@@ -398,23 +402,23 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-01.png" alt="Aspire Lounge 26 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-01.png" alt="Aspire Lounge 26 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Aspire Lounge 26 (AMS Schengen)</div><p class="text-xs text-slate-300 leading-relaxed">阿姆斯特丹史基浦申根區貴賓室，適合飛往冰島前短暫休息與補充輕食。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-02.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-02.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Aspire Lounge 41 (AMS Non-Schengen)</div><p class="text-xs text-slate-300 leading-relaxed">史基浦非申根區貴賓室，轉機過夜或候機時可享用熱食與飲品。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-03.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-03.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Aspire Lounge 41 (AMS Non-Schengen)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-04.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-04.png" alt="Aspire Lounge 41 (AMS Non-Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Aspire Lounge 41 (AMS Non-Schengen)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-05.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-05.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -433,19 +437,19 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-06.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-06.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">KLM Crown Lounge 25 (AMS Schengen)</div><p class="text-xs text-slate-300 leading-relaxed">荷蘭皇家航空位於史基浦申根區的主力貴賓室，座位多且動線順暢。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-07.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-07.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">KLM Crown Lounge 25 (AMS Schengen)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-08.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-08.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">KLM Crown Lounge 25 (AMS Schengen)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-09.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-09.png" alt="KLM Crown Lounge 25 (AMS Schengen) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">KLM Crown Lounge 25 (AMS Schengen)</div></figcaption>
         </figure>
       </div>
@@ -465,17 +469,17 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-10.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-10.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-11.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-11.png" alt="Next Stop Iceland — 8 ARCTIC CHRONICLES" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-12.png" alt="Privium ClubLounge South (AMS) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-12.png" alt="Privium ClubLounge South (AMS) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Privium ClubLounge South (AMS)</div><p class="text-xs text-slate-300 leading-relaxed">史基浦南側 Privium 貴賓室，氛圍安靜，適合長途轉機後好好喘口氣。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-08/photo-13.png" alt="Privium ClubLounge South (AMS) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-08/photo-13.png" alt="Privium ClubLounge South (AMS) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Privium ClubLounge South (AMS)</div></figcaption>
         </figure>
       </div>

@@ -185,7 +185,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋完整原比例大圖（絕不裁切） */
+    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -201,20 +201,24 @@
       max-width: 100% !important;
       order: 0 !important;
     }
-    main .grid.lg\:grid-cols-12 [class*="aspect-"],
-    section .grid.lg\:grid-cols-12 [class*="aspect-"],
-    article [class*="aspect-"] {
-      aspect-ratio: auto !important;
-      height: auto !important;
+    main .grid.lg\:grid-cols-12 figure,
+    section .grid.lg\:grid-cols-12 figure,
+    article figure {
+      width: 100% !important;
+      overflow: hidden !important;
     }
+    main .grid.lg\:grid-cols-12 figure img,
+    section .grid.lg\:grid-cols-12 figure img,
+    article figure img,
     main .grid.lg\:grid-cols-12 img,
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
+      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      max-height: none !important;
-      object-fit: contain !important;
-      aspect-ratio: auto !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
     section .grid.lg\:grid-cols-12 .border-l {
@@ -394,19 +398,19 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-01.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-01.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Lufthansa Business Lounge B-West (FRA)</div><p class="text-xs text-slate-300 leading-relaxed">法蘭克福機場第一航廈 B 區漢莎商務貴賓室，轉機候機與淋浴都很方便。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-02.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-02.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Lufthansa Business Lounge B-West (FRA)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-03.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-03.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Air Canada Maple Leaf Lounge (FRA T1B)</div><p class="text-xs text-slate-300 leading-relaxed">位於法蘭克福第一航廈 B 區，提供寬敞座位、淋浴設施與熱食餐點。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-04.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-04.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Air Canada Maple Leaf Lounge (FRA T1B)</div></figcaption>
         </figure>
       </div>
@@ -426,15 +430,15 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-05.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-05.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Air Canada Maple Leaf Lounge (FRA T1B)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-06.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-06.png" alt="Air Canada Maple Leaf Lounge (FRA T1B) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Air Canada Maple Leaf Lounge (FRA T1B)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-07.png" alt="Frankfurt Airport (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-07.png" alt="Frankfurt Airport (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Frankfurt Airport (FRA)</div><p class="text-xs text-slate-300 leading-relaxed">德國法蘭克福國際機場，歐洲前往冰島最主要的轉機樞紐之一。</p></figcaption>
         </figure>
       </div>
@@ -455,15 +459,15 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-08.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-08.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Lufthansa Business Lounge B-West (FRA)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-09.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-09.png" alt="Lufthansa Business Lounge B-West (FRA) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Lufthansa Business Lounge B-West (FRA)</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-09/photo-10.png" alt="LuxxLounge (FRA T1) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-09/photo-10.png" alt="LuxxLounge (FRA T1) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">LuxxLounge (FRA T1)</div><p class="text-xs text-slate-300 leading-relaxed">位於法蘭克福第一航廈安檢外區域，適合分段轉機或提早抵達機場時休息。</p></figcaption>
         </figure>
       </div>

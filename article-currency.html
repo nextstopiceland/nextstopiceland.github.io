@@ -185,7 +185,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋完整原比例大圖（絕不裁切） */
+    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -201,20 +201,24 @@
       max-width: 100% !important;
       order: 0 !important;
     }
-    main .grid.lg\:grid-cols-12 [class*="aspect-"],
-    section .grid.lg\:grid-cols-12 [class*="aspect-"],
-    article [class*="aspect-"] {
-      aspect-ratio: auto !important;
-      height: auto !important;
+    main .grid.lg\:grid-cols-12 figure,
+    section .grid.lg\:grid-cols-12 figure,
+    article figure {
+      width: 100% !important;
+      overflow: hidden !important;
     }
+    main .grid.lg\:grid-cols-12 figure img,
+    section .grid.lg\:grid-cols-12 figure img,
+    article figure img,
     main .grid.lg\:grid-cols-12 img,
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
+      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      max-height: none !important;
-      object-fit: contain !important;
-      aspect-ratio: auto !important;
+      object-fit: cover !important;
+      object-position: center !important;
+      display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
     section .grid.lg\:grid-cols-12 .border-l {
@@ -396,10 +400,10 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-01.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-01.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-02.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-02.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -422,10 +426,10 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-03.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-03.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-04.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-04.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -446,10 +450,10 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-05.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-05.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-06.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-06.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -467,10 +471,10 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-07.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-07.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-03/photo-08.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
+          <img src="images/blog/vol-03/photo-08.png" alt="Next Stop Iceland — 3Cashless Payments & 4-Digit Card PINs in Iceland" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
         </figure>
       </div>
     </div>
