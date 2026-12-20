@@ -108,6 +108,12 @@
       max-width: 100% !important;
       order: 0 !important;
     }
+    main .grid.lg\:grid-cols-12 .grid,
+    section .grid.lg\:grid-cols-12 .grid,
+    article .grid {
+      grid-template-columns: minmax(0, 1fr) !important;
+      gap: 2rem !important;
+    }
     main .grid.lg\:grid-cols-12 figure,
     section .grid.lg\:grid-cols-12 figure,
     article figure {
