@@ -4,15 +4,14 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"CollectionPage","@id":"https://nextstopiceland.github.io/glaciers-spas.html#webpage","url":"https://nextstopiceland.github.io/glaciers-spas.html","name":"冰島冰川健行與藍冰洞探險","description":"冰島冰川、冰洞與地熱溫泉體驗及安全資訊。","inLanguage":"zh-Hant","isPartOf":{"@type":"WebSite","url":"https://nextstopiceland.github.io/","name":"NEXT STOP: ICELAND"}}
   </script>
+  <!-- Google Tag Manager / gtag.js -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KD2TK9WJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8">
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-KD2TK9WJ');</script>
-  <!-- End Google Tag Manager -->
-  <script defer src="./js/analytics.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>冰島冰川健行與藍冰洞探險 Glacier & Ice Caves | NEXT STOP: ICELAND</title>
   <meta name="description" content="冰島冰川健行與藍冰洞全方位指引：瓦特納冰原、索爾黑馬冰川、水晶藍冰洞、Katla 卡特拉黑冰洞，完整裝備檢驗清單與官方安全指引。">
@@ -175,9 +174,6 @@
   </style>
 </head>
 <body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KD2TK9WJ"
-  height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 
   <!-- ======================================================== -->
   <!-- 0. TOP NOTIFICATION / MARQUEE ALERT STRIP -->
@@ -2333,7 +2329,7 @@
 
     // 住宿據點 Booking.com 導購連結生成
     function getHubBookingUrl(hubStr) {
-      if (!hubStr) return 'https://hotels.tpk.lu/uK6ia0Jf';
+      if (!hubStr) return 'https://booking.tpk.lu/qRvIBvba';
       const clean = hubStr.replace(/\(.*?\)/g, '').replace(/（.*?）/g, '').trim();
       let query = 'Reykjavik, Iceland';
       if (/雷克雅維克|reykjav[ií]k/i.test(clean)) query = 'Reykjavik, Iceland';
@@ -2349,7 +2345,7 @@
       else if (/胡薩費爾|h[uú]safell/i.test(clean)) query = 'Husafell, Iceland';
       else if (/斯奈山|sn[aeæ]fells/i.test(clean)) query = 'Snaefellsnes, Iceland';
       else query = clean + ', Iceland';
-      return `https://hotels.tpk.lu/uK6ia0Jf '+')}&label=iceland_travel`;
+      return `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(query)}&label=iceland_travel`;
     }
 
     // 依天數切換動態渲染行程
@@ -2795,7 +2791,7 @@
                           const hotelName = h.name;
                           const hotelType = isEn ? h.typeEn : h.typeZh;
                           const query = encodeURIComponent(h.bookingQuery || hotelName);
-                          const bookingUrl = "https://hotels.tpk.lu/uK6ia0Jf";
+                          const bookingUrl = `https://www.booking.com/searchresults.html?ss=${query}&label=iceland_travel`;
 
                           // 無外框純文字樣式，純文字跳轉，無邊框
                           let textClass = "text-cyan-300 hover:text-white decoration-cyan-400/40";
