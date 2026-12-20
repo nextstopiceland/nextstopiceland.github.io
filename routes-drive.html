@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="zh-Hant" class="scroll-smooth">
 <head>
+  <!-- Google Tag Manager / gtag.js -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KD2TK9WJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta charset="UTF-8">
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-KD2TK9WJ');</script>
-  <!-- End Google Tag Manager -->
-  <script defer src="./js/analytics.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>路線與自駕完整整理 Routes & Self-Drive Guide | NEXT STOP: ICELAND</title>
   <meta name="description" content="冰島路線與自駕完整整理：行程天數計劃路線路書、主力租車車型圖鑑、四大核心車險與極地駕駛原則與無車族巴士接駁速查。">
@@ -168,9 +167,6 @@
   </style>
 </head>
 <body class="bg-[#05070B] text-slate-100 font-sans antialiased selection:bg-cyan-500 selection:text-black min-h-screen relative pb-20 md:pb-0 overflow-x-hidden">
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KD2TK9WJ"
-  height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
 
   <!-- ======================================================== -->
   <!-- 0. TOP NOTIFICATION / MARQUEE ALERT STRIP -->
@@ -3248,11 +3244,11 @@
                   const regionKey = regionList[idx] || 'reykjavik';
                   const dayHotels = HOTEL_REGIONS[regionKey] || HOTEL_REGIONS['reykjavik'];
 
-                  // 1. 飯店連結（推薦 3 間住宿，點擊直接連上 Booking 查房）
+                  // 1. 飯店連結（推薦 3 間住宿，點擊直接連上 Booking.com 對應飯店頁，由全站 Travelpayouts 腳本自動掛載追蹤）
                   const hotelLinksHtml = dayHotels.slice(0, 3).map(h => {
                     const hName = isEn ? h.en : h.zh;
-                    const bUrl = `https://hotels.tpk.lu/uK6ia0Jf + ', Iceland')}&label=iceland_travel`;
-                    return `<a href="${bUrl}" target="_blank" rel="noopener noreferrer" title="在 Booking.com 查房：${hName}" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
+                    const bUrl = `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(h.en + ', Iceland')}&label=iceland_travel`;
+                    return `<a href="${bUrl}" target="_blank" rel="noopener noreferrer" title="Booking.com: ${hName}" class="text-amber-300 hover:text-white underline underline-offset-4 decoration-amber-400/50 hover:decoration-white transition-colors">${hName}</a>`;
                   }).join('<span class="text-white/20 select-none">｜</span>');
 
                   // 2. 當日景點對照歐洲行程（GetYourGuide，翡翠綠 text-emerald-300 區分）
