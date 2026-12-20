@@ -76,7 +76,8 @@ class UploadedImages(HTMLParser):
             return
         if (not url.scheme and not url.netloc) or (
                 url.scheme == "https" and url.netloc == urlsplit(content.BASE).netloc):
-            path = unquote(url.path).removeprefix("./").lstrip("/")
+            raw_path = unquote(url.path)
+            path = (raw_path[2:] if raw_path.startswith("./") else raw_path).lstrip("/")
             if EDITORIAL_IMAGE.fullmatch(path):
                 self.paths.add(path)
 
@@ -114,7 +115,7 @@ class Workspace:
     def listing(self):
         managed = {p.stem for p in (self.root / "editorial/articles").glob("*.json")}
         managed.update(p.stem for p in self.drafts.glob("*.json"))
-        pages = {p.stem.removeprefix("article-") for p in self.root.glob("article-*.html")}
+        pages = {p.stem[8:] if p.stem.startswith("article-") else p.stem for p in self.root.glob("article-*.html")}
         titles = {item.get("url"): item.get("titleZh") for item in
                   content.load(self.root / "data/articles.json")["fieldArticles"]}
         withdrawn = {p.stem for p in (self.drafts / "withdrawn").glob("*.json")}
@@ -441,7 +442,7 @@ class Handler(BaseHTTPRequestHandler):
             doc = (ws.root / "admin.html").read_text(encoding="utf-8")
             return self.reply(doc.replace("__EDITOR_TOKEN__", self.server.token), mime="text/html; charset=utf-8")
         if path.startswith("/preview/") and not write:
-            name = path.removeprefix("/preview/")
+            name = path[9:] if path.startswith("/preview/") else path
             if match := re.fullmatch(r"article-([a-z0-9-]+)\.html", name):
                 try:
                     with ws.lock:
