@@ -67,6 +67,318 @@
   ],
   "fieldArticles": [
     {
+      "id": "vol-02-seasonal-packing-checklist-and",
+      "volNumber": "Vol. 02",
+      "volume": "VOL. 02",
+      "titleEn": "Iceland Packing List & Airline Baggage Limits",
+      "titleZh": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
+      "title": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-02/banner.png",
+      "summaryEn": "15-day multi-country packing guide: PLAY/easyJet baggage limits, vacuum bag rules, layered Arctic style, 23kg allocation, and self-drive survival gear.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
+      "summary": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "全程以歐陸廉航（PLAY / easyJet）手提尺寸為上限，23kg 托運保守抓 21kg 留緩衝。",
+        "真空壓縮只用於發熱衣與厚襪，Gore-Tex 防水衝鋒衣不可長時間抽真空。",
+        "兼顧拍照穿搭（穿完回收）與戶外安全，並備齊哺乳器具、成人紙尿褲與自駕悶燒鍋。"
+      ],
+      "keyTakeawaysEn": [
+        "Use budget airline (PLAY/easyJet) carry-on limits as your baseline; cap 23kg checked bags at 21kg.",
+        "Vacuum-seal thermal base layers only; never vacuum-compress Gore-Tex waterproof shells.",
+        "Balance photo-ready outfits with Arctic safety, nursing gear, and self-drive thermos/food jars."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "AMS",
+        "keywordZh": "阿姆斯特丹",
+        "labelEn": "Amsterdam Transit Hub",
+        "labelZh": "阿姆斯特丹轉機航線"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+          "bodyEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。\n • 最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。\n • 隨身行李不可攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。",
+          "bodyEn": " • European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.\n • Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.\n • Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹轉機航線，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Amsterdam Transit Hub. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-packing.html",
+      "readMoreUrl": "article-packing.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃行李限重時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect baggage limits?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，行李限重有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "行李快超重時，可先拿掉重複的厚中層，保留防風雨外層與一套乾衣。",
+          "answerEn": "If baggage is near the limit, leave out duplicate midlayers and keep the weather shell and one dry change."
+        },
+        {
+          "questionZh": "孩子的隨身包和大人的手提額度可以合併嗎？",
+          "questionEn": "Can child and adult cabin baggage allowances be combined?",
+          "answerZh": "看每一航段的票種與兒童行李政策，分開核對手提包尺寸、重量和推車交運方式。",
+          "answerEn": "Check the fare and child allowance on each leg, including bag dimensions, weight and stroller handover."
+        },
+        {
+          "questionZh": "安排行李限重前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "行李限重有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for baggage limits?",
+          "answerZh": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
+          "answerEn": "For separately booked flights, check each allowance and pack to the strictest limits."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "For separately booked flights, check each allowance and pack to the strictest limits.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-07-london-heathrow-(lhr)-and-gatw",
+      "volNumber": "Vol. 07",
+      "volume": "VOL. 07",
+      "titleEn": "London Airport Transfers & Overnight Layovers (LHR / LGW)",
+      "titleZh": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
+      "title": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Notes",
+      "seriesNameZh": "歐洲六大轉機機場筆記",
+      "categoryZh": "歐洲六大轉機機場筆記",
+      "categoryEn": "European Layover Airports & Transit Notes",
+      "category": "歐洲六大轉機機場筆記",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "images/blog/vol-07/banner.png",
+      "summaryEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+      "summaryZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+      "summary": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "keyTakeawaysEn": [
+        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "LON",
+        "keywordZh": "倫敦",
+        "labelEn": "London Flights & Transit",
+        "labelZh": "倫敦機票查價與轉機"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
+          "bodyEn": "Navigating cross-airport transfers between Heathrow and Gatwick, finding Pay-per-use shower suites at Plaza Premium lounges, and snagging the best flat sleeping benches during long night layovers."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • LHR 跨機場前往 LGW 需搭乘 National Express 巴士，車程約 75 分鐘，尖峰時間請多預留 1 小時防塞車。\n • 希斯洛 Terminal 2 與 Terminal 5 均設有 Plaza Premium 自費淋浴間，提供熱水、毛巾與洗沐備品。\n • 英國轉機若需更換機場，非免簽國家旅客必須持有有效英國過境簽證（Direct Airside Transit Visa 或 Visitor in Transit）。",
+          "bodyEn": " • National Express coach between LHR and LGW takes 75 mins; allow 4+ hours total connection time during rush hours.\n • Plaza Premium lounges at LHR T2 & T5 provide walk-in paid shower suites with towels and toiletries.\n • Verify UK transit visa requirements if your itinerary requires traveling between separate London airports."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：倫敦機票查價與轉機，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: London Flights & Transit. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-london-transit.html",
+      "readMoreUrl": "article-london-transit.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃倫敦換機場時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect changing airports in london?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，倫敦換機場有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "倫敦須跨機場且轉機時間短，可跳過進城，直接去下一個航廈報到。",
+          "answerEn": "With a short cross-airport connection in London, skip central London and head straight to check-in."
+        },
+        {
+          "questionZh": "親子從希斯洛換到蓋威克，接駁時間怎麼估？",
+          "questionEn": "What should families allow when transferring from Heathrow to Gatwick?",
+          "answerZh": "用下一段報到截止時間倒推，把取行李、接駁班次、推車交運與洗手間休息都算進去。",
+          "answerEn": "Work back from the next check-in deadline and allow for luggage, ground transport, stroller handover and breaks."
+        },
+        {
+          "questionZh": "安排倫敦換機場前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "倫敦換機場有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for changing airports in london?",
+          "answerZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+          "answerEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-01-schengen-visa-and-multi-countr",
+      "volNumber": "Vol. 01",
+      "volume": "VOL. 01",
+      "titleEn": "Iceland Schengen Entry & Multi-Country Documents",
+      "titleZh": "去冰島與歐洲多國順遊：申根停留天數、入境海關會問什麼與文件準備",
+      "title": "去冰島與歐洲多國順遊：申根停留天數、入境海關會問什麼與文件準備",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "images/blog/vol-01/banner.png",
+      "summaryEn": "Practical field guide for a 15-day multi-country trip (NL, DK, IS, SE): applying through Iceland, Amsterdam border Q&A, outdoor rescue insurance, and carry-on backups.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊實戰筆記：向停留最久的冰島遞件申根簽、荷蘭第一入境點邊檢問答、含冰川救援的保險規格與隨身紙本備案。",
+      "summary": "荷蘭、丹麥、冰島、瑞典半個月順遊實戰筆記：向停留最久的冰島遞件申根簽、荷蘭第一入境點邊檢問答、含冰川救援的保險規格與隨身紙本備案。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "向停留天數最久的國家送簽：荷蘭 至 丹麥 至 冰島 至 瑞典，冰島停留最久就辦冰島申根簽。",
+        "全程保險須含冰川健行、火山與雪地戶外救援，醫療保額至少 3 萬歐元。",
+        "荷蘭第一入境點邊檢問答須簡單一致，隨身手提攜帶紙本與離線 PDF 備案（含每晚住宿與租車單）。"
+      ],
+      "keyTakeawaysEn": [
+        "Apply to the main destination (longest stay): Iceland, even when entering Schengen via Amsterdam.",
+        "Mandatory €30,000+ medical insurance must explicitly cover glacier hiking & outdoor rescue.",
+        "Keep printed & offline PDF copies of all nightly hotel bookings, flights, and car rental in your carry-on."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "LON",
+        "keywordZh": "倫敦",
+        "labelEn": "London Flight Gateway",
+        "labelZh": "倫敦轉機機票"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島隸屬申根區但台灣與多國旅客享 90 天免簽，但若行程串接英國、土耳其或非申根國，護照效期、入境蓋章、停留天數滾動計算（180 天內最長 90 天）與停留最長國簽證判定將成為海關通關成敗關鍵。",
+          "bodyEn": "Master Schengen border regulations, rolling 90/180-day stay calculations, passport validity rules, and primary destination determination when pairing Iceland with the UK or continental European hubs."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 申根區免簽 90 天採『滾動式 180 天』計算，任何連續 180 天內不得停留超過 90 天。\n • 若需申辦申根簽證，必須向『停留天數最長國』申請；若天數完全相同，則向『首個入境國』遞件。\n • 入境時請主動出示冰島回程機票與全程住宿確認單，避免申根海關因無法證明離境意圖拒絕入境。",
+          "bodyEn": " • Schengen 90-day visa-free allowance is calculated on a rolling 180-day window.\n • Apply at the consulate of the country where you spend the most nights, or the first entry country if nights are equal.\n • Always present round-trip flight confirmations and lodging vouchers at the border checkpoint."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：倫敦轉機機票，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: London Flight Gateway. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-template.html",
+      "readMoreUrl": "article-template.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃入境文件時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect entry documents?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，入境文件有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "來自亞洲、北美、大洋洲與歐洲等申根免簽國家／地區的護照持有人（包含台灣〔須含身分證字號〕、香港、澳門、日本、韓國、新加坡、美國、加拿大、英國、澳洲與紐西蘭等），符合短期觀光條件時，皆可在任意 180 天內於申根區累計停留最多 90 天。其他護照、長期居留或工作目的請事先向冰島移民局（UTL）確認簽證規定。",
+          "answerEn": "Holders of Schengen visa-exempt passports across Asia, North America, Oceania, and Europe (including the US, Canada, UK, Australia, New Zealand, Japan, South Korea, Singapore, Hong Kong, and Taiwan with a national ID number) may stay up to 90 days in any rolling 180-day period across the Schengen Area. Travelers with other passports, or planning long-term stays or work, should verify visa requirements with the Icelandic Directorate of Immigration (UTL) in advance."
+        },
+        {
+          "questionZh": "經阿姆斯特丹入境，同行者免簽資格不同怎麼準備？",
+          "questionEn": "How should a group with different visa requirements prepare for entry at Schiphol?",
+          "answerZh": "每人依自己使用的護照檢查資格。把全程訂房與回程證明各存一份，遇到分流查驗也拿得到。",
+          "answerEn": "Check each traveler’s passport separately. Keep separate copies of lodging and onward-travel records in case the group is split at passport control."
+        },
+        {
+          "questionZh": "安排入境文件前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "入境文件有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for entry documents?",
+          "answerZh": "荷蘭是第一個申根入境點時，把回程航班和冰島住宿確認單放在同一個離線資料夾。",
+          "answerEn": "At a first Schengen entry point such as Amsterdam, keep return-flight and Iceland lodging confirmations together offline."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "荷蘭是第一個申根入境點時，把回程航班和冰島住宿確認單放在同一個離線資料夾。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "At a first Schengen entry point such as Amsterdam, keep return-flight and Iceland lodging confirmations together offline.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
       "id": "vol-03-currency,-card-pin-and-cashles",
       "volNumber": "Vol. 03",
       "volume": "VOL. 03",
@@ -171,6 +483,214 @@
       ]
     },
     {
+      "id": "vol-06-travel-insurance-with-search-a",
+      "volNumber": "Vol. 06",
+      "volume": "VOL. 06",
+      "titleEn": "Travel & Arctic Rescue Insurance for Iceland",
+      "titleZh": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
+      "title": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-06/banner.png",
+      "summaryEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+      "summaryZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+      "summary": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "keyTakeawaysEn": [
+        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Travel Protection",
+        "keywordZh": "冰島旅遊保險",
+        "labelEn": "Adventure Travel Insurance",
+        "labelZh": "極地戶外活動保險實戰手冊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
+          "bodyEn": "Off-road towing in Iceland costs thousands of Euros and is never covered by rental insurance. Learn how to secure specialized travel insurance policies with Search & Rescue and weather delay riders."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 租車公司保險不包含拖吊費（Towing Fee），若因天候受困一般公路，可求助 ICE-SAR 但商用拖車仍需收費。\n • 投保海外旅遊不便險時，需確認『因惡劣天候導致班機延誤或住宿受困』之實支實付理賠額度。\n • 參加冰川健行、雪上摩托車或攀冰等行程前，必須確認保單未將『極地高風險戶外活動』列為除外責任。",
+          "bodyEn": " • Vehicle rental CDW does not cover towing; commercial towing off remote roads starts at 1,500+ EUR.\n • Ensure your trip interruption policy covers accommodation extensions caused by official blizzard road closures.\n • Verify that ice caving, glacier trekking, and snowmobiling are explicitly covered under adventure sports riders."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：極地戶外活動保險實戰手冊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Adventure Travel Insurance. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-sar.html",
+      "readMoreUrl": "article-sar.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃冰島旅平險時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect travel insurance in iceland?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，冰島旅平險有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "若保單涵蓋不到預定的高地活動，可跳過自行深入並改搭已確認資格與保障的團。",
+          "answerEn": "If your policy excludes the planned Highland activity, skip going independently and consider a tour after checking its coverage."
+        },
+        {
+          "questionZh": "同行者的旅遊保單不同，救援條款可以一起看嗎？",
+          "questionEn": "Can companions rely on the same rescue cover if their policies differ?",
+          "answerZh": "每人逐份查看活動除外、緊急聯絡方式和事先同意條件，車輛拖吊另外查租車契約。",
+          "answerEn": "Review each policy’s exclusions, emergency number and prior-approval rules. Check the rental contract separately for towing."
+        },
+        {
+          "questionZh": "安排冰島旅平險前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "冰島旅平險有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for travel insurance in iceland?",
+          "answerZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+          "answerEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ]
+    },
+    {
+      "id": "vol-04-sim-card,-esim-and-remote-high",
+      "volNumber": "Vol. 04",
+      "volume": "VOL. 04",
+      "titleEn": "Iceland SIM & eSIM Coverage: Síminn vs. Vodafone",
+      "titleZh": "冰島 SIM 卡與 eSIM 訊號實測：Síminn 和 Vodafone 離開市區哪家穩？",
+      "title": "冰島 SIM 卡與 eSIM 訊號實測：Síminn 和 Vodafone 離開市區哪家穩？",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-04/banner.png",
+      "summaryEn": "Before entering the Highlands, download offline maps and save lodging, rental and emergency contacts.",
+      "summaryZh": "進高地前在有網路的地方下載離線地圖，並把住宿、租車和救援聯絡資料存到手機。",
+      "summary": "進高地前在有網路的地方下載離線地圖，並把住宿、租車和救援聯絡資料存到手機。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "進高地前在有網路的地方下載離線地圖，並把住宿、租車和救援聯絡資料存到手機。",
+        "路況有變時，有訊號就更新封路資訊；進入收訊不穩地段前先下載可離線使用的地圖。",
+        "純數據網卡可能不支援一般電話或簡訊。事先保留可用的備援門號。"
+      ],
+      "keyTakeawaysEn": [
+        "Before entering the Highlands, download offline maps and save lodging, rental and emergency contacts.",
+        "Update road closures when you have a signal, and download an offline map before going into patchy coverage.",
+        "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland eSIM",
+        "keywordZh": "冰島上網網卡",
+        "labelEn": "Iceland Digital eSIM",
+        "labelZh": "冰島極速上網 eSIM"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "在冰島自駕，導航斷網可能帶來致命危險。實測冰島兩大本土電信 Síminn 與 Vodafone 在東部峽灣、米湖火山區與高地公路的訊號強度，並推薦支援即時啟用的出國 eSIM 配置。",
+          "bodyEn": "Reliable mobile signal is a lifeline on Arctic highways. We field-test Síminn vs. Vodafone across remote Eastfjords and Highlands, recommending fail-safe dual-eSIM setups."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • Síminn 在偏遠環島路段、峽灣與高地擁有全冰島最廣的基站覆蓋率，是自駕旅人首選。\n • 出發前安裝免換實體卡之 eSIM，並確保手機能手動選擇合作漫遊電信商（手動指定 Síminn）。\n • 在出發前請使用 Google Maps 下載『冰島全島離線地圖』，即便在無訊號深谷也能正常導航。",
+          "bodyEn": " • Síminn offers the widest Arctic signal coverage across remote fjords and highland valleys.\n • Install a digital eSIM before departure and configure manual network selection to lock onto Síminn.\n • Pre-download full offline maps on Google Maps or Maps.me prior to leaving WiFi coverage."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島極速上網 eSIM，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Iceland Digital eSIM. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-sim.html",
+      "readMoreUrl": "article-sim.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃高地手機訊號時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect highland mobile coverage?",
+          "answerZh": "路況有變時，有訊號就更新封路資訊；進入收訊不穩地段前先下載可離線使用的地圖。",
+          "answerEn": "Update road closures when you have a signal, and download an offline map before going into patchy coverage."
+        },
+        {
+          "questionZh": "行程時間不夠時，高地手機訊號有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "市區行程為主時可跳過雙方案，將備援留給高地路線或需一直在線的人。",
+          "answerEn": "For a city-based trip, skip a second plan and reserve backup coverage for remote routes or essential connectivity."
+        },
+        {
+          "questionZh": "兩部手機用同一種漫遊方案，進高地還需要備援嗎？",
+          "questionEn": "Do two phones on the same roaming plan give backup coverage in the Highlands?",
+          "answerZh": "若兩張方案連到同一個當地網路，收訊死角可能相同。每部手機先存離線地圖和會合地址。",
+          "answerEn": "Both plans may use the same local network and share its dead zones. Save offline maps and meeting addresses on both phones."
+        },
+        {
+          "questionZh": "安排高地手機訊號前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "純數據網卡可能不支援一般電話或簡訊。事先保留可用的備援門號。",
+          "answerEn": "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
+        },
+        {
+          "questionZh": "高地手機訊號有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for highland mobile coverage?",
+          "answerZh": "進高地前在有網路的地方下載離線地圖，並把住宿、租車和救援聯絡資料存到手機。",
+          "answerEn": "Before entering the Highlands, download offline maps and save lodging, rental and emergency contacts."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "進高地前在有網路的地方下載離線地圖，並把住宿、租車和救援聯絡資料存到手機。",
+        "路況有變時，有訊號就更新封路資訊；進入收訊不穩地段前先下載可離線使用的地圖。",
+        "純數據網卡可能不支援一般電話或簡訊。事先保留可用的備援門號。"
+      ],
+      "preDepartureChecklistEn": [
+        "Before entering the Highlands, download offline maps and save lodging, rental and emergency contacts.",
+        "Update road closures when you have a signal, and download an offline map before going into patchy coverage.",
+        "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
+      ]
+    },
+    {
       "id": "vol-08-amsterdam-schiphol-(ams)-layov",
       "volNumber": "Vol. 08",
       "volume": "VOL. 08",
@@ -270,6 +790,112 @@
       ],
       "preDepartureChecklistEn": [
         "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-05-stopover-in-london-and-amsterd",
+      "volNumber": "Vol. 05",
+      "volume": "VOL. 05",
+      "titleEn": "Icelandair Stopover: Adding Iceland to Transatlantic Flights",
+      "titleZh": "冰島航空中停怎麼玩？歐美轉機順便多留冰島幾天的訂票眉角",
+      "title": "冰島航空中停怎麼玩？歐美轉機順便多留冰島幾天的訂票眉角",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "7 MIN READ",
+      "readTimeZh": "7 分鐘閱讀",
+      "readTimeEn": "7 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "images/blog/vol-05/banner.png",
+      "summaryEn": "How to add a free 1–7 day Iceland stopover on transatlantic flights between Europe and North America, including European hub airports, lounges, and transfers.",
+      "summaryZh": "冰島航空最棒的福利就是跨大西洋中停不加收機票錢！如果你打算歐洲或北美順遊，這篇教你怎麼在官網選 Stopover 多玩 1 到 7 天，行李件數計算與機場接駁安排，像朋友聊天一樣說給你聽。",
+      "summary": "拆解從亞洲經歐洲飛北美時，如何利用中停規則免費多玩冰島 1 至 7 天而不增加機票成本。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "訂票時選擇『Multi-city / Stopover』，可以直接把冰島排在去程或回程，機票票價幾乎跟直飛歐洲差不多。",
+        "中停推薦排 3 到 4 天，剛好走完黃金圈與南部瀑布黑沙灘，不用太趕又能徹底體驗冰島極地風光。",
+        "托運行李通常會直接跟著你在冰島領出，不用擔心行李被送到第三國，取車自駕銜接很順暢。"
+      ],
+      "keyTakeawaysEn": [
+        "Select Stopover in Iceland directly on Icelandair official site during initial booking (1–7 days standard).",
+        "Asian travelers connect via European hubs (LHR, AMS, CPH, FRA) on a single through-ticket.",
+        "Checked baggage goes through to final destination; verify Schengen visa requirements for European transit."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "en": "Iceland Flights",
+        "zh": "冰島機票",
+        "keywordEn": "Iceland Flights",
+        "keywordZh": "冰島機票",
+        "labelEn": "Explore Iceland Flight Routes",
+        "labelZh": "查詢冰島轉機航班"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "跨大西洋航線的中停原理與優勢",
+          "headingEn": "The Transatlantic Stopover Concept & Benefits",
+          "bodyZh": "冰島航空（Icelandair）長年推廣跨大西洋中停政策（Stopover Program），允許旅客在歐洲與北美各大城市往返時，於冰島雷克雅維克（KEF）免費停留 1 至 7 天，機票基礎票價維持不變，僅需支付微幅機場稅費。這為長途旅人創造了一張機票暢遊兩國的絕佳契機。",
+          "bodyEn": "Icelandair's transatlantic stopover allows travelers to pause their journey in Reykjavik (KEF) for up to 7 consecutive days between European and North American destinations at zero additional airfare base cost."
+        },
+        {
+          "headingZh": "票務搜尋與多航段開票關鍵指引",
+          "headingEn": "Multi-City Booking Workflow & Practical Tips",
+          "bodyZh": "開票時請勿以兩張單程機票分開購買，應於訂票介面點選『多目的地 / Multi-City』或官方 Stopover 選項，確認行李限額全程一致。若由亞洲出發，通常先搭乘長程航班抵達倫敦（LHR）或阿姆斯特丹（AMS），再銜接冰島航空。建議將中停天數設定為 3 至 5 天，剛好能完成南岸冰川或金圈精華巡禮。",
+          "bodyEn": "Always book as a unified multi-city itinerary rather than separate one-way tickets to retain through-ticketing baggage protections. A 3-to-5-day stopover perfectly accommodates the Golden Circle and South Coast glaciers before crossing the Atlantic."
+        },
+        {
+          "headingZh": "轉機動線與即時票價探索",
+          "headingEn": "Terminal Logistics & Flight Discovery",
+          "bodyZh": "凱夫拉維克國際機場（KEF）為申根區樞紐，往返非申根國（如英國、美國）需通過護照查驗。建議提前查閱最佳轉機組合與即時促銷航線：查詢冰島轉機航班，並預先規劃機場接駁與行李寄放動線。",
+          "bodyEn": "KEF functions as a compact, efficient hub between Schengen Europe and North America. Discover the latest seasonal flight schedules and connection alternatives: Explore Iceland Flight Routes."
+        }
+      ],
+      "url": "article-stopover.html",
+      "readMoreUrl": "article-stopover.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃冰島航空中停時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect icelandair stopovers?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，冰島航空中停有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "冰島只中停一晚時，可跳過環島，留在首都圈或機場附近，把次日登機時間留足。",
+          "answerEn": "On a one-night stopover, skip the Ring Road and stay near the capital or airport with ample time for the next flight."
+        },
+        {
+          "questionZh": "帶孩子只在冰島中停一晚，住宿放在哪裡？",
+          "questionEn": "Where should families stay on a one-night Iceland stopover?",
+          "answerZh": "隔天早班機時先比機場周邊住宿的接駁與報到時間；隔天晚飛且交通有餘裕，再考慮首都。",
+          "answerEn": "For an early next flight, check airport-area transfers and check-in times. Consider Reykjavík when the next flight and transport allow it."
+        },
+        {
+          "questionZh": "安排冰島航空中停前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "冰島航空中停有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for icelandair stopovers?",
+          "answerZh": "搜尋跨大西洋行程時，在訂票流程加上冰島中停，再核對票種、住宿和下一段出發日期。",
+          "answerEn": "Add the Iceland stopover during the transatlantic booking flow and check the fare, lodging and onward date."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "搜尋跨大西洋行程時，在訂票流程加上冰島中停，再核對票種、住宿和下一段出發日期。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "Add the Iceland stopover during the transatlantic booking flow and check the fare, lodging and onward date.",
         "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
         "For late connections, check food and water availability and keep essential medication and charging gear with you."
       ]
@@ -899,106 +1525,6 @@
       ]
     },
     {
-      "id": "vol-16-crossing-the-highlands-f-road",
-      "volNumber": "Vol. 16",
-      "volume": "VOL. 16",
-      "titleEn": "Driving Iceland Highland F-Roads & River Crossings",
-      "titleZh": "冰島高地 F-Road 與過河怎麼開？四驅車限制、看水流與涉水不理賠提醒",
-      "title": "冰島高地 F-Road 與過河怎麼開？四驅車限制、看水流與涉水不理賠提醒",
-      "seriesId": "series-3",
-      "seriesNameEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
-      "seriesNameZh": "冰島租車、取還車與自駕上路",
-      "categoryZh": "冰島租車、取還車與自駕上路",
-      "categoryEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
-      "category": "冰島租車、取還車與自駕上路",
-      "readTime": "8 MIN READ",
-      "readTimeZh": "8 分鐘閱讀",
-      "readTimeEn": "8 MIN READ",
-      "accentColor": "emerald",
-      "coverImage": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "A rigorous guide to summer highland F-Roads: legal 4x4 mandates, reading V-shaped ripple bathymetry, and why vehicle insurance universally excludes flooded engines.",
-      "summaryZh": "看著壯麗的內陸高地真的很想衝進去，但 F-Road 跟過河真的不是開玩笑的！分享我們開著改裝四驅車涉水過河的實戰心得：怎麼看水流波紋、走淺灘順水斜切，以及為什麼進水熄火保險一毛都不賠。",
-      "summary": "解析夏季 F-Road 高地山路通行法規、V 字型水流深淺觀察法，以及全島車險不涵蓋底盤進水的關鍵界線。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "過河前一定要先下車走到河邊觀察水深與流速，找水面有白色浪花碎石較淺的區域，避開平靜深潭。",
-        "涉水時排入低速四驅檔，保持穩定低速慢開，在車頭推起一圈前波前進，中途絕對不能放油門或換檔。",
-        "全冰島所有租車保險（包含頂級零自負額全險）都明文將『底盤進水與引擎受損』列為除外不賠，千萬別硬闖。"
-      ],
-      "keyTakeawaysEn": [
-        "All F-Roads legally require 4x4 vehicles by Icelandic law; attempting F-roads in a 2WD vehicle incurs severe legal fines and voided rental contracts.",
-        "Universal insurance exclusions: all rental coverage tiers strictly exclude flooded chassis, submerged electronics, and engine hydro-lock.",
-        "Never cross rivers blindly: scout on foot, locate downstream V-shaped ripple shallows, and ford steadily at 5-10 km/h with a gentle bow wave."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "en": "Landmannalaugar 4x4 Tour",
-        "zh": "蘭曼納勞卡 高地越野",
-        "keywordEn": "Landmannalaugar 4x4 Tour",
-        "keywordZh": "蘭曼納勞卡 高地越野",
-        "labelEn": "Join a Highland 4x4 Expedition",
-        "labelZh": "預約高地超級吉普專車"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "渡河前的決定",
-          "headingEn": "When to turn back",
-          "bodyZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
-          "bodyEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-        },
-        {
-          "headingZh": "租約與救援條款",
-          "headingEn": "Rental and recovery terms",
-          "bodyZh": "出發前向租車公司確認涉水、底盤與拖吊的條款。若人員受困或受傷，聯絡 112 並回報所在位置。",
-          "bodyEn": "Ask the rental company about water, underbody and towing terms before departure. For injuries or stranded people in danger, call 112 and report your location."
-        }
-      ],
-      "url": "article-froad-fording.html",
-      "readMoreUrl": "article-froad-fording.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冰島高地道路時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect icelandic highland roads?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，冰島高地道路有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "當天租車合約不准進高地，可跳過自駕進入，改選已開放的低地景點。",
-          "answerEn": "If the rental agreement bars Highland roads, skip driving into the Highlands and choose an open lowland stop."
-        },
-        {
-          "questionZh": "帶孩子首次進冰島高地，何時改搭專業團？",
-          "questionEn": "When should families choose a professional Highland tour?",
-          "answerZh": "若不熟碎石路或無橋河流，或租約不允許，就選業者確認適合年齡且路線開放的團。",
-          "answerEn": "If rough roads, unbridged rivers or rental restrictions are an issue, look for an operating tour suitable for the children’s ages."
-        },
-        {
-          "questionZh": "安排冰島高地道路前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
-          "answerEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-        },
-        {
-          "questionZh": "冰島高地道路有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for icelandic highland roads?",
-          "answerZh": "高地道路的開放與渡河水況會變動；租約、車型或水況有一項不確定，就先折返。",
-          "answerEn": "Highland road openings and river conditions change. Turn back if the rental permission, vehicle or crossing conditions are unclear."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "高地道路的開放與渡河水況會變動；租約、車型或水況有一項不確定，就先折返。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。"
-      ],
-      "preDepartureChecklistEn": [
-        "Highland road openings and river conditions change. Turn back if the rental permission, vehicle or crossing conditions are unclear.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-      ]
-    },
-    {
       "id": "vol-17-self-service-gas-stations-n1",
       "volNumber": "Vol. 17",
       "volume": "VOL. 17",
@@ -1219,312 +1745,6 @@
       ]
     },
     {
-      "id": "vol-20-black-ice-and-slush-defensive",
-      "volNumber": "Vol. 20",
-      "volume": "VOL. 20",
-      "titleEn": "Driving on Black Ice & Slush in Iceland",
-      "titleZh": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
-      "title": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
-      "seriesId": "series-4",
-      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
-      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
-      "category": "冬季雪地駕駛、強風與緊急應變",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1489493512598-d08130f49bea?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Transparent black ice on asphalt is Iceland's deadliest road threat. Learn how to recognize micro surface sheen, feather throttle control, and steer into skids smoothly.",
-      "summaryZh": "看起來像普通濕潤的柏油路，輪胎壓上去卻完全沒有抓地力！分享老司機在冰島開過幾千公里黑冰與半融雪泥的真實體感，什麼時候提前放掉油門滑行、ABS 煞車踩下去發出喀喀聲時怎麼穩住方向盤。",
-      "summary": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "看到路面反光異常平滑像鏡子，特別是在橋樑、背陰山路或風口處，八成就是黑冰，千萬不要突然踩重煞車。",
-        "遇到黑冰打滑時，踩下煞車會感覺踏板劇烈回彈震動並發出喀喀聲，這是 ABS 正常作動，穩住踩住並順著車頭方向微修。",
-        "開在雪泥混合路段時兩側輪胎阻力不同容易拉扯方向盤，雙手握穩方向盤中心線，放慢車速順順通過最安全。"
-      ],
-      "keyTakeawaysEn": [
-        "Black ice hot zones include dark-wet tarmac, elevated bridge decks, and shaded cliff cuts; braking distances lengthen by 3 to 5 times even with studs.",
-        "In a sideways skid, steer INTO the skid: look toward the escape path and gently steer where the rear is sliding to avert pendulum flips.",
-        "Brake pedal kickback with rapid grinding confirms ABS is active—never lift off! Shift into lower gears for engine braking ahead of curves."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Solheimajokull Glacier Hike",
-        "keywordZh": "索爾黑馬冰川健行",
-        "labelEn": "Solheimajokull Hike",
-        "labelZh": "索爾黑馬健行行程"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "如何用肉眼判讀「暗冰」與「泥雪混合路面」？",
-          "headingEn": "Visual Identification of Black Ice & Slush",
-          "bodyZh": "氣溫處於 +2°C 至 -3°C 臨界點且路面噴濺水聲驟然消失時，油亮深黑瀝青即為暗冰。高架橋面、背光山谷與泥雪槽（Slush）極易引發單邊水漂拉扯與失控。",
-          "bodyEn": "At temperatures between +2°C and -3°C, dark glossy asphalt without tire spray indicates transparent black ice. Elevated bridges and slush ruts cause severe asymmetric aquaplaning."
-        },
-        {
-          "headingZh": "ABS 作動腳感解析與「提前點煞 / 引擎煞車」減速術",
-          "headingEn": "ABS Pedal Pulsation & Engine Braking Tactics",
-          "bodyZh": "重踩煞車踏板劇烈震動彈腳與異音為 ABS 高頻點放正常作動，請勿鬆腳。入彎前提前降速至 50–60 km/h，手動降檔以引擎阻力平穩減速，徹底避開抱死打滑。",
-          "bodyEn": "Violent pedal vibration confirms ABS rapid cycling—stomp down firmly and steer. Downshift manually on straight sections to 50–60 km/h to utilize natural engine drag."
-        },
-        {
-          "headingZh": "車輛打滑失控時的「方向盤順修技巧」",
-          "headingEn": "Steer into the Skid: Skid Recovery Protocols",
-          "bodyZh": "車尾甩尾時切忌急踩煞車或猛扯方向盤引發鐘擺翻覆。鬆開油門、視線死鎖安全車道，方向盤順著車尾滑動方向輕柔順修 15–30 度，車身擺正瞬間即刻回正。",
-          "bodyEn": "Never brake hard during an oversteer slide. Lift off the throttle, focus on the escape route, and gently steer into the skid (15–30 degrees), straightening as grip returns."
-        },
-        {
-          "headingZh": "跨越「車轍雪脊」會車與變換車道原則",
-          "headingEn": "Navigating Hard Snow Ruts & Meeting Traffic",
-          "bodyZh": "公路積雪壓出的 10–15 公分硬雪脊易卡死輪胎。跨越換道必須在直路降速至 40 km/h 以下，雙手緊握 9 點與 3 點鐘位置，以 15–20 度極小鈍角斜向平順切過。",
-          "bodyEn": "Hardened 10–15cm snow ruts lock tires into tracks. Slow below 40 km/h, grip the wheel at 9 and 3 o'clock, and cross frozen ridges at gentle 15–20 degree angles."
-        }
-      ],
-      "url": "article-black-ice-tactics.html",
-      "readMoreUrl": "article-black-ice-tactics.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃黑冰與雪泥時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect black ice and slush?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，黑冰與雪泥有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "黑冰上可跳過原定的彎道路段與坡道景點，等路況改善再走。",
-          "answerEn": "Skip a planned steep or winding detour on black ice and wait for safer conditions."
-        },
-        {
-          "questionZh": "遇黑冰又有同行者暈車，在哪裡休息？",
-          "questionEn": "Where can a group stop if someone feels carsick on icy roads?",
-          "answerZh": "先找已開放、可安全進出的加油站或停車區，避免直接停在彎道、坡頂或車道上。",
-          "answerEn": "Use an open station or parking area with safe access. Avoid stopping in a bend, over a crest or in the travel lane."
-        },
-        {
-          "questionZh": "安排黑冰與雪泥前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "黑冰與雪泥有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for black ice and slush?",
-          "answerZh": "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
-          "answerEn": "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ]
-    },
-    {
-      "id": "vol-24-carbon-monoxide-defense:-tailp",
-      "volNumber": "Vol. 24",
-      "volume": "VOL. 24",
-      "titleEn": "Carbon Monoxide Safety in a Snowbound Car",
-      "titleZh": "暴風雪受困車內開暖氣要注意什麼？定期清理排氣管積雪防一氧化碳",
-      "title": "暴風雪受困車內開暖氣要注意什麼？定期清理排氣管積雪防一氧化碳",
-      "seriesId": "series-4",
-      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
-      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
-      "category": "冬季雪地駕駛、強風與緊急應變",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Snow can accumulate quickly behind a stranded car. If the exhaust is blocked or fumes may be entering, shut off the engine and give 112 your location and the occupants’ condition.",
-      "summaryZh": "暴風雪可能讓車尾迅速積雪。排氣管堵住或疑似有廢氣進車時，先熄火，並讓 112 知道位置和人員狀況。",
-      "summary": "暴風雪可能讓車尾迅速積雪。排氣管堵住或疑似有廢氣進車時，先熄火，並讓 112 知道位置和人員狀況。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "排氣口被雪堵住、看不清排氣口或疑似廢氣滲入時，先關掉引擎。",
-        "車窗留縫無法保證安全。有人頭痛、暈眩或異常嗜睡時，立即聯絡 112。",
-        "等候救援時用乾衣、毛毯與隔熱墊保暖，向接線員回報位置和車內人數。"
-      ],
-      "keyTakeawaysEn": [
-        "Shut off the engine if the exhaust is blocked, you cannot check it, or fumes may be entering.",
-        "A cracked window cannot guarantee safety. Call 112 for headache, dizziness or unusual sleepiness.",
-        "Use dry layers, blankets and insulation while waiting, and report your location and group size."
-      ],
-      "inlineAffiliate": {
-        "type": "hotel",
-        "keywordEn": "Kirkjubaejarklaustur",
-        "keywordZh": "教堂鎮",
-        "labelEn": "Kirkjubaejarklaustur Hotels",
-        "labelZh": "教堂鎮小木屋住宿"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "排氣管積雪與求援",
-          "headingEn": "Blocked exhaust and assistance",
-          "bodyZh": "暴風雪可能讓車尾迅速積雪。排氣管堵住或疑似有廢氣進車時，先熄火，並讓 112 知道位置和人員狀況。",
-          "bodyEn": "Snow can accumulate quickly behind a stranded car. If the exhaust is blocked or fumes may be entering, shut off the engine and give 112 your location and the occupants’ condition."
-        },
-        {
-          "headingZh": "等待救援時",
-          "headingEn": "While waiting for help",
-          "bodyZh": "排氣口被雪堵住、看不清排氣口或疑似廢氣滲入時，先關掉引擎。\n車窗留縫無法保證安全。有人頭痛、暈眩或異常嗜睡時，立即聯絡 112。\n等候救援時用乾衣、毛毯與隔熱墊保暖，向接線員回報位置和車內人數。",
-          "bodyEn": "Shut off the engine if the exhaust is blocked, you cannot check it, or fumes may be entering.\nA cracked window cannot guarantee safety. Call 112 for headache, dizziness or unusual sleepiness.\nUse dry layers, blankets and insulation while waiting, and report your location and group size."
-        }
-      ],
-      "url": "article-co-safety.html",
-      "readMoreUrl": "article-co-safety.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃暴雪受困與一氧化碳時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect carbon monoxide in a snowbound car?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，暴雪受困與一氧化碳有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "受困時可跳過以怠速取暖的安排，先排除廢氣風險並回報位置。",
-          "answerEn": "If stranded, skip an idling-based heating plan, address exhaust risk and report your position."
-        },
-        {
-          "questionZh": "孩子在受困車內突然嗜睡，怎麼向 112 說？",
-          "questionEn": "What should you tell 112 if a child becomes unusually sleepy in a snowbound car?",
-          "answerZh": "報出現在位置、車上人數、症狀與排氣口是否可能受堵；疑似廢氣進車時先熄火並遵照接線員指示。",
-          "answerEn": "Report your location, group size, symptoms and possible exhaust blockage. Shut off the engine if fumes may be entering and follow dispatch instructions."
-        },
-        {
-          "questionZh": "安排暴雪受困與一氧化碳前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "暴雪受困與一氧化碳有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for carbon monoxide in a snowbound car?",
-          "answerZh": "排氣口被雪堵住有一氧化碳風險，先關引擎；有人頭痛、暈眩或疑似中毒時聯絡 112。",
-          "answerEn": "A snow-blocked exhaust raises carbon monoxide risk. Shut off the engine and call 112 if anyone has symptoms such as headache or dizziness."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "排氣口被雪堵住有一氧化碳風險，先關引擎；有人頭痛、暈眩或疑似中毒時聯絡 112。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "A snow-blocked exhaust raises carbon monoxide risk. Shut off the engine and call 112 if anyone has symptoms such as headache or dizziness.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ]
-    },
-    {
-      "id": "vol-26-f-road-river-crossings:-wading",
-      "volNumber": "Vol. 26",
-      "volume": "VOL. 26",
-      "titleEn": "Unbridged Highland Rivers: When to Turn Back",
-      "titleZh": "冰島高地無橋渡河怎麼判斷？道路開放時間、租車條款與該折返的訊號",
-      "title": "冰島高地無橋渡河怎麼判斷？道路開放時間、租車條款與該折返的訊號",
-      "seriesId": "series-4",
-      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
-      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
-      "category": "冬季雪地駕駛、強風與緊急應變",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
-      "summaryEn": "Highland routes may involve unbridged rivers. Check rental permission, vehicle suitability and current conditions. Water-related engine damage is commonly excluded; turn back if uncertain or choose a professional Highland tour.",
-      "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
-      "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "一般都市 SUV 不適合渡河；即便車輛獲准行駛 F-Road，仍需逐項確認租車合約與涉水損壞的除外條款。",
-        "水深、流速與河床每天都可能改變，不能把固定水深或前車路線當成安全保證；無法判讀就折返，也不要徒步進入急流探測。",
-        "只有在路線開放、租車合約允許且具備合適車輛與經驗時才考慮通行；缺乏經驗者可改搭專業高地吉普車行程。"
-      ],
-      "keyTakeawaysEn": [
-        "Urban SUVs are unsuitable for river crossings. F-road approval alone does not establish permission to ford; check the rental agreement and water-damage exclusions.",
-        "Depth, current and riverbeds can change daily. Neither a fixed depth nor another vehicle path guarantees safety; turn back if unsure and do not enter fast water on foot.",
-        "Consider proceeding only when the road is open, the rental agreement permits it, and you have suitable equipment and experience. Inexperienced travelers can choose a professional Highland tour."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Landmannalaugar Super Jeep",
-        "keywordZh": "彩虹火山高地吉普",
-        "labelEn": "Highland Super Jeep",
-        "labelZh": "蘭曼納勞卡高地行程"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "渡河前的決定",
-          "headingEn": "When to turn back",
-          "bodyZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
-          "bodyEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-        },
-        {
-          "headingZh": "租約與救援條款",
-          "headingEn": "Rental and recovery terms",
-          "bodyZh": "出發前向租車公司確認涉水、底盤與拖吊的條款。若人員受困或受傷，聯絡 112 並回報所在位置。",
-          "bodyEn": "Ask the rental company about water, underbody and towing terms before departure. For injuries or stranded people in danger, call 112 and report your location."
-        }
-      ],
-      "url": "article-froad-river-crossing.html",
-      "readMoreUrl": "article-froad-river-crossing.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃高地無橋河流時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect unbridged highland rivers?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，高地無橋河流有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "無橋河流難以判讀時，可跳過渡河景點，折返或改由專業團帶往可達地點。",
-          "answerEn": "If an unbridged river is difficult to assess, skip the crossing and turn back or use a professional tour to an accessible stop."
-        },
-        {
-          "questionZh": "同行不願渡過無橋河流，行程怎麼改？",
-          "questionEn": "How should a group reroute if someone is uncomfortable crossing an unbridged river?",
-          "answerZh": "在安全處折返，選可走的替代路線；若整段行程依賴渡河，重新確認住宿與集合時間。",
-          "answerEn": "Turn back at a safe point and use an open alternative. Reconfirm accommodation and meeting times if the crossing was essential."
-        },
-        {
-          "questionZh": "安排高地無橋河流前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。",
-          "answerEn": "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-        },
-        {
-          "questionZh": "高地無橋河流有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for unbridged highland rivers?",
-          "answerZh": "同一個渡河點的水深、流速和河床會變，沒把握就折返或改搭專業高地團。",
-          "answerEn": "Depth, current and riverbeds can change at the same crossing. Turn back or use a professional Highland tour if unsure."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "同一個渡河點的水深、流速和河床會變，沒把握就折返或改搭專業高地團。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "無橋河流的流速、水深和河床會變。先查道路與租約、確認車輛是否獲准；不確定就折返，別徒步進急流探測。"
-      ],
-      "preDepartureChecklistEn": [
-        "Depth, current and riverbeds can change at the same crossing. Turn back or use a professional Highland tour if unsure.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-      ]
-    },
-    {
       "id": "vol-29-3-layer-onion-layering:-breath",
       "volNumber": "Vol. 29",
       "volume": "VOL. 29",
@@ -1637,880 +1857,6 @@
       ]
     },
     {
-      "id": "vol-30-b2-hiking-boots-and-crampon-co",
-      "volNumber": "Vol. 30",
-      "volume": "VOL. 30",
-      "titleEn": "Winter Layering for Sub-Zero Wind in Iceland",
-      "titleZh": "冰島零下十度加強風怎麼穿才不臃腫？排汗底層、保暖中層與防風外套",
-      "title": "冰島零下十度加強風怎麼穿才不臃腫？排汗底層、保暖中層與防風外套",
-      "seriesId": "series-5",
-      "seriesNameEn": "Cold-Weather Clothing, Gear & Road Stops",
-      "seriesNameZh": "極地穿搭、裝備與沿途補給",
-      "categoryZh": "極地穿搭、裝備與沿途補給",
-      "categoryEn": "Cold-Weather Clothing, Gear & Road Stops",
-      "category": "極地穿搭、裝備與沿途補給",
-      "readTime": "7 MIN READ",
-      "readTimeZh": "7 分鐘閱讀",
-      "readTimeEn": "7 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1483181957632-8bda974cbc91?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Master the 3-layer sub-arctic clothing system. Why cotton denim jeans are lethal hypothermia traps and how merino wool keeps you warm in howling winds.",
-      "summaryZh": "去冰島最怕穿得像米其林走不動，一進室內暖氣房又熱到冒汗！分享親身在冰島實測的洋蔥式三層穿衣邏輯：為什麼底層要選美麗諾羊毛、中層抓絨如何鎖溫，以及外層一件防風防雨衝鋒衣有多重要。",
-      "summary": "冰島真正讓人失溫的不是低溫，而是夾帶凍雨的 25 m/s 刺骨強風。拆解不臃腫又極致保暖的三層穿衣公式，以及禁止穿牛仔褲的規則。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "底層排汗層千萬別穿純棉衛生衣（流汗濕了乾不了會失溫），指名 200g 以上美麗諾羊毛衣，貼身保暖又透氣不臭。",
-        "中層保暖層推薦輕薄抓絨（Fleece）或立領輕羽絨背心，阻隔冷空氣；外層選連帽高係數防風防水硬殼外套。",
-        "進入有暖氣的餐廳、遊客中心或車內時，迅速脫掉外層風衣，保持身體乾爽，再出門時才不會冷風一灌就感冒。"
-      ],
-      "keyTakeawaysEn": [
-        "Strictly avoid pure cotton baselayers and denim jeans: cotton absorbs moisture and freezes against skin, causing rapid hypothermia.",
-        "Golden 3-Layer Formula: Baselayer (merino wool moisture wicking) + Midlayer (fleece/down insulation) + Outer Shell (GORE-TEX windproof/waterproof).",
-        "Extremity insulation dictates perceived warmth: windproof touch-screen gloves, ear-covering beanies, and merino wool socks are vital."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Skaftafell Glacier Hike",
-        "keywordZh": "斯卡夫塔山冰川健行",
-        "labelEn": "Skaftafell Glacier Hike",
-        "labelZh": "斯卡夫塔山健行"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、為什麼冰島零下 5 度體感像零下 20 度？風寒效應與「禁穿牛仔褲」規則",
-          "headingEn": "1. Wind Chill Mechanics & The Lethal Denim Jeans Rule",
-          "bodyZh": "造訪冰島許多旅人常問：『明明氣候預報顯示零下 2 度，為什麼體感會像零下 20 度那麼刺骨？』秘密就在於北大西洋永不停歇的狂風——『風寒效應（Wind Chill）』。當風速達到每秒 20 公尺時，人體周遭的熱氣防護層會在半秒內被徹底吹散。在這種氣候下，穿著牛仔褲或純棉衣物是戶外失溫的頭號罪魁禍首！棉纖維極具親水性，一旦遭遇瀑布水霧、凍雨或出汗，棉質布料會吸收水分且完全無法排出，在零下寒風中迅速硬化結冰，就像在雙腿裹上兩塊冰塊，極易誘發致命的低體溫症。",
-          "bodyEn": "Travelers frequently ask why -2°C in Iceland feels like -20°C. The answer lies in relentless North Atlantic gales known as the Wind Chill factor. At wind speeds of 20 m/s, your body's thermal boundary layer is wiped away instantly. Wearing denim jeans or cotton undergarments in these conditions is a fatal mistake: cotton absorbs moisture from sweat or waterfall mist, freezes solid in sub-zero gusts, and functions like blocks of ice wrapped around your limbs, rapidly inducing severe hypothermia."
-        },
-        {
-          "headingZh": "二、上半身與下半身三層洋蔥穿搭完整拆解",
-          "headingEn": "2. Upper & Lower Body 3-Layer System Breakdown",
-          "bodyZh": "極地不臃腫的最高原則是『分工明確』：① 底層排汗保溫層（Base Layer）：選用 200g/m² 至 260g/m² 的 100% 美利諾羊毛（Merino Wool）長袖長褲，親膚透氣且濕了仍能保暖；② 中層保暖蓄熱層（Mid Layer）：上半身可選透氣抓絨衣（Polartec）或 800FP 輕量羽絨外套，下半身穿著防風抓絨慢跑褲；③ 外層防風防水護甲（Outer Shell）：必須配備具備 Gore-Tex 等級（耐水壓 >10,000mm、透氣度 >10,000g/m²）的連帽衝鋒衣與衝鋒褲，全接縫壓膠，將狂風暴雪阻絕在軀幹之外。",
-          "bodyEn": "The secret to mobility and warmth is strict division of labor: 1. Base Layer: 200–260g/m² 100% merino wool thermal top and bottoms (insulates even when wet); 2. Mid Layer: breathable Polartec fleece or 800FP ultralight down jacket for torso, paired with fleece-lined joggers; 3. Outer Shell: GORE-TEX rated hardshell jacket and waterproof rain pants (waterproof rating >10,000mm) with fully taped seams to block wind and sleet."
-        },
-        {
-          "headingZh": "三、瀑布水霧與夜間追極光加強配件",
-          "headingEn": "3. Waterfall Spray & Nocturnal Aurora Accessories",
-          "bodyZh": "在塞里雅蘭瀑布（Seljalandsfoss）走入水簾洞後方，或在半夜零下十度的荒野中苦等極光數小時，末梢神經的防護是決定能否堅持的關鍵。必備配件包含：① 雙層防風防水觸控手套（內層羊毛手套、外層防風手套，操作手機相機不凍手）；② 羊毛防風遮耳毛帽；③ 美麗諾羊毛保暖脖圍（比圍巾安全，不會被狂風捲入車門）；④ 隨身便攜微型冰爪鞋套（Microspikes），在結冰步道上避免滑倒摔傷。",
-          "bodyEn": "Walking behind Seljalandsfoss waterfall or standing in sub-zero midnight snow waiting for the aurora requires heavy extremity protection: 1. Dual-layer windproof touch gloves (thin merino liner inside, waterproof shell outside); 2. Wool fleece-lined ear-covering beanie; 3. Merino neck gaiter (safer than long scarves in wind); 4. Portable ice traction microspikes to eliminate slipping on glazed paths."
-        },
-        {
-          "headingZh": "四、冬季追光與極地探險推薦",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "穿戴合規的三層極地裝備後，即可胸有成竹地迎接北大西洋的震撼風景。若想在冬季深入無光害的荒野冰川探尋極光之美，推薦參加配備專業嚮導與暖氣車廂的雷克雅維克出發超級吉普極光探秘團。出發追光時搭配Yesim 歐洲冰島 eSIM隨時監看雲層動態，並打開站內追極光即時雷達，精準鎖定每晚的極光大爆發指數。",
-          "bodyEn": "Fully equipped with a certified 3-layer kit, you are ready to witness Iceland's northern sky spectacle. Join a heated cabin Reykjavik Super Jeep Aurora Expedition led by seasoned guides. Monitor cloud cover seamlessly with Yesim Europe &amp; Iceland eSIM and consult our internal Live Aurora Forecast Radar."
-        }
-      ],
-      "url": "article-arctic-dress-code.html",
-      "readMoreUrl": "article-arctic-dress-code.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冬季分層穿衣時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect layering for icelandic winter?",
-          "answerZh": "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-          "answerEn": "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status."
-        },
-        {
-          "questionZh": "行程時間不夠時，冬季分層穿衣有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "風強到手指出現麻木時，可跳過定點拍照，先回到乾燥暖處。",
-          "answerEn": "If wind makes your fingers numb, skip the photo stop and return somewhere warm and dry."
-        },
-        {
-          "questionZh": "孩子一下車就喊冷，怎麼調整停留？",
-          "questionEn": "How should families adjust stops when a child gets cold immediately?",
-          "answerZh": "縮短戶外停留，回到有遮蔽的暖處再加乾燥保暖層；把遠離車輛的步道留到天氣較穩時。",
-          "answerEn": "Shorten the outdoor stop, return to shelter and add dry layers. Save walks far from the car for calmer weather."
-        },
-        {
-          "questionZh": "安排冬季分層穿衣前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。",
-          "answerEn": "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-        },
-        {
-          "questionZh": "冬季分層穿衣有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for layering for icelandic winter?",
-          "answerZh": "低溫加強風時，底層排汗、中層保暖、外層擋風雨；停下拍照前可先加保暖層。",
-          "answerEn": "In freezing wind, use a wicking base, insulating midlayer and weather shell. Add insulation before stopping for photos."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "低溫加強風時，底層排汗、中層保暖、外層擋風雨；停下拍照前可先加保暖層。",
-        "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-        "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。"
-      ],
-      "preDepartureChecklistEn": [
-        "In freezing wind, use a wicking base, insulating midlayer and weather shell. Add insulation before stopping for photos.",
-        "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
-        "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
-    },
-    {
-      "id": "vol-31-thermal-accessories:-gloves,-b",
-      "volNumber": "Vol. 31",
-      "volume": "VOL. 31",
-      "titleEn": "Protecting Camera & Phone Batteries in Arctic Cold",
-      "titleZh": "零下拍極光手機與相機掉電超快怎麼辦？貼身保溫、防起霧與腳架穩固",
-      "title": "零下拍極光手機與相機掉電超快怎麼辦？貼身保溫、防起霧與腳架穩固",
-      "seriesId": "series-5",
-      "seriesNameEn": "Cold-Weather Clothing, Gear & Road Stops",
-      "seriesNameZh": "極地穿搭、裝備與沿途補給",
-      "categoryZh": "極地穿搭、裝備與沿途補給",
-      "categoryEn": "Cold-Weather Clothing, Gear & Road Stops",
-      "category": "極地穿搭、裝備與沿途補給",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Extreme cold battery drain mechanics, the ziplock bag condensation SOP, tripod stability against 20m/s crosswinds, and airport battery watt-hour (Wh) regulations.",
-      "summaryZh": "興致勃勃在零下八度的黑沙灘架好腳架等極光，結果手機剛拿出來一分鐘直接凍到關機！分享我們拍極光的防寒實用經驗：暖暖包怎麼貼電池艙、備用電池放哪層口袋貼身保暖，以及相機進屋前先裝夾鏈袋防起霧。",
-      "summary": "在冰河湖零下 12 度強風中拍極光，滿電相機與 iPhone 往往 10 分鐘直接關機。實測鋰電池貼身保溫、進出暖氣房防結露起霧與碳纖維腳架掛重技巧。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "備用相機電池與行動電源請放在羽絨衣內側貼身口袋，利用體溫維持活性，要拍的時候再拿出來換上。",
-        "相機從酷寒室外拿進溫暖潮濕的室內前，先在外面裝進大型密封夾鏈袋排掉空氣，進屋靜置一小時回溫才不會鏡頭起大霧。",
-        "冰島海邊風勢非常強勁，三腳架底部的中央掛鉤一定要掛上背包加重穩固，避免一陣狂風直接把相機腳架吹翻砸爛。"
-      ],
-      "keyTakeawaysEn": [
-        "Keep spare camera batteries and phones in fleece mid-layer inner pockets against body heat; insert right before shooting to triple battery life.",
-        "Seal cold camera gear inside heavy-duty ziplock bags before entering warm indoor rooms to prevent destructive condensation on glass and sensors.",
-        "Strict aviation security rule: power banks over 100Wh require airline approval, over 160Wh are strictly banned, and unmarked Wh units will be confiscated."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Reykjavik Northern Lights Tour",
-        "keywordZh": "雷克雅維克極光團",
-        "labelEn": "Northern Lights Night Tour",
-        "labelZh": "雷克雅維克追極光"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、鋰電池低溫驟降原理與暖暖包正確貼法",
-          "headingEn": "1. Lithium Battery Voltage Drops & Proper Heat Pack Usage",
-          "bodyZh": "在零下 10 度的冰河湖或荒原拍極光，剛充飽 100% 的相機電池或手機常在短短 10 分鐘內跳電關機！這並非電池損壞，而是低溫使鋰離子電解液黏度驟增，化學活性降低導致輸出電壓低於安全門檻而啟動保護斷電。解決方案是『體溫保溫法』：出發時將備用電池與手機放置於抓絨中層的胸口內袋，利用人體體溫維持活性，拍完即刻收回胸口。特別注意暖暖包使用禁忌：請勿直接將高溫化學暖暖包死貼在裸露電池外殼上，過高溫度會導致外殼變形膨脹或短路起火，正確做法是隔著棉布手套或外袋放置。",
-          "bodyEn": "At -10°C, a 100% charged battery or iPhone can suddenly shut down within 10 minutes. This is caused by chilled liquid electrolyte slowing ion transfer, triggering an automatic low-voltage cutoff. Prevent this via Body Heat Storage: keep spare batteries in inner chest pockets close to your base layer until the moment you shoot. Caution with chemical hand warmers: never tape hot packs directly to bare battery shells; rapid uneven heating risks thermal swelling or fire hazards."
-        },
-        {
-          "headingZh": "二、進出室內外「夾鏈袋防起霧 SOP」與抗強風碳纖維腳架掛重包實測",
-          "headingEn": "2. Condensation Prevention Ziplock SOP & Tripod Wind Ballast",
-          "bodyZh": "拍攝完冰天雪地的極光或冰川後，許多人一走進溫暖的民宿或開著暖氣的自駕車內，相機鏡片與機身內部立刻湧上白茫茫的霧氣，這就是致命的『水氣結露』！若處理不當，濕氣將直接腐蝕電路板或造成鏡頭發霉。正確 SOP 如下：在踏入室內前的室外低溫環境中，立刻將相機連同鏡頭完整裝入密封大夾鏈袋（Ziploc），封緊袋口後帶進室內，靜置 1 至 2 小時讓相機在乾燥密封袋內緩慢回溫，水氣便只會凝結在袋子外層。此外，在 15–20 m/s 強風中架腳架拍極光，請使用碳纖維三腳架底部的重力鉤，懸掛隨身背包或石頭袋作為抗風配重，防止昂貴器材被陣風吹翻摔碎。",
-          "bodyEn": "Stepping from freezing outdoors into a heated vehicle or lodge instantly covers cold lenses and sensors in white fog—moisture condensation that can short out electronics. Follow this vital Ziplock SOP: while still outside in the cold air, seal your camera and lens into a heavy-duty airtight ziplock bag. Bring it indoors and let it warm up gradually for 1–2 hours; condensation will form only on the outside of the plastic bag. For long exposures in 15–20 m/s gusts, hang your heavy daypack on your carbon-fiber tripod's center column ballast hook to keep it anchored."
-        },
-        {
-          "headingZh": "三、歐洲轉機與 KEF 機場行動電源／相機電池隨身攜帶瓦數（Wh）安檢紅線",
-          "headingEn": "3. KEF Airport & European Transit Battery Regulations (Wh Limits)",
-          "bodyZh": "搭乘飛機前往冰島，所有鋰電池與行動電源禁止放入託運行李，必須全數隨身攜帶！民航局與機場安檢嚴格規定：額定能量在 100Wh 以內的行動電源（約 20,000mAh 輸出）每人可攜帶多個；100Wh 至 160Wh 之間需在航空公司櫃檯申報且每人限帶 2 顆；超過 160Wh 則嚴格禁止登機。最致命的地雷是：行動電源外殼若經長期磨損導致容量標籤模糊、未明確印刷『Wh』瓦時數值者，在歐洲或 KEF 機場安檢會被安檢人員毫不留情當場沒收扔棄！出發前請確認標籤清晰完整。",
-          "bodyEn": "When flying to Iceland, all spare lithium batteries and power banks are strictly prohibited in checked luggage and must be carried in cabin baggage. Under IATA rules, units under 100Wh (approx. 20,000mAh) are permitted without declaration; units between 100Wh and 160Wh require airline notification (maximum 2 units); anything above 160Wh is banned. Crucial warning: power banks with worn-off or missing Wh rating labels are immediately seized and destroyed by European and KEF security agents."
-        },
-        {
-          "headingZh": "四、全島無光害攝影機位與極光木屋推薦",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "掌握了極地器材防寒與抗風技巧後，便能盡情在世界頂級的無光害星空下創作大作。為了避免半夜在風雪中來回奔波，推薦提前預訂Hotels.com 冰島無光害極光木屋，只需拉開房門或踏上專屬木棧露台，即可架起腳架從容拍攝。若想跟隨經驗豐富的星空攝影師學習構圖與相機參數設定，亦可報名冰島南岸與冰河湖極光攝影小團，並隨時透過站內追極光即時雷達查詢當晚最佳雲洞方位。",
-          "bodyEn": "Equipped with cold-weather photography know-how, you are ready to capture celestial wonders. We recommend reserving accommodations at remote Hotels.com Aurora Lodges &amp; Wilderness Cabins where you can set up tripods right outside your door. Hone your composition skills alongside seasoned nocturnal photographers on a South Coast &amp; Glacier Lagoon Aurora Photo Workshop and monitor clear skies on our Live Aurora Forecast Radar."
-        }
-      ],
-      "url": "article-cold-weather-electronics.html",
-      "readMoreUrl": "article-cold-weather-electronics.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃極光攝影電池時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect aurora photography batteries?",
-          "answerZh": "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-          "answerEn": "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status."
-        },
-        {
-          "questionZh": "行程時間不夠時，極光攝影電池有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "腳架在陣風中站不穩時，可跳過長曝與換鏡頭，先收好器材。",
-          "answerEn": "If the tripod is unstable in gusts, skip long exposures and lens changes and put the gear away."
-        },
-        {
-          "questionZh": "同行不想等極光，怎麼安排拍照與休息？",
-          "questionEn": "How can aurora photographers pace the evening with companions?",
-          "answerZh": "選合法停車且有可暖身空間的位置，先約好離開時間；雲遮住天空時就收工。",
-          "answerEn": "Use legal parking near a warm waiting spot, agree on a departure time and wrap up if clouds block the sky."
-        },
-        {
-          "questionZh": "安排極光攝影電池前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。",
-          "answerEn": "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-        },
-        {
-          "questionZh": "極光攝影電池有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for aurora photography batteries?",
-          "answerZh": "夜間拍極光時，備電放在貼身內袋，回到暖房前先把冷相機放進密封袋減少凝結。",
-          "answerEn": "Keep spare batteries inside your jacket when shooting aurora and bag the cold camera before entering a warm room."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "夜間拍極光時，備電放在貼身內袋，回到暖房前先把冷相機放進密封袋減少凝結。",
-        "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-        "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。"
-      ],
-      "preDepartureChecklistEn": [
-        "Keep spare batteries inside your jacket when shooting aurora and bag the cold camera before entering a warm room.",
-        "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
-        "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
-    },
-    {
-      "id": "vol-33-asian-souvenirs-for-icelandic-",
-      "volNumber": "Vol. 33",
-      "volume": "VOL. 33",
-      "titleEn": "Thoughtful Small Gifts for Icelandic Hosts & Guides",
-      "titleZh": "帶什麼小禮物送冰島房東或嚮導最受歡迎？好帶不佔重量的伴手禮分享",
-      "title": "帶什麼小禮物送冰島房東或嚮導最受歡迎？好帶不佔重量的伴手禮分享",
-      "seriesId": "series-6",
-      "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
-      "seriesNameZh": "冰島旅宿、廚房禮儀與在地文化",
-      "categoryZh": "冰島旅宿、廚房禮儀與在地文化",
-      "categoryEn": "Icelandic Guesthouses, Kitchens & Local Culture",
-      "category": "冰島旅宿、廚房禮儀與在地文化",
-      "readTime": "5 MIN READ",
-      "readTimeZh": "5 分鐘閱讀",
-      "readTimeEn": "5 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "The best Asian souvenirs for Icelandic hosts and glacier guides. Top-rated gift lists including pineapple cakes and oolong teas, plus strict customs food prohibitions.",
-      "summaryZh": "想帶點代表家鄉的小禮物感謝熱心載我們脫困的房東或辛苦帶隊的冰川嚮導？分享幾樣體積小、重量輕又大受冰島人歡迎的點心茶包，也順便提醒大家入境歐洲有哪些肉類與生鮮產品絕對不能帶。",
-      "summary": "在冰島高物價的環境下，一份來自亞洲的小巧心意往往能換來房東與嚮導最真摯的笑容。實測最受冰島人歡迎、體積輕巧又不失誤的伴手禮清單。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "台灣微熱山丘鳳梨酥、精緻包裝的高山烏龍茶立體茶包與日式抹茶餅乾，冰島當地人嘗試後評價極高且包裝體面。",
-        "送禮時機建議在退房留一張手寫小卡片附在桌上，或是行程結束時當面遞給嚮導道謝，對方會非常驚喜感動。",
-        "入境歐洲申根區規定嚴格，任何含有肉類（如肉乾、肉鬆蛋捲、含肉泡麵）與新鮮蔬果生鮮千萬不能帶上飛機。"
-      ],
-      "keyTakeawaysEn": [
-        "Icelanders love sweets and hot drinks: individually wrapped Taiwanese pineapple cakes, nougat biscuits, and matcha treats are foolproof choices.",
-        "High mountain oolong or Oriental Beauty tea bags: arctic weather makes hot drinks a staple; floral and fruity Asian teas are rare luxuries in Iceland.",
-        "Strictly avoid meat and fresh produce: Icelandic and EU customs ban all meats (pork jerky, meat floss) and fresh fruits; never risk confiscation and fines."
-      ],
-      "inlineAffiliate": {
-        "type": "hotel",
-        "keywordEn": "Selfoss Cottage",
-        "keywordZh": "塞爾福斯木屋",
-        "labelEn": "Selfoss Cottages",
-        "labelZh": "塞爾福斯鄉村小木屋"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、實測排行榜 Top 4：最讓冰島民宿主人與極地嚮導驚喜的亞洲小禮",
-          "headingEn": "1. Top 4 Gift Rankings: Asian Souvenirs That Delight Icelanders",
-          "bodyZh": "長途跋涉來到北大西洋的孤島，為辛勞照料環境的民宿房東或帶你安全穿越冰川的嚮導準備一份小禮，是極具溫度的跨文化交流。實測最受歡迎的 Top 4 伴手禮為：① 台灣微熱山丘／土鳳梨酥：酸甜果肉搭配酥香外皮，冰島人對這種天然甜點毫無抵抗力；② 台灣牛軋糖／蔥抓牛軋餅：鹹甜交織的口感讓習慣單純糖分的老外驚艷；③ 台灣高山凍頂烏龍茶／蜜香紅茶立體茶包：在零下狂風中沖泡一杯花果香熱茶，是極致的享受；④ 日本抹茶夾心薄餅或點心。這類禮物輕便、耐壓且具備獨立密封包裝，極易攜帶。",
-          "bodyEn": "Presenting a small gift to your guesthouse host or glacier guide is a heartwarming cross-cultural gesture. The top 4 most cherished Asian gifts are: 1. Taiwanese SunnyHills Pineapple Cakes: buttery crust with real fruit filling delights sweet-toothed locals; 2. Scallion Nougat Crackers: the contrast of sweet milk nougat and savory crackers is a massive hit; 3. High Mountain Oolong or Honey Black Tea pyramidal teabags: a fragrant luxury in icy weather; 4. Japanese Matcha cookies. All are compact, durable, and individually sealed."
-        },
-        {
-          "headingZh": "二、何時送禮最自然？入住 Check-in 寒暄時 vs. 冰川健行結束致謝時機",
-          "headingEn": "2. Perfect Timing: Check-In Icebreakers vs. Post-Hike Gratitude",
-          "bodyZh": "送禮的最佳時機在於『自然而不顯負擔』。如果是送給民宿房東，最合適的時機是在辦理入住 Check-in、房東向你介紹完房間與廚房設施之後。你可以微笑拿出小禮盒說：『這是來自我們家鄉的傳統點心，非常感謝你溫馨的接待！』這能瞬間融化北歐人初次見面的拘謹。如果是送給冰川健行或雪地摩托車嚮導，切忌在出發前送（嚮導背包需裝滿安全繩索與急救設備），應在健行結束平安返回集合點、歸還冰爪與安全帽時致贈，並附上一句誠摯的謝意，嚮導往往會感動地給你一個溫暖的北歐式大擁抱！",
-          "bodyEn": "Timing is everything: gifts should feel natural and effortless. For guesthouse hosts, offer the gift right after check-in introductions conclude: 'A small treat from my hometown as a token of gratitude for hosting us!' This instantly melts initial Nordic reserve. For glacier or snowmobile guides, never present gifts at departure (their packs are filled with safety gear); hand it over upon returning crampons and helmets with heartfelt thanks—guaranteed to earn a warm bear hug."
-        },
-        {
-          "headingZh": "三、冰島海關入境禁帶清單：肉類與生鮮絕對零容忍",
-          "headingEn": "3. Icelandic Customs Redlines: Zero Tolerance on Meats & Fresh Produce",
-          "bodyZh": "準備伴手禮時，千萬不可踩到冰島與歐盟海關的檢疫紅線！為了保護島上自維京時代即未受外界病毒侵擾的純種冰島馬與羊群，冰島海關禁止旅客隨身或託運任何未經高溫滅菌的生鮮肉類、肉乾（如牛肉乾、豬肉紙）、肉鬆、含肉月餅或生鮮水果入境。一旦在 KEF 機場被緝毒犬與檢疫犬嗅出，不僅所有食品當場沒收銷毀，還會面臨嚴厲盤查與鉅額罰款。因此，請挑選烘焙糕餅或乾燥烘乾茶葉等合法乾燥製品。",
-          "bodyEn": "When choosing gifts, you must respect strict Icelandic and EU biosecurity boundaries. To protect purebred Icelandic horses and sheep isolated since the Viking Age, customs rigorously bans all unsterilized fresh meat, jerky, pork floss, meat pastries, and raw fruits. If detected by sniffer dogs at KEF Airport, contraband is destroyed and heavy biosecurity fines are levied. Stick strictly to commercially baked pastries and dried tea leaves."
-        },
-        {
-          "headingZh": "四、規劃你的冰島航班與極地嚮導體驗",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "備齊行囊與暖心小禮，這趟純淨國度之旅將充滿人情溫度。出發前建議透過Expedia 亞洲飛冰島轉機機票比價掌握最划算的航班組合；若想提前敲定最專業的持證嚮導，可透過預約冰島持證嚮導小團體驗預訂心儀行程，並至站內冰島探險團總覽挑選深度冰川與火山健行。",
-          "bodyEn": "With thoughtful gifts packed, your sub-arctic expedition will be full of warmth. Search optimal flight combinations via Expedia Flight Comparison. Lock in certified glacier and mountain leaders via Certified Guided Small Group Tours, and explore our internal Iceland Expeditions Directory."
-        }
-      ],
-      "url": "article-asian-souvenirs-iceland.html",
-      "readMoreUrl": "article-asian-souvenirs-iceland.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃給房東的小禮物時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect small gifts for hosts?",
-          "answerZh": "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-          "answerEn": "When winter weather changes, check same-day branch or venue updates before changing your route."
-        },
-        {
-          "questionZh": "行程時間不夠時，給房東的小禮物有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "不確定對方飲食限制時，可跳過食品伴手禮，改用一張簡短的感謝卡。",
-          "answerEn": "If you do not know the recipient’s dietary needs, skip food gifts and leave a short thank-you note."
-        },
-        {
-          "questionZh": "同行想合送房東一份禮物，怎麼挑？",
-          "questionEn": "What can a group give a guesthouse host together?",
-          "answerZh": "一張全團簽名的卡片最容易分工。若想送食品，先查入境、過敏與保存條件。",
-          "answerEn": "A card signed by the group is easy to organize. If giving food, check customs, allergies and storage first."
-        },
-        {
-          "questionZh": "安排給房東的小禮物前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。",
-          "answerEn": "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-        },
-        {
-          "questionZh": "給房東的小禮物有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for small gifts for hosts?",
-          "answerZh": "帶食品入境前先查冰島海關規定；不確定時，手寫卡片也能直接表達謝意。",
-          "answerEn": "Check Icelandic customs before bringing food; a handwritten note is an easy alternative."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "帶食品入境前先查冰島海關規定；不確定時，手寫卡片也能直接表達謝意。",
-        "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-        "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。"
-      ],
-      "preDepartureChecklistEn": [
-        "Check Icelandic customs before bringing food; a handwritten note is an easy alternative.",
-        "When winter weather changes, check same-day branch or venue updates before changing your route.",
-        "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-      ]
-    },
-    {
-      "id": "vol-36-geothermal-tap-water:-drinking",
-      "volNumber": "Vol. 36",
-      "volume": "VOL. 36",
-      "titleEn": "Choosing Aurora Cabins with Outdoor Hot Tubs",
-      "titleZh": "開窗看極光的住宿怎麼挑？附戶外地熱池的玻璃木屋與極光喚醒服務",
-      "title": "開窗看極光的住宿怎麼挑？附戶外地熱池的玻璃木屋與極光喚醒服務",
-      "seriesId": "series-6",
-      "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
-      "seriesNameZh": "冰島旅宿、廚房禮儀與在地文化",
-      "categoryZh": "冰島旅宿、廚房禮儀與在地文化",
-      "categoryEn": "Icelandic Guesthouses, Kitchens & Local Culture",
-      "category": "冰島旅宿、廚房禮儀與在地文化",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Soaking in 40°C geothermal waters while watching vibrant aurora ribbons dance across sub-zero skies. Master the 4 selection rules for dark-sky hot tub cabins.",
-      "summaryZh": "在零下五度的無光害荒野裡，身體浸在 40 度天然地熱溫泉池中仰望綠光極光舞動，是冰島最頂級的住宿體驗。解析挑選極光木屋的 4 個關鍵指標。",
-      "summary": "在零下五度的無光害荒野裡，身體浸在 40 度天然地熱溫泉池中仰望綠光極光舞動，是冰島最頂級的住宿體驗。解析挑選極光木屋的 4 個關鍵指標。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "優先選擇距離小鎮光害圈至少 15 公里以上、面朝北方（North-Facing）無山脈遮擋視野的獨立木屋，才能在房間露台直接捕捉低角度極光。",
-        "預訂前請確認戶外地熱按摩池（Hot Tub）是否「24 小時常溫加熱」或需要提前 3 小時手動放水加熱，並留意退房前需蓋回保溫蓋（Thermal Cover）防強風吹飛。",
-        "詢問櫃檯是否提供免費「極光喚醒服務（Aurora Wake-Up Call）」，即使半夜三點熟睡也能第一時間衝出屋外追光。"
-      ],
-      "keyTakeawaysEn": [
-        "Choose standalone cabins at least 15km away from town light domes, featuring unobstructed north-facing decks to capture low-horizon aurora arcs.",
-        "Verify whether outdoor hot tubs run continuous geothermal heating or require 3-hour manual filling; always strap thermal covers securely against gale winds.",
-        "Confirm availability of automated front-desk Aurora Wake-Up Calls so you never miss a 3 AM solar storm outbreak while asleep."
-      ],
-      "inlineAffiliate": {
-        "type": "hotel",
-        "keywordEn": "Myvatn",
-        "keywordZh": "米湖",
-        "labelEn": "Lake Myvatn Hotels",
-        "labelZh": "米湖地熱溫泉飯店"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、為什麼冰島戶外地熱按摩池（Heitur Pottur）比室內湯屋更適合追極光？",
-          "headingEn": "1. Why Outdoor Hot Tubs Outshine Indoor Spas for Aurora Gazing",
-          "bodyZh": "許多旅人初到冰島常偏好室內全景湯屋，但經驗豐富的極光獵人都知道：唯有戶外露天按摩池（Heitur Pottur）才能帶來最極致的追光體驗！室內湯屋的玻璃窗戶在高溫水氣蒸騰下，不出五分鐘就會蒙上一層厚重白霧，且室內燈光反射會嚴重遮擋微弱極光。相反地，沉浸在 38°C 至 40°C 的露天天然地熱水中，頭頂呼吸著零下十度的純淨冷冽空氣，雙眼直視 360 度浩瀚無垠的極地夜空，當綠色歐若拉女神突然破空起舞時，那種震撼將深深烙印在記憶中。出發前建議隨時參考站內追極光即時雷達掌握最新太陽風暴指數。",
-          "bodyEn": "First-time visitors often assume indoor glass spas are ideal, but seasoned aurora hunters know outdoor hot tubs (Heitur Pottur) offer vastly superior viewings. Indoor glass windows inevitably fog up with condensation within minutes, and interior light reflections obscure subtle aurora bands. In contrast, soaking in 38–40°C geothermal waters under a crisp -10°C sub-arctic sky provides an unobstructed 360-degree theater. Consult our internal Live Aurora Forecast Radar for real-time solar wind tracking."
-        },
-        {
-          "headingZh": "二、挑選「開窗見極光木屋」的 4 個實戰指標",
-          "headingEn": "2. 4 Critical Rules for Selecting True Dark-Sky Aurora Cabins",
-          "bodyZh": "市面上許多標榜『極光飯店』的住宿實則緊鄰城鎮公路，挑選真正具備觀測價值的木屋需審核 4 大指標：① 光害距離：距離雷克雅維克、塞爾福斯（Selfoss）等主要城鎮至少 15–20 公里以上；② 北面視野開闊：由於冰島地處北極圈邊緣，中低強度的極光多從北方地平線升起，若木屋北側緊鄰高聳山壁將徹底遮擋視線；③ 露台外部燈光開關：確認木屋外部射燈可手動完全關閉，避免光害干擾相機長曝光；④ 熱水池保溫蓋強風固定扣：冰島強風時速常破 70 km/h，熱水池必須具備重型防風卡扣，否則保溫蓋被狂風吹飛將導致水溫驟降甚至遭求償。",
-          "bodyEn": "Many self-proclaimed aurora hotels border bright highways. True dark-sky wilderness chalets must meet 4 criteria: 1. Light Pollution Buffer: located at least 15–20 km away from municipal lights; 2. Unobstructed North-Facing Horizon: moderate auroras emerge from northern skies, which mountain cliffs will block; 3. Controllable Exterior Lighting: ability to switch off outdoor porch floodlights for long-exposure photography; 4. Heavy-Duty Tub Cover Straps: gales exceeding 70 km/h can rip lightweight lids off, rapidly chilling the tub or causing structural damage."
-        },
-        {
-          "headingZh": "三、冬季戶外泡湯木屋的使用禮儀與省水規定",
-          "headingEn": "3. Winter Hot Tub Protocols: Cleanliness & Freeze Prevention",
-          "bodyZh": "享受木屋戶外湯池時，請請恪守北歐在地泡湯常識：首先，入池前必須在室內衛浴先用肥皂洗淨身體，請勿帶著一身汗水或泥濘直接跳入熱水池；其次，若木屋配備的是手動放水型溫泉木桶，放滿熱水通常需要 2 至 3 小時，請提早規劃並避免無謂浪費水資源。最重要的是：離開浴池後，必須立刻將重型保溫蓋蓋回並扣牢插扣！冰島冬季寒風會在數小時內將未加蓋的池水降溫至結冰，不僅浪費地熱能源，更可能導致管線結凍爆裂，造成房東極大困擾。",
-          "bodyEn": "Respect standard Nordic hot tub etiquette: First, shower thoroughly with soap indoors before stepping outside into the tub; never enter covered in road mud or sweat. Second, if your cabin features a fill-on-demand tub, allocate 2–3 hours for filling without letting taps overflow unattended. Crucially: immediately replace and securely buckle the insulated thermal cover upon exit! Sub-zero arctic winds can freeze uncovered tubs within hours, bursting geothermal plumbing lines and incurring severe repair liabilities."
-        },
-        {
-          "headingZh": "四、冰島高評價極光木屋與溫泉旅宿推薦",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "想要擁有推開木門即跳入溫暖泉水的極致奢華體驗，提前 3 至 6 個月預訂熱門房源是唯一策略。推薦透過Hotels.com 冰島戶外湯屋與極光木屋精選鎖定具備私人地熱溫泉與極光喚醒服務的獨立 Villa。抵達後若想探索周遭更多天然地熱秘境，可點擊瀏覽站內冰川與地熱溫泉圖鑑，串聯出專屬的北歐暖湯之旅。",
-          "bodyEn": "To secure chalets with bubbling thermal pools on private decks, advance booking 3–6 months ahead is essential. Explore verified options via Hotels.com Iceland Aurora Lodges &amp; Hot Tub Cabins offering night-sky wake-up calls. Plan your daytime relaxation route by exploring our Glacier &amp; Geothermal Spa Catalog."
-        }
-      ],
-      "url": "article-aurora-hot-tub-cabins.html",
-      "readMoreUrl": "article-aurora-hot-tub-cabins.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃極光木屋與熱水池時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect aurora cabins and hot tubs?",
-          "answerZh": "冬季遇封路或風雪，先確認住宿或溫泉是否開放，以及可調整的入住時間。",
-          "answerEn": "During winter closures or storms, confirm what is open and whether check-in can be moved."
-        },
-        {
-          "questionZh": "行程時間不夠時，極光木屋與熱水池有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "雲層厚或冬季進出道路不穩時，可跳過為了極光繞路住偏遠木屋。",
-          "answerEn": "With thick cloud or unreliable winter access, skip the remote cabin detour planned solely for aurora."
-        },
-        {
-          "questionZh": "訂極光木屋帶孩子，能讓一人先睡嗎？",
-          "questionEn": "Can part of a family sleep while others watch aurora at a cabin?",
-          "answerZh": "選窗邊或門口就能看天的住宿，先約好喚醒方式。車程較遠的觀測點留給願意熬夜的人。",
-          "answerEn": "Choose lodging where the sky is visible from the window or door and agree on how to wake people. Save longer drives for those who want them."
-        },
-        {
-          "questionZh": "安排極光木屋與熱水池前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開暖房或熱水池前先準備乾衣與保暖層。身體不舒服就先結束活動。",
-          "answerEn": "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-        },
-        {
-          "questionZh": "極光木屋與熱水池有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for aurora cabins and hot tubs?",
-          "answerZh": "挑離城鎮燈光較遠的木屋時，先核對冬季進出道路、熱水池開放時間與取消條款。",
-          "answerEn": "For a dark-sky cabin, check winter access, hot-tub hours and cancellation terms."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "挑離城鎮燈光較遠的木屋時，先核對冬季進出道路、熱水池開放時間與取消條款。",
-        "冬季遇封路或風雪，先確認住宿或溫泉是否開放，以及可調整的入住時間。",
-        "離開暖房或熱水池前先準備乾衣與保暖層。身體不舒服就先結束活動。"
-      ],
-      "preDepartureChecklistEn": [
-        "For a dark-sky cabin, check winter access, hot-tub hours and cancellation terms.",
-        "During winter closures or storms, confirm what is open and whether check-in can be moved.",
-        "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-      ]
-    },
-    {
-      "id": "vol-38-reykjadalur-hot-spring-river:-",
-      "volNumber": "Vol. 38",
-      "volume": "VOL. 38",
-      "titleEn": "Free Wild Hot Springs in Iceland: Trails & Tips",
-      "titleZh": "冰島免費野溪溫泉體驗：雷恰達盧爾地熱溪谷、格雷蒂爾之池與更衣提醒",
-      "title": "冰島免費野溪溫泉體驗：雷恰達盧爾地熱溪谷、格雷蒂爾之池與更衣提醒",
-      "seriesId": "series-7",
-      "seriesNameEn": "Geothermal Hot Springs, Pools & Nordic Saunas",
-      "seriesNameZh": "地熱溫泉、野溪與北歐桑拿",
-      "categoryZh": "地熱溫泉、野溪與北歐桑拿",
-      "categoryEn": "Geothermal Hot Springs, Pools & Nordic Saunas",
-      "category": "地熱溫泉、野溪與北歐桑拿",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Beyond commercial spas, discover Iceland's pristine free geothermal rivers. Master Reykjadalur trail navigation, thermal poncho changing hacks, and Leave No Trace rules.",
-      "summaryZh": "除了商業收費溫泉，冰島大地上散落著無數免費天然地熱溪流與海濱石砌野湯。掌握水溫帶分布、無更衣室換裝技巧與生態保護原則。",
-      "summary": "除了商業收費溫泉，冰島大地上散落著無數免費天然地熱溪流與海濱石砌野湯。掌握水溫帶分布、無更衣室換裝技巧與生態保護原則。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "雷恰達盧爾（Reykjadalur）地熱溪谷需徒步單程約 3.5 公里（約 50 分鐘上坡），溪水越往上游溫度越高，沿途設有木棧道與 Y 字型木製簡易遮風更衣屏風。",
-        "全島野生溫泉多半沒有置物櫃或淋浴間，請自備「速乾大浴巾（斗篷式更衣浴巾）」與防水袋，並先在出發前於住宿點沖洗乾淨身體。",
-        "絕對不可在野溪溫泉使用任何肥皂、洗髮精或塗抹防曬乳／乳液下水，以免化學物質永久破壞天然地熱微生物生態。"
-      ],
-      "keyTakeawaysEn": [
-        "Reykjadalur requires a 3.5km uphill hike (approx. 50 mins); water gets hotter upstream, with wooden boardwalks and basic Y-shaped changing screens provided.",
-        "Wild springs lack locker rooms and showers; bring a hooded quick-dry changing towel poncho and drybags, showering at your hotel beforehand.",
-        "Strictly avoid soaps, shampoos, and heavy body lotions in natural rivers to protect delicate geothermal bacterial ecosystems."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Reykjadalur Hot Spring Tour",
-        "keywordZh": "雷克雅達魯野溪溫泉",
-        "labelEn": "Reykjadalur Tour",
-        "labelZh": "野溪溫泉健行行程"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、冰島必訪 4 大經典野溪溫泉實測",
-          "headingEn": "1. 4 Legendary Wild Thermal Springs Tested",
-          "bodyZh": "不同於商業人工水療，冰島野溪溫泉帶來的是徹底融入荒原的野性魅力：① Reykjadalur 溫泉河（南岸）：最著名的地熱溪流，由溫泉源頭與冷溪自然調和，水溫約 38–40°C，設有木棧步道；② Grettislaug 海濱石池（北部）：相傳為薩迦英雄格雷蒂爾取暖之處，由黑玄武岩石塊砌成，坐擁壯麗海灣與積雪海峽視野；③ Seljavallalaug 山谷老泳池（南岸）：建於 1923 年的天然山泉泳池，被高聳山脈環抱；④ Hrunalaug 秘境草皮屋溫泉（黃金圈旁）：隱密草皮石屋旁的小巧天然池（現已象徵性收取清潔維護費）。",
-          "bodyEn": "Unlike manicured luxury spas, wild thermal streams offer pure wilderness immersion: 1. Reykjadalur Hot Spring River (South Coast): natural warm river heated by mountain springs, ideal 38–40°C bathing pools flanked by boardwalks; 2. Grettislaug Coastal Pools (North): stone pools overlooking icy fjords named after saga hero Grettir; 3. Seljavallalaug (South): Iceland's oldest man-made pool nestled inside a deep mountain cirque; 4. Hrunalaug (Golden Circle): historic turf-roofed stone tub tucked in private meadows."
-        },
-        {
-          "headingZh": "二、零下戶外無更衣室換裝實戰：斗篷浴巾技巧與隨身物品防潮防風",
-          "headingEn": "2. Sub-Zero Changing Hacks: The Surf Poncho Towel Technique",
-          "bodyZh": "野溪溫泉最大的考驗在於『沒有溫暖室內更衣室』！在零下寒風中脫衣換裝極易失溫。資深旅人必備神器是『衝浪斗篷式連帽厚毛巾衣（Changing Poncho）』：下水前直接將斗篷套在頭上，雙手在斗篷內從容脫下防風外套、雪褲與內衣，迅速換上泳衣；泡完起身時，立刻套上斗篷擦乾水分，阻擋寒風直吹。此外，準備大容量防水登山袋（Dry Bag），將換下的乾衣物、厚雪靴與相機全數封緊並用大石頭壓住，防止突發陣風將衣物吹落溪流或被泥沙沾濕。",
-          "bodyEn": "The primary obstacle of wild hot-potting is changing in freezing winds without heated facilities. The ultimate gear hack is an oversized hooded microfiber changing towel poncho. Pull the poncho over your head and change into swimwear underneath while shielded from wind and spectators. Upon exiting, slip the poncho back on to trap body warmth immediately. Store all dry clothing, boots, and electronics inside heavy-duty waterproof drybags weighted down with stones against sudden gusts."
-        },
-        {
-          "headingZh": "三、野生溫泉水溫安全測試與藻類濕滑防摔提醒",
-          "headingEn": "3. Thermal Safety Testing & Slippery Riverbed Precautions",
-          "bodyZh": "天然地熱水溫隨著季節降雨、雪水融化或地下泉脈壓力而隨時劇烈波動。在跳入野溪之前，切記先用手指與腳尖試探水溫！特別是在 Reykjadalur 上游，部分泉眼直接冒出接近 80°C 至 100°C 的沸騰地熱水，誤入可能造成嚴重燙傷。此外，天然岩石與木棧板上覆蓋有繁茂的地熱嗜熱藻類，遇水極度濕滑，行走時必須緩慢踩穩，切忌奔跑以防滑倒撞擊尖銳火山石骨折。",
-          "bodyEn": "Wild hot spring water temperatures fluctuate dramatically depending on snowmelt and subterranean pressures. Always test river currents with your hand and toes before submerging your body! In upper Reykjadalur tributaries, thermal vents discharge scalding water up to 80–100°C. Furthermore, thermal riverbeds are lined with thick green thermophilic algae that are slick as ice. Step deliberately on stable gravel beds to avoid catastrophic slip-and-fall injuries."
-        },
-        {
-          "headingZh": "四、交通抵達與嚮導健行推薦",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "探訪野溪溫泉需要充沛體力與妥善的交通工具。若想在冬季或初春安全前往 Reykjadalur，可報名配備專業嚮導的雷恰達盧爾地熱溪谷健行體驗，沿途由嚮導確認路況冰層。自駕旅客建議透過DiscoverCars 四驅自駕比價租借抓地力優異的越野休旅車抵達登山口，並至站內五大冰島特色溫泉圖鑑發掘更多迷人水療地圖。",
-          "bodyEn": "Reaching remote thermal rivers demands sound logistical preparation. In winter, hike safely with certified leaders by joining a guided Reykjadalur Thermal River Guided Hike. For independent self-drivers, secure high-clearance vehicles via DiscoverCars 4WD Comparison and explore additional natural thermal gems in our Iceland Geothermal Spa Catalog."
-        }
-      ],
-      "url": "article-free-wild-hot-springs.html",
-      "readMoreUrl": "article-free-wild-hot-springs.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃野溪溫泉步道時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect wild hot spring trails?",
-          "answerZh": "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-          "answerEn": "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status."
-        },
-        {
-          "questionZh": "行程時間不夠時，野溪溫泉步道有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "雷恰達盧爾步道風雨大或回程天色不足時，可跳過野溪，改選開放的地熱泳池。",
-          "answerEn": "Skip the Reykjadalur hike in heavy wind or rain or with little daylight left, and choose an open geothermal pool."
-        },
-        {
-          "questionZh": "帶孩子走雷恰達盧爾，折返點如何選？",
-          "questionEn": "How should families choose a turnaround point on the Reykjadalur hike?",
-          "answerZh": "按最慢的人估時間，預留回程光照。孩子鞋襪濕透、發冷或風勢變強時就提前回頭。",
-          "answerEn": "Budget for the slowest hiker and reserve daylight. Turn back early if socks soak through, someone gets cold or wind increases."
-        },
-        {
-          "questionZh": "安排野溪溫泉步道前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。",
-          "answerEn": "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-        },
-        {
-          "questionZh": "野溪溫泉步道有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for wild hot spring trails?",
-          "answerZh": "雷恰達盧爾溫泉需要步行抵達，出發前確認步道是否開放、風勢與返程日照。",
-          "answerEn": "Reykjadalur requires a hike. Check trail status, wind and daylight for the return before leaving."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "雷恰達盧爾溫泉需要步行抵達，出發前確認步道是否開放、風勢與返程日照。",
-        "風、雨和能見度變差時先查現場公告，並向業者確認集合路線與活動狀態。",
-        "有受傷或失溫風險先找可安全避風的位置，必要時聯絡 112。"
-      ],
-      "preDepartureChecklistEn": [
-        "Reykjadalur requires a hike. Check trail status, wind and daylight for the return before leaving.",
-        "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
-        "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
-    },
-    {
-      "id": "vol-39-blue-lagoon-vs-sky-lagoon:-com",
-      "volNumber": "Vol. 39",
-      "volume": "VOL. 39",
-      "titleEn": "Blue Lagoon vs. Sky Lagoon: Which Fits Your Trip?",
-      "titleZh": "藍湖溫泉還是天空之湖？票價、景觀、火山泥面膜與七步儀式真實比較",
-      "title": "藍湖溫泉還是天空之湖？票價、景觀、火山泥面膜與七步儀式真實比較",
-      "seriesId": "series-7",
-      "seriesNameEn": "Geothermal Hot Springs, Pools & Nordic Saunas",
-      "seriesNameZh": "地熱溫泉、野溪與北歐桑拿",
-      "categoryZh": "地熱溫泉、野溪與北歐桑拿",
-      "categoryEn": "Geothermal Hot Springs, Pools & Nordic Saunas",
-      "category": "地熱溫泉、野溪與北歐桑拿",
-      "readTime": "7 MIN READ",
-      "readTimeZh": "7 分鐘閱讀",
-      "readTimeEn": "7 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Head-to-head comparison of Iceland's premier geothermal sanctuaries: Blue Lagoon vs. Sky Lagoon vs. Mývatn Nature Baths. Silica mud, ocean cliffs, and pure serenity.",
-      "summaryZh": "預算與時間有限，藍湖溫泉（Blue Lagoon）、天空之湖（Sky Lagoon）與北部米湖溫泉該選哪一間？從泉質、海景視野到票種差異全面評比。",
-      "summary": "預算與時間有限，藍湖溫泉（Blue Lagoon）、天空之湖（Sky Lagoon）與北部米湖溫泉該選哪一間？從泉質、海景視野到票種差異全面評比。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "藍湖溫泉（Blue Lagoon）距 KEF 機場僅 20 分鐘，擁有標誌性乳藍色二氧化矽泉水與免費白矽泥面膜，適合安排在抵達首日或離境前順遊（請提前 1–2 個月預訂時段）。",
-        "天空之湖（Sky Lagoon）距雷克雅維克市區僅 15 分鐘，主打 75 公尺無邊際懸崖海景與著名的「七步冷熱水療儀式（The Ritual）」，僅限 12 歲以上入場、氛圍極度靜謐奢華。",
-        "米湖天然溫泉（Mývatn Nature Baths）被譽為「北部藍湖」，人潮僅為南部的三分之一、票價更親民，冬季傍晚泡湯極有機會直接在池中仰望極光。"
-      ],
-      "keyTakeawaysEn": [
-        "Blue Lagoon sits 20 mins from KEF Airport, featuring milky silica waters and free silica mud masks; ideal for arrival or departure days (book 1–2 months ahead).",
-        "Sky Lagoon is 15 mins from central Reykjavik, offering a 75m ocean cliff infinity edge and the renowned 7-Step Ritual; strictly 12+ age limit creates serene luxury.",
-        "Mývatn Nature Baths ('Blue Lagoon of the North') has one-third the crowds, cheaper tickets, and exceptional chances to watch winter auroras from the steaming pool."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Sky Lagoon Pure Pass",
-        "keywordZh": "天空之湖門票",
-        "labelEn": "Sky Lagoon Booking",
-        "labelZh": "天空之湖溫泉門票"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、三大頂級地熱水療規格總對決",
-          "headingEn": "1. Tale of the Tape: 3 Premier Spas Head-to-Head",
-          "bodyZh": "造訪冰島，三大付費地熱水療各有其無可取代的定位：① 藍湖溫泉（Blue Lagoon）：世界級招牌地標，水質富含二氧化矽與礦物鹽，呈現夢幻的乳白色亮藍，腹地廣大並設有水中酒吧與火山泥面膜吧，適合各年齡層；② 天空之湖（Sky Lagoon）：2021 年全新開幕的高端奢華水療，巧妙利用草皮牆與玄武岩峽谷，75 公尺長的無邊際泳池直面北大西洋夕陽，成人專屬氛圍極具現代北歐美學；③ 米湖溫泉（Mývatn Nature Baths）：北部鑽石圈的靈魂據點，水質硫磺香氣較濃郁，觀光客人潮遠比南部稀少，環境樸實清幽且票價最親民。",
-          "bodyEn": "Each sanctuary caters to distinct travel styles: 1. Blue Lagoon: Iceland's global signature brand; rich in silica and minerals creating an opaque milky-blue hue, massive footprint with swim-up bar and silica mask bar; 2. Sky Lagoon: modern luxury retreat opened in 2021; turf-wall architecture leads to a breathtaking 75-meter oceanfront cliff infinity pool with an adults-focused atmosphere; 3. Mývatn Nature Baths: the authentic gem of the North; mineral-rich volcanic waters, fewer crowds, and lower entry rates."
-        },
-        {
-          "headingZh": "二、藍湖 Comfort vs. Premium 票種差在哪？護髮素使用與防水手機袋提醒",
-          "headingEn": "2. Blue Lagoon Ticket Tiers: Comfort vs. Premium & Silica Hair Protection",
-          "bodyZh": "預訂藍湖時最常遇到的難題是 Comfort（基礎票）與 Premium（升級票）的選擇。基礎 Comfort 包含門票、毛巾、1 杯飲料與白矽泥面膜；Premium 則額外增加浴袍、拖鞋、2 種額外功能面膜（海藻/深層修護）以及若在 Lava 餐廳用餐可獲贈氣泡酒一杯。若預算有限，Comfort 票種已足夠完美。下水前最重要的護髮規則：藍湖高濃度的二氧化矽礦物會使頭髮毛鱗片張開，若泡進水中會讓頭髮乾硬打結如稻草長達數天！下水前請在淋浴間將頭髮打濕並厚厚塗抹免費提供的免沖洗潤髮乳（Conditioner），並盤起頭髮盡量不碰水。",
-          "bodyEn": "Choosing between Blue Lagoon's Comfort and Premium tiers: Comfort includes entry, towel, 1 drink, and silica mask. Premium adds a plush bathrobe, slippers, 2 additional masks (algae & lava scrub), and complimentary sparkling wine when dining at Lava Restaurant. Comfort is generally the sweet spot. Crucial hair warning: high silica content coats hair shafts, turning locks into stiff straw for days; saturate hair with free leave-in conditioner in the showers and tie it up high out of the water."
-        },
-        {
-          "headingZh": "三、天空之湖（Sky Lagoon）七步水療儀式完整體驗動線",
-          "headingEn": "3. Inside Sky Lagoon's 7-Step Ritual (The Ritual)",
-          "bodyZh": "天空之湖最為人稱道的靈魂在於加購的『七步水療儀式（The Ritual）』，依序帶領身心走過北歐冷熱交替古法：① 沉浸在海景無邊際地熱溫泉放鬆身心；② 跳入零下低溫的冷水冰水池（Glacier Plunge）激發血管收縮；③ 走進全景落地玻璃海景桑拿房，在高溫蒸氣中遠眺北大西洋波濤；④ 穿過清涼冷霧室（Cold Fog Mist）；⑤ 取用天然杏仁油海鹽磨砂膏均勻塗抹全身去角質；⑥ 進入溫暖蒸氣浴房（Steam Room）讓精油深入滋養肌膚；⑦ 溫水淋浴沖淨後重回無邊際溫泉池。整套儀式約需 45 分鐘，體驗完肌膚滑嫩煥然一新！",
-          "bodyEn": "The crowning jewel of Sky Lagoon is the authentic 7-Step Nordic Ritual: 1. Laug (Slow soak in the warm oceanfront lagoon); 2. Kuldi (Glacier plunge into sub-arctic cold pools); 3. Ylur (Ocean-view glass sauna absorbing deep heat); 4. Súld (Cool mist rain chamber); 5. Mýkt (Body scrub with nourishing almond oil and spring salt); 6. Gufa (Warm steam bath opening pores to absorb minerals); 7. Saft (Warm shower rinse before sliding back into infinity waters)."
-        },
-        {
-          "headingZh": "四、官方門票與接駁預訂通道",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "這三大水療名額每日皆有嚴格總量管制，特別是藍湖與天空之湖在旺季往往提前數週售罄。推薦出發前透過官方合作通道提早卡位：點擊預訂藍湖溫泉（Blue Lagoon）官方門票與機場接駁直達機場首站；或預約天空之湖（Sky Lagoon）七步儀式門票享受極致海景；環島抵達北部時則可透過北部米湖天然溫泉門票預約靜謐野趣，並參考站內冰川與地熱溫泉圖鑑完善自駕動線。",
-          "bodyEn": "All three venues strictly cap hourly admissions; tickets sell out weeks in advance. Secure confirmed reservations via Blue Lagoon Admission &amp; KEF Airport Bus Transfers, reserve Sky Lagoon Pure Pass 7-Step Ritual Tickets, or secure peaceful northern soaks through Mývatn Nature Baths Entrance Passes alongside our Glacier &amp; Geothermal Spa Catalog."
-        }
-      ],
-      "url": "article-blue-lagoon-vs-sky-lagoon.html",
-      "readMoreUrl": "article-blue-lagoon-vs-sky-lagoon.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃藍湖與天空之湖時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect blue lagoon and sky lagoon?",
-          "answerZh": "冬季遇封路或風雪，先確認住宿或溫泉是否開放，以及可調整的入住時間。",
-          "answerEn": "During winter closures or storms, confirm what is open and whether check-in can be moved."
-        },
-        {
-          "questionZh": "行程時間不夠時，藍湖與天空之湖有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "時間有限時，可跳過同一天連泡藍湖與天空之湖，選與落腳點同方向的一間。",
-          "answerEn": "With limited time, skip doing both lagoons in one day and choose the one on your route."
-        },
-        {
-          "questionZh": "同行有人不泡湯，藍湖和天空之湖怎麼取捨？",
-          "questionEn": "How should a group choose between Blue Lagoon and Sky Lagoon if some won’t swim?",
-          "answerZh": "先問設施是否有能等候的區域，再按所在地與交通安排選一處。帶孩子時另外核對年齡門檻。",
-          "answerEn": "Check whether companions can wait on site, then pick the lagoon that fits your location and transport. Check age limits separately."
-        },
-        {
-          "questionZh": "安排藍湖與天空之湖前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開暖房或熱水池前先準備乾衣與保暖層。身體不舒服就先結束活動。",
-          "answerEn": "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-        },
-        {
-          "questionZh": "藍湖與天空之湖有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for blue lagoon and sky lagoon?",
-          "answerZh": "藍湖靠近凱夫拉維克，天空之湖靠近首都；訂票前先依當天的出發地和交通安排取捨。",
-          "answerEn": "Blue Lagoon is near Keflavík and Sky Lagoon is near the capital. Choose based on where you start and how you will travel."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "藍湖靠近凱夫拉維克，天空之湖靠近首都；訂票前先依當天的出發地和交通安排取捨。",
-        "冬季遇封路或風雪，先確認住宿或溫泉是否開放，以及可調整的入住時間。",
-        "離開暖房或熱水池前先準備乾衣與保暖層。身體不舒服就先結束活動。"
-      ],
-      "preDepartureChecklistEn": [
-        "Blue Lagoon is near Keflavík and Sky Lagoon is near the capital. Choose based on where you start and how you will travel.",
-        "During winter closures or storms, confirm what is open and whether check-in can be moved.",
-        "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-      ]
-    },
-    {
-      "id": "vol-43-bónus-vs-krónan-supermarket-ba",
-      "volNumber": "Vol. 43",
-      "volume": "VOL. 43",
-      "titleEn": "Shopping at Bónus & Krónan Supermarkets in Iceland",
-      "titleZh": "冰島小豬超市（Bónus）與 Krónan 買什麼？無騷味羊排、Skyr 優格與自來水生飲",
-      "title": "冰島小豬超市（Bónus）與 Krónan 買什麼？無騷味羊排、Skyr 優格與自來水生飲",
-      "seriesId": "series-8",
-      "seriesNameEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
-      "seriesNameZh": "超市自炊、伴手禮與環島路線",
-      "categoryZh": "超市自炊、伴手禮與環島路線",
-      "categoryEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
-      "category": "超市自炊、伴手禮與環島路線",
-      "readTime": "7 MIN READ",
-      "readTimeZh": "7 分鐘閱讀",
-      "readTimeEn": "7 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Master Icelandic supermarket shopping: Bónus vs. Krónan comparison, tender free-range lamb chops, cold-smoked salmon, and saving money with tap water.",
-      "summaryZh": "在冰島餐廳隨便吃一餐動輒台幣破千，善用粉紅小豬超市（Bónus）與黃笑臉超市（Krónan）自炊，兩人十天餐費能直接省下超過台幣三萬元！",
-      "summary": "在冰島餐廳隨便吃一餐動輒台幣破千，善用粉紅小豬超市（Bónus）與黃笑臉超市（Krónan）自炊，兩人十天餐費能直接省下超過台幣三萬元！",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "粉紅小豬超市（Bónus）全島價格最便宜，但營業時間較短（多數為 10:00–19:30 或 20:00）；黃笑臉超市（Krónan）生鮮蔬果更齊全且營業至晚間 21:00，適合傍晚抵達小鎮補貨。",
-        "冰島自來水冷水龍頭流出的就是全歐洲最純淨的冰川水，直接裝瓶生飲即可（熱水有天然硫磺味不可飲用），完全不必在超市花錢買瓶裝水。",
-        "必買高 CP 值食材清單：醃漬帶骨/去骨冰島羊排（Lamb Chops）、煙燻鮭魚切片、Skyr 濃稠優格（香草與烤蘋果口味）以及龍蝦濃湯粉包。"
-      ],
-      "keyTakeawaysEn": [
-        "Bónus offers the lowest prices nationwide with shorter operating hours (10:00–19:30/20:00); Krónan features superior fresh produce and stays open until 21:00.",
-        "Cold tap water in Iceland is pure, untreated glacier runoff—perfect for direct drinking; never buy bottled water in stores (hot tap water contains sulfur and is non-potable).",
-        "High-value grocery haul: marinated free-range lamb chops, cold-smoked salmon slices, dessert-grade Skyr (vanilla & baked apple), and instant langoustine soup packets."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Iceland Self Drive Package",
-        "keywordZh": "冰島 自駕環島",
-        "labelEn": "Iceland Self-Drive",
-        "labelZh": "冰島自駕自由行"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "一、冰島三大連鎖超市比價與營業時間表",
-          "headingEn": "1. Battle of the Chains: Bónus vs. Krónan vs. 24H Nettó",
-          "bodyZh": "在冰島自駕環島，補給食材主要仰賴三大連鎖體系：① Bónus（粉紅小豬）：全島公認價格最平民的平價超市，招牌為亮黃底粉紅豬標誌。肉品、義大利麵、醬料與起司最划算，但缺點是營業時間最短（多數門市 10:00 開門，傍晚 19:30 或 20:00 即打烊）；② Krónan（黃笑臉）：價格僅比小豬貴約 3–5%，但生鮮蔬果、烘焙麵包、海鮮肉品品質更優，且營業時間較長（多數營業至 21:00），是自駕晚歸旅客的救星；③ Nettó：部分分店（如雷克雅維克市區或機場周邊）提供 24 小時營業，適合半夜抵達採買應急乾糧，但整體物價稍高於前兩者。",
-          "bodyEn": "Three major chains dominate grocery runs: 1. Bónus (The Pink Pig): undisputed budget king offering the cheapest pantry staples, cured meats, and cheeses, though operating hours are restricted (typically 10:00–19:30/20:00); 2. Krónan (The Yellow Smile): only 3–5% pricier than Bónus, but boasts superior organic produce, fresh bakery counters, and longer hours until 21:00—a lifesaver for late road-trippers; 3. Nettó: slightly higher prices, but select Reykjavik and airport hubs operate 24/7 for late flight arrivals."
-        },
-        {
-          "headingZh": "二、小豬超市必掃 8 大高 CP 值自炊神物清單",
-          "headingEn": "2. 8 Must-Buy High-Value Grocery Hauls for Self-Catering",
-          "bodyZh": "走進超市，鎖定以下 8 款深受各國旅人推崇的自炊神物：① 冰島純淨羊排（Lamb Chops）：冰島羊群在純淨山野自由放牧吃野生香草長大，肉質鮮嫩多汁且『完全無羊騷味』，買預先醃好的大蒜迷迭香羊排回木屋用平底鍋乾煎 8 分鐘即可上桌；② 冰島煙燻鮭魚（Smoked Salmon）：一大包僅需數百克朗，夾吐司或配蛋炒極致美味；③ Ísey Skyr 優格：推薦香草、烤蘋果或焦糖海鹽口味；④ Toro 龍蝦濃湯包（Humarsúpa）：加入牛奶與自購蝦仁加熱，秒變五星級海鮮湯；⑤ 冰島發酵奶油（Smjör）；⑥ 魚子醬牙膏牙膏醬（Kaviar）；⑦ 冷凍綜合海鮮包；⑧ Omnom 頂級火山巧克力磚。",
-          "bodyEn": "Load your shopping cart with these 8 proven hits: 1. Icelandic Free-Range Lamb Chops: grazing on arctic herbs produces succulent meat with zero gaminess; sear pre-marinated garlic-herb chops in a skillet for 8 minutes; 2. Cold-Smoked Salmon: massive portions at a fraction of restaurant costs; 3. Ísey Skyr: dessert-grade flavors like vanilla, baked apple, or salted caramel; 4. Toro Humarsúpa: dehydrated langoustine soup mix simmered with milk and fresh shrimp; 5. Salted Smjör butter; 6. Squeeze-tube Kaviar fish roe spread; 7. Frozen seafood medleys; 8. Omnom artisan chocolate bars."
-        },
-        {
-          "headingZh": "三、冰島冷水生飲文化與購物袋環保收費規則",
-          "headingEn": "3. The Free Glacial Tap Water Secret & Plastic Bag Fees",
-          "bodyZh": "在冰島旅行，絕對不要在超市花錢買塑膠瓶裝水！冰島公共管線的『冷水龍頭』流出的直接就是純淨未經化學處理的地底火山冰川融水，水質甘甜清冽，達到世界最高衛生生飲標準。出發時自備 1–2 個隨身水壺，在飯店或加油站打開冷水龍頭裝滿即可飲用（注意：紅色標示的熱水取自天然地熱，含有微量硫磺味，請勿飲用或泡茶）。此外，冰島全面落實環保減塑，超市收銀台不提供免費塑膠袋，購買購物袋每個需收費約 40–60 ISK，自備折疊環保購物袋既環保又能省錢。",
-          "bodyEn": "Never buy bottled water in Icelandic supermarkets! Cold tap water across the country is natural, untreated glacial spring water filtered through volcanic basalt—ranking among the purest potable drinking waters globally. Carry reusable flasks and fill directly from cold taps (caution: hot taps draw mineral geothermal water smelling of sulfur, which is unsafe for drinking/tea). Furthermore, Iceland levies environmental bag fees (40–60 ISK per plastic/paper tote); always keep reusable nylon shopping bags in your daypack."
-        },
-        {
-          "headingZh": "四、預訂附設廚房的自炊公寓與全島餐廳實戰手冊",
-          "headingEn": "4. Recommended Nearby Spots & Expeditions",
-          "bodyZh": "善用超市自炊不僅能大幅削減旅費，更能在溫暖的鄉村小木屋裡享受親手烹調的溫馨時光。出發前建議透過Hotels.com 附設完整廚房的冰島自炊公寓預訂廚具齊全的優質住宿；若計劃自駕露營車或租用大型休旅車載運食材，可至DiscoverCars 露營車與四驅車比價挑選合適車型，並隨時查閱站內小豬超市清單與全島餐廳完整實戰手冊獲取更多美食實戰手冊。",
-          "bodyEn": "Cooking local ingredients saves colossal budgets while forging cozy cabin memories. Reserve lodgings equipped with dishwashers and stovetops via Hotels.com Fully Equipped Iceland Holiday Apartments. For spacious vehicles and campervans to haul grocery hauls, compare rates on DiscoverCars Campervan &amp; 4WD Portal, and reference our Bónus Grocery &amp; Complete Iceland Dining Guide."
-        }
-      ],
-      "url": "article-bonus-supermarket-guide.html",
-      "readMoreUrl": "article-bonus-supermarket-guide.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冰島超市採買時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect grocery shopping in iceland?",
-          "answerZh": "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-          "answerEn": "When winter weather changes, check same-day branch or venue updates before changing your route."
-        },
-        {
-          "questionZh": "行程時間不夠時，冰島超市採買有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "冰箱空間不足時，可跳過大包冷藏食材，買下一兩餐用得完的份量。",
-          "answerEn": "With limited refrigerator space, skip bulk chilled food and buy enough for your next meal or two."
-        },
-        {
-          "questionZh": "全家逛冰島超市，怎麼避免採買拖延出發？",
-          "questionEn": "How can families keep an Iceland grocery stop short?",
-          "answerZh": "先列完接下來兩餐的品項，進店後分工拿主食和冷藏品，離開前再核對保存方式。",
-          "answerEn": "List the next two meals, split staples and refrigerated items, and check storage needs before leaving."
-        },
-        {
-          "questionZh": "安排冰島超市採買前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。",
-          "answerEn": "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-        },
-        {
-          "questionZh": "冰島超市採買有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for grocery shopping in iceland?",
-          "answerZh": "離開雷克雅維克前先查沿途分店的當日營業時間，再按下次開店前的餐數採買。",
-          "answerEn": "Before leaving Reykjavík, check branch hours and buy enough for meals until the next open stop."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "離開雷克雅維克前先查沿途分店的當日營業時間，再按下次開店前的餐數採買。",
-        "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-        "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。"
-      ],
-      "preDepartureChecklistEn": [
-        "Before leaving Reykjavík, check branch hours and buy enough for meals until the next open stop.",
-        "When winter weather changes, check same-day branch or venue updates before changing your route.",
-        "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-      ]
-    },
-    {
-      "id": "vol-44-budget-self-catering:-7-easy-g",
-      "volNumber": "Vol. 44",
-      "volume": "VOL. 44",
-      "titleEn": "Easy Self-Catering Meals in Icelandic Guesthouses",
-      "titleZh": "冰島自炊省錢煮什麼？超市羊排湯、奶油淡菜與高蛋白 Skyr 甜點",
-      "title": "冰島自炊省錢煮什麼？超市羊排湯、奶油淡菜與高蛋白 Skyr 甜點",
-      "seriesId": "series-8",
-      "seriesNameEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
-      "seriesNameZh": "超市自炊、伴手禮與環島路線",
-      "categoryZh": "超市自炊、伴手禮與環島路線",
-      "categoryEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
-      "category": "超市自炊、伴手禮與環島路線",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Dine like royalty on a shoestring budget. Seven guesthouse-tested meals using pristine Icelandic grass-fed lamb, fresh blue mussels, and protein-packed Skyr parfaits.",
-      "summaryZh": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
-      "summary": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "冰島草飼羊肉（Icelandic Lamb）以肉質純淨無羊羶味聞名，在超市購買羊肋排或火鍋肉片，搭配洋蔥胡蘿蔔即可煮出鮮美羊肉湯。",
-        "冷藏區的真空包裝新鮮淡菜（Mussels）一公斤僅需約 800-1,200 ISK，加入蒜碎、奶油與白酒悶煮 8 分鐘，媲美高級法式餐廳。",
-        "冰島傳統乳酪 Skyr 含有極高蛋白質且低脂，搭配一匙藍莓果醬與堅果，是自駕途中最完美的提神高能量早餐。"
-      ],
-      "keyTakeawaysEn": [
-        "Icelandic grass-fed lamb is naturally tender and game-free; stew lamb shanks with carrots and onions for incredible hearty dinners.",
-        "Fresh local blue mussels cost under 1,200 ISK per kilo; steam them in garlic, butter, and white wine for 8 minutes.",
-        "Traditional Icelandic Skyr delivers massive protein with near-zero fat; pair with berries and nuts for instant road trip energy."
-      ],
-      "inlineAffiliate": {
-        "type": "hotel",
-        "keywordEn": "Vatnajokull Guesthouse",
-        "keywordZh": "瓦特納冰川木屋",
-        "labelEn": "Glacier Guesthouses",
-        "labelZh": "瓦特納冰川周邊木屋"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "外食一餐動輒台幣千元起跳！善用民宿單口或雙口爐，用 Bónus 買得到的冰島無腥味草飼羊肉、新鮮淡菜與濃郁 Skyr 優格做出星級饗宴。",
-          "bodyEn": "Dine like royalty on a shoestring budget. Seven guesthouse-tested meals using pristine Icelandic grass-fed lamb, fresh blue mussels, and protein-packed Skyr parfaits."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 冰島草飼羊肉（Icelandic Lamb）以肉質純淨無羊羶味聞名，在超市購買羊肋排或火鍋肉片，搭配洋蔥胡蘿蔔即可煮出鮮美羊肉湯。\n • 冷藏區的真空包裝新鮮淡菜（Mussels）一公斤僅需約 800-1,200 ISK，加入蒜碎、奶油與白酒悶煮 8 分鐘，媲美高級法式餐廳。\n • 冰島傳統乳酪 Skyr 含有極高蛋白質且低脂，搭配一匙藍莓果醬與堅果，是自駕途中最完美的提神高能量早餐。",
-          "bodyEn": " • Icelandic grass-fed lamb is naturally tender and game-free; stew lamb shanks with carrots and onions for incredible hearty dinners.\n • Fresh local blue mussels cost under 1,200 ISK per kilo; steam them in garlic, butter, and white wine for 8 minutes.\n • Traditional Icelandic Skyr delivers massive protein with near-zero fat; pair with berries and nuts for instant road trip energy."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：瓦特納冰川周邊木屋，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: Glacier Guesthouses. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-budget-self-catering.html",
-      "readMoreUrl": "article-budget-self-catering.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冰島民宿自炊時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect cooking in icelandic guesthouses?",
-          "answerZh": "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-          "answerEn": "When winter weather changes, check same-day branch or venue updates before changing your route."
-        },
-        {
-          "questionZh": "行程時間不夠時，冰島民宿自炊有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "廚房只有一口爐時，可跳過需要多鍋同時料理的菜，將晚餐簡化成一鍋。",
-          "answerEn": "With one burner, skip dishes that need several pans and cook a one-pot meal."
-        },
-        {
-          "questionZh": "民宿自炊遇同行有人過敏，怎麼分開備餐？",
-          "questionEn": "How can a group cook in a guesthouse when someone has a food allergy?",
-          "answerZh": "先核對配料與共用器具，清洗後分開砧板和食材。條件不足時用完整標示的餐食。",
-          "answerEn": "Check ingredients and shared equipment, and separate clean boards and ingredients. Use fully labeled food if separation is not practical."
-        },
-        {
-          "questionZh": "安排冰島民宿自炊前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。",
-          "answerEn": "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-        },
-        {
-          "questionZh": "冰島民宿自炊有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for cooking in icelandic guesthouses?",
-          "answerZh": "訂民宿前先查是否有可用的爐具、冷藏和餐具，再依同行人數決定食材份量。",
-          "answerEn": "Check stove, refrigeration and utensils before booking, and plan portions around the group size."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "訂民宿前先查是否有可用的爐具、冷藏和餐具，再依同行人數決定食材份量。",
-        "冬季遇天氣變化，先查分店或場館當天公告，再決定是否更改移動路線。",
-        "偏遠地區店家可能提早關門，進入下一段前先補餐食、飲水及必要用品。"
-      ],
-      "preDepartureChecklistEn": [
-        "Check stove, refrigeration and utensils before booking, and plan portions around the group size.",
-        "When winter weather changes, check same-day branch or venue updates before changing your route.",
-        "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-      ]
-    },
-    {
       "id": "vol-51-iceland-sim-esim-guide",
       "volNumber": "Vol. 51",
       "volume": "VOL. 51",
@@ -2575,6 +1921,116 @@
         "Before buying an Iceland or Europe eSIM, check carrier lock, transit-country coverage and when validity starts.",
         "Update road closures when you have a signal, and download an offline map before going into patchy coverage.",
         "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
+      ]
+    },
+    {
+      "id": "vol-19-holding-vehicle-doors-with-bot",
+      "volNumber": "Vol. 19",
+      "volume": "VOL. 19",
+      "titleEn": "Protecting Car Doors in Icelandic Wind Gusts",
+      "titleZh": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
+      "title": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
+      "seriesId": "series-4",
+      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
+      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
+      "category": "冬季雪地駕駛、強風與緊急應變",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
+      "summaryEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+      "summaryZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+      "summary": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "keyTakeawaysEn": [
+        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland South Coast Tour",
+        "keywordZh": "冰島 南岸",
+        "labelEn": "South Coast Tour",
+        "labelZh": "冰島南岸一日遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "為什麼冰島 40 m/s 瞬間陣風會像槓桿一樣折斷車門？",
+          "headingEn": "Why 40 m/s Gales Snap Car Doors Like Levers",
+          "bodyZh": "休旅車門面積大，在 40 m/s 陣風下受力達數百公斤。強風灌入內側將車門化為一米長槓桿，瞬間反折 180 度砸爛前葉子板扯斷鉸鏈，車門無法閉合且在零下低溫中喪失遮蔽。",
+          "bodyEn": "Large SUV doors act as giant levers under 40 m/s gales, generating 500kg of thrust that hyper-extends doors 180 degrees backward into fenders, snapping hinges instantly."
+        },
+        {
+          "headingZh": "冰島租車合約裡的「風門險」理賠盲區",
+          "headingEn": "The Truth About 'Wind Door Damage' Insurance Exclusions",
+          "bodyZh": "租車合約將風吹車門反折列為人為疏失絕對除外責任，零自負額全險一律不賠。更換全新原廠車門、鉸鏈總成、葉子板烤漆與停駛營業損失罰金高達 €1,500–€3,500 歐元。",
+          "bodyEn": "Standard insurance excludes wind door damage as driver negligence. Replacing doors and hinges plus loss-of-use fees runs €1,500–€3,500 out of pocket."
+        },
+        {
+          "headingZh": "停車場「車頭逆風停放」與上下車 4 步驟 SOP",
+          "headingEn": "Parking into Wind & 4-Step Door Control SOP",
+          "bodyZh": "車頭正對迎風面停放 降窗 5 公分實測風壓 一手握內把手、一手扣外門緣僅開側身窄縫並隨手關門 駕駛口頭提醒全員並為後座開啟兒童安全鎖。",
+          "bodyEn": "Park nose-first into the wind, crack the window 5cm to test pressure, grip with both hands opening only a body-width slit, and verbally instruct passengers with child-locks on."
+        },
+        {
+          "headingZh": "風速超過 20 m/s 時的緊急駐車與避難判斷",
+          "headingEn": "Storm Warnings: When to Shelter at Gas Stations",
+          "bodyZh": "緊盯 Vedur.is 最大陣風。黃燈（陣風 20–25 m/s）必須雙手握門；橙燈（陣風 25–35 m/s）應果斷開進 N1/Olís 加油站背風處避難請勿下車；紅燈（>35 m/s）全島封閉禁止外出。",
+          "bodyEn": "Monitor Vedur.is peak gusts: Yellow Alert demands two-hand door grips; Orange Alert requires immediate sheltering at service stations; Red Alert imposes strict travel shutdowns."
+        }
+      ],
+      "url": "article-wind-door-protocol.html",
+      "readMoreUrl": "article-wind-door-protocol.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃陣風與車門時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect car doors in gusty weather?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，陣風與車門有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "停車場陣風太強時，可跳過下車拍照，移到更避風的合法停車處。",
+          "answerEn": "If gusts are too strong at a car park, skip the photo and move to a more sheltered legal parking area."
+        },
+        {
+          "questionZh": "陣風中打開後座門，怎麼接孩子下車？",
+          "questionEn": "How should families unload children when gusts are strong?",
+          "answerZh": "若車門無法穩定控制，留在車內等風勢變化或移到合法避風處，安頓後再由成人協助。",
+          "answerEn": "If the door cannot be controlled, wait or move to a legal sheltered spot, then have an adult help the child."
+        },
+        {
+          "questionZh": "安排陣風與車門前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "陣風與車門有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for car doors in gusty weather?",
+          "answerZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+          "answerEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
       ]
     }
   ],
