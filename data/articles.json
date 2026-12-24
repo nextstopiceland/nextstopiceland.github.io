@@ -67,214 +67,6 @@
   ],
   "fieldArticles": [
     {
-      "id": "vol-02-seasonal-packing-checklist-and",
-      "volNumber": "Vol. 02",
-      "volume": "VOL. 02",
-      "titleEn": "Iceland Packing List & Airline Baggage Limits",
-      "titleZh": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
-      "title": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
-      "seriesId": "series-1",
-      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
-      "seriesNameZh": "行前籌備、簽證與多國順遊",
-      "categoryZh": "行前籌備、簽證與多國順遊",
-      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
-      "category": "行前籌備、簽證與多國順遊",
-      "readTime": "5 MIN READ",
-      "readTimeZh": "5 分鐘閱讀",
-      "readTimeEn": "5 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "images/blog/vol-02/banner.png",
-      "summaryEn": "15-day multi-country packing guide: PLAY/easyJet baggage limits, vacuum bag rules, layered Arctic style, 23kg allocation, and self-drive survival gear.",
-      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
-      "summary": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "全程以歐陸廉航（PLAY / easyJet）手提尺寸為上限，23kg 托運保守抓 21kg 留緩衝。",
-        "真空壓縮只用於發熱衣與厚襪，Gore-Tex 防水衝鋒衣不可長時間抽真空。",
-        "兼顧拍照穿搭（穿完回收）與戶外安全，並備齊哺乳器具、成人紙尿褲與自駕悶燒鍋。"
-      ],
-      "keyTakeawaysEn": [
-        "Use budget airline (PLAY/easyJet) carry-on limits as your baseline; cap 23kg checked bags at 21kg.",
-        "Vacuum-seal thermal base layers only; never vacuum-compress Gore-Tex waterproof shells.",
-        "Balance photo-ready outfits with Arctic safety, nursing gear, and self-drive thermos/food jars."
-      ],
-      "inlineAffiliate": {
-        "type": "flight",
-        "keywordEn": "AMS",
-        "keywordZh": "阿姆斯特丹",
-        "labelEn": "Amsterdam Transit Hub",
-        "labelZh": "阿姆斯特丹轉機航線"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
-          "bodyEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。\n • 最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。\n • 隨身行李不可攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。",
-          "bodyEn": " • European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.\n • Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.\n • Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹轉機航線，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: Amsterdam Transit Hub. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-packing.html",
-      "readMoreUrl": "article-packing.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃行李限重時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect baggage limits?",
-          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
-        },
-        {
-          "questionZh": "行程時間不夠時，行李限重有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "行李快超重時，可先拿掉重複的厚中層，保留防風雨外層與一套乾衣。",
-          "answerEn": "If baggage is near the limit, leave out duplicate midlayers and keep the weather shell and one dry change."
-        },
-        {
-          "questionZh": "孩子的隨身包和大人的手提額度可以合併嗎？",
-          "questionEn": "Can child and adult cabin baggage allowances be combined?",
-          "answerZh": "看每一航段的票種與兒童行李政策，分開核對手提包尺寸、重量和推車交運方式。",
-          "answerEn": "Check the fare and child allowance on each leg, including bag dimensions, weight and stroller handover."
-        },
-        {
-          "questionZh": "安排行李限重前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
-          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
-        },
-        {
-          "questionZh": "行李限重有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for baggage limits?",
-          "answerZh": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
-          "answerEn": "For separately booked flights, check each allowance and pack to the strictest limits."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
-        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
-      ],
-      "preDepartureChecklistEn": [
-        "For separately booked flights, check each allowance and pack to the strictest limits.",
-        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
-        "For late connections, check food and water availability and keep essential medication and charging gear with you."
-      ]
-    },
-    {
-      "id": "vol-07-london-heathrow-(lhr)-and-gatw",
-      "volNumber": "Vol. 07",
-      "volume": "VOL. 07",
-      "titleEn": "London Airport Transfers & Overnight Layovers (LHR / LGW)",
-      "titleZh": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
-      "title": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
-      "seriesId": "series-2",
-      "seriesNameEn": "European Layover Airports & Transit Notes",
-      "seriesNameZh": "歐洲六大轉機機場筆記",
-      "categoryZh": "歐洲六大轉機機場筆記",
-      "categoryEn": "European Layover Airports & Transit Notes",
-      "category": "歐洲六大轉機機場筆記",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "images/blog/vol-07/banner.png",
-      "summaryEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
-      "summaryZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
-      "summary": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
-        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
-      ],
-      "keyTakeawaysEn": [
-        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
-        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
-        "For late connections, check food and water availability and keep essential medication and charging gear with you."
-      ],
-      "inlineAffiliate": {
-        "type": "flight",
-        "keywordEn": "LON",
-        "keywordZh": "倫敦",
-        "labelEn": "London Flights & Transit",
-        "labelZh": "倫敦機票查價與轉機"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
-          "bodyEn": "Navigating cross-airport transfers between Heathrow and Gatwick, finding Pay-per-use shower suites at Plaza Premium lounges, and snagging the best flat sleeping benches during long night layovers."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • LHR 跨機場前往 LGW 需搭乘 National Express 巴士，車程約 75 分鐘，尖峰時間請多預留 1 小時防塞車。\n • 希斯洛 Terminal 2 與 Terminal 5 均設有 Plaza Premium 自費淋浴間，提供熱水、毛巾與洗沐備品。\n • 英國轉機若需更換機場，非免簽國家旅客必須持有有效英國過境簽證（Direct Airside Transit Visa 或 Visitor in Transit）。",
-          "bodyEn": " • National Express coach between LHR and LGW takes 75 mins; allow 4+ hours total connection time during rush hours.\n • Plaza Premium lounges at LHR T2 & T5 provide walk-in paid shower suites with towels and toiletries.\n • Verify UK transit visa requirements if your itinerary requires traveling between separate London airports."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：倫敦機票查價與轉機，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: London Flights & Transit. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-london-transit.html",
-      "readMoreUrl": "article-london-transit.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃倫敦換機場時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect changing airports in london?",
-          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
-        },
-        {
-          "questionZh": "行程時間不夠時，倫敦換機場有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "倫敦須跨機場且轉機時間短，可跳過進城，直接去下一個航廈報到。",
-          "answerEn": "With a short cross-airport connection in London, skip central London and head straight to check-in."
-        },
-        {
-          "questionZh": "親子從希斯洛換到蓋威克，接駁時間怎麼估？",
-          "questionEn": "What should families allow when transferring from Heathrow to Gatwick?",
-          "answerZh": "用下一段報到截止時間倒推，把取行李、接駁班次、推車交運與洗手間休息都算進去。",
-          "answerEn": "Work back from the next check-in deadline and allow for luggage, ground transport, stroller handover and breaks."
-        },
-        {
-          "questionZh": "安排倫敦換機場前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
-          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
-        },
-        {
-          "questionZh": "倫敦換機場有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for changing airports in london?",
-          "answerZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
-          "answerEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
-        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
-      ],
-      "preDepartureChecklistEn": [
-        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
-        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
-        "For late connections, check food and water availability and keep essential medication and charging gear with you."
-      ]
-    },
-    {
       "id": "vol-01-schengen-visa-and-multi-countr",
       "volNumber": "Vol. 01",
       "volume": "VOL. 01",
@@ -374,6 +166,110 @@
       ],
       "preDepartureChecklistEn": [
         "At a first Schengen entry point such as Amsterdam, keep return-flight and Iceland lodging confirmations together offline.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-02-seasonal-packing-checklist-and",
+      "volNumber": "Vol. 02",
+      "volume": "VOL. 02",
+      "titleEn": "Iceland Packing List & Airline Baggage Limits",
+      "titleZh": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
+      "title": "冰島四季行李怎麼收？廉航與傳統航空手提、託運限重經驗",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-02/banner.png",
+      "summaryEn": "15-day multi-country packing guide: PLAY/easyJet baggage limits, vacuum bag rules, layered Arctic style, 23kg allocation, and self-drive survival gear.",
+      "summaryZh": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
+      "summary": "荷蘭、丹麥、冰島、瑞典半個月順遊打包實戰：歐陸廉航手提尺寸、真空壓縮禁忌、拍照穿搭與冰川機能分層，以及產後哺乳、成人紙尿褲與自駕悶燒鍋應急準備。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "全程以歐陸廉航（PLAY / easyJet）手提尺寸為上限，23kg 托運保守抓 21kg 留緩衝。",
+        "真空壓縮只用於發熱衣與厚襪，Gore-Tex 防水衝鋒衣不可長時間抽真空。",
+        "兼顧拍照穿搭（穿完回收）與戶外安全，並備齊哺乳器具、成人紙尿褲與自駕悶燒鍋。"
+      ],
+      "keyTakeawaysEn": [
+        "Use budget airline (PLAY/easyJet) carry-on limits as your baseline; cap 23kg checked bags at 21kg.",
+        "Vacuum-seal thermal base layers only; never vacuum-compress Gore-Tex waterproof shells.",
+        "Balance photo-ready outfits with Arctic safety, nursing gear, and self-drive thermos/food jars."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "AMS",
+        "keywordZh": "阿姆斯特丹",
+        "labelEn": "Amsterdam Transit Hub",
+        "labelZh": "阿姆斯特丹轉機航線"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "飛往冰島的最後一哩路多半搭乘歐陸廉航（如 PLAY、easyJet），手提行李尺寸極度嚴苛。本文詳解真空壓縮袋使用法、高磅數防風雨衝鋒衣隨身穿著偷重技巧，以及 23kg 托運行李黃金分配。",
+          "bodyEn": "Conquer strict budget airline carry-on dimensions and avoid exorbitant overweight fees with vacuum compression sacks, wear-your-heaviest-gear strategies, and 23kg checked bag allocation."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 歐洲廉航登機門多設有鐵框量具，個人隨身背包超過 40x30x15cm 將現場收取高達 60 歐元罰金。\n • 最笨重的高筒登山鞋與厚重防水羽絨外套應直接穿在身上登機，可為托運行李騰出至少 3.5kg 配額。\n • 隨身行李不可攜帶登山杖與冰爪（金屬尖銳物），必須全部放進托運行李。",
+          "bodyEn": " • European budget airlines enforce gate bag sizers; oversized personal items incur up to 60 EUR penalties.\n • Wear heavy hiking boots and bulky down parkas through boarding to shave off 3.5kg of checked baggage weight.\n • Trekking poles and crampons are strictly banned from carry-on bags and must be checked."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹轉機航線，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Amsterdam Transit Hub. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-packing.html",
+      "readMoreUrl": "article-packing.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃行李限重時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect baggage limits?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，行李限重有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "行李快超重時，可先拿掉重複的厚中層，保留防風雨外層與一套乾衣。",
+          "answerEn": "If baggage is near the limit, leave out duplicate midlayers and keep the weather shell and one dry change."
+        },
+        {
+          "questionZh": "孩子的隨身包和大人的手提額度可以合併嗎？",
+          "questionEn": "Can child and adult cabin baggage allowances be combined?",
+          "answerZh": "看每一航段的票種與兒童行李政策，分開核對手提包尺寸、重量和推車交運方式。",
+          "answerEn": "Check the fare and child allowance on each leg, including bag dimensions, weight and stroller handover."
+        },
+        {
+          "questionZh": "安排行李限重前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "行李限重有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for baggage limits?",
+          "answerZh": "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
+          "answerEn": "For separately booked flights, check each allowance and pack to the strictest limits."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "分段訂票時，逐張查手提尺寸和托運重量；全程用最嚴格的一段打包。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "For separately booked flights, check each allowance and pack to the strictest limits.",
         "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
         "For late connections, check food and water availability and keep essential medication and charging gear with you."
       ]
@@ -483,110 +379,6 @@
       ]
     },
     {
-      "id": "vol-06-travel-insurance-with-search-a",
-      "volNumber": "Vol. 06",
-      "volume": "VOL. 06",
-      "titleEn": "Travel & Arctic Rescue Insurance for Iceland",
-      "titleZh": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
-      "title": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
-      "seriesId": "series-1",
-      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
-      "seriesNameZh": "行前籌備、簽證與多國順遊",
-      "categoryZh": "行前籌備、簽證與多國順遊",
-      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
-      "category": "行前籌備、簽證與多國順遊",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "images/blog/vol-06/banner.png",
-      "summaryEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
-      "summaryZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
-      "summary": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "keyTakeawaysEn": [
-        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Iceland Travel Protection",
-        "keywordZh": "冰島旅遊保險",
-        "labelEn": "Adventure Travel Insurance",
-        "labelZh": "極地戶外活動保險實戰手冊"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
-          "bodyEn": "Off-road towing in Iceland costs thousands of Euros and is never covered by rental insurance. Learn how to secure specialized travel insurance policies with Search & Rescue and weather delay riders."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 租車公司保險不包含拖吊費（Towing Fee），若因天候受困一般公路，可求助 ICE-SAR 但商用拖車仍需收費。\n • 投保海外旅遊不便險時，需確認『因惡劣天候導致班機延誤或住宿受困』之實支實付理賠額度。\n • 參加冰川健行、雪上摩托車或攀冰等行程前，必須確認保單未將『極地高風險戶外活動』列為除外責任。",
-          "bodyEn": " • Vehicle rental CDW does not cover towing; commercial towing off remote roads starts at 1,500+ EUR.\n • Ensure your trip interruption policy covers accommodation extensions caused by official blizzard road closures.\n • Verify that ice caving, glacier trekking, and snowmobiling are explicitly covered under adventure sports riders."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：極地戶外活動保險實戰手冊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: Adventure Travel Insurance. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-sar.html",
-      "readMoreUrl": "article-sar.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冰島旅平險時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect travel insurance in iceland?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，冰島旅平險有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "若保單涵蓋不到預定的高地活動，可跳過自行深入並改搭已確認資格與保障的團。",
-          "answerEn": "If your policy excludes the planned Highland activity, skip going independently and consider a tour after checking its coverage."
-        },
-        {
-          "questionZh": "同行者的旅遊保單不同，救援條款可以一起看嗎？",
-          "questionEn": "Can companions rely on the same rescue cover if their policies differ?",
-          "answerZh": "每人逐份查看活動除外、緊急聯絡方式和事先同意條件，車輛拖吊另外查租車契約。",
-          "answerEn": "Review each policy’s exclusions, emergency number and prior-approval rules. Check the rental contract separately for towing."
-        },
-        {
-          "questionZh": "安排冰島旅平險前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "冰島旅平險有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for travel insurance in iceland?",
-          "answerZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
-          "answerEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ]
-    },
-    {
       "id": "vol-04-sim-card,-esim-and-remote-high",
       "volNumber": "Vol. 04",
       "volume": "VOL. 04",
@@ -691,110 +483,6 @@
       ]
     },
     {
-      "id": "vol-08-amsterdam-schiphol-(ams)-layov",
-      "volNumber": "Vol. 08",
-      "volume": "VOL. 08",
-      "titleEn": "Overnight Layovers at Amsterdam Schiphol Airport",
-      "titleZh": "阿姆斯特丹史基浦機場過夜經驗：禁區膠囊旅館、免費躺椅與淋浴間",
-      "title": "阿姆斯特丹史基浦機場過夜經驗：禁區膠囊旅館、免費躺椅與淋浴間",
-      "seriesId": "series-2",
-      "seriesNameEn": "European Layover Airports & Transit Notes",
-      "seriesNameZh": "歐洲六大轉機機場筆記",
-      "categoryZh": "歐洲六大轉機機場筆記",
-      "categoryEn": "European Layover Airports & Transit Notes",
-      "category": "歐洲六大轉機機場筆記",
-      "readTime": "5 MIN READ",
-      "readTimeZh": "5 分鐘閱讀",
-      "readTimeEn": "5 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "images/blog/vol-08/banner.png",
-      "summaryEn": "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
-      "summaryZh": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
-      "summary": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
-        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
-      ],
-      "keyTakeawaysEn": [
-        "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
-        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
-        "For late connections, check food and water availability and keep essential medication and charging gear with you."
-      ],
-      "inlineAffiliate": {
-        "type": "hotel",
-        "keywordEn": "Amsterdam Airport Schiphol",
-        "keywordZh": "阿姆斯特丹機場飯店",
-        "labelEn": "AMS Transit Hotels",
-        "labelZh": "阿姆斯特丹機場過夜飯店"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
-          "bodyEn": "Schiphol is Europe's coziest transit hub. Discover airside hourly cabins at YOTELAIR, free ergonomic recliner clusters near Piers D & E, and 24-hour shower facilities."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 禁區內的 YOTELAIR 支援最少 4 小時預訂，適合長途飛行後梳洗整裝再登機前往冰島。\n • Pier D 與 E 候機區設有免費皮質弧形貴妃躺椅，自備眼罩與耳塞即可享有媲美商務艙的睡眠空間。\n • 在史基浦完成申根入境蓋章後，飛往冰島 KEF 視同境內航班，抵達後無須再次通過海關查驗。",
-          "bodyEn": " • YOTELAIR inside transit security books in 4-hour blocks—ideal for a refreshing hot shower and power nap.\n • Quiet relaxation zones with contoured leather loungers are located around upper levels of Piers D & E.\n • Clear Schengen passport control at AMS; your onward flight to KEF is treated as a domestic Schengen leg."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹機場過夜飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: AMS Transit Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-ams-transit.html",
-      "readMoreUrl": "article-ams-transit.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃史基浦過夜時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect overnight at schiphol?",
-          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
-        },
-        {
-          "questionZh": "行程時間不夠時，史基浦過夜有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "史基浦過夜若無法留在管制區，可跳過禁區內住宿，確認陸側酒店與次日重新安檢動線。",
-          "answerEn": "If you cannot stay airside overnight at Schiphol, skip the airside hotel and check landside lodging and morning security."
-        },
-        {
-          "questionZh": "史基浦轉機過夜，孩子先睡還是先找登機門？",
-          "questionEn": "How should families plan sleep at Schiphol on an overnight connection?",
-          "answerZh": "先核對翌日登機區域和住宿可進入的範圍，睡前設定起床時間，保留早餐和過安檢的餘裕。",
-          "answerEn": "Confirm the next gate area and access to your accommodation first, then allow time for breakfast and any screening."
-        },
-        {
-          "questionZh": "安排史基浦過夜前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
-          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
-        },
-        {
-          "questionZh": "史基浦過夜有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for overnight at schiphol?",
-          "answerZh": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
-          "answerEn": "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
-        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
-        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
-      ],
-      "preDepartureChecklistEn": [
-        "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
-        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
-        "For late connections, check food and water availability and keep essential medication and charging gear with you."
-      ]
-    },
-    {
       "id": "vol-05-stopover-in-london-and-amsterd",
       "volNumber": "Vol. 05",
       "volume": "VOL. 05",
@@ -896,6 +584,318 @@
       ],
       "preDepartureChecklistEn": [
         "Add the Iceland stopover during the transatlantic booking flow and check the fare, lodging and onward date.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-06-travel-insurance-with-search-a",
+      "volNumber": "Vol. 06",
+      "volume": "VOL. 06",
+      "titleEn": "Travel & Arctic Rescue Insurance for Iceland",
+      "titleZh": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
+      "title": "去冰島買旅平險要注意什麼？暴風雪班機延誤與荒野救援理賠重點",
+      "seriesId": "series-1",
+      "seriesNameEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "seriesNameZh": "行前籌備、簽證與多國順遊",
+      "categoryZh": "行前籌備、簽證與多國順遊",
+      "categoryEn": "Pre-Trip Planning, Visas & Multi-Country Routes",
+      "category": "行前籌備、簽證與多國順遊",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-06/banner.png",
+      "summaryEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+      "summaryZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+      "summary": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "keyTakeawaysEn": [
+        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland Travel Protection",
+        "keywordZh": "冰島旅遊保險",
+        "labelEn": "Adventure Travel Insurance",
+        "labelZh": "極地戶外活動保險實戰手冊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "冰島車輛若在未開闢荒野受困，一般車輛保險完全不給付拖吊費用，拖車費動輒 2,000 至 5,000 歐元！解讀海外旅遊平安險、緊急醫療後送與租車第三方零自負額保單的必要條款。",
+          "bodyEn": "Off-road towing in Iceland costs thousands of Euros and is never covered by rental insurance. Learn how to secure specialized travel insurance policies with Search & Rescue and weather delay riders."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 租車公司保險不包含拖吊費（Towing Fee），若因天候受困一般公路，可求助 ICE-SAR 但商用拖車仍需收費。\n • 投保海外旅遊不便險時，需確認『因惡劣天候導致班機延誤或住宿受困』之實支實付理賠額度。\n • 參加冰川健行、雪上摩托車或攀冰等行程前，必須確認保單未將『極地高風險戶外活動』列為除外責任。",
+          "bodyEn": " • Vehicle rental CDW does not cover towing; commercial towing off remote roads starts at 1,500+ EUR.\n • Ensure your trip interruption policy covers accommodation extensions caused by official blizzard road closures.\n • Verify that ice caving, glacier trekking, and snowmobiling are explicitly covered under adventure sports riders."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：極地戶外活動保險實戰手冊，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Adventure Travel Insurance. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-sar.html",
+      "readMoreUrl": "article-sar.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃冰島旅平險時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect travel insurance in iceland?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，冰島旅平險有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "若保單涵蓋不到預定的高地活動，可跳過自行深入並改搭已確認資格與保障的團。",
+          "answerEn": "If your policy excludes the planned Highland activity, skip going independently and consider a tour after checking its coverage."
+        },
+        {
+          "questionZh": "同行者的旅遊保單不同，救援條款可以一起看嗎？",
+          "questionEn": "Can companions rely on the same rescue cover if their policies differ?",
+          "answerZh": "每人逐份查看活動除外、緊急聯絡方式和事先同意條件，車輛拖吊另外查租車契約。",
+          "answerEn": "Review each policy’s exclusions, emergency number and prior-approval rules. Check the rental contract separately for towing."
+        },
+        {
+          "questionZh": "安排冰島旅平險前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "冰島旅平險有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for travel insurance in iceland?",
+          "answerZh": "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+          "answerEn": "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "出發前逐項核對醫療、拖吊和搜救條款，並把保單號碼與全天聯絡電話離線保存。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "Before departure, check medical, towing and rescue terms and save the policy number and assistance line offline.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ]
+    },
+    {
+      "id": "vol-07-london-heathrow-(lhr)-and-gatw",
+      "volNumber": "Vol. 07",
+      "volume": "VOL. 07",
+      "titleEn": "London Airport Transfers & Overnight Layovers (LHR / LGW)",
+      "titleZh": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
+      "title": "倫敦轉機過夜與淋浴點整理：希斯洛 T2/T5 貴賓室與跨機場接駁時間",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Notes",
+      "seriesNameZh": "歐洲六大轉機機場筆記",
+      "categoryZh": "歐洲六大轉機機場筆記",
+      "categoryEn": "European Layover Airports & Transit Notes",
+      "category": "歐洲六大轉機機場筆記",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "images/blog/vol-07/banner.png",
+      "summaryEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+      "summaryZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+      "summary": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "keyTakeawaysEn": [
+        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ],
+      "inlineAffiliate": {
+        "type": "flight",
+        "keywordEn": "LON",
+        "keywordZh": "倫敦",
+        "labelEn": "London Flights & Transit",
+        "labelZh": "倫敦機票查價與轉機"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "亞洲飛倫敦若在希斯洛（LHR）落地而下段廉航在蓋威克（LGW）起飛，必須預留至少 4 小時。本篇詳解希斯洛 Plaza Premium 貴賓室自費洗澡通道、National Express 跨機場直達巴士與 T4/T5 過夜睡眠椅位置。",
+          "bodyEn": "Navigating cross-airport transfers between Heathrow and Gatwick, finding Pay-per-use shower suites at Plaza Premium lounges, and snagging the best flat sleeping benches during long night layovers."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • LHR 跨機場前往 LGW 需搭乘 National Express 巴士，車程約 75 分鐘，尖峰時間請多預留 1 小時防塞車。\n • 希斯洛 Terminal 2 與 Terminal 5 均設有 Plaza Premium 自費淋浴間，提供熱水、毛巾與洗沐備品。\n • 英國轉機若需更換機場，非免簽國家旅客必須持有有效英國過境簽證（Direct Airside Transit Visa 或 Visitor in Transit）。",
+          "bodyEn": " • National Express coach between LHR and LGW takes 75 mins; allow 4+ hours total connection time during rush hours.\n • Plaza Premium lounges at LHR T2 & T5 provide walk-in paid shower suites with towels and toiletries.\n • Verify UK transit visa requirements if your itinerary requires traveling between separate London airports."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：倫敦機票查價與轉機，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: London Flights & Transit. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-london-transit.html",
+      "readMoreUrl": "article-london-transit.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃倫敦換機場時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect changing airports in london?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，倫敦換機場有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "倫敦須跨機場且轉機時間短，可跳過進城，直接去下一個航廈報到。",
+          "answerEn": "With a short cross-airport connection in London, skip central London and head straight to check-in."
+        },
+        {
+          "questionZh": "親子從希斯洛換到蓋威克，接駁時間怎麼估？",
+          "questionEn": "What should families allow when transferring from Heathrow to Gatwick?",
+          "answerZh": "用下一段報到截止時間倒推，把取行李、接駁班次、推車交運與洗手間休息都算進去。",
+          "answerEn": "Work back from the next check-in deadline and allow for luggage, ground transport, stroller handover and breaks."
+        },
+        {
+          "questionZh": "安排倫敦換機場前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "倫敦換機場有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for changing airports in london?",
+          "answerZh": "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+          "answerEn": "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "希斯洛與蓋威克是不同機場，跨機場訂票要把入境、取行李、陸路轉乘和重新報到都算進去。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "Heathrow and Gatwick are separate airports. Allow for immigration, baggage collection, the ground transfer and check-in.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ]
+    },
+    {
+      "id": "vol-08-amsterdam-schiphol-(ams)-layov",
+      "volNumber": "Vol. 08",
+      "volume": "VOL. 08",
+      "titleEn": "Overnight Layovers at Amsterdam Schiphol Airport",
+      "titleZh": "阿姆斯特丹史基浦機場過夜經驗：禁區膠囊旅館、免費躺椅與淋浴間",
+      "title": "阿姆斯特丹史基浦機場過夜經驗：禁區膠囊旅館、免費躺椅與淋浴間",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Notes",
+      "seriesNameZh": "歐洲六大轉機機場筆記",
+      "categoryZh": "歐洲六大轉機機場筆記",
+      "categoryEn": "European Layover Airports & Transit Notes",
+      "category": "歐洲六大轉機機場筆記",
+      "readTime": "5 MIN READ",
+      "readTimeZh": "5 分鐘閱讀",
+      "readTimeEn": "5 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/blog/vol-08/banner.png",
+      "summaryEn": "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
+      "summaryZh": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
+      "summary": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "keyTakeawaysEn": [
+        "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
+        "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
+        "For late connections, check food and water availability and keep essential medication and charging gear with you."
+      ],
+      "inlineAffiliate": {
+        "type": "hotel",
+        "keywordEn": "Amsterdam Airport Schiphol",
+        "keywordZh": "阿姆斯特丹機場飯店",
+        "labelEn": "AMS Transit Hotels",
+        "labelZh": "阿姆斯特丹機場過夜飯店"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "史基浦機場是歐洲過夜最友善的樞紐之一。禁區內（Airside）設有 YOTELAIR 膠囊旅館與 Mercure Hotel，免出關即可按小時計費洗熱水澡或補眠。D 區與 E 區中央更備有環形人體工學皮質躺椅區。",
+          "bodyEn": "Schiphol is Europe's coziest transit hub. Discover airside hourly cabins at YOTELAIR, free ergonomic recliner clusters near Piers D & E, and 24-hour shower facilities."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 禁區內的 YOTELAIR 支援最少 4 小時預訂，適合長途飛行後梳洗整裝再登機前往冰島。\n • Pier D 與 E 候機區設有免費皮質弧形貴妃躺椅，自備眼罩與耳塞即可享有媲美商務艙的睡眠空間。\n • 在史基浦完成申根入境蓋章後，飛往冰島 KEF 視同境內航班，抵達後無須再次通過海關查驗。",
+          "bodyEn": " • YOTELAIR inside transit security books in 4-hour blocks—ideal for a refreshing hot shower and power nap.\n • Quiet relaxation zones with contoured leather loungers are located around upper levels of Piers D & E.\n • Clear Schengen passport control at AMS; your onward flight to KEF is treated as a domestic Schengen leg."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：阿姆斯特丹機場過夜飯店，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: AMS Transit Hotels. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-ams-transit.html",
+      "readMoreUrl": "article-ams-transit.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃史基浦過夜時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect overnight at schiphol?",
+          "answerZh": "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+          "answerEn": "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently."
+        },
+        {
+          "questionZh": "行程時間不夠時，史基浦過夜有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "史基浦過夜若無法留在管制區，可跳過禁區內住宿，確認陸側酒店與次日重新安檢動線。",
+          "answerEn": "If you cannot stay airside overnight at Schiphol, skip the airside hotel and check landside lodging and morning security."
+        },
+        {
+          "questionZh": "史基浦轉機過夜，孩子先睡還是先找登機門？",
+          "questionEn": "How should families plan sleep at Schiphol on an overnight connection?",
+          "answerZh": "先核對翌日登機區域和住宿可進入的範圍，睡前設定起床時間，保留早餐和過安檢的餘裕。",
+          "answerEn": "Confirm the next gate area and access to your accommodation first, then allow time for breakfast and any screening."
+        },
+        {
+          "questionZh": "安排史基浦過夜前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。",
+          "answerEn": "For late connections, check food and water availability and keep essential medication and charging gear with you."
+        },
+        {
+          "questionZh": "史基浦過夜有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for overnight at schiphol?",
+          "answerZh": "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
+          "answerEn": "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "訂史基浦禁區內住宿前，先核對隔天登機證、航班所在區域和行李是否須先出關提領。",
+        "航班延誤時先看航空公司通知。若航段分開購買，下一段需另外確認改票與報到時間。",
+        "深夜轉機先查餐飲及飲水點，隨身留常用藥和充電設備。"
+      ],
+      "preDepartureChecklistEn": [
+        "Before booking an airside room at Schiphol, check your onward boarding pass, terminal area and baggage collection requirements.",
         "Check airline updates during a delay. On separate tickets, check rebooking and check-in for the onward flight independently.",
         "For late connections, check food and water availability and keep essential medication and charging gear with you."
       ]
@@ -1213,116 +1213,6 @@
       ]
     },
     {
-      "id": "vol-20-black-ice-and-slush-defensive",
-      "volNumber": "Vol. 20",
-      "volume": "VOL. 20",
-      "titleEn": "Driving on Black Ice & Slush in Iceland",
-      "titleZh": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
-      "title": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
-      "seriesId": "series-4",
-      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
-      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
-      "category": "冬季雪地駕駛、強風與緊急應變",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1489493512598-d08130f49bea?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Transparent black ice on asphalt is Iceland's deadliest road threat. Learn how to recognize micro surface sheen, feather throttle control, and steer into skids smoothly.",
-      "summaryZh": "看起來像普通濕潤的柏油路，輪胎壓上去卻完全沒有抓地力！分享老司機在冰島開過幾千公里黑冰與半融雪泥的真實體感，什麼時候提前放掉油門滑行、ABS 煞車踩下去發出喀喀聲時怎麼穩住方向盤。",
-      "summary": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "看到路面反光異常平滑像鏡子，特別是在橋樑、背陰山路或風口處，八成就是黑冰，千萬不要突然踩重煞車。",
-        "遇到黑冰打滑時，踩下煞車會感覺踏板劇烈回彈震動並發出喀喀聲，這是 ABS 正常作動，穩住踩住並順著車頭方向微修。",
-        "開在雪泥混合路段時兩側輪胎阻力不同容易拉扯方向盤，雙手握穩方向盤中心線，放慢車速順順通過最安全。"
-      ],
-      "keyTakeawaysEn": [
-        "Black ice hot zones include dark-wet tarmac, elevated bridge decks, and shaded cliff cuts; braking distances lengthen by 3 to 5 times even with studs.",
-        "In a sideways skid, steer INTO the skid: look toward the escape path and gently steer where the rear is sliding to avert pendulum flips.",
-        "Brake pedal kickback with rapid grinding confirms ABS is active—never lift off! Shift into lower gears for engine braking ahead of curves."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Solheimajokull Glacier Hike",
-        "keywordZh": "索爾黑馬冰川健行",
-        "labelEn": "Solheimajokull Hike",
-        "labelZh": "索爾黑馬健行行程"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "如何用肉眼判讀「暗冰」與「泥雪混合路面」？",
-          "headingEn": "Visual Identification of Black Ice & Slush",
-          "bodyZh": "氣溫處於 +2°C 至 -3°C 臨界點且路面噴濺水聲驟然消失時，油亮深黑瀝青即為暗冰。高架橋面、背光山谷與泥雪槽（Slush）極易引發單邊水漂拉扯與失控。",
-          "bodyEn": "At temperatures between +2°C and -3°C, dark glossy asphalt without tire spray indicates transparent black ice. Elevated bridges and slush ruts cause severe asymmetric aquaplaning."
-        },
-        {
-          "headingZh": "ABS 作動腳感解析與「提前點煞 / 引擎煞車」減速術",
-          "headingEn": "ABS Pedal Pulsation & Engine Braking Tactics",
-          "bodyZh": "重踩煞車踏板劇烈震動彈腳與異音為 ABS 高頻點放正常作動，請勿鬆腳。入彎前提前降速至 50–60 km/h，手動降檔以引擎阻力平穩減速，徹底避開抱死打滑。",
-          "bodyEn": "Violent pedal vibration confirms ABS rapid cycling—stomp down firmly and steer. Downshift manually on straight sections to 50–60 km/h to utilize natural engine drag."
-        },
-        {
-          "headingZh": "車輛打滑失控時的「方向盤順修技巧」",
-          "headingEn": "Steer into the Skid: Skid Recovery Protocols",
-          "bodyZh": "車尾甩尾時切忌急踩煞車或猛扯方向盤引發鐘擺翻覆。鬆開油門、視線死鎖安全車道，方向盤順著車尾滑動方向輕柔順修 15–30 度，車身擺正瞬間即刻回正。",
-          "bodyEn": "Never brake hard during an oversteer slide. Lift off the throttle, focus on the escape route, and gently steer into the skid (15–30 degrees), straightening as grip returns."
-        },
-        {
-          "headingZh": "跨越「車轍雪脊」會車與變換車道原則",
-          "headingEn": "Navigating Hard Snow Ruts & Meeting Traffic",
-          "bodyZh": "公路積雪壓出的 10–15 公分硬雪脊易卡死輪胎。跨越換道必須在直路降速至 40 km/h 以下，雙手緊握 9 點與 3 點鐘位置，以 15–20 度極小鈍角斜向平順切過。",
-          "bodyEn": "Hardened 10–15cm snow ruts lock tires into tracks. Slow below 40 km/h, grip the wheel at 9 and 3 o'clock, and cross frozen ridges at gentle 15–20 degree angles."
-        }
-      ],
-      "url": "article-black-ice-tactics.html",
-      "readMoreUrl": "article-black-ice-tactics.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃黑冰與雪泥時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect black ice and slush?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，黑冰與雪泥有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "黑冰上可跳過原定的彎道路段與坡道景點，等路況改善再走。",
-          "answerEn": "Skip a planned steep or winding detour on black ice and wait for safer conditions."
-        },
-        {
-          "questionZh": "遇黑冰又有同行者暈車，在哪裡休息？",
-          "questionEn": "Where can a group stop if someone feels carsick on icy roads?",
-          "answerZh": "先找已開放、可安全進出的加油站或停車區，避免直接停在彎道、坡頂或車道上。",
-          "answerEn": "Use an open station or parking area with safe access. Avoid stopping in a bend, over a crest or in the travel lane."
-        },
-        {
-          "questionZh": "安排黑冰與雪泥前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "黑冰與雪泥有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for black ice and slush?",
-          "answerZh": "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
-          "answerEn": "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ]
-    },
-    {
       "id": "vol-12-helsinki-vantaa-(hel)-shortest",
       "volNumber": "Vol. 12",
       "volume": "VOL. 12",
@@ -1531,6 +1421,110 @@
       ]
     },
     {
+      "id": "vol-14-2wd-vs-4wd:-seasonal-vehicle-s",
+      "volNumber": "Vol. 14",
+      "volume": "VOL. 14",
+      "titleEn": "2WD vs. 4WD in Iceland: Choosing by Season & F-Roads",
+      "titleZh": "冰島租二驅還是四驅車？依季節路況與高地 F-Road 規定挑選",
+      "title": "冰島租二驅還是四驅車？依季節路況與高地 F-Road 規定挑選",
+      "seriesId": "series-3",
+      "seriesNameEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
+      "seriesNameZh": "冰島租車、取還車與自駕上路",
+      "categoryZh": "冰島租車、取還車與自駕上路",
+      "categoryEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
+      "category": "冰島租車、取還車與自駕上路",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1000&q=80",
+      "summaryEn": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
+      "summaryZh": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+      "summary": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "keyTakeawaysEn": [
+        "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland 4WD Rental",
+        "keywordZh": "冰島 4WD 四驅租車",
+        "labelEn": "Iceland 4WD Rental",
+        "labelZh": "冰島 4x4 休旅車租賃"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "實戰背景與核心原則",
+          "headingEn": "Context & Core Operational Principles",
+          "bodyZh": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
+          "bodyEn": "Outside of summer (Oct-May), Iceland's unpredictable weather dictates a strictly 4WD SUV choice for traction on snow and gravel, while high-clearance 4x4s are legally mandated for F-Roads."
+        },
+        {
+          "headingZh": "三大關鍵實戰步驟與應對原則",
+          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
+          "bodyZh": " • 夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。\n • 內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。\n • 冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。",
+          "bodyEn": " • 2WD hatchbacks are acceptable for paved Ring Road travel strictly during peak summer (Jun-Aug).\n • F-Roads strictly prohibit 2WD vehicles by law; violators face void insurance and heavy fines.\n • Winter driving requires high-clearance 4WD SUVs (e.g. RAV4 or Land Cruiser) across all sectors."
+        },
+        {
+          "headingZh": "裝備、行程與自駕連動建議",
+          "headingEn": "Gear, Booking & Route Integration",
+          "bodyZh": "本主題推薦搭配實戰行程：冰島 4x4 休旅車租賃，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
+          "bodyEn": "Recommended field trip integration: Iceland 4WD Rental. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
+        }
+      ],
+      "url": "article-2wd-vs-4wd.html",
+      "readMoreUrl": "article-2wd-vs-4wd.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃冰島二驅與四驅時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect two-wheel versus four-wheel drive?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，冰島二驅與四驅有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "只走開放的一般道路時，可跳過為高地路段升級車型，依季節和租約挑可用的車。",
+          "answerEn": "For an itinerary on open ordinary roads, skip a Highland-specific upgrade and choose a car for the season and rental terms."
+        },
+        {
+          "questionZh": "冬季載小孩環島，四驅車能補足行程時間嗎？",
+          "questionEn": "Can a four-wheel-drive rental make up time on a winter family trip?",
+          "answerZh": "四驅無法抵銷結冰、強風或封路。用白天能安全開完的路段排住宿，給休息和改線留空間。",
+          "answerEn": "Four-wheel drive cannot offset ice, gusts or closures. Book lodging within a safe daylight leg with room for breaks and rerouting."
+        },
+        {
+          "questionZh": "安排冰島二驅與四驅前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "冰島二驅與四驅有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for two-wheel versus four-wheel drive?",
+          "answerZh": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+          "answerEn": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ]
+    },
+    {
       "id": "vol-15-metal-studded-tires-vs-snow-ch",
       "volNumber": "Vol. 15",
       "volume": "VOL. 15",
@@ -1732,110 +1726,6 @@
         "Highland road openings and river conditions change. Turn back if the rental permission, vehicle or crossing conditions are unclear.",
         "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
         "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-      ]
-    },
-    {
-      "id": "vol-14-2wd-vs-4wd:-seasonal-vehicle-s",
-      "volNumber": "Vol. 14",
-      "volume": "VOL. 14",
-      "titleEn": "2WD vs. 4WD in Iceland: Choosing by Season & F-Roads",
-      "titleZh": "冰島租二驅還是四驅車？依季節路況與高地 F-Road 規定挑選",
-      "title": "冰島租二驅還是四驅車？依季節路況與高地 F-Road 規定挑選",
-      "seriesId": "series-3",
-      "seriesNameEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
-      "seriesNameZh": "冰島租車、取還車與自駕上路",
-      "categoryZh": "冰島租車、取還車與自駕上路",
-      "categoryEn": "Iceland Car Rental, Pick-Up & Self-Drive Basics",
-      "category": "冰島租車、取還車與自駕上路",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
-      "summaryZh": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
-      "summary": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "keyTakeawaysEn": [
-        "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Iceland 4WD Rental",
-        "keywordZh": "冰島 4WD 四驅租車",
-        "labelEn": "Iceland 4WD Rental",
-        "labelZh": "冰島 4x4 休旅車租賃"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "實戰背景與核心原則",
-          "headingEn": "Context & Core Operational Principles",
-          "bodyZh": "非夏季（10 月至 5 月）全島氣候瞬息萬變，強烈建議強制租賃 4WD 四輪驅動 SUV，以確保遇到強烈側風與積雪時具備基本脫困抓地力。",
-          "bodyEn": "Outside of summer (Oct-May), Iceland's unpredictable weather dictates a strictly 4WD SUV choice for traction on snow and gravel, while high-clearance 4x4s are legally mandated for F-Roads."
-        },
-        {
-          "headingZh": "三大關鍵實戰步驟與應對原則",
-          "headingEn": "3 Critical Actionable SOPs & Pitfalls",
-          "bodyZh": " • 夏季（6-8 月）僅行駛 1 號公路柏油路面可選擇 2WD 經濟小型車，但遇碎石支線仍需小心刮底盤。\n • 內陸高地所有以『F』開頭之道路，冰島法律明文禁止 2WD 車輛駛入，違者保險全數失效且罰款高達數萬克朗。\n • 冬季（10-4 月）無論行駛任何路段，請一律選擇離地間隙高於 20cm 之四輪驅動車款（如 Toyota RAV4、Land Cruiser）。",
-          "bodyEn": " • 2WD hatchbacks are acceptable for paved Ring Road travel strictly during peak summer (Jun-Aug).\n • F-Roads strictly prohibit 2WD vehicles by law; violators face void insurance and heavy fines.\n • Winter driving requires high-clearance 4WD SUVs (e.g. RAV4 or Land Cruiser) across all sectors."
-        },
-        {
-          "headingZh": "裝備、行程與自駕連動建議",
-          "headingEn": "Gear, Booking & Route Integration",
-          "bodyZh": "本主題推薦搭配實戰行程：冰島 4x4 休旅車租賃，建議在出發前提前確認天候路況並查閱 Road.is 與 Vedur.is 即時數據。",
-          "bodyEn": "Recommended field trip integration: Iceland 4WD Rental. Always verify road conditions on Road.is and weather maps on Vedur.is prior to departure."
-        }
-      ],
-      "url": "article-2wd-vs-4wd.html",
-      "readMoreUrl": "article-2wd-vs-4wd.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃冰島二驅與四驅時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect two-wheel versus four-wheel drive?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，冰島二驅與四驅有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "只走開放的一般道路時，可跳過為高地路段升級車型，依季節和租約挑可用的車。",
-          "answerEn": "For an itinerary on open ordinary roads, skip a Highland-specific upgrade and choose a car for the season and rental terms."
-        },
-        {
-          "questionZh": "冬季載小孩環島，四驅車能補足行程時間嗎？",
-          "questionEn": "Can a four-wheel-drive rental make up time on a winter family trip?",
-          "answerZh": "四驅無法抵銷結冰、強風或封路。用白天能安全開完的路段排住宿，給休息和改線留空間。",
-          "answerEn": "Four-wheel drive cannot offset ice, gusts or closures. Book lodging within a safe daylight leg with room for breaks and rerouting."
-        },
-        {
-          "questionZh": "安排冰島二驅與四驅前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "冰島二驅與四驅有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for two-wheel versus four-wheel drive?",
-          "answerZh": "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
-          "answerEn": "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "冰島車型先看路線是否涉及高地道路，再確認道路開放、租約和車型許可。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "Choose a car by checking whether the route uses Highland roads, then check openings and rental authorization.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
       ]
     },
     {
@@ -2059,6 +1949,226 @@
       ]
     },
     {
+      "id": "vol-19-holding-vehicle-doors-with-bot",
+      "volNumber": "Vol. 19",
+      "volume": "VOL. 19",
+      "titleEn": "Protecting Car Doors in Icelandic Wind Gusts",
+      "titleZh": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
+      "title": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
+      "seriesId": "series-4",
+      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
+      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
+      "category": "冬季雪地駕駛、強風與緊急應變",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "teal",
+      "coverImage": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
+      "summaryEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+      "summaryZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+      "summary": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "keyTakeawaysEn": [
+        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Iceland South Coast Tour",
+        "keywordZh": "冰島 南岸",
+        "labelEn": "South Coast Tour",
+        "labelZh": "冰島南岸一日遊"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "為什麼冰島 40 m/s 瞬間陣風會像槓桿一樣折斷車門？",
+          "headingEn": "Why 40 m/s Gales Snap Car Doors Like Levers",
+          "bodyZh": "休旅車門面積大，在 40 m/s 陣風下受力達數百公斤。強風灌入內側將車門化為一米長槓桿，瞬間反折 180 度砸爛前葉子板扯斷鉸鏈，車門無法閉合且在零下低溫中喪失遮蔽。",
+          "bodyEn": "Large SUV doors act as giant levers under 40 m/s gales, generating 500kg of thrust that hyper-extends doors 180 degrees backward into fenders, snapping hinges instantly."
+        },
+        {
+          "headingZh": "冰島租車合約裡的「風門險」理賠盲區",
+          "headingEn": "The Truth About 'Wind Door Damage' Insurance Exclusions",
+          "bodyZh": "租車合約將風吹車門反折列為人為疏失絕對除外責任，零自負額全險一律不賠。更換全新原廠車門、鉸鏈總成、葉子板烤漆與停駛營業損失罰金高達 €1,500–€3,500 歐元。",
+          "bodyEn": "Standard insurance excludes wind door damage as driver negligence. Replacing doors and hinges plus loss-of-use fees runs €1,500–€3,500 out of pocket."
+        },
+        {
+          "headingZh": "停車場「車頭逆風停放」與上下車 4 步驟 SOP",
+          "headingEn": "Parking into Wind & 4-Step Door Control SOP",
+          "bodyZh": "車頭正對迎風面停放 降窗 5 公分實測風壓 一手握內把手、一手扣外門緣僅開側身窄縫並隨手關門 駕駛口頭提醒全員並為後座開啟兒童安全鎖。",
+          "bodyEn": "Park nose-first into the wind, crack the window 5cm to test pressure, grip with both hands opening only a body-width slit, and verbally instruct passengers with child-locks on."
+        },
+        {
+          "headingZh": "風速超過 20 m/s 時的緊急駐車與避難判斷",
+          "headingEn": "Storm Warnings: When to Shelter at Gas Stations",
+          "bodyZh": "緊盯 Vedur.is 最大陣風。黃燈（陣風 20–25 m/s）必須雙手握門；橙燈（陣風 25–35 m/s）應果斷開進 N1/Olís 加油站背風處避難請勿下車；紅燈（>35 m/s）全島封閉禁止外出。",
+          "bodyEn": "Monitor Vedur.is peak gusts: Yellow Alert demands two-hand door grips; Orange Alert requires immediate sheltering at service stations; Red Alert imposes strict travel shutdowns."
+        }
+      ],
+      "url": "article-wind-door-protocol.html",
+      "readMoreUrl": "article-wind-door-protocol.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃陣風與車門時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect car doors in gusty weather?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，陣風與車門有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "停車場陣風太強時，可跳過下車拍照，移到更避風的合法停車處。",
+          "answerEn": "If gusts are too strong at a car park, skip the photo and move to a more sheltered legal parking area."
+        },
+        {
+          "questionZh": "陣風中打開後座門，怎麼接孩子下車？",
+          "questionEn": "How should families unload children when gusts are strong?",
+          "answerZh": "若車門無法穩定控制，留在車內等風勢變化或移到合法避風處，安頓後再由成人協助。",
+          "answerEn": "If the door cannot be controlled, wait or move to a legal sheltered spot, then have an adult help the child."
+        },
+        {
+          "questionZh": "安排陣風與車門前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "陣風與車門有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for car doors in gusty weather?",
+          "answerZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+          "answerEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ]
+    },
+    {
+      "id": "vol-20-black-ice-and-slush-defensive",
+      "volNumber": "Vol. 20",
+      "volume": "VOL. 20",
+      "titleEn": "Driving on Black Ice & Slush in Iceland",
+      "titleZh": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
+      "title": "冰島遇到黑冰與雪泥怎麼開？辨識反光路面、踩煞車腳感與方向盤順修",
+      "seriesId": "series-4",
+      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
+      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
+      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
+      "category": "冬季雪地駕駛、強風與緊急應變",
+      "readTime": "6 MIN READ",
+      "readTimeZh": "6 分鐘閱讀",
+      "readTimeEn": "6 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "https://images.unsplash.com/photo-1489493512598-d08130f49bea?auto=format&fit=crop&w=1000&q=80",
+      "summaryEn": "Transparent black ice on asphalt is Iceland's deadliest road threat. Learn how to recognize micro surface sheen, feather throttle control, and steer into skids smoothly.",
+      "summaryZh": "看起來像普通濕潤的柏油路，輪胎壓上去卻完全沒有抓地力！分享老司機在冰島開過幾千公里黑冰與半融雪泥的真實體感，什麼時候提前放掉油門滑行、ABS 煞車踩下去發出喀喀聲時怎麼穩住方向盤。",
+      "summary": "看起來只是潮濕瀝青的黑冰（Black Ice）是全島冬季事故率最高的殺手。辨識路面反光差異、遇側滑時方向盤『順打不反打』與避免猛踩煞車的防禦駕駛心法。",
+      "readMoreText": "Read",
+      "keyTakeawaysZh": [
+        "看到路面反光異常平滑像鏡子，特別是在橋樑、背陰山路或風口處，八成就是黑冰，千萬不要突然踩重煞車。",
+        "遇到黑冰打滑時，踩下煞車會感覺踏板劇烈回彈震動並發出喀喀聲，這是 ABS 正常作動，穩住踩住並順著車頭方向微修。",
+        "開在雪泥混合路段時兩側輪胎阻力不同容易拉扯方向盤，雙手握穩方向盤中心線，放慢車速順順通過最安全。"
+      ],
+      "keyTakeawaysEn": [
+        "Black ice hot zones include dark-wet tarmac, elevated bridge decks, and shaded cliff cuts; braking distances lengthen by 3 to 5 times even with studs.",
+        "In a sideways skid, steer INTO the skid: look toward the escape path and gently steer where the rear is sliding to avert pendulum flips.",
+        "Brake pedal kickback with rapid grinding confirms ABS is active—never lift off! Shift into lower gears for engine braking ahead of curves."
+      ],
+      "inlineAffiliate": {
+        "type": "activity",
+        "keywordEn": "Solheimajokull Glacier Hike",
+        "keywordZh": "索爾黑馬冰川健行",
+        "labelEn": "Solheimajokull Hike",
+        "labelZh": "索爾黑馬健行行程"
+      },
+      "paragraphs": [
+        {
+          "headingZh": "如何用肉眼判讀「暗冰」與「泥雪混合路面」？",
+          "headingEn": "Visual Identification of Black Ice & Slush",
+          "bodyZh": "氣溫處於 +2°C 至 -3°C 臨界點且路面噴濺水聲驟然消失時，油亮深黑瀝青即為暗冰。高架橋面、背光山谷與泥雪槽（Slush）極易引發單邊水漂拉扯與失控。",
+          "bodyEn": "At temperatures between +2°C and -3°C, dark glossy asphalt without tire spray indicates transparent black ice. Elevated bridges and slush ruts cause severe asymmetric aquaplaning."
+        },
+        {
+          "headingZh": "ABS 作動腳感解析與「提前點煞 / 引擎煞車」減速術",
+          "headingEn": "ABS Pedal Pulsation & Engine Braking Tactics",
+          "bodyZh": "重踩煞車踏板劇烈震動彈腳與異音為 ABS 高頻點放正常作動，請勿鬆腳。入彎前提前降速至 50–60 km/h，手動降檔以引擎阻力平穩減速，徹底避開抱死打滑。",
+          "bodyEn": "Violent pedal vibration confirms ABS rapid cycling—stomp down firmly and steer. Downshift manually on straight sections to 50–60 km/h to utilize natural engine drag."
+        },
+        {
+          "headingZh": "車輛打滑失控時的「方向盤順修技巧」",
+          "headingEn": "Steer into the Skid: Skid Recovery Protocols",
+          "bodyZh": "車尾甩尾時切忌急踩煞車或猛扯方向盤引發鐘擺翻覆。鬆開油門、視線死鎖安全車道，方向盤順著車尾滑動方向輕柔順修 15–30 度，車身擺正瞬間即刻回正。",
+          "bodyEn": "Never brake hard during an oversteer slide. Lift off the throttle, focus on the escape route, and gently steer into the skid (15–30 degrees), straightening as grip returns."
+        },
+        {
+          "headingZh": "跨越「車轍雪脊」會車與變換車道原則",
+          "headingEn": "Navigating Hard Snow Ruts & Meeting Traffic",
+          "bodyZh": "公路積雪壓出的 10–15 公分硬雪脊易卡死輪胎。跨越換道必須在直路降速至 40 km/h 以下，雙手緊握 9 點與 3 點鐘位置，以 15–20 度極小鈍角斜向平順切過。",
+          "bodyEn": "Hardened 10–15cm snow ruts lock tires into tracks. Slow below 40 km/h, grip the wheel at 9 and 3 o'clock, and cross frozen ridges at gentle 15–20 degree angles."
+        }
+      ],
+      "url": "article-black-ice-tactics.html",
+      "readMoreUrl": "article-black-ice-tactics.html",
+      "geoFaq": [
+        {
+          "questionZh": "規劃黑冰與雪泥時，路況或天氣變了怎麼調整？",
+          "questionEn": "How do weather or road changes affect black ice and slush?",
+          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
+        },
+        {
+          "questionZh": "行程時間不夠時，黑冰與雪泥有哪些安排可跳過？",
+          "questionEn": "What can I skip when time is short?",
+          "answerZh": "黑冰上可跳過原定的彎道路段與坡道景點，等路況改善再走。",
+          "answerEn": "Skip a planned steep or winding detour on black ice and wait for safer conditions."
+        },
+        {
+          "questionZh": "遇黑冰又有同行者暈車，在哪裡休息？",
+          "questionEn": "Where can a group stop if someone feels carsick on icy roads?",
+          "answerZh": "先找已開放、可安全進出的加油站或停車區，避免直接停在彎道、坡頂或車道上。",
+          "answerEn": "Use an open station or parking area with safe access. Avoid stopping in a bend, over a crest or in the travel lane."
+        },
+        {
+          "questionZh": "安排黑冰與雪泥前，要先確認哪些補給與安全條件？",
+          "questionEn": "What supplies and safety checks should come first?",
+          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
+          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+        },
+        {
+          "questionZh": "黑冰與雪泥有哪些預約或移動細節要先確認？",
+          "questionEn": "What should I check in advance for black ice and slush?",
+          "answerZh": "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
+          "answerEn": "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking."
+        }
+      ],
+      "preDepartureChecklistZh": [
+        "看到背陰路面異常平滑反光時，提早鬆油門、增加跟車距離，避免突兀的轉向或煞車。",
+        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
+        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
+      ],
+      "preDepartureChecklistEn": [
+        "If shaded pavement looks unusually smooth and reflective, ease off early, give more space and avoid abrupt steering or braking.",
+        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
+        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
+      ]
+    },
+    {
       "id": "vol-29-3-layer-onion-layering:-breath",
       "volNumber": "Vol. 29",
       "volume": "VOL. 29",
@@ -2235,116 +2345,6 @@
         "Before buying an Iceland or Europe eSIM, check carrier lock, transit-country coverage and when validity starts.",
         "Update road closures when you have a signal, and download an offline map before going into patchy coverage.",
         "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
-      ]
-    },
-    {
-      "id": "vol-19-holding-vehicle-doors-with-bot",
-      "volNumber": "Vol. 19",
-      "volume": "VOL. 19",
-      "titleEn": "Protecting Car Doors in Icelandic Wind Gusts",
-      "titleZh": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
-      "title": "冰島下車為什麼一定要雙手抓門？強風吹壞車門保險不賠的真實原因",
-      "seriesId": "series-4",
-      "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
-      "seriesNameZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryZh": "冬季雪地駕駛、強風與緊急應變",
-      "categoryEn": "Winter Driving, Strong Winds & Emergency Response",
-      "category": "冬季雪地駕駛、強風與緊急應變",
-      "readTime": "6 MIN READ",
-      "readTimeZh": "6 分鐘閱讀",
-      "readTimeEn": "6 MIN READ",
-      "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
-      "summaryEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
-      "summaryZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
-      "summary": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
-      "readMoreText": "Read",
-      "keyTakeawaysZh": [
-        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "keyTakeawaysEn": [
-        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ],
-      "inlineAffiliate": {
-        "type": "activity",
-        "keywordEn": "Iceland South Coast Tour",
-        "keywordZh": "冰島 南岸",
-        "labelEn": "South Coast Tour",
-        "labelZh": "冰島南岸一日遊"
-      },
-      "paragraphs": [
-        {
-          "headingZh": "為什麼冰島 40 m/s 瞬間陣風會像槓桿一樣折斷車門？",
-          "headingEn": "Why 40 m/s Gales Snap Car Doors Like Levers",
-          "bodyZh": "休旅車門面積大，在 40 m/s 陣風下受力達數百公斤。強風灌入內側將車門化為一米長槓桿，瞬間反折 180 度砸爛前葉子板扯斷鉸鏈，車門無法閉合且在零下低溫中喪失遮蔽。",
-          "bodyEn": "Large SUV doors act as giant levers under 40 m/s gales, generating 500kg of thrust that hyper-extends doors 180 degrees backward into fenders, snapping hinges instantly."
-        },
-        {
-          "headingZh": "冰島租車合約裡的「風門險」理賠盲區",
-          "headingEn": "The Truth About 'Wind Door Damage' Insurance Exclusions",
-          "bodyZh": "租車合約將風吹車門反折列為人為疏失絕對除外責任，零自負額全險一律不賠。更換全新原廠車門、鉸鏈總成、葉子板烤漆與停駛營業損失罰金高達 €1,500–€3,500 歐元。",
-          "bodyEn": "Standard insurance excludes wind door damage as driver negligence. Replacing doors and hinges plus loss-of-use fees runs €1,500–€3,500 out of pocket."
-        },
-        {
-          "headingZh": "停車場「車頭逆風停放」與上下車 4 步驟 SOP",
-          "headingEn": "Parking into Wind & 4-Step Door Control SOP",
-          "bodyZh": "車頭正對迎風面停放 降窗 5 公分實測風壓 一手握內把手、一手扣外門緣僅開側身窄縫並隨手關門 駕駛口頭提醒全員並為後座開啟兒童安全鎖。",
-          "bodyEn": "Park nose-first into the wind, crack the window 5cm to test pressure, grip with both hands opening only a body-width slit, and verbally instruct passengers with child-locks on."
-        },
-        {
-          "headingZh": "風速超過 20 m/s 時的緊急駐車與避難判斷",
-          "headingEn": "Storm Warnings: When to Shelter at Gas Stations",
-          "bodyZh": "緊盯 Vedur.is 最大陣風。黃燈（陣風 20–25 m/s）必須雙手握門；橙燈（陣風 25–35 m/s）應果斷開進 N1/Olís 加油站背風處避難請勿下車；紅燈（>35 m/s）全島封閉禁止外出。",
-          "bodyEn": "Monitor Vedur.is peak gusts: Yellow Alert demands two-hand door grips; Orange Alert requires immediate sheltering at service stations; Red Alert imposes strict travel shutdowns."
-        }
-      ],
-      "url": "article-wind-door-protocol.html",
-      "readMoreUrl": "article-wind-door-protocol.html",
-      "geoFaq": [
-        {
-          "questionZh": "規劃陣風與車門時，路況或天氣變了怎麼調整？",
-          "questionEn": "How do weather or road changes affect car doors in gusty weather?",
-          "answerZh": "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-          "answerEn": "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time."
-        },
-        {
-          "questionZh": "行程時間不夠時，陣風與車門有哪些安排可跳過？",
-          "questionEn": "What can I skip when time is short?",
-          "answerZh": "停車場陣風太強時，可跳過下車拍照，移到更避風的合法停車處。",
-          "answerEn": "If gusts are too strong at a car park, skip the photo and move to a more sheltered legal parking area."
-        },
-        {
-          "questionZh": "陣風中打開後座門，怎麼接孩子下車？",
-          "questionEn": "How should families unload children when gusts are strong?",
-          "answerZh": "若車門無法穩定控制，留在車內等風勢變化或移到合法避風處，安頓後再由成人協助。",
-          "answerEn": "If the door cannot be controlled, wait or move to a legal sheltered spot, then have an adult help the child."
-        },
-        {
-          "questionZh": "安排陣風與車門前，要先確認哪些補給與安全條件？",
-          "questionEn": "What supplies and safety checks should come first?",
-          "answerZh": "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。",
-          "answerEn": "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-        },
-        {
-          "questionZh": "陣風與車門有哪些預約或移動細節要先確認？",
-          "questionEn": "What should I check in advance for car doors in gusty weather?",
-          "answerZh": "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
-          "answerEn": "In a gusty Icelandic car park, check clearance and wind from inside before opening a door."
-        }
-      ],
-      "preDepartureChecklistZh": [
-        "冰島停車場遇強陣風時，車內先確認周圍空間與風勢，再決定是否下車。",
-        "出發前看道路通行狀況與氣象警報。遇封路就改路線，讓住宿方知道新的抵達時間。",
-        "離開城鎮前確認油量、飲水、保暖層與離線地圖，並記下有營業的下一站。"
-      ],
-      "preDepartureChecklistEn": [
-        "In a gusty Icelandic car park, check clearance and wind from inside before opening a door.",
-        "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
-        "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
       ]
     }
   ],
