@@ -3790,8 +3790,8 @@
       "id": "vol-36-geothermal-tap-water:-drinking",
       "volNumber": "Vol. 36",
       "volume": "VOL. 36",
-      "titleEn": "Choosing Aurora Cabins with Outdoor Hot Tubs",
-      "titleZh": "開窗看極光的住宿怎麼挑？附戶外地熱池的玻璃木屋與極光喚醒服務",
+      "titleEn": "6 Best Aurora Cabins, Glass Lodges & Hot Tub Stays in Iceland",
+      "titleZh": "開窗躺床看極光！6 家冰島必住玻璃木屋、泡泡屋與戶外地熱池旅宿推薦",
       "title": "開窗看極光的住宿怎麼挑？附戶外地熱池的玻璃木屋與極光喚醒服務",
       "seriesId": "series-6",
       "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
@@ -3803,7 +3803,7 @@
       "readTimeZh": "6 分鐘閱讀",
       "readTimeEn": "6 MIN READ",
       "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/lodges/panorama-glass-lodge.jpg",
       "summaryEn": "Soaking in 40°C geothermal waters while watching vibrant aurora ribbons dance across sub-zero skies. Master the 4 selection rules for dark-sky hot tub cabins.",
       "summaryZh": "在零下五度的無光害荒野裡，身體浸在 40 度天然地熱溫泉池中仰望綠光極光舞動，是冰島最頂級的住宿體驗。解析挑選極光木屋的 4 個關鍵指標。",
       "summary": "在零下五度的無光害荒野裡，身體浸在 40 度天然地熱溫泉池中仰望綠光極光舞動，是冰島最頂級的住宿體驗。解析挑選極光木屋的 4 個關鍵指標。",
@@ -3894,7 +3894,9 @@
         "For a dark-sky cabin, check winter access, hot-tub hours and cancellation terms.",
         "During winter closures or storms, confirm what is open and whether check-in can be moved.",
         "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-      ]
+      ],
+      "excerptZh": "精選 6 家冰島最夢幻的極光玻璃木屋、森林泡泡屋與附戶外地熱池飯店（Panorama Glass Lodge、Torfhús Retreat、Hotel Rangá、ION、Buubble、Fosshotel Glacier Lagoon），附 Booking.com 預訂入口。",
+      "excerptEn": "Six top-rated aurora cabins, glass lodges, bubble glamping stays, and hot-tub hotels across Iceland with direct Booking.com links."
     },
     {
       "id": "vol-37-tipping-culture-and-card-etiqu",
