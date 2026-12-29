@@ -3678,8 +3678,8 @@
       "id": "vol-35-garbage-sorting-and-recycling-",
       "volNumber": "Vol. 35",
       "volume": "VOL. 35",
-      "titleEn": "Icelandic Public Pool Etiquette & Shower Rules",
-      "titleZh": "冰島人下班後的日常社交場：泳池與溫泉全裸淋浴規則與泡湯禮儀",
+      "titleEn": "Icelandic Public Pools (Sundlaug): 6 Local Geothermal Pools Worth Visiting",
+      "titleZh": "冰島人冬天零下也在外面游泳！6 座值得排進行程的地熱公眾泳池推薦",
       "title": "冰島人下班後的日常社交場：泳池與溫泉全裸淋浴規則與泡湯禮儀",
       "seriesId": "series-6",
       "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
@@ -3691,7 +3691,7 @@
       "readTimeZh": "6 分鐘閱讀",
       "readTimeEn": "6 MIN READ",
       "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/hot-springs/hvammsvik-nature-hot-springs.png",
       "summaryEn": "Why Iceland enforces mandatory naked soap showers before entering public pools and spas. Master locker room customs, hair protection from silica minerals, and hot pot etiquette.",
       "summaryZh": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生規則，違者會被管理員當場糾正！",
       "summary": "地熱泳池（Sundlaug）與溫泉是冰島人每天社交聊天的心臟地帶。入池前「不穿泳衣全裸並用肥皂徹底清洗全身」是全島最高衛生規則，違者會被管理員當場糾正！",
@@ -3782,7 +3782,9 @@
         "Follow each pool’s shower and changing notices and ask the desk about private showers.",
         "During winter closures or storms, confirm what is open and whether check-in can be moved.",
         "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-      ]
+      ],
+      "excerptZh": "別只去觀光溫泉！精選 6 座雷克雅維克與周邊高評價地熱公眾泳池（Laugardalslaug、Vesturbæjarlaug、Sundhöllin、Laugaskarði、Dalslaug、Grafarvogslaug），冬天飄雪夜泡超道地。",
+      "excerptEn": "Experience winter swimming like a local at 6 top-rated Icelandic public geothermal pools (Sundlaug) in and around Reykjavik, open until 10 PM."
     },
     {
       "id": "vol-36-geothermal-tap-water:-drinking",
