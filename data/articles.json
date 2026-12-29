@@ -2900,8 +2900,8 @@
       "id": "vol-28-outdoor-toilet-etiquette-and-l",
       "volNumber": "Vol. 28",
       "volume": "VOL. 28",
-      "titleEn": "Backcountry Leave No Trace Sanitation in Iceland",
-      "titleZh": "冰島荒野緊急如廁怎麼處理？背風遮蔽與無痕帶走原則",
+      "titleEn": "5 Best Aurora Viewing Spots in Iceland: Dark Skies & Stays",
+      "titleZh": "冰島 5 大必訪極光觀測點：無光害攝影前景、周邊極光住宿與追光跟團推薦",
       "title": "冰島荒野緊急如廁怎麼處理？背風遮蔽與無痕帶走原則",
       "seriesId": "series-5",
       "seriesNameEn": "Cold-Weather Clothing, Gear & Road Stops",
@@ -2913,7 +2913,7 @@
       "readTimeZh": "6 分鐘閱讀",
       "readTimeEn": "6 MIN READ",
       "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/aurora-spots/jokulsarlon.png",
       "summaryEn": "When biological limits arrive on boundless plains with no facilities for fifty miles, learn Leave No Trace emergency field protocols: leeward door blinds, sealing waste paper in ziplock bags, and moss preservation.",
       "summaryZh": "真的忍不住在荒郊野外就地解決時，該怎麼做才不會破壞珍貴的冰島大自然？像朋友同行一樣互相提醒：利用車門擋風避開視線、隨身帶夾鏈袋把衛生紙無痕帶回車上丟棄，不要在脆弱的古老苔原上留下任何痕跡。",
       "summary": "若遭遇身體負荷且附近無任何設施，如何尊重大自然且不觸犯冰島法規？背風車門遮蔽角、掩埋與百分之百打包衛生紙的無痕山林（LNT）法則。",
@@ -3004,7 +3004,9 @@
         "If no restroom is open, use a legal, safe stopping place and pack out paper and personal waste in a sealed bag.",
         "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
         "Before leaving town, check fuel, water, warm layers and offline maps, and note the next open stop."
-      ]
+      ],
+      "excerptZh": "精選 5 個開車好抵達、無光害又有絕美前景的冰島極光觀測點（辛格韋德利、維克黑沙灘、傑古沙龍冰河湖、教會山、眾神瀑布），附上周邊極光飯店與追光團推薦。",
+      "excerptEn": "Five dark-sky Northern Lights viewing spots across Iceland with iconic foregrounds, nearby Booking.com aurora lodges, and guided aurora hunting tours."
     },
     {
       "id": "vol-29-3-layer-onion-layering:-breath",
