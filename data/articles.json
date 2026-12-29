@@ -2690,8 +2690,8 @@
       "id": "vol-26-f-road-river-crossings:-wading",
       "volNumber": "Vol. 26",
       "volume": "VOL. 26",
-      "titleEn": "Unbridged Highland Rivers: When to Turn Back",
-      "titleZh": "冰島高地無橋渡河怎麼判斷？道路開放時間、租車條款與該折返的訊號",
+      "titleEn": "5 Safe-Drive Waterfalls in Iceland: Paved Roads & Nearby Stays",
+      "titleZh": "冰島 5 座好開又值得去的瀑布：柏油主幹道直達、周邊住宿與跟團推薦",
       "title": "冰島高地無橋渡河怎麼判斷？道路開放時間、租車條款與該折返的訊號",
       "seriesId": "series-4",
       "seriesNameEn": "Winter Driving, Strong Winds & Emergency Response",
@@ -2703,7 +2703,7 @@
       "readTimeZh": "6 分鐘閱讀",
       "readTimeEn": "6 MIN READ",
       "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1200&q=80",
+      "coverImage": "images/arctic-expeditions/seljalandsfoss-waterfall.png",
       "summaryEn": "Highland routes may involve unbridged rivers. Check rental permission, vehicle suitability and current conditions. Water-related engine damage is commonly excluded; turn back if uncertain or choose a professional Highland tour.",
       "summaryZh": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
       "summary": "夏季深入蘭曼納勞卡（Landmannalaugar）等高地路線必經無橋河流。先確認租車合約、車型許可與即時水況；涉水造成的引擎損壞通常不在保障範圍，不確定時折返或改搭專業高地行程。",
@@ -2782,7 +2782,9 @@
         "Depth, current and riverbeds can change at the same crossing. Turn back or use a professional Highland tour if unsure.",
         "Check road status and weather alerts before leaving. If a road closes, reroute and tell the host your new arrival time.",
         "Unbridged river depth, current and the riverbed can change. Check road status, the rental contract and vehicle eligibility. Turn back when unsure and do not wade into fast water to test it."
-      ]
+      ],
+      "excerptZh": "不用開高地 F-Road 也不用渡河！精選 5 座沿著 1 號公路與柏油主幹道就能安全抵達的冰島瀑布，附上周邊 Booking 住宿與免自駕一日遊推薦。",
+      "excerptEn": "Five iconic Iceland waterfalls right off paved main roads (Route 1, Route 35, and Route 54) with easy parking, nearby Booking.com stays, and guided day tours."
     },
     {
       "id": "vol-27-the-ultimate-arctic-toilet-sur",
