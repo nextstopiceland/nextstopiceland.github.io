@@ -3454,8 +3454,8 @@
       "id": "vol-33-asian-souvenirs-for-icelandic-",
       "volNumber": "Vol. 33",
       "volume": "VOL. 33",
-      "titleEn": "Thoughtful Small Gifts for Icelandic Hosts & Guides",
-      "titleZh": "帶什麼小禮物送冰島房東或嚮導最受歡迎？好帶不佔重量的伴手禮分享",
+      "titleEn": "Things to Do at Night in Iceland: Spring, Summer, Autumn & Winter",
+      "titleZh": "冰島晚上可以去哪裡玩？春夏秋冬四季夜間玩法、在地特色體驗與跟團推薦",
       "title": "帶什麼小禮物送冰島房東或嚮導最受歡迎？好帶不佔重量的伴手禮分享",
       "seriesId": "series-6",
       "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
@@ -3467,7 +3467,7 @@
       "readTimeZh": "5 分鐘閱讀",
       "readTimeEn": "5 MIN READ",
       "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/hot-springs/sky-lagoon-oceanfront-infinity-spa.png",
       "summaryEn": "The best Asian souvenirs for Icelandic hosts and glacier guides. Top-rated gift lists including pineapple cakes and oolong teas, plus strict customs food prohibitions.",
       "summaryZh": "想帶點代表家鄉的小禮物感謝熱心載我們脫困的房東或辛苦帶隊的冰川嚮導？分享幾樣體積小、重量輕又大受冰島人歡迎的點心茶包，也順便提醒大家入境歐洲有哪些肉類與生鮮產品絕對不能帶。",
       "summary": "在冰島高物價的環境下，一份來自亞洲的小巧心意往往能換來房東與嚮導最真摯的笑容。實測最受冰島人歡迎、體積輕巧又不失誤的伴手禮清單。",
@@ -3558,7 +3558,9 @@
         "Check Icelandic customs before bringing food; a handwritten note is an easy alternative.",
         "When winter weather changes, check same-day branch or venue updates before changing your route.",
         "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-      ]
+      ],
+      "excerptZh": "從歐美旅人視角整理冰島四季晚上怎麼玩：春天天空之湖夜景泡湯、夏天午夜太陽賞鯨、秋天 Harpa 音樂廳與酒吧、冬天超級吉普追極光與社區泳池夜泡。",
+      "excerptEn": "What to do at night in Iceland across all four seasons: sunset geothermal spas, midnight sun whale watching, Reykjavik craft beer and live music, and winter Super Jeep aurora hunts."
     },
     {
       "id": "vol-34-understanding-the-icelandic-mi",
