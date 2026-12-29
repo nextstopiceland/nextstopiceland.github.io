@@ -3566,8 +3566,8 @@
       "id": "vol-34-understanding-the-icelandic-mi",
       "volNumber": "Vol. 34",
       "volume": "VOL. 34",
-      "titleEn": "Speaking English & Useful Icelandic Phrases",
-      "titleZh": "在冰島講英文通嗎？日常溝通狀況與幾句讓當地人會心一笑的冰島語",
+      "titleEn": "Reykjavík Walking Route: City Landmarks & 5 Must-Try Cafés and Restaurants",
+      "titleZh": "雷克雅維克市區散步一日遊：必逛地標動線與 5 家口碑餐廳、咖啡店與冰島料理推薦",
       "title": "在冰島講英文通嗎？日常溝通狀況與幾句讓當地人會心一笑的冰島語",
       "seriesId": "series-6",
       "seriesNameEn": "Icelandic Guesthouses, Kitchens & Local Culture",
@@ -3579,7 +3579,7 @@
       "readTimeZh": "5 分鐘閱讀",
       "readTimeEn": "5 MIN READ",
       "accentColor": "cyan",
-      "coverImage": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/landmarks/rainbow-street-laugavegur.png",
       "summaryEn": "Iceland ranks among the world's most English-fluent nations. Master 8 essential Icelandic phrases and learn road sign vocabulary to unlock instant smiles from locals.",
       "summaryZh": "很多人出發前會擔心：在冰島講英文會不會碰壁？其實全冰島上至 80 歲老奶奶下至超市工讀生英文都超級流利！分享日常點餐問路的輕鬆氛圍，以及學會一句『Takk（謝謝）』時對方臉上綻放的溫暖笑容。",
       "summary": "擔心不會講冰島語無法點餐或問路？冰島是全球英語普及率最高的非英語系國家之一，但只要學會這 8 句道地冰島語發音，服務態度立刻升級！",
@@ -3670,7 +3670,9 @@
         "Start with English in Reykjavík tourism settings and keep addresses or requests written down for rural stays.",
         "When winter weather changes, check same-day branch or venue updates before changing your route.",
         "Shops in rural areas may close early. Stock up on meals, water and essentials before the next leg."
-      ]
+      ],
+      "excerptZh": "從哈爾格林姆教堂一路逛彩虹街、托寧湖、舊港到 Harpa 音樂廳，並精選 5 家必訪肉桂捲、精品咖啡、羊肉熱狗、龍蝦湯與鑄鐵鍋海鮮料理店。",
+      "excerptEn": "A walkable downtown Reykjavik 101 itinerary linking Hallgrimskirkja, Rainbow Street, Old Harbour, and Harpa with 5 standout local bakeries, cafes, and Icelandic seafood spots."
     },
     {
       "id": "vol-35-garbage-sorting-and-recycling-",
