@@ -93,7 +93,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
+    /* 單欄精品部落格排版：全寬大圖＋維持原始長寬比（絕不裁切） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -119,7 +119,6 @@
     section .grid.lg\:grid-cols-12 figure,
     article figure {
       width: 100% !important;
-      overflow: hidden !important;
     }
     main .grid.lg\:grid-cols-12 figure img,
     section .grid.lg\:grid-cols-12 figure img,
@@ -128,10 +127,10 @@
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
-      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      object-fit: cover !important;
-      object-position: center !important;
+      aspect-ratio: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
       display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,

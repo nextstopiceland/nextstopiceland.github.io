@@ -185,7 +185,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
+    /* 單欄精品部落格排版：全寬大圖＋維持原始長寬比（絕不裁切） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -211,7 +211,6 @@
     section .grid.lg\:grid-cols-12 figure,
     article figure {
       width: 100% !important;
-      overflow: hidden !important;
     }
     main .grid.lg\:grid-cols-12 figure img,
     section .grid.lg\:grid-cols-12 figure img,
@@ -220,10 +219,10 @@
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
-      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      object-fit: cover !important;
-      object-position: center !important;
+      aspect-ratio: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
       display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
@@ -404,11 +403,11 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-01.png" alt="Gufu Waterfall (Gufufoss) — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-01.png" alt="Gufu Waterfall (Gufufoss) — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">Gufu Waterfall (Gufufoss)</div><p class="text-xs text-slate-300 leading-relaxed">位於冰島東部塞濟斯菲厄澤（Seyðisfjörður）山谷公路旁的高落差瀑布，沿著 93 號公路下坡就能近距離看到。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-02.png" alt="Next Stop Iceland — 6Travel & Arctic" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-02.png" alt="Next Stop Iceland — 6Travel & Arctic" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -427,11 +426,11 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-03.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-03.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
           <figcaption class="pt-3 px-1 space-y-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">UniCars Bílaþjónusta</div><p class="text-xs text-slate-300 leading-relaxed">冰島當地汽車維修與道路救援服務據點，遇上爆胎或車輛異常時的重要後援。</p></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-04.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-04.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">UniCars Bílaþjónusta</div></figcaption>
         </figure>
       </div>
@@ -454,11 +453,11 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-05.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-05.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">UniCars Bílaþjónusta</div></figcaption>
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-06/photo-06.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-06/photo-06.png" alt="UniCars Bílaþjónusta — Iceland Travel" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
           <figcaption class="pt-2 px-1"><div class="text-xs font-mono tracking-wider text-cyan-300 uppercase">UniCars Bílaþjónusta</div></figcaption>
         </figure>
       </div>

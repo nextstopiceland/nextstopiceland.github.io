@@ -184,7 +184,7 @@
     }
   </style>
   <style id="editorial-blog-layout">
-    /* 單欄精品部落格排版：一段文字＋全寬統一大圖（16:10 整齊視覺） */
+    /* 單欄精品部落格排版：全寬大圖＋維持原始長寬比（絕不裁切） */
     main .grid.lg\:grid-cols-12,
     section .grid.lg\:grid-cols-12 {
       display: flex !important;
@@ -210,7 +210,6 @@
     section .grid.lg\:grid-cols-12 figure,
     article figure {
       width: 100% !important;
-      overflow: hidden !important;
     }
     main .grid.lg\:grid-cols-12 figure img,
     section .grid.lg\:grid-cols-12 figure img,
@@ -219,10 +218,10 @@
     section .grid.lg\:grid-cols-12 img,
     article img {
       width: 100% !important;
-      aspect-ratio: 16 / 10 !important;
       height: auto !important;
-      object-fit: cover !important;
-      object-position: center !important;
+      aspect-ratio: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
       display: block !important;
     }
     main .grid.lg\:grid-cols-12 .border-l,
@@ -410,13 +409,13 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-01.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-01.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-02.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-02.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-03.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-03.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -444,13 +443,13 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-04.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-04.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-05.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-05.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-06.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-06.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -478,10 +477,10 @@
       </div>
       <div class="lg:col-span-7 space-y-6">
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-07.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-07.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
         <figure class="border border-white/15 bg-white/[0.02] p-2">
-          <img src="images/blog/vol-01/photo-08.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: center;" loading="lazy">
+          <img src="images/blog/vol-01/photo-08.png" alt="Next Stop Iceland — 1Iceland Schengen Entry & Multi-Country Documents" class="w-full h-auto block" style="width: 100%; height: auto; object-fit: contain;" loading="lazy">
         </figure>
       </div>
     </div>
@@ -545,7 +544,7 @@
       <!-- Card 3 -->
       <div class="border border-white/15 bg-white/[0.02] group overflow-hidden flex flex-col justify-between">
         <div class="aspect-[3/4] overflow-hidden bg-slate-900">
-          <img src="images/top-things/self-drive-tours.png" alt="Iceland Schengen Entry & Multi-Country Documents — Iceland Field Photography (VOL-01 #10)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <img src="images/top-things/ring-road-tours.png" alt="Iceland Schengen Entry & Multi-Country Documents — Iceland Field Photography (VOL-01 #10)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
         </div>
         <div class="p-4 space-y-1">
           <h3 class="font-editorial text-xl text-white"><a href="routes-drive.html" class="hover:text-cyan-300 underline underline-offset-4 decoration-white/30 hover:decoration-cyan-300 transition-colors">Route 1 Ring Road</a></h3>
