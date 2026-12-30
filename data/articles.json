@@ -5306,8 +5306,8 @@
       "id": "vol-50-diamond-circle-and-eastfjords-",
       "volNumber": "Vol. 50",
       "volume": "VOL. 50",
-      "titleEn": "Summer Midnight Sun vs. Winter Northern Lights in Iceland",
-      "titleZh": "第一次去冰島選夏天還是冬天？20 小時日照環島與冬季藍冰洞極光比較",
+      "titleEn": "Summer Midnight Sun vs. Winter Northern Lights: 5, 10 & 14-Day Itineraries",
+      "titleZh": "第一次去冰島選夏天還是冬天？5 天、10 天、14 天四季深度行程、住宿與租車總整理",
       "title": "第一次去冰島選夏天還是冬天？20 小時日照環島與冬季藍冰洞極光比較",
       "seriesId": "series-8",
       "seriesNameEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
@@ -5319,7 +5319,7 @@
       "readTimeZh": "8 分鐘閱讀",
       "readTimeEn": "8 MIN READ",
       "accentColor": "purple",
-      "coverImage": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/seasons/season-winter-crystal-ice-cave.png",
       "summaryEn": "The ultimate seasonal comparison: weighing 20 hours of summer daylight against crystalline blue ice caves and dancing polar auroras to plan your inaugural journey.",
       "summaryZh": "對比夏季 20 小時日照環島與冬季藍冰洞、極光追逐的路線節奏，幫你決定人生第一趟冰島該選哪個季節。",
       "summary": "對比夏季 20 小時日照環島與冬季藍冰洞、極光追逐的路線節奏，幫你決定人生第一趟冰島該選哪個季節。",
@@ -5406,7 +5406,9 @@
         "Use summer’s long daylight for outdoor stops. In winter, put major stops in the daylight window and check cloud cover for aurora.",
         "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
         "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
+      ],
+      "excerptZh": "深度比較冰島夏季午夜太陽與冬季極光藍冰洞，內建一鍵切換 5 天、10 天、14 天春夏與秋冬完整行程表、Booking.com 飯店、GetYourGuide 體驗與租車建議。",
+      "excerptEn": "Summer Midnight Sun vs. Winter Northern Lights in Iceland with interactive 5-day, 10-day, and 14-day seasonal itineraries, Booking.com stays, tours, and car rentals."
     },
     {
       "id": "vol-51-iceland-sim-esim-guide",
