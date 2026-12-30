@@ -4342,8 +4342,8 @@
       "id": "vol-41-secret-wild-hot-springs-in-wes",
       "volNumber": "Vol. 41",
       "volume": "VOL. 41",
-      "titleEn": "Bathing in Outdoor Hot Springs at -10°C",
-      "titleZh": "零下十度泡戶外溫泉怎麼避免頭髮結冰與著涼？毛巾保暖與更衣動線",
+      "titleEn": "5 Best Campervan Campsites in Iceland for Northern Lights & Ring Road",
+      "titleZh": "冰島 5 大露營車營地推薦：全年開放追極光營區、租車與備案飯店整理",
       "title": "零下十度泡戶外溫泉怎麼避免頭髮結冰與著涼？毛巾保暖與更衣動線",
       "seriesId": "series-7",
       "seriesNameEn": "Geothermal Hot Springs, Pools & Nordic Saunas",
@@ -4355,7 +4355,7 @@
       "readTimeZh": "5 分鐘閱讀",
       "readTimeEn": "5 MIN READ",
       "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/banners/gocar-camper-aurora-banner.jpg",
       "summaryEn": "Sub-zero outdoor hot spring safety in Iceland: preventing hair from freezing into icicles, traversing glazed ice pool decks safely, and avoiding exit hypothermia.",
       "summaryZh": "在冰島冬季泡露天溫泉時，身體泡在 40 度熱水裡暖呼呼，但露在水面外的頭髮與濕肩膀卻可能瞬間結霜！掌握極地冬季泡湯保命細節。",
       "summary": "在冰島冬季泡露天溫泉時，身體泡在 40 度熱水裡暖呼呼，但露在水面外的頭髮與濕肩膀卻可能瞬間結霜！掌握極地冬季泡湯保命細節。",
@@ -4446,7 +4446,9 @@
         "When the exit route crosses outdoors in freezing weather, set a dry towel and slip-resistant footwear near the exit.",
         "During winter closures or storms, confirm what is open and whether check-in can be moved.",
         "Set out dry clothes and layers before leaving a warm room or pool, and stop if anyone feels unwell."
-      ]
+      ],
+      "excerptZh": "精選 5 座適合開露營車進駐與追極光的冰島合法營地（斯卡夫塔山、維克、辛格韋德利、黃金圈 Skjól、北部阿克雷里），附上租車、備案飯店與免自駕極光團推薦。",
+      "excerptEn": "Five top campervan-friendly and aurora-ready campsites across Iceland with heated facilities, backup Booking.com hotels, DiscoverCars rentals, and guided tours."
     },
     {
       "id": "vol-42-top-5-luxury-geothermal-hotel-",
