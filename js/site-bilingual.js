@@ -1,74 +1,14 @@
 /**
  * NEXT STOP: ICELAND — Site-Wide Bilingual Controller (中文 | EN)
- * Synchronizes language preference across all 64+ pages (main pages + 51 articles)
+ * - 中文 (zh): Keeps the original editorial layout (Chinese + English headers)
+ * - English (en): Pure Western English across the entire site (Icelandic/Google Maps place names, zero Chinese)
  */
 (function () {
   'use strict';
 
   const STORAGE_KEYS = ['iceland_lang', 'siteLang', 'nextstop_lang'];
-
-  const EXACT_TEXT_MAP = {
-    '所有文章': 'All Articles',
-    '返回首頁': 'Home',
-    '返回文章列表': 'All Articles',
-    '冰島的自然風光': 'Iceland Nature & Glaciers',
-    '旅行資訊': 'Travel Info',
-    '雷克雅未克指南': 'Reykjavík City',
-    '北極光資訊': 'Northern Lights',
-    '冰島精選路線': 'Ring Road Routes',
-    '行程安排與文章': 'Articles & Dispatches',
-    '北極光預報': 'Aurora Forecast',
-    '天氣和路況': 'Weather & Roads',
-    '冰島餐廳與美食': 'Dining & Food',
-    '走到世界盡頭的極地，踏入冰川、追尋極光': 'Journey to the edge of the Arctic — glaciers, volcanoes, and the Northern Lights.',
-    '冰島官方權威連線': 'Official Icelandic Authorities',
-    'SafeTravel.is (官方安全警示)': 'SafeTravel.is (Official Safety Alerts)',
-    'Road.is (即時道路封閉狀態)': 'Road.is (Live Road Conditions)',
-    'Vedur.is (氣象局極光雲層預測)': 'Vedur.is (Weather & Aurora Forecast)',
-    '旅行資訊與指南': 'Travel Information',
-    '品牌合作': 'Brand Partnerships',
-    'ICELAND eSIM 行動上網': 'ICELAND eSIM MOBILE DATA',
-    '112 緊急救援': '112 Emergency',
-    '複製': 'Copy',
-    '重新定位': 'Refresh GPS',
-    '我的冰島收藏清單': 'My Iceland Saved Collection',
-    '返回首頁探索更多': 'Back to Home',
-    '目前還沒有收藏任何文章或景點行程。': 'You have not saved any articles or places yet.',
-    '前往首頁探索行程': 'Explore Iceland Routes',
-    '認識冰川板塊地圖': 'Glacier Regions Map',
-    '天數路線規劃': 'Day-by-Day Routes',
-    '裝備清單': 'Gear Checklist',
-    '冰島四季行程': '4-Season Expeditions',
-    '包車與小巴行程': 'Guided & Minibus Tours',
-    '極地探險裝備': 'Arctic Safety & Gear',
-    '南岸瀑布與瓦特納藍冰洞3日小團': '3-Day South Coast & Crystal Ice Cave Small Group',
-    '南岸瀑布與瓦特納藍冰洞 3 日小團': '3-Day South Coast & Crystal Ice Cave Small Group',
-    '冬季1號公路小巴環島6日團': '6-Day Winter Ring Road Minibus Expedition',
-    '冬季 1 號公路小巴環島 6 日團': '6-Day Winter Ring Road Minibus Expedition',
-    '全島環島與斯奈山半島8日深度團': '8-Day Complete Iceland & Snæfellsnes Tour',
-    '全島環島與斯奈山半島 8 日深度團': '8-Day Complete Iceland & Snæfellsnes Tour',
-    '3 Days · 南岸與瓦特納冰川': '3 Days · South Coast & Vatnajökull',
-    '6 Days · 1 號公路環島': '6 Days · Ring Road Circle',
-    '8 Days · 全島與斯奈山半島': '8 Days · Full Island & Snæfellsnes',
-    '預訂南岸 3 日藍冰洞團': 'Book 3-Day Ice Cave Tour',
-    '預訂 6 日冬季環島小巴團': 'Book 6-Day Ring Road Tour',
-    '預訂 8 日全島深度探索團': 'Book 8-Day Full Iceland Tour',
-    '雷市飯店專車接送，含2晚景觀住宿。': 'Reykjavík hotel pickup included, plus 2 nights scenic stay.',
-    '專業嚮導帶隊走訪藍冰洞與黑沙灘。': 'Certified guide to Crystal Ice Cave & Reynisfjara Black Sand Beach.',
-    '19人座暖氣小巴，含5晚環島住宿。': 'Heated 19-seat minibus with 5 nights Ring Road hotels.',
-    '暢遊東部峽灣、米湖溫泉與夜間追光。': 'Covers East Fjords, Mývatn Nature Baths & nightly aurora hunts.',
-    '全程專車巡航，含7晚高評價住宿。': 'Full guided loop with 7 nights top-rated accommodations.',
-    '涵蓋斯奈山草帽山、藍冰洞與鑽石圈。': 'Includes Kirkjufell, Blue Ice Cave & the Diamond Circle.',
-    '推薦住宿：': 'Recommended Stays:',
-    '當日景點行程：': 'Day Attractions & Tours:',
-    '推薦行程：': 'Recommended Tour:',
-    '建議飯店：': 'Recommended Stays:',
-    '我的旅遊心得': 'My Travel Takeaways',
-    '出發前先掌握的重點': 'Key Things to Know Before You Go',
-    '實際上路最實用的 3 個重點': '3 Practical On-Road Essentials',
-    '站長私心實買心得': 'Personal Field Picks',
-    '站長冰島三餐自炊實錄': 'Real On-Road Meal Routine'
-  };
+  let siteChromeDict = null;
+  let pageDict = null;
 
   function getSavedLang() {
     for (let i = 0; i < STORAGE_KEYS.length; i++) {
@@ -88,6 +28,90 @@
     }
   }
 
+  function getCurrentPageSlug() {
+    const p = (window.location.pathname || '').split('/').pop() || 'index.html';
+    return p.replace(/\.html$/i, '') || 'index';
+  }
+
+  async function loadDictionaries() {
+    if (!siteChromeDict) {
+      try {
+        const res = await fetch('./data/en-site-chrome.json');
+        if (res.ok) siteChromeDict = await res.json();
+      } catch (e) {}
+      if (!siteChromeDict) siteChromeDict = {};
+    }
+    if (pageDict === null) {
+      const slug = getCurrentPageSlug();
+      try {
+        const res = await fetch('./data/en-pages/' + slug + '.json');
+        if (res.ok) {
+          pageDict = await res.json();
+        } else {
+          pageDict = {};
+        }
+      } catch (e) {
+        pageDict = {};
+      }
+    }
+  }
+
+  function lookupTranslation(text) {
+    if (!text) return null;
+    const key = text.trim();
+    if (!key) return null;
+    if (pageDict && pageDict[key]) return pageDict[key];
+    if (siteChromeDict && siteChromeDict[key]) return siteChromeDict[key];
+    return null;
+  }
+
+  function walkAndTranslateTextNodes(isEn) {
+    if (!document.body) return;
+    const walker = document.createTreeWalker(
+      document.body,
+      NodeFilter.SHOW_TEXT,
+      {
+        acceptNode: function (node) {
+          const parent = node.parentElement;
+          if (!parent) return NodeFilter.FILTER_REJECT;
+          const tag = parent.tagName;
+          if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT' || tag === 'TEXTAREA') {
+            return NodeFilter.FILTER_REJECT;
+          }
+          if (parent.hasAttribute('data-zh') && parent.hasAttribute('data-en')) {
+            return NodeFilter.FILTER_REJECT;
+          }
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      }
+    );
+
+    const nodes = [];
+    let current;
+    while ((current = walker.nextNode())) {
+      nodes.push(current);
+    }
+
+    for (let i = 0; i < nodes.length; i++) {
+      const node = nodes[i];
+      const orig = node.__origZh != null ? node.__origZh : node.nodeValue;
+      const trimmed = orig.trim();
+      if (!trimmed) continue;
+
+      const translated = lookupTranslation(trimmed);
+      if (translated) {
+        if (node.__origZh == null) node.__origZh = orig;
+        if (isEn) {
+          const lead = orig.match(/^\s*/)[0];
+          const trail = orig.match(/\s*$/)[0];
+          node.nodeValue = lead + translated + trail;
+        } else {
+          node.nodeValue = node.__origZh;
+        }
+      }
+    }
+  }
+
   function applyBilingual(lang) {
     const isEn = lang === 'en';
     document.documentElement.setAttribute('data-lang', lang);
@@ -104,17 +128,8 @@
       }
     });
 
-    // 2. Switch common UI chrome labels (reversible via data-orig-zh)
-    document.querySelectorAll('a, button, span, h1, h2, h3, h4, p').forEach(function (el) {
-      if (el.hasAttribute('data-zh') || el.children.length > 0) return;
-      const orig = el.getAttribute('data-orig-zh') || el.textContent.trim();
-      if (EXACT_TEXT_MAP[orig]) {
-        if (!el.hasAttribute('data-orig-zh')) {
-          el.setAttribute('data-orig-zh', orig);
-        }
-        el.textContent = isEn ? EXACT_TEXT_MAP[orig] : orig;
-      }
-    });
+    // 2. Walk all text nodes and apply chrome + page dictionaries (fully reversible)
+    walkAndTranslateTextNodes(isEn);
 
     // 3. Update injected toggle button label
     const btn = document.getElementById('site-bilingual-toggle');
@@ -131,9 +146,10 @@
     } catch (e) {}
   }
 
-  function toggleSiteLang() {
+  async function toggleSiteLang() {
     const next = getSavedLang() === 'en' ? 'zh' : 'en';
     saveLang(next);
+    await loadDictionaries();
     if (typeof window.updateLanguage === 'function') {
       try { window.updateLanguage(next); } catch (e) {}
     } else if (typeof window.toggleLanguage === 'function') {
@@ -149,25 +165,23 @@
       '#lang-toggle, #btn-lang, #langToggle, #site-bilingual-toggle, [onclick*="toggleLanguage"], [onclick*="toggleLang"], [onclick*="switchLang"]'
     );
     if (existing) {
-      // Sync our storage whenever the page's native toggle is clicked
       existing.addEventListener('click', function () {
-        setTimeout(function () {
+        setTimeout(async function () {
           const langTextEl = document.getElementById('lang-text');
           let next;
           if (langTextEl) {
-            // Native pages show "中文" on the button when currently in EN mode, and "EN" when in ZH mode
             next = langTextEl.textContent.trim() === '中文' ? 'en' : 'zh';
           } else {
             next = getSavedLang() === 'en' ? 'zh' : 'en';
           }
           saveLang(next);
+          await loadDictionaries();
           applyBilingual(next);
         }, 40);
       });
       return;
     }
 
-    // Inject a clean sharp-cornered [ 中文 | EN ] toggle into <header> nav
     const nav = document.querySelector('header nav') || document.querySelector('header');
     if (!nav) return;
 
@@ -197,20 +211,21 @@
 
   window.SiteBilingual = {
     getLang: getSavedLang,
-    setLang: function (lang) {
+    setLang: async function (lang) {
       if (lang !== 'en' && lang !== 'zh') return;
       saveLang(lang);
+      await loadDictionaries();
       applyBilingual(lang);
     },
     toggle: toggleSiteLang
   };
 
-  function init() {
+  async function init() {
     ensureToggleButton();
     const saved = getSavedLang();
+    await loadDictionaries();
     syncNativePageToSavedLang(saved);
     applyBilingual(saved);
-    // Re-apply once after async JSON data fetches finish rendering dynamic grids
     if (saved === 'en') {
       setTimeout(function () { applyBilingual('en'); }, 600);
     }
