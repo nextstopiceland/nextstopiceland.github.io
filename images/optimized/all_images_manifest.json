@@ -1541,21 +1541,29 @@
       "spot_label": "banner",
       "new_file": "images/optimized/blog/vol-13/banner.webp",
       "role": "banner",
+      "width": 1228,
+      "height": 888
+    },
+    {
+      "original_name": "bgg.png",
+      "spot_label": "bgg",
+      "new_file": "images/optimized/blog/vol-13/bg.webp",
+      "role": "bg",
       "width": 1458,
       "height": 672
     },
     {
-      "original_name": "bg.png",
-      "spot_label": "bg",
-      "new_file": "images/optimized/blog/vol-13/bg.webp",
-      "role": "bg",
+      "original_name": "photo-01.png",
+      "spot_label": "photo-01",
+      "new_file": "images/optimized/blog/vol-13/photo-01.webp",
+      "role": "gallery",
       "width": 992,
       "height": 602
     },
     {
       "original_name": "photo-02.png",
       "spot_label": "photo-02",
-      "new_file": "images/optimized/blog/vol-13/photo-01.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-02.webp",
       "role": "gallery",
       "width": 1600,
       "height": 1151
@@ -1563,7 +1571,7 @@
     {
       "original_name": "photo-03.png",
       "spot_label": "photo-03",
-      "new_file": "images/optimized/blog/vol-13/photo-02.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-03.webp",
       "role": "gallery",
       "width": 1600,
       "height": 1059
@@ -1571,7 +1579,7 @@
     {
       "original_name": "photo-04.png",
       "spot_label": "photo-04",
-      "new_file": "images/optimized/blog/vol-13/photo-03.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-04.webp",
       "role": "gallery",
       "width": 1600,
       "height": 942
@@ -1579,7 +1587,7 @@
     {
       "original_name": "photo-05.png",
       "spot_label": "photo-05",
-      "new_file": "images/optimized/blog/vol-13/photo-04.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-05.webp",
       "role": "gallery",
       "width": 1600,
       "height": 937
@@ -1587,7 +1595,7 @@
     {
       "original_name": "photo-06.png",
       "spot_label": "photo-06",
-      "new_file": "images/optimized/blog/vol-13/photo-05.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-06.webp",
       "role": "gallery",
       "width": 1600,
       "height": 1052
@@ -1595,18 +1603,10 @@
     {
       "original_name": "photo-07.png",
       "spot_label": "photo-07",
-      "new_file": "images/optimized/blog/vol-13/photo-06.webp",
+      "new_file": "images/optimized/blog/vol-13/photo-07.webp",
       "role": "gallery",
       "width": 1006,
       "height": 756
-    },
-    {
-      "original_name": "photo-08.png",
-      "spot_label": "photo-08",
-      "new_file": "images/optimized/blog/vol-13/photo-07.webp",
-      "role": "gallery",
-      "width": 1228,
-      "height": 888
     },
     {
       "original_name": "photo-09.png",
@@ -1617,19 +1617,19 @@
       "height": 976
     },
     {
-      "original_name": "截圖 2026-12-29 下午1.45.25.png",
-      "spot_label": "截圖 2026-12-29 下午1.45.25",
+      "original_name": "photo-10.png",
+      "spot_label": "photo-10",
       "new_file": "images/optimized/blog/vol-13/photo-09.webp",
       "role": "gallery",
-      "width": 1190,
+      "width": 904,
       "height": 680
     },
     {
-      "original_name": "截圖 2026-12-29 下午1.45.29.png",
-      "spot_label": "截圖 2026-12-29 下午1.45.29",
+      "original_name": "photo-11.png",
+      "spot_label": "photo-11",
       "new_file": "images/optimized/blog/vol-13/photo-10.webp",
       "role": "gallery",
-      "width": 904,
+      "width": 1190,
       "height": 680
     }
   ],
