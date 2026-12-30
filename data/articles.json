@@ -5094,8 +5094,8 @@
       "id": "vol-48-golden-circle-in-one-day:-rout",
       "volNumber": "Vol. 48",
       "volume": "VOL. 48",
-      "titleEn": "Driving the Westfjords: Dynjandi & Látrabjarg Puffins",
-      "titleZh": "值得繞路去西峽灣嗎？丁堅地瀑布、拉特拉爾角海鸚與砂石路況",
+      "titleEn": "Driving the Westfjords: 3-Day Route, Why It's Worth It & Best Stays",
+      "titleZh": "值得繞路去冰島西峽灣嗎？3 天自駕精華路線、5 大必去理由與周邊飯店推薦",
       "title": "值得繞路去西峽灣嗎？丁堅地瀑布、拉特拉爾角海鸚與砂石路況",
       "seriesId": "series-8",
       "seriesNameEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
@@ -5107,7 +5107,7 @@
       "readTimeZh": "9 分鐘閱讀",
       "readTimeEn": "9 MIN READ",
       "accentColor": "rose",
-      "coverImage": "https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/seasons/season-summer-highlands.png",
       "summaryEn": "The definitive circuit for 12-to-14-day expeditions: venture beyond Route 1 to witness Dynjandi's tiered cascade, cliffside puffins at Látrabjarg, and geothermal coastal pools.",
       "summaryZh": "適合 12 至 14 天深度旅人的深度路線，避開一號公路人潮，探索最西端懸崖觀賞帕芬鳥與海景野溪溫泉。",
       "summary": "適合 12 至 14 天深度旅人的深度路線，避開一號公路人潮，探索最西端懸崖觀賞帕芬鳥與海景野溪溫泉。",
@@ -5194,7 +5194,9 @@
         "Fjord roads between Dynjandi and Látrabjarg take time. Check road conditions and refuel in an open town.",
         "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
         "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
+      ],
+      "excerptZh": "完整整理冰島西峽灣 3 天自駕路線、5 大必去景點（丁堅地瀑布、拉特拉爾角海鸚懸崖、紅沙灘、伊薩菲厄澤、海景溫泉）與每天對應 Booking.com 飯店。",
+      "excerptEn": "A 3-day Westfjords Iceland self-drive itinerary covering Dynjandi, Latrabjarg puffins, Raudasandur red beach, Isafjordur, coastal hot springs, and nightly stays."
     },
     {
       "id": "vol-49-south-coast-road-book:-waterfa",
