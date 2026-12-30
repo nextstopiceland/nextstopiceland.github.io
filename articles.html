@@ -1306,9 +1306,7 @@
                   <h3 class="text-xl sm:text-2xl font-editorial font-normal text-white group-hover:text-cyan-300 transition-colors leading-snug line-clamp-2">
                     ${rawTitleEn}
                   </h3>
-                  <p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">
-                    ${rawTitleZh}
-                  </p>
+                  ${isEn ? '' : `<p class="text-xs sm:text-sm text-white/70 font-sans mt-1.5 leading-normal line-clamp-2">${rawTitleZh}</p>`}
                 </div>
                 <p class="text-xs sm:text-sm text-slate-300/80 leading-relaxed font-light mt-3 line-clamp-3">
                   ${summary}
@@ -1472,9 +1470,7 @@
           <h2 class="text-2xl sm:text-3xl md:text-4xl font-editorial font-normal text-white leading-tight">
             ${rawTitleEn}
           </h2>
-          <p class="text-sm sm:text-base text-white/75 font-sans leading-normal">
-            ${rawTitleZh}
-          </p>
+          ${isEn ? '' : `<p class="text-sm sm:text-base text-white/75 font-sans leading-normal">${rawTitleZh}</p>`}
           <div class="p-4 rounded-none bg-white/[0.04] border-l-4 border-cyan-400 text-xs sm:text-sm text-cyan-100 font-light leading-relaxed italic mt-3">
             ${summary}
           </div>
@@ -1519,7 +1515,16 @@
         }
       });
 
-      // 重新渲染動態卡片
+      // 更新搜尋列 placeholder
+      const searchInput = document.getElementById('article-search-input');
+      if (searchInput) {
+        searchInput.placeholder = currentLang === 'en'
+          ? 'Search articles, routes, or Icelandic places...'
+          : '搜尋文章關鍵字、主題或地名 (Search field articles...)';
+      }
+
+      // 重新渲染系列篩選列與動態卡片
+      renderSeriesFilterButtons();
       renderFieldArticles();
             
       // 若閱讀器處於開啟狀態，同步更新內文
