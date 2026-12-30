@@ -4988,8 +4988,8 @@
       "id": "vol-47-ring-road-clockwise-vs-counter",
       "volNumber": "Vol. 47",
       "volume": "VOL. 47",
-      "titleEn": "Driving Iceland Ring Road: Clockwise vs. Counter-Clockwise",
-      "titleZh": "冰島 1 號公路順時針還是逆時針？南岸優先與北部米湖漸進路線比較",
+      "titleEn": "Iceland's Ring Road: 5, 7 & 10-Day Itineraries (Clockwise vs. Counter-Clockwise)",
+      "titleZh": "冰島 1 號公路環島 5 天、7 天、10 天精華行程表：順時針與逆時針每日景點與住宿總整理",
       "title": "冰島 1 號公路順時針還是逆時針？南岸優先與北部米湖漸進路線比較",
       "seriesId": "series-8",
       "seriesNameEn": "Supermarket Cooking, Souvenirs & Ring Road Routes",
@@ -5001,7 +5001,7 @@
       "readTimeZh": "6 分鐘閱讀",
       "readTimeEn": "6 MIN READ",
       "accentColor": "teal",
-      "coverImage": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?auto=format&fit=crop&w=1000&q=80",
+      "coverImage": "images/top-things/ring-road-tours.png",
       "summaryEn": "The eternal Ring Road dilemma: counter-clockwise (South Coast waterfalls first) vs. clockwise (quiet North first). How to decide based on live Vedur wind patterns and seasonal daylight.",
       "summaryZh": "環島自駕的第一個世紀難題：逆時針先玩南岸，還是順時針直奔西部與北部？依據天候雲層預測、體力分配與季節日照的決策模型。",
       "summary": "環島自駕的第一個世紀難題：逆時針先玩南岸，還是順時針直奔西部與北部？依據天候雲層預測、體力分配與季節日照的決策模型。",
@@ -5086,7 +5086,9 @@
         "Choose a Ring Road direction using closures, lodging and daylight, then prioritize the two stops you care about most.",
         "When wind, rain or visibility worsens, check local notices and contact the operator about access and activity status.",
         "If someone is injured or at risk of hypothermia, seek safe shelter and contact 112 if needed."
-      ]
+      ],
+      "excerptZh": "一鍵切換 5 天、7 天、10 天逆時針與順時針冰島環島行程表，每天清楚列出必去景點、對應體驗與 Booking.com 建議飯店。",
+      "excerptEn": "Interactive 5-day, 7-day, and 10-day Iceland Ring Road itineraries (both counter-clockwise and clockwise) with daily stops, tours, and nightly Booking.com stays."
     },
     {
       "id": "vol-48-golden-circle-in-one-day:-rout",
