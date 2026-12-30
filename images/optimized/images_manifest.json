@@ -1,0 +1,26 @@
+[
+  {
+    "original_name": "brand-logo.png",
+    "spot_label": "brand-logo",
+    "new_file": "images/optimized/iceland-brand-logo.webp",
+    "role": "gallery",
+    "width": 500,
+    "height": 500
+  },
+  {
+    "original_name": "flight-hero.jpg",
+    "spot_label": "flight-hero",
+    "new_file": "images/optimized/iceland-flight-hero.webp",
+    "role": "gallery",
+    "width": 1024,
+    "height": 483
+  },
+  {
+    "original_name": "hero-aurora.jpg",
+    "spot_label": "hero-aurora",
+    "new_file": "images/optimized/iceland-hero-aurora.webp",
+    "role": "gallery",
+    "width": 1024,
+    "height": 682
+  }
+]
