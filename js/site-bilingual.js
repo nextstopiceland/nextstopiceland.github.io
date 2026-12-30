@@ -20,6 +20,21 @@
     '北極光預報': 'Aurora Forecast',
     '天氣和路況': 'Weather & Roads',
     '冰島餐廳與美食': 'Dining & Food',
+    '走到世界盡頭的極地，踏入冰川、追尋極光': 'Journey to the edge of the Arctic — glaciers, volcanoes, and the Northern Lights.',
+    '冰島官方權威連線': 'Official Icelandic Authorities',
+    'SafeTravel.is (官方安全警示)': 'SafeTravel.is (Official Safety Alerts)',
+    'Road.is (即時道路封閉狀態)': 'Road.is (Live Road Conditions)',
+    'Vedur.is (氣象局極光雲層預測)': 'Vedur.is (Weather & Aurora Forecast)',
+    '旅行資訊與指南': 'Travel Information',
+    '品牌合作': 'Brand Partnerships',
+    'ICELAND eSIM 行動上網': 'ICELAND eSIM MOBILE DATA',
+    '112 緊急救援': '112 Emergency',
+    '複製': 'Copy',
+    '重新定位': 'Refresh GPS',
+    '我的冰島收藏清單': 'My Iceland Saved Collection',
+    '返回首頁探索更多': 'Back to Home',
+    '目前還沒有收藏任何文章或景點行程。': 'You have not saved any articles or places yet.',
+    '前往首頁探索行程': 'Explore Iceland Routes',
     '推薦住宿：': 'Recommended Stays:',
     '當日景點行程：': 'Day Attractions & Tours:',
     '推薦行程：': 'Recommended Tour:',
@@ -66,7 +81,7 @@
     });
 
     // 2. Switch common UI chrome labels (reversible via data-orig-zh)
-    document.querySelectorAll('a, button, span, h2, h3, h4, p').forEach(function (el) {
+    document.querySelectorAll('a, button, span, h1, h2, h3, h4, p').forEach(function (el) {
       if (el.hasAttribute('data-zh') || el.children.length > 0) return;
       const orig = el.getAttribute('data-orig-zh') || el.textContent.trim();
       if (EXACT_TEXT_MAP[orig]) {
