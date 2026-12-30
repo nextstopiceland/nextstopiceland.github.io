@@ -1843,8 +1843,8 @@
       "spot_label": "banner",
       "new_file": "images/optimized/blog/vol-16/banner.webp",
       "role": "banner",
-      "width": 1458,
-      "height": 672
+      "width": 1274,
+      "height": 944
     },
     {
       "original_name": "bg.png",
@@ -1891,8 +1891,8 @@
       "spot_label": "photo-05",
       "new_file": "images/optimized/blog/vol-16/photo-05.webp",
       "role": "gallery",
-      "width": 1274,
-      "height": 944
+      "width": 1458,
+      "height": 672
     },
     {
       "original_name": "photo-06.png",
