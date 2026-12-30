@@ -273,6 +273,7 @@
       line-height: 2.05;
     }
   </style>
+  <link rel="preload" as="image" href="images/landmarks/rainbow-street-laugavegur.png">
 </head>
 <body class="bg-[#06101c] text-slate-100 antialiased selection:bg-cyan-500 selection:text-white">
   <!-- Google Tag Manager (noscript) -->
@@ -309,7 +310,7 @@
   <!-- ======================================================== -->
   <section class="relative min-h-[75vh] flex flex-col justify-end pb-12 pt-28 px-4 sm:px-6 lg:px-8 overflow-hidden">
     <div class="absolute inset-0 z-0">
-      <img id="article-hero-img" src="images/landmarks/rainbow-street-laugavegur.png"
+      <img loading="eager" fetchpriority="high" decoding="sync" id="article-hero-img" src="images/landmarks/rainbow-street-laugavegur.png"
            alt="Rainbow Street Skolavordustigur and Hallgrimskirkja in Downtown Reykjavik"
            class="w-full h-full object-cover object-center">
       <div class="absolute inset-0 bg-gradient-to-b from-[#06101c]/45 via-[#06101c]/55 to-[#06101c]"></div>
