@@ -35,6 +35,30 @@
     '返回首頁探索更多': 'Back to Home',
     '目前還沒有收藏任何文章或景點行程。': 'You have not saved any articles or places yet.',
     '前往首頁探索行程': 'Explore Iceland Routes',
+    '認識冰川板塊地圖': 'Glacier Regions Map',
+    '天數路線規劃': 'Day-by-Day Routes',
+    '裝備清單': 'Gear Checklist',
+    '冰島四季行程': '4-Season Expeditions',
+    '包車與小巴行程': 'Guided & Minibus Tours',
+    '極地探險裝備': 'Arctic Safety & Gear',
+    '南岸瀑布與瓦特納藍冰洞3日小團': '3-Day South Coast & Crystal Ice Cave Small Group',
+    '南岸瀑布與瓦特納藍冰洞 3 日小團': '3-Day South Coast & Crystal Ice Cave Small Group',
+    '冬季1號公路小巴環島6日團': '6-Day Winter Ring Road Minibus Expedition',
+    '冬季 1 號公路小巴環島 6 日團': '6-Day Winter Ring Road Minibus Expedition',
+    '全島環島與斯奈山半島8日深度團': '8-Day Complete Iceland & Snæfellsnes Tour',
+    '全島環島與斯奈山半島 8 日深度團': '8-Day Complete Iceland & Snæfellsnes Tour',
+    '3 Days · 南岸與瓦特納冰川': '3 Days · South Coast & Vatnajökull',
+    '6 Days · 1 號公路環島': '6 Days · Ring Road Circle',
+    '8 Days · 全島與斯奈山半島': '8 Days · Full Island & Snæfellsnes',
+    '預訂南岸 3 日藍冰洞團': 'Book 3-Day Ice Cave Tour',
+    '預訂 6 日冬季環島小巴團': 'Book 6-Day Ring Road Tour',
+    '預訂 8 日全島深度探索團': 'Book 8-Day Full Iceland Tour',
+    '雷市飯店專車接送，含2晚景觀住宿。': 'Reykjavík hotel pickup included, plus 2 nights scenic stay.',
+    '專業嚮導帶隊走訪藍冰洞與黑沙灘。': 'Certified guide to Crystal Ice Cave & Reynisfjara Black Sand Beach.',
+    '19人座暖氣小巴，含5晚環島住宿。': 'Heated 19-seat minibus with 5 nights Ring Road hotels.',
+    '暢遊東部峽灣、米湖溫泉與夜間追光。': 'Covers East Fjords, Mývatn Nature Baths & nightly aurora hunts.',
+    '全程專車巡航，含7晚高評價住宿。': 'Full guided loop with 7 nights top-rated accommodations.',
+    '涵蓋斯奈山草帽山、藍冰洞與鑽石圈。': 'Includes Kirkjufell, Blue Ice Cave & the Diamond Circle.',
     '推薦住宿：': 'Recommended Stays:',
     '當日景點行程：': 'Day Attractions & Tours:',
     '推薦行程：': 'Recommended Tour:',
@@ -110,6 +134,13 @@
   function toggleSiteLang() {
     const next = getSavedLang() === 'en' ? 'zh' : 'en';
     saveLang(next);
+    if (typeof window.updateLanguage === 'function') {
+      try { window.updateLanguage(next); } catch (e) {}
+    } else if (typeof window.toggleLanguage === 'function') {
+      try { window.toggleLanguage(); } catch (e) {}
+    } else if (typeof window.toggleLang === 'function') {
+      try { window.toggleLang(); } catch (e) {}
+    }
     applyBilingual(next);
   }
 
@@ -121,10 +152,17 @@
       // Sync our storage whenever the page's native toggle is clicked
       existing.addEventListener('click', function () {
         setTimeout(function () {
-          const next = getSavedLang() === 'en' ? 'zh' : 'en';
+          const langTextEl = document.getElementById('lang-text');
+          let next;
+          if (langTextEl) {
+            // Native pages show "中文" on the button when currently in EN mode, and "EN" when in ZH mode
+            next = langTextEl.textContent.trim() === '中文' ? 'en' : 'zh';
+          } else {
+            next = getSavedLang() === 'en' ? 'zh' : 'en';
+          }
           saveLang(next);
           applyBilingual(next);
-        }, 30);
+        }, 40);
       });
       return;
     }
@@ -142,6 +180,21 @@
     nav.appendChild(btn);
   }
 
+  function syncNativePageToSavedLang(saved) {
+    if (saved !== 'en') return;
+    if (typeof window.updateLanguage === 'function') {
+      try { window.updateLanguage('en'); } catch (e) {}
+      return;
+    }
+    const langTextEl = document.getElementById('lang-text');
+    const isNativeStillZh = !langTextEl || langTextEl.textContent.trim() === 'EN';
+    if (isNativeStillZh && typeof window.toggleLanguage === 'function') {
+      try { window.toggleLanguage(); } catch (e) {}
+    } else if (isNativeStillZh && typeof window.toggleLang === 'function') {
+      try { window.toggleLang(); } catch (e) {}
+    }
+  }
+
   window.SiteBilingual = {
     getLang: getSavedLang,
     setLang: function (lang) {
@@ -154,7 +207,13 @@
 
   function init() {
     ensureToggleButton();
-    applyBilingual(getSavedLang());
+    const saved = getSavedLang();
+    syncNativePageToSavedLang(saved);
+    applyBilingual(saved);
+    // Re-apply once after async JSON data fetches finish rendering dynamic grids
+    if (saved === 'en') {
+      setTimeout(function () { applyBilingual('en'); }, 600);
+    }
   }
 
   if (document.readyState === 'loading') {
