@@ -229,6 +229,19 @@
     if (saved === 'en') {
       setTimeout(function () { applyBilingual('en'); }, 600);
     }
+
+    // Watch for dynamically rendered DOM updates (cards, weather widgets, modals)
+    if (typeof MutationObserver !== 'undefined' && document.body) {
+      let timer = null;
+      const obs = new MutationObserver(function () {
+        if (getSavedLang() !== 'en') return;
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(function () {
+          walkAndTranslateTextNodes(true);
+        }, 80);
+      });
+      obs.observe(document.body, { childList: true, subtree: true });
+    }
   }
 
   if (document.readyState === 'loading') {

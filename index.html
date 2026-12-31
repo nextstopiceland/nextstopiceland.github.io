@@ -2075,8 +2075,8 @@
             <h3 class="text-base sm:text-lg font-editorial font-normal text-white ${theme.titleHover} transition-colors leading-snug line-clamp-1">
               ${art.titleEn}
             </h3>
-            <p class="text-xs font-sans text-white/70 leading-normal line-clamp-1">
-              ${art.titleZh}
+            <p class="text-xs font-sans text-white/70 leading-normal ${isEn ? 'line-clamp-2' : 'line-clamp-1'}">
+              ${isEn ? art.summaryEn : art.titleZh}
             </p>
           </div>
         </div>
