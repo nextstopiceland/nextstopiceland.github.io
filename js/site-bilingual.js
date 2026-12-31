@@ -62,6 +62,11 @@
     if (!key) return null;
     if (pageDict && pageDict[key]) return pageDict[key];
     if (siteChromeDict && siteChromeDict[key]) return siteChromeDict[key];
+    const norm = key.replace(/\s+/g, ' ');
+    if (norm !== key) {
+      if (pageDict && pageDict[norm]) return pageDict[norm];
+      if (siteChromeDict && siteChromeDict[norm]) return siteChromeDict[norm];
+    }
     return null;
   }
 
@@ -130,6 +135,20 @@
 
     // 2. Walk all text nodes and apply chrome + page dictionaries (fully reversible)
     walkAndTranslateTextNodes(isEn);
+
+    // 2b. Translate placeholder & title attributes if present in dictionaries
+    document.querySelectorAll('[placeholder], [title]').forEach(function (el) {
+      ['placeholder', 'title'].forEach(function (attr) {
+        if (!el.hasAttribute(attr)) return;
+        const origKey = 'data-orig-' + attr;
+        const orig = el.getAttribute(origKey) || el.getAttribute(attr);
+        const translated = lookupTranslation(orig);
+        if (translated) {
+          if (!el.hasAttribute(origKey)) el.setAttribute(origKey, orig);
+          el.setAttribute(attr, isEn ? translated : orig);
+        }
+      });
+    });
 
     // 3. Update injected toggle button label
     const btn = document.getElementById('site-bilingual-toggle');
