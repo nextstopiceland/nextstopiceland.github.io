@@ -5476,6 +5476,39 @@
         "Update road closures when you have a signal, and download an offline map before going into patchy coverage.",
         "Data-only eSIMs may lack standard calls and SMS. Keep a working backup number."
       ]
+    },
+    {
+      "id": "vol-52-keflavik-airport-guide",
+      "volNumber": "Vol. 52",
+      "volume": "VOL. 52",
+      "titleEn": "Keflavík International Airport (KEF)",
+      "titleZh": "冰島凱夫拉維克機場全整理：航空公司、自助報到托運、餐廳貴賓室、eSIM 網卡、租車取車與冰島錢幣收藏",
+      "title": "冰島凱夫拉維克機場全整理：航空公司、自助報到托運、餐廳貴賓室、eSIM 網卡、租車取車與冰島錢幣收藏",
+      "seriesId": "series-2",
+      "seriesNameEn": "European Layover Airports & Transit Notes",
+      "seriesNameZh": "歐洲轉機與冰島機場筆記",
+      "categoryZh": "歐洲轉機與冰島機場筆記",
+      "categoryEn": "European Layover Airports & Transit Notes",
+      "category": "歐洲轉機與冰島機場筆記",
+      "readTime": "7 MIN READ",
+      "readTimeZh": "7 分鐘閱讀",
+      "readTimeEn": "7 MIN READ",
+      "accentColor": "cyan",
+      "coverImage": "images/flight-hero.jpg",
+      "url": "article-keflavik-airport-guide.html",
+      "summaryEn": "Complete Keflavík International Airport (KEF) notes: airlines, self check-in & bag drop, restaurants, Saga Lounge showers, pre-trip eSIM, car rental pickup, airport hotels, and collecting Icelandic coins.",
+      "summaryZh": "凱夫拉維克機場（KEF）落地到離境一次整理：直飛航空、自助報到與行李托運、熱狗堡與機場餐廳、Saga Lounge 淋浴、eSIM 網卡、租車取車、周邊飯店、退稅與超值得收藏的冰島錢幣。",
+      "summary": "凱夫拉維克機場（KEF）落地到離境一次整理：直飛航空、自助報到與行李托運、熱狗堡與機場餐廳、Saga Lounge 淋浴、eSIM 網卡、租車取車、周邊飯店、退稅與超值得收藏的冰島錢幣。",
+      "readMoreText": "Read",
+      "paragraphs": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
     }
   ],
   "stormAlertConfig": {
